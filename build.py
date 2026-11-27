@@ -49,7 +49,7 @@ NEWSLETTER_NAME = "La Lettre de My Pharma IA"
 SOCIAL = {"instagram": "https://www.instagram.com/mypharmaia/", "facebook": "https://www.facebook.com/profile.php?id=61597195102167", "linkedin": "https://www.linkedin.com/company/mypharmaia/"}
 
 AMAZON_TAG = "mypharmaia-21"                            # ex. "xxxxx-21" (Amazon Partenaires, amazon.fr)
-AWIN_ID = ""                                 # identifiant éditeur Awin
+AWIN_ID = "3169293"                               # identifiant éditeur Awin
 AMAZON_MENTION = f"En tant que Partenaire Amazon, {BRAND} réalise un bénéfice sur les achats remplissant les conditions requises."
 
 LINKS = {
