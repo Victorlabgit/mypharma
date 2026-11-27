@@ -47,7 +47,7 @@ NEWSLETTER_NAME = "La Lettre de Léa"
 
 SOCIAL = {"instagram": "", "facebook": "", "linkedin": ""}
 
-AMAZON_TAG = ""                              # ex. "xxxxx-21" (Amazon Partenaires, amazon.fr)
+AMAZON_TAG = "mypharmaia-21"                            # ex. "xxxxx-21" (Amazon Partenaires, amazon.fr)
 AWIN_ID = ""                                 # identifiant éditeur Awin
 AMAZON_MENTION = f"En tant que Partenaire Amazon, {BRAND} réalise un bénéfice sur les achats remplissant les conditions requises."
 
