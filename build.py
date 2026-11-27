@@ -364,7 +364,7 @@ def rayon_json():
         prods = []
         for p in r["produits"]:
             l = LINKS[p["lien"]]
-            prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")},
+            prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")}, "photo": p.get("photo", ""),
                           "url": link_url(l), "aff": is_aff(l), "key": p["lien"],
                           "marchand": l.get("marchand", "le site marchand")})
         data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "produits": prods})
@@ -455,7 +455,7 @@ def build_home():
       <button type="button" class="rayon__fermer" aria-label="Fermer le rayon">✕</button>
     </div>
     <div class="rayon__planche"><div class="rayon__produits" id="rayon-produits"></div><div class="rayon__verre"></div></div>
-    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
+    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Photos d'illustration (Unsplash). Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
   </section>
 
   <div class="ctrl">

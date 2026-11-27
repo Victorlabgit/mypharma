@@ -82,7 +82,12 @@
       f('', `width:${d}px;height:${h}px;left:${(w - d) / 2}px;transform:rotateY(-90deg) translateZ(${w / 2}px);${faces.cote}`) +
       f('face--dessus', `width:${w}px;height:${d}px;top:${(h - d) / 2}px;transform:rotateX(90deg) translateZ(${h / 2}px);${faces.dessus}`);
   }
+  function photo3d(p) {
+    const src = p.photo + '?w=320&h=320&fit=crop&crop=entropy&q=70&auto=format';
+    return `<div class="scene3d"><div><div class="carte3d"><img src="${esc(src)}" alt="${esc(p.nom)} (photo d'illustration)" loading="lazy" width="112" height="112"><span class="carte3d__reflet"></span><span class="carte3d__label">${CROIX}${esc(p.nom)}</span></div><div class="ombre"></div></div></div>`;
+  }
   function objet3d(p) {
+    if (p.photo) return photo3d(p);
     const [w, h, d, cw, ch] = DIM[p.forme] || DIM.boite;
     const fonce = assombrir(p.c1, .78), tresFonce = assombrir(p.c1, .55);
     const etiquette = `<span style="color:${p.c2}">${CROIX}</span><b style="background:${p.c2};color:${tresFonce}">${esc(p.nom)}</b>`;
@@ -118,7 +123,7 @@
       `<a class="prod" ${lienProduit(p, 'rayon')}>${objet3d(p)}<span class="prod__nom">${esc(p.nom)}</span><span class="prod__pour">${esc(p.pour)}</span><span class="prod__cta">Voir sur ${esc(p.marchand)} ›</span></a>`).join('');
     rayon.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => rayon.classList.add('ouvert')));
     $('tiroir-produits').innerHTML = `<p><b>${esc(r.titre)}</b></p><div class="liste">` + r.produits.map(p =>
-      `<a ${lienProduit(p, 'tiroir')}><span>${esc(p.nom)}<br><small>${esc(p.pour)}</small></span><span>${esc(p.marchand)} ›</span></a>`).join('') + '</div>';
+      `<a ${lienProduit(p, 'tiroir')}>${p.photo ? `<img class="vignette" src="${esc(p.photo)}?w=96&h=96&fit=crop&q=60&auto=format" alt="" loading="lazy">` : ''}<span class="liste__txt">${esc(p.nom)}<br><small>${esc(p.pour)}</small></span><span>${esc(p.marchand)} ›</span></a>`).join('') + '</div>';
     track('rayon-open', { rayon: r.id });
   }
   function fermerRayon() { rayon.classList.remove('ouvert'); setTimeout(() => { if (!rayon.classList.contains('ouvert')) rayon.hidden = true; }, 500); }
