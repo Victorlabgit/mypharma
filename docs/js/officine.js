@@ -176,7 +176,9 @@
   const OBF_VIDES = new Set(['creme', 'soin', 'pour', 'avec', 'sans', 'gel', 'huile', 'serum', 'les', 'des', 'aux', 'peau', 'visage', 'spf']);
   const NON_COSMETIQUE = /thermom|bouillotte|tisane|infusion|miel|magnesium|vitamine|probiot|gelee royale|complement|mouchoir|humidificat|purificat|housse|coussin|culotte|chaussette|contention|trousse|pansement|compresse|moustiquaire|tire-tique|peigne|preservatif|bouchon|masque chirurg|brosse|rape|lime|gant|semelle|lunette/;
   async function vraisProduits(termes) {
-    const q = termes.map(t => norm(t)).filter(t => !NON_COSMETIQUE.test(t)).slice(0, 2);
+    const court = t => { const m = mots(t).filter(w => !/^\d+$/.test(w) && !['spf', 'jour', 'nuit', 'les', 'des', 'aux', 'pour', 'avec', 'acide'].includes(w));
+      const tete = m[0]; const reste = m.slice(1).filter(w => !OBF_VIDES.has(w)).slice(0, 2); return [tete].concat(reste).join(' '); };
+    const q = [...new Set(termes.map(t => norm(t)).filter(t => !NON_COSMETIQUE.test(t)).map(court).filter(Boolean))].slice(0, 3);
     const out = [];
     for (const terme of q) {
       const cle = 'obf:' + terme; let prods = null;
@@ -193,7 +195,8 @@
       prods.filter(p => p.image_front_url && (p.product_name_fr || p.product_name) && p.brands)
         .filter(p => !cles.length || cles.some(k => norm(p.product_name_fr || p.product_name).includes(k)))
         .sort((a, b) => ((b.countries_tags || []).includes('en:france') ? 1 : 0) - ((a.countries_tags || []).includes('en:france') ? 1 : 0))
-        .slice(0, 4).forEach(p => {
+        
+        .slice(0, q.length > 1 ? 3 : 6).forEach(p => {
           const nom = String(p.product_name_fr || p.product_name).trim(), marque = String(p.brands).split(',')[0].trim();
           if (out.some(x => x.nom === nom)) return;
           const tag = CFG.amazonTag ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
