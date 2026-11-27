@@ -223,8 +223,9 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 <meta name="description" content="{esc(description)}">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <link rel="canonical" href="{SITE}{path}">
-<link rel="icon" type="image/svg+xml" href="{u('/img/favicon.svg')}">
-<link rel="apple-touch-icon" href="{u('/img/logo.png')}">
+<link rel="icon" href="{u('/favicon.ico')}" sizes="48x48">
+<link rel="icon" type="image/svg+xml" href="{u('/favicon.svg')}">
+<link rel="apple-touch-icon" href="{u('/apple-touch-icon.png')}">
 <meta name="theme-color" content="#f6f1e8">
 <meta property="og:site_name" content="{esc(BRAND)}">
 <meta property="og:title" content="{esc(title)}">
