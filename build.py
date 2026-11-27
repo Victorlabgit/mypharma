@@ -45,7 +45,7 @@ UMAMI_SRC = "https://cloud.umami.is/script.js"
 NEWSLETTER_FORM_ID = ""                      # beehiiv (formulaire intégré), vide = bloc masqué
 NEWSLETTER_NAME = "La Lettre de My Pharma IA"
 
-SOCIAL = {"instagram": "", "facebook": "https://www.facebook.com/profile.php?id=61597195102167", "linkedin": "https://www.linkedin.com/company/mypharmaia/"}
+SOCIAL = {"instagram": "https://www.instagram.com/mypharmaia/", "facebook": "https://www.facebook.com/profile.php?id=61597195102167", "linkedin": "https://www.linkedin.com/company/mypharmaia/"}
 
 AMAZON_TAG = "mypharmaia-21"                            # ex. "xxxxx-21" (Amazon Partenaires, amazon.fr)
 AWIN_ID = ""                                 # identifiant éditeur Awin
