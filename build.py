@@ -364,11 +364,11 @@ def rayon_json():
     for r in RAYONS:
         prods = []
         for p in r["produits"]:
-            l = LINKS[p["lien"]]
+            l = LINKS.get(p["lien"]) or {"amazon": p["lien"].removeprefix("Amazon "), "marchand": "Amazon"}
             prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")}, "photo": p.get("photo", ""),
                           "url": link_url(l), "aff": is_aff(l), "key": p["lien"],
                           "marchand": l.get("marchand", "le site marchand")})
-        data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "produits": prods})
+        data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "fallback": bool(r.get("fallback")), "produits": prods})
     return json.dumps(data, ensure_ascii=False)
 
 
@@ -456,7 +456,8 @@ def build_home():
       <button type="button" class="rayon__fermer" aria-label="Fermer le rayon">✕</button>
     </div>
     <div class="rayon__planche"><div class="rayon__produits" id="rayon-produits"></div><div class="rayon__verre"></div></div>
-    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Photos d'illustration (Unsplash). Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
+    <button type="button" class="rayon__tout" id="rayon-tout" hidden></button>
+    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Photos et visuels d'illustration. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
   </section>
 
   <div class="ctrl">
@@ -726,6 +727,8 @@ def main():
     assert len(slugs) == len(set(slugs)), "slug en double"
     for r in RAYONS:
         for p in r["produits"]:
+            if p["lien"].startswith("Amazon "):
+                LINKS.setdefault(p["lien"], {"amazon": p["lien"][7:], "marchand": "Amazon"})
             assert p["lien"] in LINKS, f"lien inconnu : {p['lien']}"
     build_home()
     build_static_pages()

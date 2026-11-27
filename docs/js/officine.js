@@ -117,14 +117,15 @@
     }
     return `<div class="scene3d"><div><div class="objet3d" style="width:${w}px;height:${h}px">${html}</div><div class="ombre"></div></div></div>`;
   }
-  function choisirRayon(texte) {
-    const t = norm(texte); let meilleur = null, score = 0;
-    (CFG.rayons || []).forEach(r => {
-      const s = r.mots.reduce((a, m) => a + (t.includes(m) ? 1 : 0), 0);
-      if (s > score) { score = s; meilleur = r; }
-    });
-    return meilleur;
+  // Rayons classés par pertinence (mots-clés trouvés dans la question, la réponse et l'historique récent)
+  function rayonsPour(texte) {
+    const t = ' ' + norm(texte) + ' ';
+    return (CFG.rayons || []).filter(r => !r.fallback)
+      .map(r => ({ r, s: r.mots.reduce((a, m) => a + (t.includes(m) ? 1 : 0), 0) }))
+      .filter(x => x.s > 0).sort((a, b) => b.s - a.s).map(x => x.r);
   }
+  const choisirRayon = texte => rayonsPour(texte)[0] || null;
+  const RAYON_BASE = (CFG.rayons || []).find(r => r.fallback);
   function lienProduit(p, place) {
     const rel = p.aff ? 'sponsored nofollow noopener' : 'nofollow noopener';
     const ev = p.aff ? 'affiliate-click' : 'outbound-click';
@@ -157,13 +158,16 @@
   function ouvrirRayon(r) {
     rayonCourant = r;
     $('rayon-nom').textContent = r.titre;
-    $('rayon-produits').innerHTML = r.produits.slice(0, 3).map(p =>
+    $('rayon-produits').innerHTML = r.produits.slice(0, 4).map(p =>
       `<a class="prod" ${lienProduit(p, 'rayon')}>${objet3d(p)}<span class="prod__nom">${esc(p.nom)}</span><span class="prod__pour">${esc(p.pour)}</span><span class="prod__cta">Voir sur ${esc(p.marchand)} ›</span></a>`).join('');
+    const tout = $('rayon-tout');
+    if (r.produits.length > 4) { tout.hidden = false; tout.textContent = `Voir tout le rayon (${r.produits.length} produits) ›`; } else tout.hidden = true;
     rayon.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => rayon.classList.add('ouvert')));
     $('tiroir-produits').innerHTML = `<p><b>${esc(r.titre)}</b></p><div class="liste">` + r.produits.map(p =>
       `<a ${lienProduit(p, 'tiroir')}>${p.photo ? `<img class="vignette" src="${esc(p.photo)}?w=96&h=96&fit=crop&q=60&auto=format" alt="" loading="lazy">` : ''}<span class="liste__txt">${esc(p.nom)}<br><small>${esc(p.pour)}</small></span><span>${esc(p.marchand)} ›</span></a>`).join('') + '</div>';
     track('rayon-open', { rayon: r.id });
   }
+  $('rayon-tout').addEventListener('click', () => { $('tiroir').classList.add('ouvert'); setTimeout(() => $('tiroir-produits').scrollIntoView({ behavior: 'smooth', block: 'start' }), 350); track('rayon-tout'); });
   function fermerRayon() { rayon.classList.remove('ouvert'); setTimeout(() => { if (!rayon.classList.contains('ouvert')) rayon.hidden = true; }, 500); }
   document.querySelector('.rayon__fermer').addEventListener('click', fermerRayon);
 
@@ -180,12 +184,13 @@
     if (n !== 'rouge' && n !== 'urgence') {
       const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim()).slice(0, 4);
       const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
-      const motsCles = choisirRayon(contexte);
-      const liste = [];
-      para.forEach((x, i) => { const p = trouverProduit(x) || generique(x.trim(), i); if (!liste.some(q => q.nom === p.nom)) liste.push(p); });
-      if (motsCles && liste.length < 3 && (para.length || n === 'vert' || n === 'orange'))
-        motsCles.produits.forEach(p => { if (liste.length < 3 && !liste.some(q => q.nom === p.nom)) liste.push(p); });
-      if (liste.length) rr = { id: para.length ? 'ia' : motsCles.id, titre: para.length ? 'conseillé pour vous' : motsCles.titre, produits: liste };
+      const trouves = rayonsPour(contexte);
+      const liste = [], ajoute = p => { if (p && !liste.some(q => q.nom === p.nom)) liste.push(p); };
+      para.forEach((x, i) => ajoute(trouverProduit(x) || generique(x.trim(), i)));
+      trouves.slice(0, 2).forEach(rx => rx.produits.forEach(ajoute));
+      if (!liste.length && RAYON_BASE) RAYON_BASE.produits.forEach(ajoute);
+      const principal = trouves[0] || (para.length ? null : RAYON_BASE);
+      if (liste.length) rr = { id: principal ? principal.id : 'ia', titre: principal ? principal.titre : 'conseillé pour vous', produits: liste };
       if (rr) h += `<button type="button" class="voir-rayon">Voir les produits conseillés ›</button>`;
     }
     if (n !== 'question') h += `<div class="disc">${DISC}</div>`;
