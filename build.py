@@ -43,7 +43,10 @@ POSTAL = "257 Rue du Faubourg Saint-Honoré, 75008 Paris, France"
 
 UMAMI_ID = ""                                # Umami Cloud (EU) : id du site, vide = pas de script
 UMAMI_SRC = "https://cloud.umami.is/script.js"
-NEWSLETTER_FORM_ID = ""                      # beehiiv (formulaire intégré), vide = bloc masqué
+# Newsletter : formulaire Brevo (compte dédié My Pharma IA, liste « My Pharma IA — La Lettre »,
+# double opt-in). URL d'envoi = attribut action du code « HTML » du formulaire Brevo
+# (https://xxxx.sibforms.com/serve/...). Vide = bloc newsletter masqué.
+NEWSLETTER_BREVO_URL = "https://52070db1.sibforms.com/serve/MUIFAPD0TFGW_zB1qDGP_Q4uM0TPQgP7km8R3u5B2upmAPak1chwDxDhrxClxSxhwjWIcJE7Xi_kPJpHh8KD72cjjtGlzb24vaamado6vwpcKh7PL0fKS0g4bEtRMOf0BV41LB44lPFZWH62sLukqeLfUUQ1PAac84f0wMXRrmH7dAthJ4zV9-vEVmfk76AiXx3ho9EOxPKrcOf7Eg=="
 NEWSLETTER_NAME = "La Lettre de My Pharma IA"
 
 SOCIAL = {"instagram": "https://www.instagram.com/mypharmaia/", "facebook": "https://www.facebook.com/profile.php?id=61597195102167", "linkedin": "https://www.linkedin.com/company/mypharmaia/"}
@@ -254,7 +257,14 @@ def header(over=False):
 
 
 def newsletter_block(place):
-    if not NEWSLETTER_FORM_ID:
+    """Bloc d'inscription à la newsletter (formulaire Brevo, double opt-in).
+
+    Formulaire HTML natif envoyé à NEWSLETTER_BREVO_URL par docs/js/main.js (fetch, sans
+    rechargement) ; sans JavaScript, l'envoi classique vers Brevo fonctionne aussi.
+    Champ « email_address_check » = piège à robots exigé par Brevo (doit rester vide).
+    Après le clic dans l'e-mail de confirmation, Brevo redirige vers /?subscribed=1 (bandeau).
+    """
+    if not NEWSLETTER_BREVO_URL:
         return ""
     return f"""
 <section class="newsletter" aria-labelledby="nl-{place}">
@@ -264,10 +274,18 @@ def newsletter_block(place):
       <h2 id="nl-{place}">{NEWSLETTER_NAME}</h2>
       <p>Une fois par semaine : un conseil santé du quotidien sourcé, les nouveaux guides et ce qu'il faut savoir avant de passer à la pharmacie. Désinscription en un clic.</p>
     </div>
-    <div class="newsletter__form" data-umami-event="newsletter-view" data-umami-event-place="{place}">
-      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{NEWSLETTER_FORM_ID}"></script>
+    <form class="newsletter__form" action="{esc(NEWSLETTER_BREVO_URL)}" method="post" data-nl-form data-umami-event="newsletter-view" data-umami-event-place="{place}">
+      <label class="newsletter__label" for="nl-email-{place}">Votre adresse e-mail</label>
+      <div class="newsletter__champ">
+        <input type="email" id="nl-email-{place}" name="EMAIL" required autocomplete="email" placeholder="vous@exemple.fr">
+        <button class="btn" type="submit">Je m'inscris</button>
+      </div>
+      <input class="newsletter__piege" type="text" name="email_address_check" value="" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <input type="hidden" name="locale" value="fr">
+      <p class="newsletter__ok" role="status" hidden>Merci ! Un e-mail de confirmation vient de vous être envoyé : cliquez sur le lien qu'il contient pour valider votre inscription.</p>
+      <p class="newsletter__err" role="alert" hidden>L'inscription n'a pas abouti. Vérifiez votre adresse et réessayez.</p>
       <p class="newsletter__mention">Double validation par e-mail. Voir notre <a href="{u('/confidentialite.html')}">politique de confidentialité</a>.</p>
-    </div>
+    </form>
   </div>
 </section>"""
 
@@ -644,7 +662,7 @@ def build_static_pages():
 <h2>Géolocalisation</h2>
 <p>Le bouton « Me localiser » utilise la position de votre appareil, uniquement si vous l'acceptez, pour afficher les pharmacies proches (données OpenStreetMap). Votre position n'est pas enregistrée par {BRAND}.</p>
 <h2>Newsletter</h2>
-<p>Si vous vous inscrivez à {NEWSLETTER_NAME}, votre adresse e-mail est conservée par notre prestataire beehiiv (Beehiiv Inc., États-Unis) pour vous envoyer la lettre (base légale : votre consentement, art. 6.1.a RGPD). L'inscription se fait en double validation et chaque e-mail contient un lien de désinscription. beehiiv peut mesurer l'ouverture des e-mails et les clics. Voir la <a href="https://www.beehiiv.com/privacy" rel="nofollow noopener" target="_blank">politique de beehiiv</a>.</p>
+<p>Si vous vous inscrivez à {NEWSLETTER_NAME}, votre adresse e-mail est conservée par notre prestataire Brevo (Sendinblue SAS, France, données hébergées dans l'Union européenne) pour vous envoyer la lettre (base légale : votre consentement, art. 6.1.a RGPD). L'inscription se fait en double validation et chaque e-mail contient un lien de désinscription. Brevo peut mesurer l'ouverture des e-mails et les clics. Voir la <a href="https://www.brevo.com/fr/legal/privacypolicy/" rel="nofollow noopener" target="_blank">politique de confidentialité de Brevo</a>.</p>
 <h2>Mesure d'audience</h2>
 <p>Nous utilisons Umami Cloud (hébergé dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée, sans cookie ni donnée permettant de vous identifier ; aucun bandeau de consentement n'est donc nécessaire.</p>
 <h2>Liens affiliés</h2><p>En cliquant sur un lien affilié, le site partenaire peut déposer ses propres cookies, selon sa politique.</p>

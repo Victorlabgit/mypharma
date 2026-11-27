@@ -7,3 +7,26 @@
     try { window.umami && umami.track('newsletter-confirmed'); } catch (_) {}
   }
 })();
+
+// Formulaire newsletter Brevo (double opt-in) : envoi sans quitter la page.
+(function () {
+  document.querySelectorAll('form[data-nl-form]').forEach(function (form) {
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+      const ok = form.querySelector('.newsletter__ok');
+      const err = form.querySelector('.newsletter__err');
+      const btn = form.querySelector('button[type=submit]');
+      ok.hidden = true; err.hidden = true; btn.disabled = true;
+      fetch(form.action + (form.action.indexOf('?') < 0 ? '?' : '&') + 'isAjax=1', { method: 'POST', body: new FormData(form) })
+        .then(function (r) { return r.json().catch(function () { return { success: r.ok }; }); })
+        .then(function (d) {
+          if (d && d.success) {
+            ok.hidden = false; form.querySelector('.newsletter__champ').hidden = true;
+            try { window.umami && umami.track('newsletter-signup', { place: form.dataset.umamiEventPlace || '' }); } catch (_) {}
+          } else { err.hidden = false; }
+        })
+        .catch(function () { err.hidden = false; })
+        .finally(function () { btn.disabled = false; });
+    });
+  });
+})();

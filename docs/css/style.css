@@ -92,6 +92,16 @@ h3{font-size:19px;margin:1.2em 0 .4em}
 .newsletter__grille{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
 .newsletter h2{margin-top:0}
 .newsletter__mention{font-size:12px;color:var(--gris)}
+.newsletter__label{display:block;font-weight:600;font-size:15px;margin-bottom:8px}
+.newsletter__champ{display:flex;gap:10px;flex-wrap:wrap}
+.newsletter__champ[hidden]{display:none}
+.newsletter__champ input{flex:1 1 220px;min-width:0;font:inherit;padding:12px 16px;border:1px solid #d8cfbf;border-radius:999px;background:var(--creme);color:var(--encre)}
+.newsletter__champ input:focus{outline:2px solid var(--vert);outline-offset:1px}
+.newsletter__champ .btn{background:var(--vert);color:#fff;border:0;cursor:pointer}
+.newsletter__champ .btn:disabled{opacity:.6;cursor:wait}
+.newsletter__piege{position:absolute!important;left:-5000px!important;width:1px;height:1px;opacity:0}
+.newsletter__ok{color:var(--vert);font-weight:600}
+.newsletter__err{color:#a3341f;font-weight:600}
 @media (max-width:760px){.newsletter__grille{grid-template-columns:1fr}}
 
 /* Pied */
