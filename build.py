@@ -136,7 +136,8 @@ def expand(s):
     def rep(m):
         key, _, text = m.group(1).partition("|")
         return link_html(key.strip(), text.strip() or None)
-    return re.sub(r"\{\{lien:([^}]+)\}\}", rep, s)
+    s = re.sub(r"\{\{lien:([^}]+)\}\}", rep, s)
+    return s.replace('href="/', f'href="{BASE}/') if BASE else s
 
 
 def _keys(texts):
