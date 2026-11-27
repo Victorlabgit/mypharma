@@ -293,6 +293,7 @@ def footer(extra_js=""):
         <a href="{u('/avertissement-sante.html')}">Avertissement santé</a>
       </nav>
       <p>© {date.today().year} {esc(BRAND)} · Contient des liens affiliés · Léa est une intelligence artificielle, pas une pharmacienne.</p>
+      {f'<p class="pied__amazon">{AMAZON_MENTION}</p>' if AMAZON_TAG else ''}
     </div>
   </div>
 </footer>
