@@ -191,7 +191,7 @@
   // ---------- nouvelle visite
   const accueil = () => montrer(esc(ACCUEIL) + "<div class='disc'>Je suis une intelligence artificielle : je ne pose pas de diagnostic et ne remplace pas un professionnel de santé.</div>");
   $('reset').addEventListener('click', () => { taire(); HIST = []; $('vous').textContent = ''; fermerRayon(); accueil(); });
-  setTimeout(accueil, 500);
+  setTimeout(() => { if (!HIST.length) accueil(); }, 500);
 
   // ---------- pharmacies proches
   const tiroir = $('tiroir'); let carte = null;
