@@ -33,7 +33,7 @@ OUT = os.path.join(ROOT, "docs")
 
 # ---------------------------------------------------------------- configuration
 BRAND = "My Pharma IA"                       # nom provisoire
-TAGLINE = "Votre conseillère santé virtuelle"
+TAGLINE = "Votre pharmacienne virtuelle"
 SITE = "https://mypharmaia.com"
 BASE = ""                                  # préfixe des chemins si le site est servi dans un sous-dossier
 EMAIL = "contact@mypharmaia.com"            # redirigée vers Gmail (Forward Email, DNS IONOS)
@@ -512,7 +512,7 @@ def build_home():
           '\n<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin defer></script>'
           f'\n<script src="{u("/js/officine.js")}?v={file_version("js/officine.js")}" defer></script>')
     ld = [org_jsonld(), faq_jsonld(faq)]
-    title = f"{BRAND} : votre conseillère santé virtuelle (IA), 24 h/24"
+    title = f"{BRAND} : votre pharmacienne virtuelle (IA), 24 h/24"
     desc = "Décrivez vos petits maux à une pharmacienne virtuelle (IA) : niveau de gravité, gestes simples, quand consulter, rayon parapharmacie et pharmacies proches."
     write("/", head(title, desc, "/", ld, extra=extra, body_cls="accueil") + header(over=True) + body + footer(js))
     PAGES.append(("/", TODAY, "1.0"))
