@@ -274,6 +274,9 @@
     if (!parleEnCours && window.__reprendreEcoute) window.__reprendreEcoute();
   }
   $('f').addEventListener('submit', e => { e.preventDefault(); const q = $('q'); const v = q.value; q.value = ''; q.blur(); repondre(v); });
+  // Question pré-remplie depuis une page du site (/?q=...)
+  try { const qp = new URLSearchParams(location.search).get('q');
+    if (qp) { history.replaceState(null, '', location.pathname + '#lea'); setTimeout(() => repondre(qp.slice(0, 300)), 900); } } catch (_) {}
   $('puces').addEventListener('click', e => { const b = e.target.closest('.puce'); if (b) { track('lea-chip', { q: b.dataset.q }); repondre(b.dataset.q); } });
 
   // ---------- micro : écoute en continu (on parle, ça part tout seul), bouton pour couper l'écoute

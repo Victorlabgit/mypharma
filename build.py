@@ -27,6 +27,7 @@ from urllib.parse import quote_plus
 from content import GUIDES
 from blog import POSTS
 from catalogue import RAYONS
+from rayons_pages import PAGES_RAYON
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "docs")
@@ -202,7 +203,7 @@ def faq_jsonld(faq):
 
 
 # ---------------------------------------------------------------- gabarit
-NAV = [("/#lea", "Parler à la pharmacienne"), ("/guides/", "Guides"), ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
+NAV = [("/#lea", "Parler à la pharmacienne"), ("/rayon/", "Le rayon"), ("/guides/", "Guides"), ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
 
 
 def head(title, description, path, jsonld=(), og_type="website", image="/img/og/default.jpg", extra="", body_cls=""):
@@ -425,7 +426,7 @@ def build_home():
     <p class="kicker">Lire avant de passer à la pharmacie</p>
     <h2>Guides et Journal</h2>
     <div class="cartes">{guides}{posts}</div>
-    <p class="centre"><a class="lien-fleche" href="{u('/journal/')}">Tout le Journal →</a> <a class="lien-fleche" href="{u('/guides/')}">Tous les guides →</a></p>
+    <p class="centre"><a class="lien-fleche" href="{u('/rayon/')}">Les 30 rayons conseil →</a> <a class="lien-fleche" href="{u('/journal/')}">Tout le Journal →</a> <a class="lien-fleche" href="{u('/guides/')}">Tous les guides →</a></p>
   </div>
 </section>"""
     faq = [
@@ -518,6 +519,59 @@ def build_home():
     desc = "Décrivez vos petits maux à une pharmacienne virtuelle (IA) : niveau de gravité, gestes simples, quand consulter, rayon parapharmacie et pharmacies proches."
     write("/", head(title, desc, "/", ld, extra=extra, body_cls="accueil") + header(over=True) + body + footer(js))
     PAGES.append(("/", TODAY, "1.0"))
+
+
+
+# ---------------------------------------------------------------- pages rayon (SEO)
+def lien_q(q):
+    return u("/?q=" + quote_plus(q) + "#lea")
+
+
+def build_rayons():
+    by_id = {r["id"]: r for r in RAYONS}
+    cartes = []
+    for rid, d in PAGES_RAYON.items():
+        r = by_id[rid]
+        path = f"/rayon/{d['slug']}/"
+        prods = []
+        for p in r["produits"]:
+            l = LINKS[p["lien"]]
+            prods.append(f'<li class="rp"><span class="rp__nom">{esc(p["nom"])}</span><span class="rp__pour">{esc(p["pour"])}</span>'
+                         f'<a class="rp__lien" href="{esc(link_url(l))}" {rel_attrs(p["lien"])} data-umami-event="affiliate-click" data-umami-event-product="{esc(p["lien"])}" data-umami-event-place="page-rayon">Voir sur {esc(l.get("marchand", "le site"))} ›</a></li>')
+        qs = "".join(f'<a class="puce-q" href="{lien_q(q)}" data-umami-event="lea-click" data-umami-event-place="rayon-{rid}">« {esc(q)} »</a>' for q in d["questions"])
+        autres = [x for x in PAGES_RAYON.items() if x[0] != rid]
+        i = list(PAGES_RAYON).index(rid)
+        voisins = [autres[(i + k) % len(autres)] for k in range(0, 6)]
+        lies = "".join(f'<li><a href="{u("/rayon/" + v["slug"] + "/")}">{esc(by_id[k]["titre"])}</a></li>' for k, v in voisins)
+        body = f"""
+{bandeau(esc(d['h1']), [("Accueil", "/"), ("Le rayon", "/rayon/"), (by_id[rid]["titre"], "")], "Le rayon conseil", f"Mis à jour le {fr_date(TODAY)}")}
+<main class="section page-texte"><article class="wrap texte">
+  {aff_notice([f"{{{{lien:{p['lien']}|x}}}}" for p in r["produits"]])}{DISCLAIMER}
+  <p class="chapeau">{esc(d['intro'])}</p>
+  <aside class="demande"><p><strong>Posez directement votre question à la pharmacienne virtuelle (IA) :</strong></p><div class="puces-q">{qs}</div></aside>
+  <h2>Les bons gestes</h2><ul>{''.join(f'<li>{esc(g)}</li>' for g in d['gestes'])}</ul>
+  <div class="verdict"><h2>Quand consulter ?</h2><ul>{''.join(f'<li>{esc(c)}</li>' for c in d['consulter'])}</ul><p class="petit">Urgence : <strong>15</strong> ou <strong>112</strong>.</p></div>
+  <section><h2>Produits utiles en parapharmacie</h2>
+  <p class="petit">Parapharmacie et petit matériel uniquement, jamais de médicament. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
+  <ul class="rayon-liste">{''.join(prods)}</ul></section>
+  {faq_html(d['faq'])}{cta_lea("rayon-" + rid)}
+  <section class='lies'><h2>Autres rayons</h2><ul>{lies}</ul></section>
+  {sources_html(d.get('sources'))}
+</article></main>"""
+        ld = [breadcrumb([("Accueil", "/"), ("Le rayon", "/rayon/"), (by_id[rid]["titre"], path)]), faq_jsonld(d["faq"]),
+              {"@context": "https://schema.org", "@type": "ItemList", "name": f"Produits utiles : {by_id[rid]['titre']}",
+               "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": p["nom"]} for n, p in enumerate(r["produits"])]}]
+        page(path, f"{d['title']} | {BRAND}", d["description"], body, ld, priority="0.8")
+        cartes.append(f'<a class="carte" href="{u(path)}"><span class="carte__cat">{esc(by_id[rid]["titre"])}</span><h2>{esc(d["h1"])}</h2><p>{esc(d["description"])}</p></a>')
+    body = f"""
+{bandeau("Le rayon conseil", [("Accueil", "/"), ("Le rayon", "")], "Parapharmacie, petits maux, soins")}
+<main class="section page-texte"><div class="wrap">
+  <p class="chapeau">Trente rayons pour les petits maux et les soins du quotidien : les bons gestes, quand consulter, et les produits de parapharmacie utiles. Vous pouvez aussi <a href="{u('/#lea')}">décrire ce que vous ressentez à la pharmacienne virtuelle</a>.</p>
+  <div class="cartes">{''.join(cartes)}</div>
+</div></main>"""
+    page("/rayon/", f"Le rayon conseil : petits maux et parapharmacie | {BRAND}",
+         "Rhume, mal de gorge, peau sèche, rides, pellicules, jambes lourdes… Les bons gestes, quand consulter et les produits de parapharmacie utiles.",
+         body, [breadcrumb([("Accueil", "/"), ("Le rayon", "/rayon/")])], priority="0.9")
 
 
 # ---------------------------------------------------------------- pages simples
@@ -711,9 +765,29 @@ def build_blog():
          body, [breadcrumb([("Accueil", "/"), ("Journal", "/journal/")])], priority="0.8")
 
 
+INDEXNOW_KEY = "3f6c1a9e7b2d4c58a0e1f9b7c6d5e4a3"
+RAY_T = {r["id"]: r["titre"] for r in RAYONS}
+
+
 def build_sitemap():
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for p, lm, pr in PAGES)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+    write(f"/{INDEXNOW_KEY}.txt", INDEXNOW_KEY)
+    rayons = "\n".join(f"- [{RAY_T[k]}]({SITE}/rayon/{v['slug']}/): {v['description']}" for k, v in PAGES_RAYON.items())
+    write("/llms.txt", f"""# {BRAND}
+
+> Site éditorial santé et parapharmacie en français. Une pharmacienne virtuelle (intelligence artificielle, sans prénom) répond aux questions de santé du quotidien, indique un niveau de gravité et quand consulter, et propose un rayon de produits de parapharmacie (jamais de médicaments). Informations générales, pas un avis médical. Urgence : 15 ou 112.
+
+## Pages principales
+- [Accueil : parler à la pharmacienne virtuelle]({SITE}/)
+- [Le rayon conseil (30 rayons)]({SITE}/rayon/)
+- [Notre méthode]({SITE}/notre-methode.html)
+- [Avertissement santé]({SITE}/avertissement-sante.html)
+- [Liens affiliés (disclosure)]({SITE}/liens-affilies.html)
+
+## Rayons
+{rayons}
+""")
     write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
 
 
@@ -732,6 +806,7 @@ def main():
             assert p["lien"] in LINKS, f"lien inconnu : {p['lien']}"
     build_home()
     build_static_pages()
+    build_rayons()
     build_guides()
     build_blog()
     build_404()

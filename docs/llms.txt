@@ -1,0 +1,42 @@
+# My Pharma IA
+
+> Site éditorial santé et parapharmacie en français. Une pharmacienne virtuelle (intelligence artificielle, sans prénom) répond aux questions de santé du quotidien, indique un niveau de gravité et quand consulter, et propose un rayon de produits de parapharmacie (jamais de médicaments). Informations générales, pas un avis médical. Urgence : 15 ou 112.
+
+## Pages principales
+- [Accueil : parler à la pharmacienne virtuelle](https://mypharmaia.com/)
+- [Le rayon conseil (30 rayons)](https://mypharmaia.com/rayon/)
+- [Notre méthode](https://mypharmaia.com/notre-methode.html)
+- [Avertissement santé](https://mypharmaia.com/avertissement-sante.html)
+- [Liens affiliés (disclosure)](https://mypharmaia.com/liens-affilies.html)
+
+## Rayons
+- [Nez bouché, rhume](https://mypharmaia.com/rayon/nez-bouche-rhume/): Rhume et nez bouché : gestes qui soulagent, signes qui doivent faire consulter, et produits utiles (eau de mer, sérum physiologique, mouchoirs doux).
+- [Gorge et voix](https://mypharmaia.com/rayon/mal-de-gorge-toux/): Mal de gorge et toux : ce qui soulage, le test angine en pharmacie, quand consulter, et les produits utiles (miel, tisane, humidificateur).
+- [Soleil](https://mypharmaia.com/rayon/coup-de-soleil-protection-solaire/): Coup de soleil : premiers gestes, signes de gravité, et comment bien se protéger (crème solaire haute protection, après-soleil, brumisateur).
+- [Peau sèche](https://mypharmaia.com/rayon/peau-seche-demangeaisons/): Peau sèche, qui tiraille ou gratte : gestes quotidiens, soins émollients, quand penser à l'eczéma et consulter.
+- [Lèvres](https://mypharmaia.com/rayon/levres-seches-gercees/): Lèvres sèches ou gercées : gestes simples, baume à lèvres, et comment reconnaître un bouton de fièvre qui demande l'avis du pharmacien.
+- [Bébé](https://mypharmaia.com/rayon/soins-bebe-fesses-rouges/): Érythème fessier, toilette et change du nourrisson : gestes simples, produits utiles (liniment, crème de change) et quand voir le médecin.
+- [Fièvre](https://mypharmaia.com/rayon/fievre-thermometre/): Fièvre de l'adulte : gestes simples, bien prendre sa température, et les signes qui doivent faire consulter ou appeler le 15.
+- [Dos et muscles](https://mypharmaia.com/rayon/mal-de-dos-courbatures/): Lombalgie aiguë et courbatures : rester actif, chaleur, gestes utiles, produits (bouillotte, ceinture chauffante) et quand consulter.
+- [Petites plaies](https://mypharmaia.com/rayon/petites-plaies-coupures/): Comment soigner une petite plaie : nettoyer, désinfecter, protéger, quand consulter, et la trousse de soins utile (pansements, compresses).
+- [Sommeil](https://mypharmaia.com/rayon/mal-dormir-sommeil/): Difficultés à s'endormir ou réveils nocturnes : habitudes qui aident, produits de confort (bouchons d'oreilles, masque, tisane) et quand consulter.
+- [Dents et gencives](https://mypharmaia.com/rayon/aphtes-gencives-dents/): Aphtes et gencives sensibles : gestes qui soulagent, hygiène bucco-dentaire (brosse souple, bain de bouche, fil) et quand consulter.
+- [Yeux](https://mypharmaia.com/rayon/yeux-rouges-secs/): Yeux rouges, qui piquent ou qui grattent : gestes simples (lavage au sérum physiologique), écrans, allergies, et signes qui imposent de consulter.
+- [Piqûres et tiques](https://mypharmaia.com/rayon/piqures-moustiques-tiques/): Piqûres d'insectes et tiques : retirer une tique avec un tire-tique, surveiller la zone, se protéger des moustiques, quand consulter.
+- [Poux](https://mypharmaia.com/rayon/poux-lentes/): Poux chez l'enfant : repérer, traiter, passer le peigne fin, vérifier l'entourage et éviter les réinfestations.
+- [Anti-âge et rides](https://mypharmaia.com/rayon/rides-anti-age/): Rides et ridules : ce qui compte vraiment (protection solaire, hydratation), comment choisir crème anti-rides, sérum à l'acide hyaluronique ou au rétinol.
+- [Taches et éclat du teint](https://mypharmaia.com/rayon/taches-brunes-eclat-teint/): Taches pigmentaires et teint terne : rôle du soleil, protection quotidienne, soins éclat (sérum vitamine C, exfoliant doux) et quand montrer une tache.
+- [Boutons et peau grasse](https://mypharmaia.com/rayon/boutons-acne-peau-grasse/): Acné et peau grasse : routine simple (nettoyant doux, hydratant non comédogène, protection solaire), erreurs à éviter, quand voir un médecin.
+- [Peau sensible et rougeurs](https://mypharmaia.com/rayon/rougeurs-peau-sensible/): Peau qui rougit, chauffe ou tiraille : soins apaisants, gestes à éviter, et quand consulter.
+- [Cheveux et cuir chevelu](https://mypharmaia.com/rayon/pellicules-chute-cheveux/): Pellicules et cuir chevelu irrité : shampoing adapté, gestes doux ; chute de cheveux : causes courantes et quand consulter.
+- [Grossesse, vergetures, cicatrices](https://mypharmaia.com/rayon/vergetures-grossesse-cicatrices/): Vergetures, peau qui tiraille pendant la grossesse, soins des cicatrices et allaitement : soins cosmétiques simples et précautions.
+- [Pieds et mains](https://mypharmaia.com/rayon/pieds-secs-crevasses-mains/): Talons rugueux et crevasses, ampoules, mains sèches et ongles cassants : soins simples, produits utiles et quand consulter.
+- [Transpiration et odeurs](https://mypharmaia.com/rayon/transpiration-odeurs/): Transpiration gênante : gestes simples (coton, anti-transpirant), différence déodorant / anti-transpirant, et quand consulter (hypersudation).
+- [Hygiène intime](https://mypharmaia.com/rayon/hygiene-intime/): Toilette intime douce, sécheresse intime, mycose : gestes à adopter, produits adaptés, et quand consulter.
+- [Rasage et barbe](https://mypharmaia.com/rayon/rasage-feu-du-rasoir-barbe/): Feu du rasoir et poils incarnés : préparer la peau, bien se raser, soins après-rasage apaisants et entretien de la barbe.
+- [Ventre et digestion](https://mypharmaia.com/rayon/ventre-digestion-ballonnements/): Troubles digestifs du quotidien : constipation, ballonnements, gastro-entérite. Gestes simples, hydratation et signes qui doivent faire consulter.
+- [Fatigue et stress](https://mypharmaia.com/rayon/fatigue-stress/): Fatigue passagère et stress : sommeil, activité, alimentation, compléments alimentaires et signes qui doivent faire consulter.
+- [Jambes lourdes et cellulite](https://mypharmaia.com/rayon/jambes-lourdes-cellulite/): Jambes lourdes et chevilles qui gonflent : marche, postures, contention, gel fraîcheur, et quand consulter.
+- [Allergies et pollen](https://mypharmaia.com/rayon/allergies-pollen-acariens/): Rhinite allergique (pollen, acariens) : réduire l'exposition, lavage de nez, gestes à la maison, et quand consulter.
+- [Préservatifs et lubrifiants](https://mypharmaia.com/rayon/preservatifs-lubrifiants/): Préservatifs et lubrifiants : bien les choisir et les utiliser, compatibilité, et où se faire dépister.
+- [Les essentiels de l'armoire à pharmacie](https://mypharmaia.com/rayon/armoire-a-pharmacie/): Que mettre dans son armoire à pharmacie et sa trousse de secours : petit matériel, soins, rangement et contrôle des dates.
