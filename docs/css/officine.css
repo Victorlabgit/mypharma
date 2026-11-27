@@ -130,6 +130,13 @@
 .micro,.envoi{flex:none;width:44px;height:44px;border-radius:50%;border:0;cursor:pointer;display:grid;place-items:center;transition:.25s}
 .micro{background:#eef5f1;color:#1f5c44}.micro svg{width:20px;height:20px;fill:currentColor}
 .micro.on{background:#c0392b;color:#fff;box-shadow:0 0 0 8px rgba(192,57,43,.15),0 0 0 16px rgba(192,57,43,.07)}
+.micro.coupe{background:#f3e9e7;color:#a14a3c}
+.micro.coupe:after{content:"";position:absolute;width:26px;height:2px;background:currentColor;transform:rotate(-45deg);border-radius:2px}
+.micro{position:relative}
+.micro.on{animation:pulse 1.6s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(192,57,43,.25)}50%{box-shadow:0 0 0 10px rgba(192,57,43,0)}}
+.son{display:inline-flex;align-items:center;gap:6px}.son svg{width:16px;height:16px}
+.son .barre{display:none}.son.off .ondes{display:none}.son.off .barre{display:inline}.son.off{color:#a14a3c}
 .envoi{background:#1f5c44;color:#fff}.envoi svg{width:18px;height:18px}.envoi:hover{background:#16482f}
 .ctrl__bas{display:flex;gap:18px}
 .lien-mini{background:none;border:0;font:500 12px Inter,sans-serif;letter-spacing:.06em;text-transform:uppercase;color:#4d5d55;cursor:pointer;padding:4px}
@@ -167,3 +174,4 @@
   .rayon__tete{background:rgba(255,255,255,.88);border-radius:14px 14px 0 0;padding:8px 10px 6px;margin-bottom:-1px}
 }
 @media (prefers-reduced-motion:reduce){.carte3d,.carte3d__reflet,.objet3d,.lea-wrap,.neon .croix{animation:none}.prod{animation:none;opacity:1;transform:none}}
+@media (max-width:600px){.ctrl__bas{gap:12px}.lien-mini{font-size:11px;letter-spacing:.03em;white-space:nowrap}.son span{display:none}.son svg{width:20px;height:20px}}

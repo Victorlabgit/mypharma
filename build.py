@@ -463,7 +463,7 @@ def build_home():
     <div id="vous" class="vous"></div>
     <div class="puces" id="puces">{chips_html}</div>
     <form id="f" class="saisie" autocomplete="off">
-      <button id="micro" type="button" class="micro" title="Parler" aria-label="Parler à la pharmacienne" hidden>
+      <button id="micro" type="button" class="micro" title="Couper l'écoute" aria-label="Écoute du micro (activer ou couper)" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <label class="sr" for="q">Décrivez ce que vous ressentez</label>
       <input id="q" placeholder="Décrivez ce que vous ressentez…" enterkeyhint="send" maxlength="600">
@@ -471,6 +471,7 @@ def build_home():
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z" fill="currentColor"/></svg></button>
     </form>
     <div class="ctrl__bas">
+      <button type="button" class="lien-mini son" id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="ondes" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="barre" d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Voix activée</span></button>
       <button type="button" class="lien-mini" id="reset">↺ Nouvelle visite</button>
       <button type="button" class="lien-mini" id="ouvrir">Pharmacies proches ›</button>
     </div>
