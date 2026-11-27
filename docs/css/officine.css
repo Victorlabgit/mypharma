@@ -26,7 +26,7 @@
   background:conic-gradient(from 180deg at 50% 0%,transparent 160deg,rgba(255,250,235,.55) 180deg,transparent 200deg);
   filter:blur(18px);opacity:.7;pointer-events:none}
 
-/* Léa */
+/* Pharmacienne */
 .lea-wrap{position:absolute;left:50%;bottom:27%;transform:translateX(-50%);height:44vh;max-height:600px;z-index:2;
   filter:drop-shadow(0 22px 28px rgba(40,30,20,.22));animation:souffle 5s ease-in-out infinite}
 .lea-wrap svg{height:100%;width:auto;display:block}

@@ -1,4 +1,4 @@
-/* L'officine : conversation avec Léa (IA), voix, rayon conseil 3D (liens affiliés), pharmacies proches. */
+/* L'officine : conversation avec la pharmacienne virtuelle (IA), voix, rayon conseil 3D (liens affiliés), pharmacies proches. */
 (function () {
   const CFG = window.OFFICINE || {};
   const $ = id => document.getElementById(id);
@@ -9,7 +9,7 @@
   const bulle = $('bulle'), rayon = $('rayon');
   const DISC = "Ceci n'est pas un avis médical. Demandez conseil à votre pharmacien et lisez la notice. Si les symptômes persistent ou s'aggravent, consultez un médecin.";
   const NIV = { vert: ['vert', 'Situation courante'], orange: ['orange', 'Demandez conseil'], rouge: ['rouge', 'Consultez un médecin'], urgence: ['rouge', 'Urgence'] };
-  const ACCUEIL = "Bonjour, je suis Léa, votre conseillère virtuelle. Dites-moi ce qui vous amène : depuis quand, où, ce qui vous gêne.";
+  const ACCUEIL = "Bonjour, je suis votre pharmacienne virtuelle. Dites-moi ce qui vous amène : depuis quand, où, ce qui vous gêne.";
   const CROIX = '<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z" fill="currentColor"/></svg>';
   let HIST = [], occupe = false, son = true, aParle = false, rayonCourant = null;
 
@@ -36,7 +36,7 @@
     }
   });
 
-  // ---------- Léa : clignement, bouche
+  // ---------- pharmacienne : clignement, bouche
   const yeux = $('yeux'), bouche = $('bouche');
   setInterval(() => { yeux.classList.add('cligne'); setTimeout(() => yeux.classList.remove('cligne'), 130); }, 4300);
   let parole = null;
@@ -160,7 +160,7 @@
     x = String(x || '').trim(); if (!x || occupe) return;
     occupe = true; aParle = true; taire(); fermerRayon();
     $('vous').textContent = '« ' + x + ' »'; HIST.push({ role: 'user', content: x });
-    montrer('<span class="points"><span></span><span></span><span></span></span> <span style="font-size:14px;color:#6d7a72">Léa réfléchit…</span>');
+    montrer('<span class="points"><span></span><span></span><span></span></span> <span style="font-size:14px;color:#6d7a72">Je réfléchis…</span>');
     track('lea-question');
     try {
       const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14) }) });
@@ -183,7 +183,7 @@
     const r = new SR(); r.lang = 'fr-FR'; r.interimResults = true; let on = false, fin = '';
     micro.hidden = false;
     r.onresult = e => { let part = ''; for (let i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript + ' '; else part += e.results[i][0].transcript; } $('vous').textContent = '« ' + (fin + part).trim() + ' »'; };
-    r.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { micro.hidden = true; $('vous').textContent = 'Micro bloqué : écrivez à Léa.'; } };
+    r.onerror = e => { if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { micro.hidden = true; $('vous').textContent = 'Micro bloqué : écrivez votre question.'; } };
     r.onend = () => { on = false; micro.classList.remove('on'); const t = fin.trim(); fin = ''; if (t) repondre(t); };
     micro.addEventListener('click', () => { if (on) { r.stop(); return; } taire(); fin = ''; try { r.start(); on = true; micro.classList.add('on'); $('vous').textContent = 'Je vous écoute…'; } catch (_) {} });
   }

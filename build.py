@@ -5,7 +5,7 @@ Usage : python3 build.py   (puis rm -rf __pycache__)
 
 - Marque, domaine : BRAND / SITE / EMAIL ci-dessous (le nom définitif n'est pas encore choisi :
   tout le site suit ces constantes).
-- Accueil = l'officine interactive (Léa, conseillère virtuelle IA) + guides, Journal, newsletter.
+- Accueil = l'officine interactive (pharmacienne virtuelle, une IA sans prénom) + guides, Journal, newsletter.
   Code de l'officine : docs/css/officine.css et docs/js/officine.js. API : API_URL (Worker Cloudflare).
 - Rayon conseil (produits proposés après une réponse) : catalogue.py. JAMAIS de médicament.
 - Guides comparatifs : content.py (GUIDES) → /guides/. Journal : blog.py (POSTS) → /journal/.
@@ -17,7 +17,7 @@ Usage : python3 build.py   (puis rm -rf __pycache__)
 
 Règles : aucun nom de personne ; jamais de prix / avis / tests / chiffres inventés ; sources
 officielles (ameli.fr, ansm.sante.fr, santepubliquefrance.fr, service-public.gouv.fr, has-sante.fr) ;
-aucune publicité pour un médicament ; Léa est une IA, jamais présentée comme pharmacienne diplômée.
+aucune publicité pour un médicament ; la pharmacienne virtuelle est une IA (sans prénom), jamais présentée comme pharmacienne diplômée.
 Ne jamais supprimer docs/google*.html (vérification Search Console) ni docs/CNAME.
 """
 import hashlib, html, json, os, re
@@ -43,7 +43,7 @@ POSTAL = "257 Rue du Faubourg Saint-Honoré, 75008 Paris, France"
 UMAMI_ID = ""                                # Umami Cloud (EU) : id du site, vide = pas de script
 UMAMI_SRC = "https://cloud.umami.is/script.js"
 NEWSLETTER_FORM_ID = ""                      # beehiiv (formulaire intégré), vide = bloc masqué
-NEWSLETTER_NAME = "La Lettre de Léa"
+NEWSLETTER_NAME = "La Lettre de My Pharma IA"
 
 SOCIAL = {"instagram": "", "facebook": "", "linkedin": ""}
 
@@ -182,7 +182,7 @@ def org_jsonld():
     return {"@context": "https://schema.org", "@graph": [
         {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "url": SITE + "/",
          "logo": SITE + "/img/logo.png", "email": EMAIL,
-         "description": "Conseils santé du quotidien avec Léa, conseillère virtuelle (IA), guides de parapharmacie et Journal sourcé.",
+         "description": "Conseils santé du quotidien avec une pharmacienne virtuelle (IA), guides de parapharmacie et Journal sourcé.",
          "sameAs": [v for v in SOCIAL.values() if v]},
         {"@type": "WebSite", "@id": SITE + "/#website", "name": BRAND, "url": SITE + "/",
          "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#org"}},
@@ -202,7 +202,7 @@ def faq_jsonld(faq):
 
 
 # ---------------------------------------------------------------- gabarit
-NAV = [("/#lea", "Parler à Léa"), ("/guides/", "Guides"), ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
+NAV = [("/#lea", "Parler à la pharmacienne"), ("/guides/", "Guides"), ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
 
 
 def head(title, description, path, jsonld=(), og_type="website", image="/img/og/default.jpg", extra="", body_cls=""):
@@ -292,7 +292,7 @@ def footer(extra_js=""):
         <a href="{u('/liens-affilies.html')}">Liens affiliés (disclosure)</a>
         <a href="{u('/avertissement-sante.html')}">Avertissement santé</a>
       </nav>
-      <p>© {date.today().year} {esc(BRAND)} · Contient des liens affiliés · Léa est une intelligence artificielle, pas une pharmacienne.</p>
+      <p>© {date.today().year} {esc(BRAND)} · Contient des liens affiliés · La pharmacienne virtuelle est une intelligence artificielle.</p>
       {f'<p class="pied__amazon">{AMAZON_MENTION}</p>' if AMAZON_TAG else ''}
     </div>
   </div>
@@ -330,8 +330,8 @@ def aff_notice(texts):
 def cta_lea(place):
     return f"""
 <aside class="cta-lea">{CROSS}
-  <p><strong>Une question précise ?</strong> Décrivez ce que vous ressentez à Léa, notre conseillère virtuelle : elle vous oriente et vous dit quand consulter.</p>
-  <a class="btn" href="{u('/#lea')}" data-umami-event="lea-click" data-umami-event-place="{place}">Parler à Léa</a>
+  <p><strong>Une question précise ?</strong> Décrivez ce que vous ressentez à notre pharmacienne virtuelle (IA) : elle vous oriente et vous dit quand consulter.</p>
+  <a class="btn" href="{u('/#lea')}" data-umami-event="lea-click" data-umami-event-place="{place}">Parler à la pharmacienne</a>
 </aside>"""
 
 
@@ -372,7 +372,7 @@ def rayon_json():
     return json.dumps(data, ensure_ascii=False)
 
 
-LEA_SVG = """<svg id="lea" viewBox="0 0 400 520" role="img" aria-label="Léa, conseillère virtuelle">
+LEA_SVG = """<svg id="lea" viewBox="0 0 400 520" role="img" aria-label="Pharmacienne virtuelle (IA)">
  <defs>
   <linearGradient id="peau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d6c1"/><stop offset="1" stop-color="#e3b597"/></linearGradient>
   <radialGradient id="joue" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ea9a8a" stop-opacity=".45"/><stop offset="1" stop-color="#ea9a8a" stop-opacity="0"/></radialGradient>
@@ -390,7 +390,7 @@ LEA_SVG = """<svg id="lea" viewBox="0 0 400 520" role="img" aria-label="Léa, co
  <path d="M84 440 Q90 470 110 488" stroke="#dbe1dd" stroke-width="2" fill="none"/>
  <rect x="104" y="455" width="40" height="5" rx="2" fill="#1f5c44" transform="rotate(-8 124 457)"/>
  <g transform="translate(258 438)"><rect width="72" height="26" rx="6" fill="#fff" stroke="#cdd5cf"/>
-  <rect x="6" y="7" width="12" height="12" rx="2" fill="#2fd47c"/><text x="44" y="17.5" font-size="10" font-weight="600" text-anchor="middle" fill="#1f5c44" font-family="Inter,sans-serif">Léa · IA</text></g>
+  <rect x="6" y="7" width="12" height="12" rx="2" fill="#2fd47c"/><text x="44" y="17.5" font-size="10" font-weight="600" text-anchor="middle" fill="#1f5c44" font-family="Inter,sans-serif">IA</text></g>
  <path d="M174 298 L174 360 Q200 374 226 360 L226 298Z" fill="url(#peau)"/>
  <ellipse cx="200" cy="214" rx="78" ry="97" fill="url(#peau)"/>
  <ellipse cx="122" cy="222" rx="10" ry="16" fill="#e8bd9f"/><ellipse cx="278" cy="222" rx="10" ry="16" fill="#e8bd9f"/>
@@ -429,11 +429,11 @@ def build_home():
   </div>
 </section>"""
     faq = [
-        ("Léa est-elle une vraie pharmacienne ?", "Non. Léa est une intelligence artificielle. Elle donne des conseils généraux sur les petits maux du quotidien et vous oriente, mais elle ne pose pas de diagnostic et ne remplace ni votre pharmacien ni votre médecin."),
-        ("Que faire en cas d'urgence ?", "Appelez le 15 (SAMU) ou le 112. Léa vous le rappelle dès qu'un signe de gravité apparaît dans votre description."),
+        ("La pharmacienne est-elle une vraie pharmacienne ?", "Non. C'est une intelligence artificielle, pas une pharmacienne diplômée. Elle donne des conseils généraux sur les petits maux du quotidien et vous oriente, mais elle ne pose pas de diagnostic et ne remplace ni votre pharmacien ni votre médecin."),
+        ("Que faire en cas d'urgence ?", "Appelez le 15 (SAMU) ou le 112. Elle vous le rappelle dès qu'un signe de gravité apparaît dans votre description."),
         ("Les produits du rayon sont-ils des médicaments ?", "Non. Le rayon conseil ne propose que des produits de parapharmacie, d'hygiène et du petit matériel. Pour un médicament, demandez conseil à votre pharmacien et lisez la notice."),
-        ("Comment le site est-il financé ?", "Certains liens du rayon sont des liens affiliés : si vous achetez, le site peut toucher une commission, sans surcoût pour vous. Cela ne change jamais les conseils de Léa."),
-        ("Mes messages sont-ils conservés ?", "La conversation sert uniquement à générer la réponse de Léa ; ne donnez ni votre nom ni d'information qui permette de vous identifier. Détails dans la politique de confidentialité."),
+        ("Comment le site est-il financé ?", "Certains liens du rayon sont des liens affiliés : si vous achetez, le site peut toucher une commission, sans surcoût pour vous. Cela ne change jamais les conseils de la pharmacienne virtuelle."),
+        ("Mes messages sont-ils conservés ?", "La conversation sert uniquement à générer la réponse ; ne donnez ni votre nom ni d'information qui permette de vous identifier. Détails dans la politique de confidentialité."),
     ]
     faq_items = "".join(f"<details><summary>{esc(q)}</summary><div><p>{esc(a)}</p></div></details>" for q, a in faq)
     body = f"""
@@ -449,7 +449,7 @@ def build_home():
 
   <div id="bulle" class="bulle cache" aria-live="polite"></div>
 
-  <section id="rayon" class="rayon" aria-label="Le rayon conseil de Léa" hidden>
+  <section id="rayon" class="rayon" aria-label="Le rayon conseil" hidden>
     <div class="rayon__tete">
       <p class="rayon__titre">Le rayon conseil · <span id="rayon-nom"></span></p>
       <p class="rayon__aff">Contient des liens affiliés · <a href="{u('/liens-affilies.html')}">Disclosure</a></p>
@@ -463,7 +463,7 @@ def build_home():
     <div id="vous" class="vous"></div>
     <div class="puces" id="puces">{chips_html}</div>
     <form id="f" class="saisie" autocomplete="off">
-      <button id="micro" type="button" class="micro" title="Parler" aria-label="Parler à Léa" hidden>
+      <button id="micro" type="button" class="micro" title="Parler" aria-label="Parler à la pharmacienne" hidden>
         <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
       <label class="sr" for="q">Décrivez ce que vous ressentez</label>
       <input id="q" placeholder="Décrivez ce que vous ressentez…" enterkeyhint="send" maxlength="600">
@@ -475,7 +475,7 @@ def build_home():
       <button type="button" class="lien-mini" id="ouvrir">Pharmacies proches ›</button>
     </div>
   </div>
-  <p class="legal-scene">Léa est une IA : conseils généraux, pas un avis médical. Urgence : <strong>15</strong> ou <strong>112</strong>.</p>
+  <p class="legal-scene">Pharmacienne virtuelle (IA) : conseils généraux, pas un avis médical. Urgence : <strong>15</strong> ou <strong>112</strong>.</p>
   <a class="descendre" href="#comment" aria-label="Découvrir le site">⌄</a>
 </section>
 
@@ -485,18 +485,18 @@ def build_home():
   <button type="button" class="btn btn--petit" id="geo">Me localiser</button> <small id="geoinfo"></small>
   <div id="carte"></div>
   <a class="btn btn--ligne" href="https://www.3237.fr/" target="_blank" rel="nofollow noopener" data-umami-event="outbound-click" data-umami-event-product="3237">🌙 Pharmacie de garde (3237)</a>
-  <h2>Le rayon de Léa</h2>
-  <div id="tiroir-produits"><p class="petit">Parlez d'abord à Léa : elle vous proposera quelques produits de parapharmacie adaptés.</p></div>
+  <h2>Le rayon conseil</h2>
+  <div id="tiroir-produits"><p class="petit">Parlez d'abord à la pharmacienne : elle vous proposera quelques produits de parapharmacie adaptés.</p></div>
   <p class="petit">Contient des liens affiliés (<a href="{u('/liens-affilies.html')}">disclosure</a>). Les médicaments ne sont jamais proposés en ligne ici.</p>
 </aside>
 
 <section class="section comment" id="comment">
   <div class="wrap">
     <p class="kicker">Comment ça marche</p>
-    <h1 class="h1-accueil">{esc(BRAND)} : posez vos questions santé du quotidien à Léa, conseillère virtuelle</h1>
+    <h1 class="h1-accueil">{esc(BRAND)} : posez vos questions santé du quotidien à une pharmacienne virtuelle (IA)</h1>
     <div class="etapes3">
       <div><span>1</span><h3>Décrivez</h3><p>À l'écrit ou à la voix, comme au comptoir : depuis quand, où, ce qui vous gêne.</p></div>
-      <div><span>2</span><h3>Léa vous oriente</h3><p>Un niveau clair (situation courante, demandez conseil, consultez) et des gestes simples.</p></div>
+      <div><span>2</span><h3>La pharmacienne vous oriente</h3><p>Un niveau clair (situation courante, demandez conseil, consultez) et des gestes simples.</p></div>
       <div><span>3</span><h3>Le rayon conseil</h3><p>Quelques produits de parapharmacie adaptés, et les pharmacies proches de chez vous.</p></div>
     </div>
   </div>
@@ -513,7 +513,7 @@ def build_home():
           f'\n<script src="{u("/js/officine.js")}?v={file_version("js/officine.js")}" defer></script>')
     ld = [org_jsonld(), faq_jsonld(faq)]
     title = f"{BRAND} : votre conseillère santé virtuelle (IA), 24 h/24"
-    desc = "Décrivez vos petits maux à Léa, conseillère virtuelle : niveau de gravité, gestes simples, quand consulter, rayon parapharmacie et pharmacies proches."
+    desc = "Décrivez vos petits maux à une pharmacienne virtuelle (IA) : niveau de gravité, gestes simples, quand consulter, rayon parapharmacie et pharmacies proches."
     write("/", head(title, desc, "/", ld, extra=extra, body_cls="accueil") + header(over=True) + body + footer(js))
     PAGES.append(("/", TODAY, "1.0"))
 
@@ -528,12 +528,12 @@ def simple(path, title, description, h1, content, crumb, priority="0.3"):
 
 def build_static_pages():
     simple("/notre-methode.html", f"Notre méthode | {BRAND}",
-           f"Comment fonctionne Léa, la conseillère virtuelle de {BRAND}, comment nous écrivons nos guides et choisissons les produits du rayon conseil.",
+           f"Comment fonctionne la pharmacienne virtuelle de {BRAND}, comment nous écrivons nos guides et choisissons les produits du rayon conseil.",
            "Notre méthode", f"""
 <p class="chapeau">{BRAND} aide à y voir clair sur les petits maux du quotidien : rhume, peau sèche, coup de soleil, soins de bébé, trousse de secours. Le site est édité par une marque, pas par un professionnel de santé.</p>
-<h2>Léa, conseillère virtuelle</h2>
+<h2>La pharmacienne virtuelle</h2>
 <ul>
-  <li>Léa est une <strong>intelligence artificielle</strong>. Elle n'est pas pharmacienne et ne pose pas de diagnostic.</li>
+  <li>C'est une <strong>intelligence artificielle</strong>, sans prénom. Ce n'est pas une pharmacienne diplômée et elle ne pose pas de diagnostic.</li>
   <li>Elle classe chaque situation : <em>situation courante</em>, <em>demandez conseil</em>, <em>consultez un médecin</em> ou <em>urgence</em> (avec le rappel du 15 et du 112).</li>
   <li>Elle ne donne pas de posologie : pour un médicament, c'est la notice et votre pharmacien qui font foi.</li>
 </ul>
@@ -552,9 +552,9 @@ def build_static_pages():
 {cta_lea("methode")}""", "Notre méthode", priority="0.6")
 
     simple("/avertissement-sante.html", f"Avertissement santé | {BRAND}",
-           f"Les contenus et les réponses de Léa sur {BRAND} sont des informations générales : ils ne remplacent pas un professionnel de santé.",
+           f"Les contenus et les réponses de la pharmacienne virtuelle sur {BRAND} sont des informations générales : ils ne remplacent pas un professionnel de santé.",
            "Avertissement santé", f"""
-<p>Les informations publiées sur {BRAND} et les réponses de Léa, conseillère virtuelle fonctionnant par intelligence artificielle, sont <strong>générales</strong>. Elles ne constituent ni un diagnostic, ni une prescription, ni un avis médical personnalisé.</p>
+<p>Les informations publiées sur {BRAND} et les réponses de la pharmacienne virtuelle, qui fonctionne par intelligence artificielle, sont <strong>générales</strong>. Elles ne constituent ni un diagnostic, ni une prescription, ni un avis médical personnalisé.</p>
 <ul>
   <li><strong>Urgence :</strong> appelez le 15 (SAMU) ou le 112. Sourds et malentendants : 114 (SMS).</li>
   <li>Si les symptômes persistent, s'aggravent ou vous inquiètent, consultez un médecin.</li>
@@ -570,18 +570,18 @@ def build_static_pages():
 <li>Adresse de correspondance : {POSTAL}</li>
 <li>Directeur de la publication : le représentant légal de l'éditeur.</li></ul>
 <h2>Hébergement</h2>
-<p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le service de conversation de Léa est hébergé par Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
+<p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le service de conversation de la pharmacienne virtuelle est hébergé par Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
 <h2>Nature du service</h2>
-<p>{BRAND} n'est pas une pharmacie et ne vend aucun produit. Léa est une intelligence artificielle ; voir l'<a href="{u('/avertissement-sante.html')}">avertissement santé</a>.</p>
+<p>{BRAND} n'est pas une pharmacie et ne vend aucun produit. La pharmacienne virtuelle est une intelligence artificielle ; voir l'<a href="{u('/avertissement-sante.html')}">avertissement santé</a>.</p>
 <h2>Liens</h2>
 <p>Le site contient des liens vers des sites tiers, dont des liens affiliés signalés (voir <a href="{u('/liens-affilies.html')}">liens affiliés</a>).</p>""", "Mentions légales")
 
     simple("/confidentialite.html", f"Politique de confidentialité | {BRAND}",
-           f"Comment {BRAND} traite vos données : conversation avec Léa, newsletter, mesure d'audience sans cookie, géolocalisation facultative.",
+           f"Comment {BRAND} traite vos données : conversation avec la pharmacienne virtuelle, newsletter, mesure d'audience sans cookie, géolocalisation facultative.",
            "Politique de confidentialité", f"""
 <p>Dernière mise à jour : {fr_date(TODAY)}.</p>
 <h2>Responsable du traitement</h2><p>{BRAND} — <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
-<h2>Conversation avec Léa</h2>
+<h2>Conversation avec la pharmacienne virtuelle</h2>
 <p>Les messages que vous écrivez ou dictez sont envoyés à notre service (Cloudflare) puis à un fournisseur d'intelligence artificielle pour produire la réponse. Ils ne sont pas associés à un compte et ne sont pas utilisés à des fins publicitaires. Ne donnez ni votre nom, ni vos coordonnées, ni d'information permettant de vous identifier. La dictée vocale utilise la reconnaissance vocale de votre navigateur.</p>
 <h2>Géolocalisation</h2>
 <p>Le bouton « Me localiser » utilise la position de votre appareil, uniquement si vous l'acceptez, pour afficher les pharmacies proches (données OpenStreetMap). Votre position n'est pas enregistrée par {BRAND}.</p>
@@ -600,7 +600,7 @@ def build_static_pages():
 <ul>
   <li>Les pages et le rayon qui en contiennent portent la mention « Contient des liens affiliés ».</li>
   <li>Les liens affiliés ne concernent que des produits de parapharmacie, d'hygiène et du petit matériel. <strong>Aucun médicament</strong> n'est proposé.</li>
-  <li>Une commission ne change jamais les conseils de Léa ni le contenu de nos guides.</li>
+  <li>Une commission ne change jamais les conseils de la pharmacienne virtuelle ni le contenu de nos guides.</li>
   <li>Nous n'inventons ni prix, ni avis, ni tests.</li>
 </ul>
 <h2>Amazon</h2><p>{AMAZON_MENTION}</p>""", "Liens affiliés")
@@ -661,7 +661,7 @@ def build_guides():
         ld = [article_ld("Article", g, path), breadcrumb([("Accueil", "/"), ("Guides", "/guides/"), (g["h1"], path)]), faq_jsonld(g["faq"])]
         page(path, g["title"], g["description"], body, ld, lastmod=g.get("updated", g["date"]), priority="0.8",
              og_type="article", image=g.get("image", "/img/og/default.jpg"))
-    cartes = "".join(carte_guide(g, "h2") for g in GUIDES) or '<p class="petit">Les premiers guides arrivent très bientôt. En attendant, <a href="' + u("/#lea") + '">posez votre question à Léa</a>.</p>'
+    cartes = "".join(carte_guide(g, "h2") for g in GUIDES) or '<p class="petit">Les premiers guides arrivent très bientôt. En attendant, <a href="' + u("/#lea") + '">posez votre question à la pharmacienne</a>.</p>'
     body = f"""
 {bandeau("Guides comparatifs", [("Accueil", "/"), ("Guides", "")], "Bien choisir en parapharmacie")}
 <main class="section page-texte"><div class="wrap">

@@ -1,4 +1,4 @@
-"""Rayon conseil de Léa : produits de PARAPHARMACIE proposés après une réponse.
+"""Rayon conseil de la pharmacienne virtuelle : produits de PARAPHARMACIE proposés après une réponse.
 
 RÈGLES (ne pas enfreindre) :
 - JAMAIS de médicament (la publicité grand public pour un médicament exige un visa ANSM).
@@ -13,7 +13,7 @@ RÈGLES (ne pas enfreindre) :
   AMAZON_TAG / AWIN_ID sont remplis dans build.py.
 
 RAYONS : chaque rayon a des mots-clés (sans accents, minuscules) cherchés dans la question
-de l'utilisateur et dans la réponse de Léa. Le premier rayon trouvé est affiché (3 produits max).
+de l'utilisateur et dans la réponse de la pharmacienne. Le premier rayon trouvé est affiché (3 produits max).
 """
 
 RAYONS = [
