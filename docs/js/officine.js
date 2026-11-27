@@ -101,7 +101,7 @@
     return `<div class="scene3d"><div><div class="carte3d"><img src="${esc(src)}" alt="${esc(p.nom)}${p.img ? '' : " (photo d'illustration)"}" loading="lazy" width="112" height="112"><span class="carte3d__reflet"></span><span class="carte3d__label">${CROIX}${esc(p.nom)}</span></div><div class="ombre"></div></div></div>`;
   }
   function objet3d(p) {
-    if (p.photo) return photo3d(p);
+    if (p.photo || p.img) return photo3d(p);
     const [w, h, d, cw, ch] = DIM[p.forme] || DIM.boite;
     const fonce = assombrir(p.c1, .78), tresFonce = assombrir(p.c1, .55);
     const etiquette = `<span style="color:${p.c2}">${CROIX}</span><b style="background:${p.c2};color:${tresFonce}">${esc(p.nom)}</b>`;
@@ -197,7 +197,10 @@
         .sort((a, b) => ((b.countries_tags || []).includes('en:france') ? 1 : 0) - ((a.countries_tags || []).includes('en:france') ? 1 : 0))
         
         .slice(0, q.length > 1 ? 3 : 6).forEach(p => {
-          const nom = String(p.product_name_fr || p.product_name).trim(), marque = String(p.brands).split(',')[0].trim();
+          const marque = String(p.brands).split(',')[0].trim();
+          let nom = String(p.product_name_fr || p.product_name).trim();
+          if (norm(nom).startsWith(norm(marque))) nom = nom.slice(marque.length).replace(/^[\s\-–:·]+/, '');
+          nom = nom.replace(/\s*-\s*\d+\s*ml\b.*$/i, '').replace(/\s+/g, ' ').trim(); nom = nom.charAt(0).toUpperCase() + nom.slice(1);
           if (out.some(x => x.nom === nom)) return;
           const tag = CFG.amazonTag ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
           out.push({ nom, pour: marque, forme: 'boite', c1: '#1f5c44', c2: '#e9f4f0', photo: '', img: p.image_front_url,
