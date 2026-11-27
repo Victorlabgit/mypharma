@@ -184,3 +184,7 @@
 .rayon__tout:hover{background:#16482f}
 @media (min-width:1200px){.rayon{width:min(580px,calc(50vw - 190px))}}
 @media (max-width:1199px){.prod:nth-child(4){display:none}.prod{width:104px}.rayon__tout{padding:5px 12px;font-size:12px;margin-top:4px}}
+/* Vrais produits (Open Beauty Facts) : packshot entier sur fond blanc */
+.carte3d img[src*="openbeautyfacts"]{object-fit:contain;background:#fff;padding:8px 8px 26px;box-sizing:border-box}
+.prod__nom{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.tiroir .vignette{object-fit:contain;background:#fff}

@@ -11,7 +11,7 @@
   const NIV = { vert: ['vert', 'Situation courante'], orange: ['orange', 'Demandez conseil'], rouge: ['rouge', 'Consultez un médecin'], urgence: ['rouge', 'Urgence'] };
   const ACCUEIL = "Bonjour, je suis votre pharmacienne virtuelle. Dites-moi ce qui vous amène : depuis quand, où, ce qui vous gêne.";
   const CROIX = '<svg viewBox="0 0 60 60" aria-hidden="true"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z" fill="currentColor"/></svg>';
-  let HIST = [], occupe = false, son = true, aParle = false, rayonCourant = null;
+  let HIST = [], occupe = false, son = true, aParle = false, rayonCourant = null, seqRayon = 0;
 
   // hauteur de l'en-tête (pour placer la bulle sur mobile)
   const ent = document.querySelector('.entete');
@@ -97,8 +97,8 @@
       f('face--dessus', `width:${w}px;height:${d}px;top:${(h - d) / 2}px;transform:rotateX(90deg) translateZ(${h / 2}px);${faces.dessus}`);
   }
   function photo3d(p) {
-    const src = p.photo + '?w=320&h=320&fit=crop&crop=entropy&q=70&auto=format';
-    return `<div class="scene3d"><div><div class="carte3d"><img src="${esc(src)}" alt="${esc(p.nom)} (photo d'illustration)" loading="lazy" width="112" height="112"><span class="carte3d__reflet"></span><span class="carte3d__label">${CROIX}${esc(p.nom)}</span></div><div class="ombre"></div></div></div>`;
+    const src = p.img || (p.photo + '?w=320&h=320&fit=crop&crop=entropy&q=70&auto=format');
+    return `<div class="scene3d"><div><div class="carte3d"><img src="${esc(src)}" alt="${esc(p.nom)}${p.img ? '' : " (photo d'illustration)"}" loading="lazy" width="112" height="112"><span class="carte3d__reflet"></span><span class="carte3d__label">${CROIX}${esc(p.nom)}</span></div><div class="ombre"></div></div></div>`;
   }
   function objet3d(p) {
     if (p.photo) return photo3d(p);
@@ -164,12 +164,46 @@
     if (r.produits.length > 4) { tout.hidden = false; tout.textContent = `Voir tout le rayon (${r.produits.length} produits) ›`; } else tout.hidden = true;
     rayon.hidden = false; requestAnimationFrame(() => requestAnimationFrame(() => rayon.classList.add('ouvert')));
     $('tiroir-produits').innerHTML = `<p><b>${esc(r.titre)}</b></p><div class="liste">` + r.produits.map(p =>
-      `<a ${lienProduit(p, 'tiroir')}>${p.photo ? `<img class="vignette" src="${esc(p.photo)}?w=96&h=96&fit=crop&q=60&auto=format" alt="" loading="lazy">` : ''}<span class="liste__txt">${esc(p.nom)}<br><small>${esc(p.pour)}</small></span><span>${esc(p.marchand)} ›</span></a>`).join('') + '</div>';
+      `<a ${lienProduit(p, 'tiroir')}>${p.img ? `<img class="vignette" src="${esc(p.img)}" alt="" loading="lazy">` : p.photo ? `<img class="vignette" src="${esc(p.photo)}?w=96&h=96&fit=crop&q=60&auto=format" alt="" loading="lazy">` : ''}<span class="liste__txt">${esc(p.nom)}<br><small>${esc(p.pour)}</small></span><span>${esc(p.marchand)} ›</span></a>`).join('') + '</div>';
     track('rayon-open', { rayon: r.id });
   }
   $('rayon-tout').addEventListener('click', () => { $('tiroir').classList.add('ouvert'); setTimeout(() => $('tiroir-produits').scrollIntoView({ behavior: 'smooth', block: 'start' }), 350); track('rayon-tout'); });
   function fermerRayon() { rayon.classList.remove('ouvert'); setTimeout(() => { if (!rayon.classList.contains('ouvert')) rayon.hidden = true; }, 500); }
   document.querySelector('.rayon__fermer').addEventListener('click', fermerRayon);
+
+
+  // ---------- vrais produits : Open Beauty Facts (base ouverte, ~80 000 cosmétiques ; données ODbL, photos CC BY-SA)
+  const OBF_VIDES = new Set(['creme', 'soin', 'pour', 'avec', 'sans', 'gel', 'huile', 'serum', 'les', 'des', 'aux', 'peau', 'visage', 'spf']);
+  const NON_COSMETIQUE = /thermom|bouillotte|tisane|infusion|miel|magnesium|vitamine|probiot|gelee royale|complement|mouchoir|humidificat|purificat|housse|coussin|culotte|chaussette|contention|trousse|pansement|compresse|moustiquaire|tire-tique|peigne|preservatif|bouchon|masque chirurg|brosse|rape|lime|gant|semelle|lunette/;
+  async function vraisProduits(termes) {
+    const q = termes.map(t => norm(t)).filter(t => !NON_COSMETIQUE.test(t)).slice(0, 2);
+    const out = [];
+    for (const terme of q) {
+      const cle = 'obf:' + terme; let prods = null;
+      try { prods = JSON.parse(sessionStorage.getItem(cle) || 'null'); } catch (_) {}
+      if (!prods) {
+        try {
+          const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 4000);
+          const r = await fetch('https://world.openbeautyfacts.org/cgi/search.pl?search_simple=1&action=process&json=1&page_size=24&lc=fr&cc=fr&fields=code,product_name,product_name_fr,brands,image_front_url,countries_tags&search_terms=' + encodeURIComponent(terme), { signal: ctl.signal });
+          clearTimeout(to); prods = (await r.json()).products || [];
+          try { sessionStorage.setItem(cle, JSON.stringify(prods)); } catch (_) {}
+        } catch (_) { prods = []; }
+      }
+      const cles = mots(terme).filter(w => !OBF_VIDES.has(w)).map(w => w.slice(0, 5));
+      prods.filter(p => p.image_front_url && (p.product_name_fr || p.product_name) && p.brands)
+        .filter(p => !cles.length || cles.some(k => norm(p.product_name_fr || p.product_name).includes(k)))
+        .sort((a, b) => ((b.countries_tags || []).includes('en:france') ? 1 : 0) - ((a.countries_tags || []).includes('en:france') ? 1 : 0))
+        .slice(0, 4).forEach(p => {
+          const nom = String(p.product_name_fr || p.product_name).trim(), marque = String(p.brands).split(',')[0].trim();
+          if (out.some(x => x.nom === nom)) return;
+          const tag = CFG.amazonTag ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
+          out.push({ nom, pour: marque, forme: 'boite', c1: '#1f5c44', c2: '#e9f4f0', photo: '', img: p.image_front_url,
+            url: 'https://www.amazon.fr/s?k=' + encodeURIComponent(marque + ' ' + nom) + tag, aff: !!CFG.amazonTag,
+            key: 'OBF: ' + p.code, marchand: 'Amazon', source: 'obf' });
+        });
+    }
+    return out;
+  }
 
   // ---------- réponse
   function rendu(r, question) {
@@ -195,7 +229,16 @@
     }
     if (n !== 'question') h += `<div class="disc">${DISC}</div>`;
     montrer(h);
-    if (rr) setTimeout(() => ouvrirRayon(rr), 700); else fermerRayon();
+    if (rr) {
+      const termes = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim());
+      const base = rr, monSeq = ++seqRayon;
+      const t = setTimeout(() => { if (monSeq === seqRayon) ouvrirRayon(base); }, 700);
+      vraisProduits(termes.length ? termes : [base.titre]).then(vrais => {
+        if (!vrais.length || monSeq !== seqRayon) return;
+        const fusion = { ...base, produits: vrais.slice(0, 4).concat(base.produits.filter(p => !vrais.some(v => v.nom === p.nom))).concat(vrais.slice(4)) };
+        clearTimeout(t); ouvrirRayon(fusion);
+      });
+    } else { seqRayon++; fermerRayon(); }
     let s = r.message || '';
     if (p.length && n !== 'urgence') s += ' À évoquer avec votre pharmacien : ' + p.join(', ') + '.';
     if (r.conseil) s += ' ' + r.conseil;

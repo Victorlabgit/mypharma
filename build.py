@@ -457,7 +457,7 @@ def build_home():
     </div>
     <div class="rayon__planche"><div class="rayon__produits" id="rayon-produits"></div><div class="rayon__verre"></div></div>
     <button type="button" class="rayon__tout" id="rayon-tout" hidden></button>
-    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Photos et visuels d'illustration. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
+    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Produits et photos : <a href="https://world.openbeautyfacts.org" target="_blank" rel="noopener">Open Beauty Facts</a> (ODbL, CC BY-SA). Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
   </section>
 
   <div class="ctrl">
