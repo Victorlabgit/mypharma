@@ -34,9 +34,9 @@ OUT = os.path.join(ROOT, "docs")
 # ---------------------------------------------------------------- configuration
 BRAND = "My Pharma IA"                       # nom provisoire
 TAGLINE = "Votre conseillère santé virtuelle"
-SITE = "https://victorlabgit.github.io/mypharma"   # remplacé par https://<domaine> au branchement du domaine
-BASE = "/mypharma"                                  # préfixe des chemins si le site est servi dans un sous-dossier
-EMAIL = "contact@example.com"                # → contact@<domaine> (ImprovMX) une fois le domaine acheté
+SITE = "https://mypharmaia.com"
+BASE = ""                                  # préfixe des chemins si le site est servi dans un sous-dossier
+EMAIL = "contact@mypharmaia.com"            # redirigée vers Gmail (Forward Email, DNS IONOS)
 API_URL = "https://mypharma.victor-andre-wagner.workers.dev"
 POSTAL = "257 Rue du Faubourg Saint-Honoré, 75008 Paris, France"
 
