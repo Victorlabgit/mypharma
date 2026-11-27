@@ -1,0 +1,737 @@
+#!/usr/bin/env python3
+"""Générateur du site (site statique publié par GitHub Pages depuis docs/, branche main).
+
+Usage : python3 build.py   (puis rm -rf __pycache__)
+
+- Marque, domaine : BRAND / SITE / EMAIL ci-dessous (le nom définitif n'est pas encore choisi :
+  tout le site suit ces constantes).
+- Accueil = l'officine interactive (Léa, conseillère virtuelle IA) + guides, Journal, newsletter.
+  Code de l'officine : docs/css/officine.css et docs/js/officine.js. API : API_URL (Worker Cloudflare).
+- Rayon conseil (produits proposés après une réponse) : catalogue.py. JAMAIS de médicament.
+- Guides comparatifs : content.py (GUIDES) → /guides/. Journal : blog.py (POSTS) → /journal/.
+- Liens sortants / affiliés : LINKS ci-dessous. Dans les textes : {{lien:Clé}} ou {{lien:Clé|texte}}.
+  Amazon : {"amazon": "mots-clés"} ou {"asin": "B0..."} → affilié dès que AMAZON_TAG est rempli.
+  Awin : {"awin": <id marchand>, "url": "<page produit>"} → lien cread.php dès que AWIN_ID est rempli.
+  Les liens affiliés reçoivent rel="sponsored nofollow noopener", la mention « Contient des liens
+  affiliés » et le suivi Umami data-umami-event="affiliate-click" (propriété "product").
+
+Règles : aucun nom de personne ; jamais de prix / avis / tests / chiffres inventés ; sources
+officielles (ameli.fr, ansm.sante.fr, santepubliquefrance.fr, service-public.gouv.fr, has-sante.fr) ;
+aucune publicité pour un médicament ; Léa est une IA, jamais présentée comme pharmacienne diplômée.
+Ne jamais supprimer docs/google*.html (vérification Search Console) ni docs/CNAME.
+"""
+import hashlib, html, json, os, re
+from datetime import date
+from urllib.parse import quote_plus
+
+from content import GUIDES
+from blog import POSTS
+from catalogue import RAYONS
+
+ROOT = os.path.dirname(os.path.abspath(__file__))
+OUT = os.path.join(ROOT, "docs")
+
+# ---------------------------------------------------------------- configuration
+BRAND = "My Pharma IA"                       # nom provisoire
+TAGLINE = "Votre conseillère santé virtuelle"
+SITE = "https://victorlabgit.github.io/mypharma"   # remplacé par https://<domaine> au branchement du domaine
+BASE = ""                                    # préfixe des chemins si le site est servi dans un sous-dossier
+EMAIL = "contact@example.com"                # → contact@<domaine> (ImprovMX) une fois le domaine acheté
+API_URL = "https://mypharma.victor-andre-wagner.workers.dev"
+POSTAL = "257 Rue du Faubourg Saint-Honoré, 75008 Paris, France"
+
+UMAMI_ID = ""                                # Umami Cloud (EU) : id du site, vide = pas de script
+UMAMI_SRC = "https://cloud.umami.is/script.js"
+NEWSLETTER_FORM_ID = ""                      # beehiiv (formulaire intégré), vide = bloc masqué
+NEWSLETTER_NAME = "La Lettre de Léa"
+
+SOCIAL = {"instagram": "", "facebook": "", "linkedin": ""}
+
+AMAZON_TAG = ""                              # ex. "xxxxx-21" (Amazon Partenaires, amazon.fr)
+AWIN_ID = ""                                 # identifiant éditeur Awin
+AMAZON_MENTION = f"En tant que Partenaire Amazon, {BRAND} réalise un bénéfice sur les achats remplissant les conditions requises."
+
+LINKS = {
+    # Officiel (non affilié)
+    "Ameli": {"url": "https://www.ameli.fr/", "aff": False},
+    "ANSM": {"url": "https://ansm.sante.fr/", "aff": False},
+    "Santé publique France": {"url": "https://www.santepubliquefrance.fr/", "aff": False},
+    "3237 pharmacie de garde": {"url": "https://www.3237.fr/", "aff": False},
+}
+# Produits du rayon conseil (catalogue.py) : une entrée Amazon par recherche.
+_SEARCH = {
+    "Amazon spray eau de mer": "spray eau de mer nasal", "Amazon serum physiologique": "serum physiologique unidoses",
+    "Amazon mouchoirs doux": "mouchoirs extra doux", "Amazon miel de thym": "miel de thym",
+    "Amazon tisane thym": "tisane thym citron", "Amazon humidificateur air chambre": "humidificateur air chambre",
+    "Amazon creme solaire spf 50": "creme solaire spf 50", "Amazon apres soleil": "lait apres soleil",
+    "Amazon brumisateur eau thermale": "brumisateur eau thermale", "Amazon creme emolliente peau seche": "creme emolliente peau seche",
+    "Amazon huile lavante surgras": "huile lavante surgras", "Amazon creme mains reparatrice": "creme mains reparatrice",
+    "Amazon baume levres": "baume levres nourrissant", "Amazon stick levres spf 50": "stick levres spf 50",
+    "Amazon liniment oleo calcaire": "liniment oleo calcaire", "Amazon creme change bebe": "creme change bebe",
+    "Amazon mouche bebe": "mouche bebe", "Amazon thermometre digital": "thermometre digital",
+    "Amazon gourde isotherme": "gourde isotherme", "Amazon coussin chauffant graines": "coussin chauffant graines",
+    "Amazon poche chaud froid": "poche chaud froid reutilisable", "Amazon pansements assortis": "pansements assortis",
+    "Amazon pansement ampoule": "pansement ampoule pied", "Amazon compresses steriles": "compresses steriles",
+    "Amazon bouchons oreilles mousse": "bouchons oreilles mousse", "Amazon masque de nuit": "masque de nuit occultant",
+    "Amazon tisane tilleul verveine": "tisane tilleul verveine", "Amazon brosse a dents extra souple": "brosse a dents extra souple",
+    "Amazon brossettes interdentaires": "brossettes interdentaires", "Amazon lingettes paupieres": "lingettes nettoyantes paupieres",
+    "Amazon tire tique": "tire tique", "Amazon moustiquaire lit": "moustiquaire lit", "Amazon peigne anti poux metal": "peigne anti poux metal",
+}
+for _k, _q in _SEARCH.items():
+    LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
+
+TODAY = date.today().isoformat()
+
+
+# ---------------------------------------------------------------- utilitaires
+def esc(s):
+    return html.escape(str(s), quote=True)
+
+
+def u(path):
+    """URL interne avec le préfixe BASE (sous-dossier GitHub Pages avant domaine)."""
+    return BASE + path
+
+
+def file_version(rel):
+    with open(os.path.join(OUT, rel), "rb") as f:
+        return hashlib.md5(f.read()).hexdigest()[:8]
+
+
+def is_amazon(l):
+    return "amazon" in l or "asin" in l
+
+
+def is_aff(l):
+    if is_amazon(l):
+        return bool(AMAZON_TAG)
+    if "awin" in l:
+        return bool(AWIN_ID)
+    return bool(l.get("aff"))
+
+
+def link_url(l):
+    if "asin" in l:
+        return f"https://www.amazon.fr/dp/{l['asin']}" + (f"?tag={AMAZON_TAG}" if AMAZON_TAG else "")
+    if "amazon" in l:
+        return f"https://www.amazon.fr/s?k={quote_plus(l['amazon'])}" + (f"&tag={AMAZON_TAG}" if AMAZON_TAG else "")
+    if "awin" in l and AWIN_ID:
+        return f"https://www.awin1.com/cread.php?awinmid={l['awin']}&awinaffid={AWIN_ID}&ued={quote_plus(l['url'])}"
+    return l["url"]
+
+
+def rel_attrs(key):
+    l = LINKS[key]
+    if is_aff(l):
+        return ('rel="sponsored nofollow noopener" target="_blank" data-umami-event="affiliate-click" '
+                f'data-umami-event-product="{esc(key)}"')
+    return f'rel="nofollow noopener" target="_blank" data-umami-event="outbound-click" data-umami-event-product="{esc(key)}"'
+
+
+def link_html(key, text=None):
+    return f'<a href="{esc(link_url(LINKS[key]))}" {rel_attrs(key)}>{text or esc(key)}</a>'
+
+
+def expand(s):
+    def rep(m):
+        key, _, text = m.group(1).partition("|")
+        return link_html(key.strip(), text.strip() or None)
+    return re.sub(r"\{\{lien:([^}]+)\}\}", rep, s)
+
+
+def _keys(texts):
+    return [m.group(1).strip() for m in re.finditer(r"\{\{lien:([^}|]+)", " ".join(texts))]
+
+
+def has_aff(*texts):
+    return any(is_aff(LINKS[k]) for k in _keys(texts))
+
+
+def has_amazon(*texts):
+    return any(is_amazon(LINKS[k]) and AMAZON_TAG for k in _keys(texts))
+
+
+def fr_date(iso):
+    mois = ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août",
+            "septembre", "octobre", "novembre", "décembre"]
+    y, m, d = iso.split("-")
+    return f"{int(d)} {mois[int(m) - 1]} {y}"
+
+
+ICONS = {
+    "instagram": '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.4" cy="6.6" r="1.2" fill="currentColor"/></svg>',
+    "facebook": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>',
+    "linkedin": '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M5 8.5h3V19H5zM6.5 4a1.7 1.7 0 110 3.4 1.7 1.7 0 010-3.4zM10 8.5h2.9v1.4h.1c.4-.8 1.4-1.6 2.9-1.6 3.1 0 3.6 2 3.6 4.6V19h-3v-5.3c0-1.3 0-2.9-1.8-2.9s-2 1.4-2 2.8V19h-3z"/></svg>',
+}
+SOCIAL_LABEL = {"instagram": "Instagram", "facebook": "Facebook", "linkedin": "LinkedIn"}
+
+
+def social_icons(cls):
+    items = [f'<a href="{esc(v)}" rel="noopener" target="_blank" aria-label="{BRAND} sur {SOCIAL_LABEL[k]}" '
+             f'data-umami-event="social-click" data-umami-event-network="{k}">{ICONS[k]}</a>'
+             for k, v in SOCIAL.items() if v]
+    return f'<div class="{cls}">{"".join(items)}</div>' if items else ""
+
+
+CROSS = ('<svg class="croix" viewBox="0 0 60 60" aria-hidden="true"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z"/></svg>')
+
+
+# ---------------------------------------------------------------- JSON-LD
+def org_jsonld():
+    return {"@context": "https://schema.org", "@graph": [
+        {"@type": "Organization", "@id": SITE + "/#org", "name": BRAND, "url": SITE + "/",
+         "logo": SITE + "/img/logo.png", "email": EMAIL,
+         "description": "Conseils santé du quotidien avec Léa, conseillère virtuelle (IA), guides de parapharmacie et Journal sourcé.",
+         "sameAs": [v for v in SOCIAL.values() if v]},
+        {"@type": "WebSite", "@id": SITE + "/#website", "name": BRAND, "url": SITE + "/",
+         "inLanguage": "fr-FR", "publisher": {"@id": SITE + "/#org"}},
+    ]}
+
+
+def breadcrumb(items):
+    return {"@context": "https://schema.org", "@type": "BreadcrumbList",
+            "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + p}
+                                for i, (n, p) in enumerate(items)]}
+
+
+def faq_jsonld(faq):
+    return {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+        {"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": re.sub(r"<[^>]+>", "", expand(a))}}
+        for q, a in faq]}
+
+
+# ---------------------------------------------------------------- gabarit
+NAV = [("/#lea", "Parler à Léa"), ("/guides/", "Guides"), ("/journal/", "Journal"), ("/notre-methode.html", "Notre méthode")]
+
+
+def head(title, description, path, jsonld=(), og_type="website", image="/img/og/default.jpg", extra="", body_cls=""):
+    lds = "".join(f'\n<script type="application/ld+json">{json.dumps(d, ensure_ascii=False)}</script>' for d in jsonld)
+    umami = f'\n<script defer src="{UMAMI_SRC}" data-website-id="{UMAMI_ID}"></script>' if UMAMI_ID else ""
+    return f"""<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{esc(title)}</title>
+<meta name="description" content="{esc(description)}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<link rel="canonical" href="{SITE}{path}">
+<link rel="icon" type="image/svg+xml" href="{u('/img/favicon.svg')}">
+<link rel="apple-touch-icon" href="{u('/img/logo.png')}">
+<meta name="theme-color" content="#f6f1e8">
+<meta property="og:site_name" content="{esc(BRAND)}">
+<meta property="og:title" content="{esc(title)}">
+<meta property="og:description" content="{esc(description)}">
+<meta property="og:type" content="{og_type}">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:url" content="{SITE}{path}">
+<meta property="og:image" content="{SITE}{image}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{u('/css/style.css')}?v={file_version('css/style.css')}">{extra}{lds}{umami}
+</head>
+<body class="{body_cls}">
+"""
+
+
+def header(over=False):
+    links = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV)
+    return f"""<div class="bandeau-ok" role="status" hidden>C'est confirmé : vous êtes inscrit(e) à {NEWSLETTER_NAME}. À très vite !</div>
+<header class="entete{' entete--over' if over else ''}">
+  <div class="wrap entete__in">
+    <a class="logo" href="{u('/')}">{CROSS}<span>{esc(BRAND)}</span></a>
+    <nav class="nav-haut" aria-label="Navigation principale">{links}</nav>
+    {social_icons("reseaux")}
+  </div>
+</header>
+"""
+
+
+def newsletter_block(place):
+    if not NEWSLETTER_FORM_ID:
+        return ""
+    return f"""
+<section class="newsletter" aria-labelledby="nl-{place}">
+  <div class="wrap newsletter__grille">
+    <div>
+      <p class="kicker">Newsletter gratuite</p>
+      <h2 id="nl-{place}">{NEWSLETTER_NAME}</h2>
+      <p>Une fois par semaine : un conseil santé du quotidien sourcé, les nouveaux guides et ce qu'il faut savoir avant de passer à la pharmacie. Désinscription en un clic.</p>
+    </div>
+    <div class="newsletter__form" data-umami-event="newsletter-view" data-umami-event-place="{place}">
+      <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="{NEWSLETTER_FORM_ID}"></script>
+      <p class="newsletter__mention">Double validation par e-mail. Voir notre <a href="{u('/confidentialite.html')}">politique de confidentialité</a>.</p>
+    </div>
+  </div>
+</section>"""
+
+
+def footer(extra_js=""):
+    expl = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV)
+    return f"""
+<footer class="pied">
+  <div class="wrap">
+    <div class="pied__haut">
+      <div>
+        <a class="logo logo--pied" href="{u('/')}">{CROSS}<span>{esc(BRAND)}</span></a>
+        <p class="pied__tag">{TAGLINE}. Conseils généraux, jamais un diagnostic.</p>
+        {social_icons("reseaux reseaux--pied")}
+      </div>
+      <div class="pied__col"><h3>Explorer</h3>{expl}</div>
+      <div class="pied__col"><h3>Urgences</h3><p>SAMU : <strong>15</strong> · Europe : <strong>112</strong></p>
+        <p>Pharmacie de garde : {link_html("3237 pharmacie de garde", "3237")}</p>
+        <p><a href="mailto:{EMAIL}">{EMAIL}</a></p></div>
+    </div>
+    <div class="pied__bas">
+      <nav class="pied__legal" aria-label="Informations légales">
+        <a href="{u('/mentions-legales.html')}">Mentions légales</a>
+        <a href="{u('/confidentialite.html')}">Confidentialité</a>
+        <a href="{u('/liens-affilies.html')}">Liens affiliés (disclosure)</a>
+        <a href="{u('/avertissement-sante.html')}">Avertissement santé</a>
+      </nav>
+      <p>© {date.today().year} {esc(BRAND)} · Contient des liens affiliés · Léa est une intelligence artificielle, pas une pharmacienne.</p>
+    </div>
+  </div>
+</footer>
+<script src="{u('/js/main.js')}?v={file_version('js/main.js')}"></script>{extra_js}
+</body>
+</html>
+"""
+
+
+def write(path, content):
+    full = os.path.join(OUT, path.lstrip("/"))
+    if full.endswith("/"):
+        full += "index.html"
+    os.makedirs(os.path.dirname(full), exist_ok=True)
+    with open(full, "w", encoding="utf-8") as f:
+        f.write(content)
+
+
+PAGES = []
+
+
+def page(path, title, description, body, jsonld=(), lastmod=TODAY, priority="0.6", **kw):
+    write(path, head(title, description, path, jsonld, **kw) + header() + body + footer())
+    PAGES.append((path, lastmod, priority))
+
+
+def aff_notice(texts):
+    if not has_aff(*texts):
+        return ""
+    amz = f" {AMAZON_MENTION}" if has_amazon(*texts) else ""
+    return f'<p class="mention-aff">Contient des liens affiliés.{amz} <a href="{u("/liens-affilies.html")}">Disclosure</a></p>'
+
+
+def cta_lea(place):
+    return f"""
+<aside class="cta-lea">{CROSS}
+  <p><strong>Une question précise ?</strong> Décrivez ce que vous ressentez à Léa, notre conseillère virtuelle : elle vous oriente et vous dit quand consulter.</p>
+  <a class="btn" href="{u('/#lea')}" data-umami-event="lea-click" data-umami-event-place="{place}">Parler à Léa</a>
+</aside>"""
+
+
+def bandeau(h1, crumbs, kicker="", meta=""):
+    fil = " › ".join(f'<a href="{u(p)}">{esc(t)}</a>' if p else esc(t) for t, p in crumbs)
+    k = f'<p class="kicker">{esc(kicker)}</p>' if kicker else ""
+    m = f'<p class="bandeau-page__meta">{meta}</p>' if meta else ""
+    return f"""
+<section class="bandeau-page">
+  <div class="wrap">
+    <nav class="fil" aria-label="Fil d'Ariane">{fil}</nav>
+    {k}<h1>{h1}</h1>{m}
+  </div>
+</section>"""
+
+
+def carte_post(p, tag="h3"):
+    return (f'<a class="carte" href="{u("/journal/" + p["slug"] + ".html")}"><span class="carte__cat">{esc(p["category"])}</span>'
+            f'<{tag}>{esc(p["h1"])}</{tag}><p>{esc(p["description"])}</p><span class="carte__date">{fr_date(p["date"])}</span></a>')
+
+
+def carte_guide(g, tag="h3"):
+    return (f'<a class="carte carte--guide" href="{u("/guides/" + g["slug"] + ".html")}"><span class="carte__cat">Guide comparatif</span>'
+            f'<{tag}>{esc(g["h1"])}</{tag}><p>{esc(g["description"])}</p></a>')
+
+
+# ---------------------------------------------------------------- accueil (officine)
+def rayon_json():
+    data = []
+    for r in RAYONS:
+        prods = []
+        for p in r["produits"]:
+            l = LINKS[p["lien"]]
+            prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")},
+                          "url": link_url(l), "aff": is_aff(l), "key": p["lien"],
+                          "marchand": l.get("marchand", "le site marchand")})
+        data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "produits": prods})
+    return json.dumps(data, ensure_ascii=False)
+
+
+LEA_SVG = """<svg id="lea" viewBox="0 0 400 520" role="img" aria-label="Léa, conseillère virtuelle">
+ <defs>
+  <linearGradient id="peau" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4d6c1"/><stop offset="1" stop-color="#e3b597"/></linearGradient>
+  <radialGradient id="joue" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ea9a8a" stop-opacity=".45"/><stop offset="1" stop-color="#ea9a8a" stop-opacity="0"/></radialGradient>
+  <linearGradient id="blouse" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e6ebe8"/><stop offset=".5" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe5e1"/></linearGradient>
+  <linearGradient id="chev" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4a2f1f"/><stop offset=".6" stop-color="#2c1a10"/><stop offset="1" stop-color="#1e110a"/></linearGradient>
+  <linearGradient id="reflet" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a5038" stop-opacity="0"/><stop offset=".5" stop-color="#8a5a3e" stop-opacity=".55"/><stop offset="1" stop-color="#7a5038" stop-opacity="0"/></linearGradient>
+ </defs>
+ <path d="M92 214 Q76 86 200 66 Q324 86 308 214 L322 372 Q200 340 78 372Z" fill="url(#chev)"/>
+ <path d="M36 520 Q42 382 200 350 Q358 382 364 520Z" fill="url(#blouse)"/>
+ <path d="M160 352 L200 428 L240 352 Q200 366 160 352Z" fill="#1f5c44"/>
+ <path d="M168 356 Q200 372 232 356" stroke="#2fd47c" stroke-width="3" fill="none" opacity=".7"/>
+ <path d="M148 360 L200 442 L126 474Z M252 360 L200 442 L274 474Z" fill="#f6f8f6" stroke="#dbe1dd"/>
+ <path d="M200 442 L200 520" stroke="#d5dbd7" stroke-width="2"/>
+ <circle cx="200" cy="470" r="3" fill="#cfd6d1"/><circle cx="200" cy="500" r="3" fill="#cfd6d1"/>
+ <path d="M84 440 Q90 470 110 488" stroke="#dbe1dd" stroke-width="2" fill="none"/>
+ <rect x="104" y="455" width="40" height="5" rx="2" fill="#1f5c44" transform="rotate(-8 124 457)"/>
+ <g transform="translate(258 438)"><rect width="72" height="26" rx="6" fill="#fff" stroke="#cdd5cf"/>
+  <rect x="6" y="7" width="12" height="12" rx="2" fill="#2fd47c"/><text x="44" y="17.5" font-size="10" font-weight="600" text-anchor="middle" fill="#1f5c44" font-family="Inter,sans-serif">Léa · IA</text></g>
+ <path d="M174 298 L174 360 Q200 374 226 360 L226 298Z" fill="url(#peau)"/>
+ <ellipse cx="200" cy="214" rx="78" ry="97" fill="url(#peau)"/>
+ <ellipse cx="122" cy="222" rx="10" ry="16" fill="#e8bd9f"/><ellipse cx="278" cy="222" rx="10" ry="16" fill="#e8bd9f"/>
+ <circle cx="122" cy="242" r="3.5" fill="#d8c08a"/><circle cx="278" cy="242" r="3.5" fill="#d8c08a"/>
+ <path d="M116 192 Q122 92 200 88 Q274 92 286 178 Q246 120 176 136 Q140 148 116 192Z" fill="url(#chev)"/>
+ <path d="M150 112 Q200 92 250 110" stroke="url(#reflet)" stroke-width="10" fill="none" stroke-linecap="round"/>
+ <g id="yeux">
+  <path d="M154 212 Q170 200 186 212 Q170 222 154 212Z" fill="#fff"/><path d="M214 212 Q230 200 246 212 Q230 222 214 212Z" fill="#fff"/>
+  <circle cx="170" cy="211" r="6.5" fill="#5a3b28"/><circle cx="230" cy="211" r="6.5" fill="#5a3b28"/>
+  <circle cx="170" cy="211" r="3" fill="#1d120b"/><circle cx="230" cy="211" r="3" fill="#1d120b"/>
+  <circle cx="172.5" cy="208.5" r="2" fill="#fff"/><circle cx="232.5" cy="208.5" r="2" fill="#fff"/>
+  <path d="M152 210 Q170 197 188 209 M212 209 Q230 197 248 210" stroke="#2b1a10" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+ </g>
+ <path id="sourcils" d="M150 190 Q170 181 189 189 M211 189 Q230 181 250 190" stroke="#3b2619" stroke-width="3.6" fill="none" stroke-linecap="round"/>
+ <path d="M200 222 Q195 244 200 250 Q206 252 210 248" stroke="#c99478" stroke-width="2" fill="none" stroke-linecap="round"/>
+ <ellipse cx="148" cy="248" rx="18" ry="11" fill="url(#joue)"/><ellipse cx="252" cy="248" rx="18" ry="11" fill="url(#joue)"/>
+ <path id="sourire" d="M180 272 Q200 284 220 272" stroke="#b5605a" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+ <ellipse id="bouche" cx="200" cy="276" rx="11" ry="0" fill="#8e3b35"/>
+</svg>"""
+
+
+def build_home():
+    chips = ["J'ai le nez bouché", "Mal de gorge depuis hier", "Peau très sèche", "Coup de soleil", "Bébé a les fesses rouges", "Je dors mal"]
+    chips_html = "".join(f'<button type="button" class="puce" data-q="{esc(c)}">{esc(c)}</button>' for c in chips)
+    guides = "".join(carte_guide(g) for g in GUIDES[:3])
+    posts = "".join(carte_post(p) for p in POSTS[:6])
+    contenu = ""
+    if guides or posts:
+        contenu = f"""
+<section class="section" id="conseils">
+  <div class="wrap">
+    <p class="kicker">Lire avant de passer à la pharmacie</p>
+    <h2>Guides et Journal</h2>
+    <div class="cartes">{guides}{posts}</div>
+    <p class="centre"><a class="lien-fleche" href="{u('/journal/')}">Tout le Journal →</a> <a class="lien-fleche" href="{u('/guides/')}">Tous les guides →</a></p>
+  </div>
+</section>"""
+    faq = [
+        ("Léa est-elle une vraie pharmacienne ?", "Non. Léa est une intelligence artificielle. Elle donne des conseils généraux sur les petits maux du quotidien et vous oriente, mais elle ne pose pas de diagnostic et ne remplace ni votre pharmacien ni votre médecin."),
+        ("Que faire en cas d'urgence ?", "Appelez le 15 (SAMU) ou le 112. Léa vous le rappelle dès qu'un signe de gravité apparaît dans votre description."),
+        ("Les produits du rayon sont-ils des médicaments ?", "Non. Le rayon conseil ne propose que des produits de parapharmacie, d'hygiène et du petit matériel. Pour un médicament, demandez conseil à votre pharmacien et lisez la notice."),
+        ("Comment le site est-il financé ?", "Certains liens du rayon sont des liens affiliés : si vous achetez, le site peut toucher une commission, sans surcoût pour vous. Cela ne change jamais les conseils de Léa."),
+        ("Mes messages sont-ils conservés ?", "La conversation sert uniquement à générer la réponse de Léa ; ne donnez ni votre nom ni d'information qui permette de vous identifier. Détails dans la politique de confidentialité."),
+    ]
+    faq_items = "".join(f"<details><summary>{esc(q)}</summary><div><p>{esc(a)}</p></div></details>" for q, a in faq)
+    body = f"""
+<section id="lea" class="officine" aria-label="L'officine virtuelle">
+  <div class="officine__mur">
+    <div class="etageres" aria-hidden="true"><div class="meuble" id="m1"></div><div class="meuble" id="m2"></div></div>
+    <div class="neon" aria-hidden="true">{CROSS}</div>
+    <div class="faisceau" aria-hidden="true"></div>
+  </div>
+  <div class="lea-wrap">{LEA_SVG}</div>
+  <div class="comptoir" aria-hidden="true"><div class="comptoir__plateau"></div></div>
+  <div class="deco deco--1" aria-hidden="true"></div><div class="deco deco--2" aria-hidden="true"></div><div class="deco deco--plante" aria-hidden="true"></div>
+
+  <div id="bulle" class="bulle cache" aria-live="polite"></div>
+
+  <section id="rayon" class="rayon" aria-label="Le rayon conseil de Léa" hidden>
+    <div class="rayon__tete">
+      <p class="rayon__titre">Le rayon conseil · <span id="rayon-nom"></span></p>
+      <p class="rayon__aff">Contient des liens affiliés · <a href="{u('/liens-affilies.html')}">Disclosure</a></p>
+      <button type="button" class="rayon__fermer" aria-label="Fermer le rayon">✕</button>
+    </div>
+    <div class="rayon__planche"><div class="rayon__produits" id="rayon-produits"></div><div class="rayon__verre"></div></div>
+    <p class="rayon__note">Parapharmacie uniquement, jamais de médicament. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
+  </section>
+
+  <div class="ctrl">
+    <div id="vous" class="vous"></div>
+    <div class="puces" id="puces">{chips_html}</div>
+    <form id="f" class="saisie" autocomplete="off">
+      <button id="micro" type="button" class="micro" title="Parler" aria-label="Parler à Léa" hidden>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <label class="sr" for="q">Décrivez ce que vous ressentez</label>
+      <input id="q" placeholder="Décrivez ce que vous ressentez…" enterkeyhint="send" maxlength="600">
+      <button id="envoi" type="submit" class="envoi" aria-label="Envoyer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z" fill="currentColor"/></svg></button>
+    </form>
+    <div class="ctrl__bas">
+      <button type="button" class="lien-mini" id="reset">↺ Nouvelle visite</button>
+      <button type="button" class="lien-mini" id="ouvrir">Pharmacies proches ›</button>
+    </div>
+  </div>
+  <p class="legal-scene">Léa est une IA : conseils généraux, pas un avis médical. Urgence : <strong>15</strong> ou <strong>112</strong>.</p>
+  <a class="descendre" href="#comment" aria-label="Découvrir le site">⌄</a>
+</section>
+
+<aside id="tiroir" class="tiroir" aria-label="Pharmacies proches">
+  <button type="button" class="lien-mini" id="fermer">✕ Fermer</button>
+  <h2>Pharmacies proches</h2>
+  <button type="button" class="btn btn--petit" id="geo">Me localiser</button> <small id="geoinfo"></small>
+  <div id="carte"></div>
+  <a class="btn btn--ligne" href="https://www.3237.fr/" target="_blank" rel="nofollow noopener" data-umami-event="outbound-click" data-umami-event-product="3237">🌙 Pharmacie de garde (3237)</a>
+  <h2>Le rayon de Léa</h2>
+  <div id="tiroir-produits"><p class="petit">Parlez d'abord à Léa : elle vous proposera quelques produits de parapharmacie adaptés.</p></div>
+  <p class="petit">Contient des liens affiliés (<a href="{u('/liens-affilies.html')}">disclosure</a>). Les médicaments ne sont jamais proposés en ligne ici.</p>
+</aside>
+
+<section class="section comment" id="comment">
+  <div class="wrap">
+    <p class="kicker">Comment ça marche</p>
+    <h1 class="h1-accueil">{esc(BRAND)} : posez vos questions santé du quotidien à Léa, conseillère virtuelle</h1>
+    <div class="etapes3">
+      <div><span>1</span><h3>Décrivez</h3><p>À l'écrit ou à la voix, comme au comptoir : depuis quand, où, ce qui vous gêne.</p></div>
+      <div><span>2</span><h3>Léa vous oriente</h3><p>Un niveau clair (situation courante, demandez conseil, consultez) et des gestes simples.</p></div>
+      <div><span>3</span><h3>Le rayon conseil</h3><p>Quelques produits de parapharmacie adaptés, et les pharmacies proches de chez vous.</p></div>
+    </div>
+  </div>
+</section>
+{contenu}
+{newsletter_block("accueil")}
+<section class="section faq-accueil">
+  <div class="wrap texte"><h2>Questions fréquentes</h2><div class="faq">{faq_items}</div></div>
+</section>"""
+    extra = (f'\n<link rel="stylesheet" href="{u("/css/officine.css")}?v={file_version("css/officine.css")}">'
+             '\n<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin>')
+    js = (f'\n<script>window.OFFICINE={{api:{json.dumps(API_URL)},rayons:{rayon_json()},disclosure:{json.dumps(u("/liens-affilies.html"))}}};</script>'
+          '\n<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin defer></script>'
+          f'\n<script src="{u("/js/officine.js")}?v={file_version("js/officine.js")}" defer></script>')
+    ld = [org_jsonld(), faq_jsonld(faq)]
+    title = f"{BRAND} : votre conseillère santé virtuelle (IA), 24 h/24"
+    desc = "Décrivez vos petits maux à Léa, conseillère virtuelle : niveau de gravité, gestes simples, quand consulter, rayon parapharmacie et pharmacies proches."
+    write("/", head(title, desc, "/", ld, extra=extra, body_cls="accueil") + header(over=True) + body + footer(js))
+    PAGES.append(("/", TODAY, "1.0"))
+
+
+# ---------------------------------------------------------------- pages simples
+def simple(path, title, description, h1, content, crumb, priority="0.3"):
+    body = f"""
+{bandeau(h1, [("Accueil", "/"), (crumb, "")])}
+<main class="section page-texte"><div class="wrap texte">{content}</div></main>"""
+    page(path, title, description, body, [breadcrumb([("Accueil", "/"), (crumb, path)])], priority=priority)
+
+
+def build_static_pages():
+    simple("/notre-methode.html", f"Notre méthode | {BRAND}",
+           f"Comment fonctionne Léa, la conseillère virtuelle de {BRAND}, comment nous écrivons nos guides et choisissons les produits du rayon conseil.",
+           "Notre méthode", f"""
+<p class="chapeau">{BRAND} aide à y voir clair sur les petits maux du quotidien : rhume, peau sèche, coup de soleil, soins de bébé, trousse de secours. Le site est édité par une marque, pas par un professionnel de santé.</p>
+<h2>Léa, conseillère virtuelle</h2>
+<ul>
+  <li>Léa est une <strong>intelligence artificielle</strong>. Elle n'est pas pharmacienne et ne pose pas de diagnostic.</li>
+  <li>Elle classe chaque situation : <em>situation courante</em>, <em>demandez conseil</em>, <em>consultez un médecin</em> ou <em>urgence</em> (avec le rappel du 15 et du 112).</li>
+  <li>Elle ne donne pas de posologie : pour un médicament, c'est la notice et votre pharmacien qui font foi.</li>
+</ul>
+<h2>Comment nous choisissons les produits du rayon</h2>
+<ul>
+  <li>Uniquement de la parapharmacie, de l'hygiène et du petit matériel (eau de mer, thermomètre, pansements…). <strong>Jamais de médicament.</strong></li>
+  <li>Le produit doit correspondre à l'usage décrit, sans promesse d'effet thérapeutique.</li>
+  <li>Une commission éventuelle ne décide jamais de ce qui est proposé. Voir <a href="{u('/liens-affilies.html')}">liens affiliés</a>.</li>
+</ul>
+<h2>Comment nous écrivons les guides et le Journal</h2>
+<ul>
+  <li>Nous répondons à de vraies questions, avec des sources officielles citées en bas de chaque page : Assurance Maladie (ameli.fr), ANSM, Santé publique France, Service-Public, HAS.</li>
+  <li>Nous n'inventons ni prix, ni chiffres, ni avis, ni « tests ».</li>
+  <li>Chaque article dit quand il faut consulter.</li>
+</ul>
+{cta_lea("methode")}""", "Notre méthode", priority="0.6")
+
+    simple("/avertissement-sante.html", f"Avertissement santé | {BRAND}",
+           f"Les contenus et les réponses de Léa sur {BRAND} sont des informations générales : ils ne remplacent pas un professionnel de santé.",
+           "Avertissement santé", f"""
+<p>Les informations publiées sur {BRAND} et les réponses de Léa, conseillère virtuelle fonctionnant par intelligence artificielle, sont <strong>générales</strong>. Elles ne constituent ni un diagnostic, ni une prescription, ni un avis médical personnalisé.</p>
+<ul>
+  <li><strong>Urgence :</strong> appelez le 15 (SAMU) ou le 112. Sourds et malentendants : 114 (SMS).</li>
+  <li>Si les symptômes persistent, s'aggravent ou vous inquiètent, consultez un médecin.</li>
+  <li>Femmes enceintes ou allaitantes, nourrissons, personnes âgées, maladies chroniques : demandez toujours conseil à un professionnel de santé.</li>
+  <li>Pour tout médicament, lisez la notice et demandez conseil à votre pharmacien.</li>
+</ul>
+<p>Une IA peut se tromper. Ne partagez pas d'informations qui permettent de vous identifier.</p>""", "Avertissement santé")
+
+    simple("/mentions-legales.html", f"Mentions légales | {BRAND}", f"Mentions légales du site {BRAND}.", "Mentions légales", f"""
+<h2>Éditeur</h2>
+<ul><li>{BRAND}, site d'information sur la santé du quotidien et la parapharmacie.</li>
+<li>Contact : <a href="mailto:{EMAIL}">{EMAIL}</a></li>
+<li>Adresse de correspondance : {POSTAL}</li>
+<li>Directeur de la publication : le représentant légal de l'éditeur.</li></ul>
+<h2>Hébergement</h2>
+<p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le service de conversation de Léa est hébergé par Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
+<h2>Nature du service</h2>
+<p>{BRAND} n'est pas une pharmacie et ne vend aucun produit. Léa est une intelligence artificielle ; voir l'<a href="{u('/avertissement-sante.html')}">avertissement santé</a>.</p>
+<h2>Liens</h2>
+<p>Le site contient des liens vers des sites tiers, dont des liens affiliés signalés (voir <a href="{u('/liens-affilies.html')}">liens affiliés</a>).</p>""", "Mentions légales")
+
+    simple("/confidentialite.html", f"Politique de confidentialité | {BRAND}",
+           f"Comment {BRAND} traite vos données : conversation avec Léa, newsletter, mesure d'audience sans cookie, géolocalisation facultative.",
+           "Politique de confidentialité", f"""
+<p>Dernière mise à jour : {fr_date(TODAY)}.</p>
+<h2>Responsable du traitement</h2><p>{BRAND} — <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
+<h2>Conversation avec Léa</h2>
+<p>Les messages que vous écrivez ou dictez sont envoyés à notre service (Cloudflare) puis à un fournisseur d'intelligence artificielle pour produire la réponse. Ils ne sont pas associés à un compte et ne sont pas utilisés à des fins publicitaires. Ne donnez ni votre nom, ni vos coordonnées, ni d'information permettant de vous identifier. La dictée vocale utilise la reconnaissance vocale de votre navigateur.</p>
+<h2>Géolocalisation</h2>
+<p>Le bouton « Me localiser » utilise la position de votre appareil, uniquement si vous l'acceptez, pour afficher les pharmacies proches (données OpenStreetMap). Votre position n'est pas enregistrée par {BRAND}.</p>
+<h2>Newsletter</h2>
+<p>Si vous vous inscrivez à {NEWSLETTER_NAME}, votre adresse e-mail est conservée par notre prestataire beehiiv (Beehiiv Inc., États-Unis) pour vous envoyer la lettre (base légale : votre consentement, art. 6.1.a RGPD). L'inscription se fait en double validation et chaque e-mail contient un lien de désinscription. beehiiv peut mesurer l'ouverture des e-mails et les clics. Voir la <a href="https://www.beehiiv.com/privacy" rel="nofollow noopener" target="_blank">politique de beehiiv</a>.</p>
+<h2>Mesure d'audience</h2>
+<p>Nous utilisons Umami Cloud (hébergé dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée, sans cookie ni donnée permettant de vous identifier ; aucun bandeau de consentement n'est donc nécessaire.</p>
+<h2>Liens affiliés</h2><p>En cliquant sur un lien affilié, le site partenaire peut déposer ses propres cookies, selon sa politique.</p>
+<h2>Vos droits</h2>
+<p>Accès, rectification, effacement, opposition, retrait du consentement : <a href="mailto:{EMAIL}">{EMAIL}</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</p>""", "Confidentialité")
+
+    simple("/liens-affilies.html", f"Liens affiliés (disclosure) | {BRAND}",
+           f"Transparence : comment {BRAND} utilise les liens affiliés du rayon conseil, des guides et du Journal.",
+           "Liens affiliés (disclosure)", f"""
+<p>{BRAND} est financé en partie par des liens affiliés : si vous achetez un produit après avoir cliqué sur l'un de ces liens, le site peut percevoir une commission, <strong>sans surcoût pour vous</strong>.</p>
+<ul>
+  <li>Les pages et le rayon qui en contiennent portent la mention « Contient des liens affiliés ».</li>
+  <li>Les liens affiliés ne concernent que des produits de parapharmacie, d'hygiène et du petit matériel. <strong>Aucun médicament</strong> n'est proposé.</li>
+  <li>Une commission ne change jamais les conseils de Léa ni le contenu de nos guides.</li>
+  <li>Nous n'inventons ni prix, ni avis, ni tests.</li>
+</ul>
+<h2>Amazon</h2><p>{AMAZON_MENTION}</p>""", "Liens affiliés")
+
+
+# ---------------------------------------------------------------- guides & journal
+def sources_html(src):
+    if not src:
+        return ""
+    li = "".join(f'<li><a href="{esc(s)}" rel="noopener" target="_blank">{esc(t)}</a></li>' for t, s in src)
+    return f'<section class="sources"><h2>Sources</h2><ul>{li}</ul></section>'
+
+
+def faq_html(faq):
+    items = "".join(f"<details><summary>{esc(q)}</summary><div>{expand(a)}</div></details>" for q, a in faq)
+    return f'<section class="faq"><h2>Questions fréquentes</h2>{items}</section>'
+
+
+def article_ld(kind, d, path):
+    return {"@context": "https://schema.org", "@type": kind, "headline": d["h1"], "description": d["description"],
+            "datePublished": d["date"], "dateModified": d.get("updated", d["date"]), "inLanguage": "fr-FR",
+            "author": {"@type": "Organization", "name": BRAND, "url": SITE + "/"},
+            "publisher": {"@id": SITE + "/#org"}, "mainEntityOfPage": SITE + path,
+            "image": SITE + d.get("image", "/img/og/default.jpg")}
+
+
+DISCLAIMER = f'<p class="avert">Information générale, pas un avis médical. Urgence : 15 ou 112. <a href="{u("/avertissement-sante.html")}">En savoir plus</a></p>'
+
+
+def build_guides():
+    for g in GUIDES:
+        texts = [g["intro"], g["verdict"], g["how_to_choose"]] + [o["body"] for o in g["options"]] + [a for _, a in g["faq"]]
+        tableau = "".join(f'<tr><th scope="row">{esc(o["name"])}</th><td>{esc(o["best_for"])}</td><td>{esc(o["watch"])}</td></tr>' for o in g["options"])
+        opts = "".join(f"""
+<section class="option" id="{o['id']}">
+  <h2>{esc(o['name'])}</h2>
+  <p class="option__pour"><strong>Idéal pour :</strong> {esc(o['best_for'])}</p>
+  {expand(o['body'])}
+  <div class="pc"><div><h3>Points forts</h3><ul>{''.join(f'<li>{esc(x)}</li>' for x in o['pros'])}</ul></div>
+  <div><h3>Points de vigilance</h3><ul>{''.join(f'<li>{esc(x)}</li>' for x in o['cons'])}</ul></div></div>
+</section>""" for o in g["options"])
+        related = [p for p in POSTS if p.get("guide") == g["slug"]]
+        rel = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
+            f'<li><a href="{u("/journal/" + p["slug"] + ".html")}">{esc(p["h1"])}</a></li>' for p in related) + "</ul></section>") if related else ""
+        path = f"/guides/{g['slug']}.html"
+        body = f"""
+{bandeau(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], "Guide comparatif", f"Mis à jour le {fr_date(g.get('updated', g['date']))} · {g['read']} min de lecture")}
+<main class="section page-texte"><article class="wrap texte">
+  {aff_notice(texts)}{DISCLAIMER}
+  {expand(g['intro'])}
+  <div class="verdict"><h2>En bref</h2>{expand(g['verdict'])}</div>
+  <div class="tableau"><table><thead><tr><th>Option</th><th>Idéal pour</th><th>À surveiller</th></tr></thead><tbody>{tableau}</tbody></table></div>
+  {opts}
+  <section><h2>Comment choisir</h2>{expand(g['how_to_choose'])}</section>
+  {faq_html(g['faq'])}{cta_lea("guide-" + g['slug'])}{rel}{sources_html(g.get('sources'))}
+</article></main>
+{newsletter_block("guide")}"""
+        ld = [article_ld("Article", g, path), breadcrumb([("Accueil", "/"), ("Guides", "/guides/"), (g["h1"], path)]), faq_jsonld(g["faq"])]
+        page(path, g["title"], g["description"], body, ld, lastmod=g.get("updated", g["date"]), priority="0.8",
+             og_type="article", image=g.get("image", "/img/og/default.jpg"))
+    cartes = "".join(carte_guide(g, "h2") for g in GUIDES) or '<p class="petit">Les premiers guides arrivent très bientôt. En attendant, <a href="' + u("/#lea") + '">posez votre question à Léa</a>.</p>'
+    body = f"""
+{bandeau("Guides comparatifs", [("Accueil", "/"), ("Guides", "")], "Bien choisir en parapharmacie")}
+<main class="section page-texte"><div class="wrap">
+  <p class="chapeau">Crèmes, sprays, thermomètres, trousse de secours : nos comparatifs pour choisir selon l'usage, avec des sources officielles. Pour les questions pratiques, voir aussi <a href="{u('/journal/')}">le Journal</a>.</p>
+  <div class="cartes">{cartes}</div>
+</div></main>
+{newsletter_block("guides")}"""
+    page("/guides/", f"Guides comparatifs parapharmacie | {BRAND}",
+         "Comparatifs de produits de parapharmacie et de petit matériel de santé pour bien choisir selon l'usage, avec des sources officielles.",
+         body, [breadcrumb([("Accueil", "/"), ("Guides", "/guides/")])], priority="0.7")
+
+
+def build_blog():
+    gs = {g["slug"]: g for g in GUIDES}
+    for p in POSTS:
+        texts = [p["answer"], p["body"]] + [a for _, a in p["faq"]]
+        g = gs.get(p.get("guide"))
+        guide_box = f'<aside class="encart-guide"><span>Guide lié</span><a href="{u("/guides/" + g["slug"] + ".html")}">{esc(g["h1"])} →</a></aside>' if g else ""
+        autres = [q for q in POSTS if q["slug"] != p["slug"]][:3]
+        lies = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
+            f'<li><a href="{u("/journal/" + q["slug"] + ".html")}">{esc(q["h1"])}</a></li>' for q in autres) + "</ul></section>") if autres else ""
+        path = f"/journal/{p['slug']}.html"
+        body = f"""
+{bandeau(esc(p['h1']), [("Accueil", "/"), ("Journal", "/journal/"), (p['category'], "")], "Le Journal", f"{fr_date(p['date'])} · {esc(p['category'])} · {p['read']} min de lecture")}
+<main class="section page-texte"><article class="wrap texte">
+  {aff_notice(texts)}{DISCLAIMER}
+  <div class="reponse"><span class="reponse__titre">La réponse courte</span>{expand(p['answer'])}</div>
+  {expand(p['body'])}
+  {guide_box}{faq_html(p['faq'])}{cta_lea("journal-" + p['slug'])}{lies}{sources_html(p.get('sources'))}
+</article></main>
+{newsletter_block("journal")}"""
+        ld = [article_ld("BlogPosting", p, path), breadcrumb([("Accueil", "/"), ("Journal", "/journal/"), (p["h1"], path)]), faq_jsonld(p["faq"])]
+        page(path, p["title"], p["description"], body, ld, lastmod=p.get("updated", p["date"]), priority="0.7",
+             og_type="article", image=p.get("image", "/img/og/default.jpg"))
+    cartes = "".join(carte_post(p, "h2") for p in POSTS) or '<p class="petit">Les premiers articles arrivent très bientôt.</p>'
+    body = f"""
+{bandeau("Le Journal", [("Accueil", "/"), ("Journal", "")], "Santé du quotidien, sources officielles")}
+<main class="section page-texte"><div class="wrap">
+  <p class="chapeau">Rhume, peau, bébé, soleil, trousse de secours, sommeil : des réponses claires et sourcées aux questions que l'on se pose avant de passer à la pharmacie. Pour comparer des produits, voir <a href="{u('/guides/')}">nos guides</a>.</p>
+  <div class="cartes">{cartes}</div>
+</div></main>
+{newsletter_block("journal-index")}"""
+    page("/journal/", f"Journal : santé du quotidien | {BRAND}",
+         "Le Journal : réponses claires et sourcées sur les petits maux du quotidien, les soins de bébé, la peau, le soleil et la trousse de secours.",
+         body, [breadcrumb([("Accueil", "/"), ("Journal", "/journal/")])], priority="0.8")
+
+
+def build_sitemap():
+    urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for p, lm, pr in PAGES)
+    write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
+    write("/robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE}/sitemap.xml\n")
+
+
+def build_404():
+    body = f'<main class="section page-texte"><div class="wrap texte"><h1>Page introuvable</h1><p>Cette page n\'existe pas ou a été déplacée. <a href="{u("/")}">Retour à l\'officine</a> ou <a href="{u("/journal/")}">voir le Journal</a>.</p></div></main>'
+    write("/404.html", head(f"Page introuvable | {BRAND}", "Page introuvable.", "/404.html") + header() + body + footer())
+
+
+def main():
+    slugs = [g["slug"] for g in GUIDES] + [p["slug"] for p in POSTS]
+    assert len(slugs) == len(set(slugs)), "slug en double"
+    for r in RAYONS:
+        for p in r["produits"]:
+            assert p["lien"] in LINKS, f"lien inconnu : {p['lien']}"
+    build_home()
+    build_static_pages()
+    build_guides()
+    build_blog()
+    build_404()
+    build_sitemap()
+    print(f"OK : {len(PAGES)} pages, {len(GUIDES)} guides, {len(POSTS)} articles, {sum(len(r['produits']) for r in RAYONS)} produits au rayon")
+
+
+if __name__ == "__main__":
+    main()

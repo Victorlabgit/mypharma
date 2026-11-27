@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://victorlabgit.github.io/mypharma/sitemap.xml

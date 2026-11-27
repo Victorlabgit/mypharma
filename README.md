@@ -1,0 +1,19 @@
+# My Pharma IA (nom provisoire)
+
+Site statique : officine virtuelle (Léa, conseillère IA), rayon conseil parapharmacie (liens affiliés), guides, Journal.
+Hébergement : GitHub Pages (branche main, dossier `docs/`).
+
+```bash
+python3 build.py   # régénère docs/
+rm -rf __pycache__
+```
+
+- `build.py` : configuration (BRAND, SITE, API_URL, UMAMI_ID, NEWSLETTER_FORM_ID, SOCIAL, AMAZON_TAG, AWIN_ID, LINKS), gabarits, pages fixes, sitemap.
+- `catalogue.py` : rayon conseil de Léa (parapharmacie uniquement, JAMAIS de médicament).
+- `content.py` : guides (`GUIDES`) → /guides/. `blog.py` : Journal (`POSTS`) → /journal/.
+- `docs/css/officine.css`, `docs/js/officine.js` : l'officine interactive.
+
+Règles : aucun nom de personne ; jamais de prix / chiffres / avis / tests inventés ; sources officielles santé ;
+aucun lien affilié vers un médicament ; Léa est une IA, jamais présentée comme pharmacienne ;
+liens affiliés en rel="sponsored nofollow noopener" + mention « Contient des liens affiliés ».
+Ne pas supprimer docs/google*.html ni docs/CNAME.
