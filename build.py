@@ -508,7 +508,7 @@ def build_home():
 </section>"""
     extra = (f'\n<link rel="stylesheet" href="{u("/css/officine.css")}?v={file_version("css/officine.css")}">'
              '\n<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin>')
-    js = (f'\n<script>window.OFFICINE={{api:{json.dumps(API_URL)},rayons:{rayon_json()},disclosure:{json.dumps(u("/liens-affilies.html"))}}};</script>'
+    js = (f'\n<script>window.OFFICINE={{api:{json.dumps(API_URL)},amazonTag:{json.dumps(AMAZON_TAG)},rayons:{rayon_json()},disclosure:{json.dumps(u("/liens-affilies.html"))}}};</script>'
           '\n<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin defer></script>'
           f'\n<script src="{u("/js/officine.js")}?v={file_version("js/officine.js")}" defer></script>')
     ld = [org_jsonld(), faq_jsonld(faq)]

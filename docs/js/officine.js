@@ -116,6 +116,30 @@
     const ev = p.aff ? 'affiliate-click' : 'outbound-click';
     return `href="${esc(p.url)}" target="_blank" rel="${rel}" data-umami-event="${ev}" data-umami-event-product="${esc(p.key)}" data-umami-event-place="${place}"`;
   }
+  // Tous les produits du catalogue, pour retrouver ceux que cite la pharmacienne
+  const TOUS = []; (CFG.rayons || []).forEach(r => r.produits.forEach(p => { if (!TOUS.some(q => q.nom === p.nom)) TOUS.push(p); }));
+  const VIDES = new Set(['pour', 'avec', 'sans', 'les', 'des', 'une', 'aux', 'eau', 'creme', 'spray']);
+  const mots = s => norm(s).replace(/[^a-z0-9 ]/g, ' ').split(/\s+/).filter(w => w.length > 2);
+  function trouverProduit(nom) {
+    const n = norm(nom), m = mots(nom);
+    let best = null, score = 0;
+    TOUS.forEach(p => {
+      const pn = norm(p.nom); if (pn.includes(n) || n.includes(pn)) { best = p; score = 99; return; }
+      const pm = mots(p.nom); let sc = 0;
+      m.forEach(w => { if (pm.some(x => x.startsWith(w.slice(0, 5)))) sc += VIDES.has(w) ? 0.5 : 1; });
+      if (sc > score && sc >= Math.min(2, m.filter(w => !VIDES.has(w)).length || 1)) { score = sc; best = p; }
+    });
+    return best;
+  }
+  const TEINTES3D = [['#5fa8d3', '#e8f3fa'], ['#6aa7a0', '#f2faf8'], ['#d9a23b', '#fbecd6'], ['#c98f7a', '#fff4ef'], ['#7aa36b', '#f1ecd2'], ['#8b7fc9', '#f1effb']];
+  function generique(nom, i) {
+    const t = TEINTES3D[i % TEINTES3D.length];
+    const q = encodeURIComponent(nom);
+    const tag = CFG.amazonTag ? '&tag=' + encodeURIComponent(CFG.amazonTag) : '';
+    const n = nom.charAt(0).toUpperCase() + nom.slice(1);
+    return { nom: n, pour: 'Conseillé par la pharmacienne', forme: 'boite', c1: t[0], c2: t[1], photo: '',
+             url: 'https://www.amazon.fr/s?k=' + q + tag, aff: !!CFG.amazonTag, key: 'IA: ' + n, marchand: 'Amazon' };
+  }
   function ouvrirRayon(r) {
     rayonCourant = r;
     $('rayon-nom').textContent = r.titre;
@@ -139,10 +163,16 @@
     if (p.length && n !== 'urgence') h += `<p class="pistes">À évoquer avec votre pharmacien</p><div class="prods">${p.map(x => '<span>' + esc(x) + '</span>').join('')}</div>`;
     if (r.conseil) h += `<div class="conseil">💡 ${esc(r.conseil)}</div>`;
     let rr = null;
-    if (n === 'vert' || n === 'orange') {
-      const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '');
-      rr = choisirRayon(contexte);
-      if (rr) h += `<button type="button" class="voir-rayon">Voir le rayon conseil : ${esc(rr.titre)} ›</button>`;
+    if (n !== 'rouge' && n !== 'urgence') {
+      const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim()).slice(0, 4);
+      const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
+      const motsCles = choisirRayon(contexte);
+      const liste = [];
+      para.forEach((x, i) => { const p = trouverProduit(x) || generique(x.trim(), i); if (!liste.some(q => q.nom === p.nom)) liste.push(p); });
+      if (motsCles && liste.length < 3 && (para.length || n === 'vert' || n === 'orange'))
+        motsCles.produits.forEach(p => { if (liste.length < 3 && !liste.some(q => q.nom === p.nom)) liste.push(p); });
+      if (liste.length) rr = { id: para.length ? 'ia' : motsCles.id, titre: para.length ? 'conseillé pour vous' : motsCles.titre, produits: liste };
+      if (rr) h += `<button type="button" class="voir-rayon">Voir les produits conseillés ›</button>`;
     }
     if (n !== 'question') h += `<div class="disc">${DISC}</div>`;
     montrer(h);
