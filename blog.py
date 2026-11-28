@@ -15,6 +15,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "mains-seches-crevassees",
+    "title": "Mains sèches et crevassées : que faire en hiver ?",
+    "h1": "Mains sèches et crevassées : comment les soulager ?",
+    "description": "Mains sèches et crevassées en hiver : savon surgras, eau tiède, gants doublés, crème pour les mains à remettre souvent, et quand consulter un médecin.",
+    "date": "2026-11-28",
+    "category": "Peau",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/mains-seches-crevassees.jpg",
+    "answer": """<p>Pour soulager des mains sèches et crevassées, lavez-les à l'<strong>eau tiède</strong> avec un savon doux ou surgras, séchez-les bien, puis appliquez une <strong>crème pour les mains</strong> après chaque lavage et le soir. Protégez-les avec des gants contre le froid et les produits ménagers. Rougeurs qui démangent, petites cloques, crevasses qui saignent ou s'infectent, ou absence d'amélioration malgré les soins : consultez un médecin.</p>""",
+    "body": """
+<p>Froid, vent, chauffage, lavages répétés pendant la saison des virus : en hiver, beaucoup de personnes ont les <strong>mains sèches et crevassées</strong>. La peau tiraille, rougit, se fendille sur les doigts et les articulations, parfois jusqu'à saigner. Santé.fr rappelle que la sécheresse de la peau (xérose) se prévient et se soulage le plus souvent par des gestes d'hygiène et des soins adaptés. Voici lesquels, et les signes qui doivent faire consulter.</p>
+
+<h2>Pourquoi les mains se dessèchent-elles en hiver ?</h2>
+<p>La peau est protégée par un film gras naturel. Selon Santé.fr, plusieurs facteurs l'abîment : l'<strong>air sec et froid</strong> (dehors comme dans une pièce chauffée), une eau très calcaire, une hygiène trop intensive avec de l'eau chaude et des savons qui décapent, et la manipulation fréquente de <strong>produits ménagers</strong>. L'âge joue aussi : la peau produit moins de sébum avec les années. Certaines maladies (eczéma, psoriasis, troubles de la thyroïde, diabète) ou certains médicaments peuvent également dessécher la peau.</p>
+<p>Quand la peau sèche n'est pas soignée, elle se craquelle : on parle de gerçures, puis de crevasses quand les fissures deviennent profondes et douloureuses.</p>
+
+<h2>Se laver les mains sans les abîmer</h2>
+<p>Pas question d'arrêter de se laver les mains, geste essentiel contre les rhumes et la gastro. Il s'agit de le faire en douceur :</p>
+<ul>
+  <li><strong>Eau tiède</strong> plutôt que chaude, qui agresse davantage la peau.</li>
+  <li><strong>Savon doux ou surgras</strong>, ou une {{lien:Amazon huile lavante surgras|huile lavante surgras}} : Santé.fr conseille les produits contenant des substances graissantes. Votre pharmacien peut vous orienter.</li>
+  <li><strong>Rincez bien</strong> puis séchez soigneusement, sans frotter, en insistant entre les doigts.</li>
+  <li>Évitez les cosmétiques contenant de l'alcool sur une peau déjà sèche.</li>
+</ul>
+
+<h2>Hydrater : le geste qui change tout</h2>
+<p>Le soin de base de la peau sèche, c'est l'hydratation. Appliquez une {{lien:Amazon creme mains reparatrice|crème réparatrice pour les mains}} <strong>après chaque lavage</strong>, en massant bien les doigts, le dos des mains et le pourtour des ongles. Santé.fr précise que les produits pénètrent plus facilement sur une peau encore légèrement humide.</p>
+<p>Le soir, une couche plus généreuse laissée toute la nuit aide la peau à se réparer. Pour les zones très sèches du corps, une {{lien:Amazon creme emolliente peau seche|crème émolliente}} adaptée à toute la famille peut aussi servir. Lisez la notice du produit et demandez conseil à votre pharmacien si votre peau est très réactive : un produit parfumé peut irriter une peau abîmée.</p>
+
+<h2>Protéger ses mains du froid et des produits ménagers</h2>
+<ul>
+  <li><strong>Dehors</strong> : des gants chauds dès que les températures baissent.</li>
+  <li><strong>Vaisselle et ménage</strong> : Santé.fr recommande des {{lien:Amazon gants menage doublure coton|gants plastique doublés de coton}} à l'intérieur. Le plastique arrête les produits, le coton absorbe la transpiration.</li>
+  <li><strong>À la maison</strong> : un air moins sec limite le dessèchement ; un {{lien:Amazon humidificateur air chambre|humidificateur}} ou des récipients d'eau près des radiateurs peuvent aider.</li>
+  <li><strong>Au quotidien</strong> : buvez suffisamment, privilégiez une alimentation riche en acides gras essentiels (poissons gras, huiles de colza ou de noix) et, si vous fumez, l'arrêt du tabac est aussi bénéfique pour la peau.</li>
+</ul>
+<p>Vos pieds souffrent aussi ? Consultez le rayon <a href="/rayon/pieds-secs-crevasses-mains/">pieds secs, crevasses et mains abîmées</a> ou le rayon <a href="/rayon/peau-seche-demangeaisons/">peau sèche et démangeaisons</a>.</p>
+
+<h2>Peau sèche ou eczéma des mains ?</h2>
+<p>Des mains qui rougissent, démangent beaucoup ou se couvrent de petites cloques ne sont pas forcément « juste sèches ». L'Assurance Maladie décrit l'<strong>eczéma de contact</strong> comme une réaction allergique : des plaques rouges et sèches très démangeantes, des petites vésicules qui suintent puis forment des croûtes, apparaissant un à deux jours après le contact avec une substance (nickel, parfum, teinture, antiseptique, caoutchouc…). Sur les paumes, les démangeaisons sont souvent intenses.</p>
+<p>Il existe aussi une simple <strong>irritation</strong>, qui survient peu après le contact avec un produit (détergent, solvant) et donne plutôt une sensation de brûlure. Lorsque le contact se répète, notamment au travail (ménage, coiffure, soins, bâtiment, restauration), la peau des mains peut devenir épaisse, craquelée et très fissurée. Seul un médecin peut faire la différence et, si besoin, rechercher la cause.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Consultez votre médecin si :</p>
+<ul>
+  <li>la sécheresse s'accompagne de <strong>rougeurs</strong>, d'une éruption ou de <strong>petites cloques</strong> ;</li>
+  <li>les crèmes hydratantes <strong>ne soulagent pas</strong> après quelques jours de soins réguliers ;</li>
+  <li>les démangeaisons vous <strong>réveillent la nuit</strong> ;</li>
+  <li>les crevasses sont profondes, saignent, ou montrent des signes d'<strong>infection</strong> (rougeur qui s'étend, chaleur, pus, croûtes jaunâtres, fièvre) ;</li>
+  <li>les lésions apparaissent au travail et s'améliorent pendant les congés : parlez-en aussi au médecin du travail.</li>
+</ul>
+<p>Le médecin peut rechercher un eczéma, une infection ou une autre maladie, conseiller des soins adaptés et, si nécessaire, prescrire un traitement local. N'utilisez pas de crème médicamenteuse de vous-même sans avis médical ou pharmaceutique. En cas d'urgence (forte fièvre, malaise, gonflement important), appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+<p>Une autre question sur votre peau en hiver ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>. Et si les rhumes s'enchaînent à la maison, voyez aussi <a href="/journal/laver-le-nez-de-bebe.html">comment laver le nez de bébé</a>.</p>
+""",
+    "faq": [
+        ("Quelle crème choisir pour des mains sèches et crevassées ?", "<p>Une crème pour les mains réparatrice ou émolliente, de préférence sans parfum si votre peau est sensible. L'essentiel est d'en appliquer souvent, après chaque lavage et le soir. Votre pharmacien peut vous aider à choisir selon l'état de votre peau.</p>"),
+        ("Faut-il moins se laver les mains quand elles sont sèches ?", "<p>Non : le lavage des mains reste important, surtout en hiver. Utilisez de l'eau tiède et un savon doux ou surgras, séchez bien, puis hydratez aussitôt.</p>"),
+        ("Pourquoi mes mains saignent-elles au niveau des doigts ?", "<p>Une peau très sèche finit par se fissurer, surtout sur les articulations et le bout des doigts : ce sont des crevasses. Si elles sont profondes, douloureuses ou s'infectent, ou si elles ne s'améliorent pas malgré les soins, consultez un médecin.</p>"),
+        ("Comment savoir si c'est de l'eczéma ?", "<p>Des plaques rouges qui démangent fortement, de petites cloques qui suintent ou des lésions qui reviennent après le contact avec un produit doivent faire penser à un eczéma. Seul un médecin peut le confirmer et en rechercher la cause.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : sécheresse de la peau et des ongles", "https://www.sante.fr/secheresse-de-la-peau-et-des-ongles-0"),
+        ("Assurance Maladie : comprendre l'eczéma de contact", "https://www.ameli.fr/assure/sante/themes/eczema-contact/reconnaitre-eczema-contact"),
+        ("Assurance Maladie : consultation et traitement en cas d'eczéma de contact", "https://www.ameli.fr/assure/sante/themes/eczema-contact/consultation-traitement"),
+    ],
+},
+{
     "slug": "laver-le-nez-de-bebe",
     "title": "Laver le nez de bébé : les bons gestes, pas à pas",
     "h1": "Comment laver le nez de bébé sans risque ?",
