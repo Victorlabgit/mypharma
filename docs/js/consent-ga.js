@@ -48,21 +48,37 @@
   // Pour les sites qui poussent leurs propres événements : window.gaEvent("nom", {…}) (ignoré sans accord).
   window.gaEvent = function (name, params) { if (loaded && window.gtag) gtag("event", name, params || {}); };
 
+  // Apparence adaptée à chaque site : attributs data-* facultatifs sur la balise <script>.
+  function A(n, d) { var v = s.getAttribute("data-" + n); return v === null || v === "" ? d : v; }
+  var K = {
+    bg: A("bg", "#fff"), fg: A("fg", "#222"), border: A("border", "rgba(0,0,0,.12)"),
+    shadow: A("shadow", "0 6px 24px rgba(0,0,0,.12)"), radius: A("radius", "10px"),
+    font: A("font", "system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif"), size: A("size", "13px"),
+    btnRadius: A("btn-radius", "7px"), btnFont: A("btn-font", ""), btnCase: A("btn-case", "none"),
+    btnSpacing: A("btn-spacing", "normal"), btnWeight: A("btn-weight", "600"),
+    yesBg: A("yes-bg", A("fg", "#222")), yesFg: A("yes-fg", A("bg", "#fff")), yesBorder: A("yes-border", A("yes-bg", A("fg", "#222"))),
+    noBg: A("no-bg", "transparent"), noFg: A("no-fg", A("fg", "#222")), noBorder: A("no-border", A("fg", "#222")),
+    link: A("link", "inherit")
+  };
   var bar;
   function hide() { if (bar) { bar.remove(); bar = null; } }
   function show() {
     if (bar) return;
     bar = document.createElement("div");
     bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Cookies");
-    bar.style.cssText = "position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:360px;background:#fff;color:#222;" +
-      "font:13px/1.45 system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;border:1px solid rgba(0,0,0,.12);" +
-      "border-radius:10px;box-shadow:0 6px 24px rgba(0,0,0,.12);padding:12px 14px";
+    bar.style.cssText = "position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;" +
+      "background:" + K.bg + ";color:" + K.fg + ";font-family:" + K.font + ";font-size:" + K.size + ";line-height:1.45;font-weight:400;" +
+      "border:1px solid " + K.border + ";border-radius:" + K.radius + ";box-shadow:" + K.shadow + ";padding:12px 14px;text-align:left";
     var p = document.createElement("div"); p.textContent = T.msg + " ";
-    if (PRIV) { var l = document.createElement("a"); l.href = PRIV; l.textContent = T.more; l.style.cssText = "color:inherit;text-decoration:underline"; p.appendChild(l); }
+    if (PRIV) { var l = document.createElement("a"); l.href = PRIV; l.textContent = T.more; l.style.cssText = "color:" + K.link + ";text-decoration:underline;text-underline-offset:2px"; p.appendChild(l); }
     var row = document.createElement("div"); row.style.cssText = "display:flex;gap:8px;margin-top:10px";
     function btn(label, v) {
+      var yes = v === "granted";
       var b = document.createElement("button"); b.type = "button"; b.textContent = label;
-      b.style.cssText = "flex:1;cursor:pointer;font:inherit;font-weight:600;padding:7px 10px;border-radius:7px;border:1px solid #222;background:#fff;color:#222";
+      b.style.cssText = "flex:1;cursor:pointer;margin:0;font-family:" + (K.btnFont || K.font) + ";font-size:" + K.size + ";line-height:1.2;" +
+        "font-weight:" + K.btnWeight + ";text-transform:" + K.btnCase + ";letter-spacing:" + K.btnSpacing + ";padding:8px 10px;" +
+        "border-radius:" + K.btnRadius + ";border:1px solid " + (yes ? K.yesBorder : K.noBorder) + ";" +
+        "background:" + (yes ? K.yesBg : K.noBg) + ";color:" + (yes ? K.yesFg : K.noFg);
       b.onclick = function () {
         save(v); hide();
         if (v === "granted") return load();

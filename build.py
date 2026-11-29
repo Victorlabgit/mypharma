@@ -240,7 +240,7 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{u('/css/style.css')}?v={file_version('css/style.css')}">{extra}{lds}{umami}
-<script defer src="{u('/js/consent-ga.js')}" data-ga="G-02GC0KRJZ6" data-lang="fr" data-privacy="{u('/confidentialite.html')}"></script>
+<script defer src="{u('/js/consent-ga.js')}" data-ga="G-02GC0KRJZ6" data-lang="fr" data-bg="#f6f1e8" data-fg="#22332c" data-border="#e2d9c8" data-shadow="0 10px 30px rgba(22,72,47,.12)" data-radius="18px" data-font="Inter,system-ui,sans-serif" data-btn-radius="40px" data-yes-bg="#1f5c44" data-yes-fg="#ffffff" data-no-fg="#1f5c44" data-no-border="#1f5c44" data-link="#1f5c44" data-privacy="{u('/confidentialite.html')}"></script>
 </head>
 <body class="{body_cls}">
 """
