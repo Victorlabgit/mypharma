@@ -15,6 +15,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "mal-de-gorge-que-faire",
+    "title": "Mal de gorge : que faire et quand consulter ?",
+    "h1": "Mal de gorge : que faire pour le soulager et quand consulter ?",
+    "description": "Mal de gorge : que faire ? Boire souvent, pastilles, air humide, test angine en pharmacie dès 10 ans, et les signes qui doivent faire consulter le jour même.",
+    "date": "2026-11-29",
+    "category": "Rhume & ORL",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/mal-de-gorge-que-faire.jpg",
+    "answer": """<p>En cas de mal de gorge, buvez souvent par petites gorgées, sucez des pastilles ou des bonbons, évitez le tabac et l'air trop sec, et ménagez votre voix. Le plus souvent d'origine virale, il guérit seul en quelques jours, sans antibiotique. Consultez si la douleur ne passe pas après quelques jours (dès 2 jours chez l'enfant), et le jour même en cas de difficulté à respirer ou à avaler.</p>""",
+    "body": """
+<p>En automne et en hiver, le <strong>mal de gorge</strong> fait partie des petits maux les plus fréquents. Que faire pour le soulager, faut-il un antibiotique, et quand consulter ? L'Assurance Maladie et Santé.fr rappellent qu'il s'agit le plus souvent d'une infection virale bénigne, qui se soigne à la maison. Voici les bons gestes, le test rapide disponible en pharmacie et les signes qui doivent alerter.</p>
+
+<h2>D'où vient le mal de gorge ?</h2>
+<p>La cause la plus courante est une <strong>infection virale</strong>, souvent dans le cadre d'un rhume : le nez coule, on tousse, la voix s'enroue. Quand les amygdales sont enflammées, on parle d'<strong>angine</strong>. Selon l'Assurance Maladie, l'angine est elle aussi le plus souvent virale ; une partie seulement est due à une bactérie, le streptocoque du groupe A, et cette forme est très rare avant 3 ans.</p>
+<p>Santé.fr cite aussi des causes non infectieuses : air sec, poussières, tabac, voix trop sollicitée (parler fort, crier), reflux gastro-œsophagien ou allergie. Dans ces cas, c'est la cause qu'il faut traiter ou éviter.</p>
+
+<h2>Que faire pour soulager un mal de gorge ?</h2>
+<ul>
+  <li><strong>Boire beaucoup</strong>, par petites gorgées : de l'eau, ou une {{lien:Amazon tisane thym|tisane}} tiède sucrée au miel, comme le suggère Santé.fr. Évitez les boissons brûlantes, qui irritent.</li>
+  <li><strong>Sucer des pastilles ou des bonbons</strong> (au miel, par exemple) : la salive produite apaise la gorge. Un peu de {{lien:Amazon miel de thym|miel}} dans une boisson tiède est aussi agréable, mais <strong>jamais avant 1 an</strong> : l'Anses le déconseille chez le nourrisson en raison du risque de botulisme infantile.</li>
+  <li><strong>Manger frais et doux</strong> : purées, soupes tièdes, yaourts. Limitez les aliments acides (agrumes, tomates, vinaigre) et trop salés.</li>
+  <li><strong>Ménager sa voix</strong> : ne forcez pas et évitez de vous racler la gorge, ce qui augmente la douleur.</li>
+  <li><strong>Soigner l'air de la maison</strong> : chambre aérée chaque jour, température autour de 18 à 20 °C, pas de fumée de tabac (surtout près des enfants). Si l'air est très sec, un {{lien:Amazon humidificateur air chambre|humidificateur d'air}} bien entretenu peut aider.</li>
+  <li><strong>Chez l'enfant enrhumé</strong>, des <a href="/journal/laver-le-nez-de-bebe.html">lavages de nez</a> réguliers font partie des soins conseillés par l'Assurance Maladie.</li>
+</ul>
+<p>Retrouvez d'autres idées dans le rayon <a href="/rayon/mal-de-gorge-toux/">mal de gorge et toux</a>.</p>
+
+<h2>Et les médicaments ?</h2>
+<p>Si la douleur est gênante, un antidouleur adapté peut être utilisé pendant une durée limitée, et des traitements locaux (pastilles, sprays, bains de bouche) existent. Le choix dépend de l'âge, d'une grossesse ou d'un allaitement, de vos autres traitements et de vos antécédents : <strong>demandez conseil à votre pharmacien</strong> et respectez la notice. Ne mélangez pas plusieurs antidouleurs sans avis médical. Certains produits locaux qui « endorment » la gorge peuvent favoriser les fausses routes : Santé.fr conseille de ne pas les prendre juste avant un repas.</p>
+<p>Les <strong>antibiotiques</strong> n'agissent pas sur les virus : ils sont inutiles pour un rhume ou une angine virale et ne sont justifiés qu'en cas d'angine à streptocoque confirmée. Ne prenez jamais d'antibiotique sans avis d'un professionnel de santé : un mauvais usage rend les bactéries plus résistantes.</p>
+
+<h2>Le test rapide de l'angine en pharmacie</h2>
+<p>Pour savoir si une angine est due au streptocoque, il existe un <strong>test rapide d'orientation diagnostique (Trod)</strong>. Un prélèvement indolore est fait au fond de la gorge avec un écouvillon ; le résultat s'affiche en quelques minutes. Chez le médecin, il est recommandé à partir de 3 ans.</p>
+<p>En <strong>pharmacie</strong>, le pharmacien peut le réaliser sans consultation préalable, chez les adultes et les enfants de <strong>10 ans et plus</strong>, si les symptômes le justifient. Selon Santé.fr, depuis juin 2024, en cas d'angine bactérienne confirmée par ce test, le pharmacien peut délivrer un antibiotique sans consultation médicale. Si le test est négatif, l'angine est virale : pas d'antibiotique, seulement des soins pour soulager. Renseignez-vous auprès de votre pharmacie, et en cas de fièvre mesurez-la avec un thermomètre fiable (voir <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>).</p>
+
+<h2>Quand consulter ?</h2>
+<p><strong>Dans les jours qui viennent</strong>, prenez rendez-vous avec votre médecin si :</p>
+<ul>
+  <li>le mal de gorge ne s'améliore pas après quelques jours de soins (l'Assurance Maladie parle de 5 jours chez l'adulte et de <strong>2 jours chez l'enfant</strong> ; Santé.fr conseille de consulter au-delà de 48 heures sans amélioration) ;</li>
+  <li>il revient souvent, ou une grande fatigue persiste plus d'une semaine.</li>
+</ul>
+<p><strong>Le jour même</strong>, consultez si :</p>
+<ul>
+  <li>vous avez du mal à <strong>respirer</strong> ou à <strong>avaler</strong> (même votre salive) ;</li>
+  <li>la douleur est difficilement supportable, ou s'accompagne de fièvre, de maux de tête, de vomissements ;</li>
+  <li>chez l'adulte, des signes de <strong>déshydratation</strong> apparaissent : soif intense, bouche sèche, peu d'urines, étourdissements en se levant ;</li>
+  <li>chez l'enfant : il refuse de boire ou ne mange plus, il est très pâle, ses lèvres ou ses doigts bleuissent, sa respiration est irrégulière, ou il est agité, somnolent, confus ou très fatigué.</li>
+</ul>
+<p>En cas de détresse respiratoire, de malaise ou si l'état se dégrade brutalement, appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>. Pour un nourrisson de moins de 3 mois qui a de la fièvre, consultez rapidement.</p>
+<p>Un doute sur vos symptômes ou un produit ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, puis faites le point avec votre pharmacien.</p>
+""",
+    "faq": [
+        ("Comment savoir si c'est une angine ?", "<p>L'angine associe souvent mal de gorge, difficulté à avaler et fièvre, avec des amygdales gonflées. Seul un examen, complété si besoin par le test rapide (Trod), permet de savoir si elle est virale ou due au streptocoque.</p>"),
+        ("Faut-il des antibiotiques pour un mal de gorge ?", "<p>Le plus souvent non : la plupart des maux de gorge et des angines sont viraux, et les antibiotiques n'agissent pas sur les virus. Ils sont réservés aux angines à streptocoque confirmées par un test.</p>"),
+        ("Peut-on faire le test de l'angine en pharmacie ?", "<p>Oui, à partir de 10 ans et chez l'adulte, si les symptômes le justifient, sans consultation préalable. Si le test confirme une angine bactérienne, le pharmacien peut délivrer un antibiotique ; sinon il vous conseille des soins pour soulager.</p>"),
+        ("Le miel est-il bon pour la gorge ?", "<p>Une tisane tiède sucrée au miel ou des bonbons au miel adoucissent la gorge. En revanche, l'Anses déconseille le miel chez les enfants de moins d'un an.</p>"),
+        ("Combien de temps dure un mal de gorge ?", "<p>Un mal de gorge viral guérit en général en quelques jours. S'il ne s'améliore pas après quelques jours de soins (2 jours chez l'enfant), consultez votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : mal de gorge, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/mal-gorge/que-faire-consultation-medicale"),
+        ("Assurance Maladie : consultation et traitement en cas de mal de gorge", "https://www.ameli.fr/assure/sante/themes/mal-gorge/consultation-traitement"),
+        ("Assurance Maladie : définition, symptômes et diagnostic de l'angine", "https://www.ameli.fr/assure/sante/themes/angine/definition-symptomes-diagnostic"),
+        ("Santé.fr : angine et mal de gorge de l'adulte", "https://www.sante.fr/angine-et-mal-de-gorge-de-ladulte"),
+        ("Anses : pas de miel pour les enfants de moins d'un an", "https://www.anses.fr/fr/article/pas-de-miel-les-enfants-de-moins-dun-an"),
+    ],
+},
+{
     "slug": "mains-seches-crevassees",
     "title": "Mains sèches et crevassées : que faire en hiver ?",
     "h1": "Mains sèches et crevassées : comment les soulager ?",
