@@ -240,6 +240,7 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{u('/css/style.css')}?v={file_version('css/style.css')}">{extra}{lds}{umami}
+<script defer src="{u('/js/consent-ga.js')}" data-ga="G-02GC0KRJZ6" data-lang="fr" data-privacy="{u('/confidentialite.html')}"></script>
 </head>
 <body class="{body_cls}">
 """
@@ -312,6 +313,7 @@ def footer(extra_js=""):
       <nav class="pied__legal" aria-label="Informations légales">
         <a href="{u('/mentions-legales.html')}">Mentions légales</a>
         <a href="{u('/confidentialite.html')}">Confidentialité</a>
+        <a href="#" data-cookie-settings>Cookies</a>
         <a href="{u('/liens-affilies.html')}">Liens affiliés (disclosure)</a>
         <a href="{u('/avertissement-sante.html')}">Avertissement santé</a>
       </nav>
@@ -655,7 +657,7 @@ def build_static_pages():
 <p>Le site contient des liens vers des sites tiers, dont des liens affiliés signalés (voir <a href="{u('/liens-affilies.html')}">liens affiliés</a>).</p>""", "Mentions légales")
 
     simple("/confidentialite.html", f"Politique de confidentialité | {BRAND}",
-           f"Comment {BRAND} traite vos données : conversation avec la pharmacienne virtuelle, newsletter, mesure d'audience sans cookie, géolocalisation facultative.",
+           f"Comment {BRAND} traite vos données : conversation avec la pharmacienne virtuelle, newsletter, mesure d'audience (Umami, et Google Analytics si vous l'acceptez), géolocalisation facultative.",
            "Politique de confidentialité", f"""
 <p>Dernière mise à jour : {fr_date(TODAY)}.</p>
 <h2>Responsable du traitement</h2><p>{BRAND} — <a href="mailto:{EMAIL}">{EMAIL}</a>.</p>
@@ -666,7 +668,8 @@ def build_static_pages():
 <h2>Newsletter</h2>
 <p>Si vous vous inscrivez à {NEWSLETTER_NAME}, votre adresse e-mail est conservée par notre prestataire Brevo (Sendinblue SAS, France, données hébergées dans l'Union européenne) pour vous envoyer la lettre (base légale : votre consentement, art. 6.1.a RGPD). L'inscription se fait en double validation et chaque e-mail contient un lien de désinscription. Brevo peut mesurer l'ouverture des e-mails et les clics. Voir la <a href="https://www.brevo.com/fr/legal/privacypolicy/" rel="nofollow noopener" target="_blank">politique de confidentialité de Brevo</a>.</p>
 <h2>Mesure d'audience</h2>
-<p>Nous utilisons Umami Cloud (hébergé dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée, sans cookie ni donnée permettant de vous identifier ; aucun bandeau de consentement n'est donc nécessaire.</p>
+<p>Nous utilisons Umami Cloud (hébergé dans l'Union européenne) pour compter les visites et les clics de façon anonyme et agrégée, sans cookie ni donnée permettant de vous identifier.</p>
+<p>Uniquement si vous l'acceptez (petite barre en bas de page), nous utilisons aussi Google Analytics 4 (Google Ireland Ltd / Google LLC) pour mieux comprendre la fréquentation du site. Nous n'envoyons jamais à Google les questions posées à la pharmacienne virtuelle : seule l'adresse de la page, sans ses paramètres, est transmise. Google Analytics dépose des cookies (« _ga… », durée maximale 13 mois) et reçoit l'adresse de la page consultée (sans les paramètres de recherche), des informations sur votre navigateur et une localisation approximative ; Google Analytics 4 ne conserve pas votre adresse IP. Des données peuvent être transférées aux États-Unis dans le cadre du Data Privacy Framework UE–États-Unis. Si vous refusez, rien n'est chargé depuis Google. Votre choix est conservé 13 mois (accord) ou 6 mois (refus) ; vous pouvez le modifier à tout moment avec le lien « Cookies » en bas de chaque page. Voir les <a href="https://policies.google.com/privacy?hl=fr" rel="nofollow noopener" target="_blank">règles de confidentialité de Google</a>.</p>
 <h2>Liens affiliés</h2><p>En cliquant sur un lien affilié, le site partenaire peut déposer ses propres cookies, selon sa politique.</p>
 <h2>Vos droits</h2>
 <p>Accès, rectification, effacement, opposition, retrait du consentement : <a href="mailto:{EMAIL}">{EMAIL}</a>. Vous pouvez aussi saisir la CNIL (<a href="https://www.cnil.fr" rel="noopener">cnil.fr</a>).</p>""", "Confidentialité")
