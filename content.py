@@ -18,6 +18,87 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "quel-pansement-choisir",
+    "title": "Quel pansement choisir ? Classique, hydrocolloïde, strips",
+    "h1": "Quel pansement choisir pour une coupure, une écorchure ou une ampoule ?",
+    "description": "Quel pansement choisir : adhésif classique, compresse stérile, hydrocolloïde « seconde peau » ou sutures adhésives. Usages et limites selon l'Assurance Maladie.",
+    "date": "2026-11-29",
+    "read": 7,
+    "image": "/img/og/quel-pansement-choisir.jpg",
+    "intro": """<p>Coupure en cuisinant, genou écorché, ampoule après une longue marche : <strong>quel pansement choisir</strong> ? Les rayons proposent des pansements adhésifs prêts à l'emploi, des compresses stériles, des pansements hydrocolloïdes dits « seconde peau » et des bandelettes de suture adhésives. Ils ne servent pas à la même chose. Ce comparatif s'appuie sur les conseils de l'Assurance Maladie et de Santé.fr pour vous aider à faire le bon choix et à garnir la trousse de la maison.</p>
+<p>Le pansement ne vient qu'en dernier : le geste le plus important reste de <strong>se laver les mains puis nettoyer la plaie</strong> (eau et savon pour une plaie superficielle peu étendue). Il concerne uniquement les plaies superficielles ; une plaie profonde, étendue ou qui saigne beaucoup doit être vue par un médecin.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour les petites coupures et écorchures du quotidien</strong> : des <strong>pansements adhésifs prêts à l'emploi</strong>, en plusieurs tailles.</li>
+  <li><strong>Pour une plaie plus large ou à nettoyer soigneusement</strong> : des <strong>compresses stériles</strong> et du sparadrap (ou une bande). L'Assurance Maladie déconseille le coton, qui peut laisser des fibres.</li>
+  <li><strong>Pour une ampoule ouverte ou un frottement</strong> : un <strong>pansement hydrocolloïde</strong> (« seconde peau »).</li>
+  <li><strong>Pour une coupure peu profonde, propre, aux bords qui s'écartent un peu</strong> : des <strong>sutures cutanées adhésives</strong> (strips), à poser dans les 6 heures.</li>
+  <li>Personne diabétique ou immunodéprimée : demandez un avis médical avant de soigner seul une plaie ou une ampoule.</li>
+</ul>""",
+    "options": [
+        {"id": "adhesif", "name": "Pansement adhésif prêt à l'emploi",
+         "best_for": "Petites coupures, éraflures et écorchures superficielles",
+         "watch": "À changer s'il est mouillé ou sale ; ne convient pas à une plaie profonde",
+         "body": """<p>C'est le pansement le plus courant : une petite compresse absorbante fixée sur un support adhésif. L'Assurance Maladie le cite comme première solution pour protéger une plaie superficielle une fois nettoyée : couvrir la plaie favorise la cicatrisation en maintenant la peau humide et forme une barrière contre les salissures.</p>
+<p>Prenez une boîte assortie (bandes à découper, formes pour les doigts et les articulations) pour vous adapter à la taille de la plaie : la partie absorbante doit la couvrir entièrement, sans que l'adhésif touche la blessure. Pour le suivi, l'Assurance Maladie conseille de changer un pansement fait soi-même tous les jours pendant 2 à 3 jours, puis tous les 2 jours si la plaie est propre, et dès qu'il est mouillé ou souillé. {{lien:Amazon pansements assortis|voir des modèles}}</p>""",
+         "pros": ["Simple et rapide à poser", "Formats variés pour doigts, genoux, coudes", "Indispensable dans toute trousse de secours"],
+         "cons": ["Trop petit pour une plaie étendue", "Adhésif parfois mal toléré par les peaux sensibles", "Pas adapté à une plaie qui saigne beaucoup ou qui suinte"]},
+        {"id": "compresse", "name": "Compresses stériles et sparadrap (ou bande)",
+         "best_for": "Nettoyer, désinfecter et couvrir une plaie plus large",
+         "watch": "Choisir des compresses stériles en sachet individuel ; ne pas utiliser de coton",
+         "body": """<p>La compresse stérile sert à la fois à <strong>nettoyer</strong> la plaie (imbibée de sérum physiologique ou d'eau), à appliquer un antiseptique « du centre vers l'extérieur » si nécessaire, et à la <strong>couvrir</strong>, fixée par du sparadrap ou une bande. L'Assurance Maladie rappelle qu'il vaut mieux <strong>ne pas utiliser de coton</strong>, dont les fibres peuvent rester dans la plaie.</p>
+<p>Ce duo permet d'adapter la taille du pansement à la plaie, ce qu'un pansement prêt à l'emploi ne fait pas toujours. Une compresse sèche maintenue appuyée sert aussi à arrêter un saignement par compression. Si le saignement est abondant et ne s'arrête pas malgré la pression, appelez le 15 ou le 112. {{lien:Amazon compresses steriles|voir des modèles}}</p>""",
+         "pros": ["S'adapte à toutes les tailles de plaie", "Sert à nettoyer, désinfecter et couvrir", "Ne laisse pas de fibres, contrairement au coton"],
+         "cons": ["Demande un moyen de fixation (sparadrap, bande)", "Pose un peu moins pratique sur les doigts", "Une compresse ouverte n'est plus stérile : un sachet par usage"]},
+        {"id": "hydrocolloide", "name": "Pansement hydrocolloïde (« seconde peau »)",
+         "best_for": "Ampoules ouvertes ou fermées, zones de frottement",
+         "watch": "Sur une plaie propre ; consulter si la zone devient rouge, chaude, gonflée ou si elle suinte du pus",
+         "body": """<p>Ces pansements épais et souples contiennent, selon l'Assurance Maladie, des fibres de cellulose qui se transforment en <strong>gel</strong> au contact des liquides de la plaie. Ce gel absorbe les écoulements et maintient un milieu humide et chaud favorable à la cicatrisation. Les pansements vendus « pour les ampoules » sont souvent de ce type.</p>
+<p>Pour une ampoule déjà ouverte, Santé.fr indique qu'après nettoyage, un pansement hydrocolloïde remplace la peau tombée et facilite la cicatrisation ; ne retirez pas la peau restante, elle protège. L'Assurance Maladie conseille aussi un pansement « deuxième peau » sur une simple rougeur de frottement, avant que l'ampoule n'apparaisse. Suivez la notice du fabricant pour la durée de pose. {{lien:Amazon pansement ampoule hydrocolloide|voir des modèles}}</p>""",
+         "pros": ["Protège l'ampoule et la zone du frottement", "Maintient un milieu humide favorable à la cicatrisation", "Peut se poser en prévention sur une rougeur de frottement"],
+         "cons": ["Moins utile sur une petite coupure du quotidien", "Ne remplace pas un avis médical en cas de signes d'infection", "Les personnes diabétiques ou immunodéprimées doivent d'abord consulter"]},
+        {"id": "sutures-adhesives", "name": "Sutures cutanées adhésives (strips)",
+         "best_for": "Coupure peu profonde, peu étendue et bien propre, dont les bords s'écartent",
+         "watch": "À poser dans les 6 heures ; jamais sur une plaie profonde, souillée ou au visage sans avis médical",
+         "body": """<p>Ces fines bandelettes adhésives servent à <strong>rapprocher les bords</strong> d'une coupure pour qu'elle cicatrise mieux. Selon l'Assurance Maladie, elles conviennent à une coupure <strong>peu profonde, peu étendue et bien propre</strong>, et se posent dans les 6 heures, sur une peau nettoyée, désinfectée et séchée : perpendiculairement à la coupure, une au centre puis les autres à intervalles réguliers. Un pansement stérile vient ensuite les protéger.</p>
+<p>Elles se retirent au bout de 7 jours environ, en les humidifiant. Elles ne remplacent pas une suture par un médecin : une plaie profonde, longue, aux bords déchiquetés, au visage, au cou, près d'une articulation ou sous le pied doit être vue rapidement (idéalement dans les 6 heures). {{lien:Amazon sutures cutanees adhesives|voir des modèles}}</p>""",
+         "pros": ["Rapprochent les bords d'une coupure nette", "Se posent soi-même, après nettoyage", "Légères, peu visibles"],
+         "cons": ["Réservées aux coupures superficielles et propres", "À poser rapidement (dans les 6 heures)", "À poser sur une peau nettoyée, désinfectée et bien séchée"]},
+    ],
+    "how_to_choose": """<h3>1. Partez du type de plaie</h3>
+<ul>
+  <li><strong>Éraflure, petite coupure</strong> : pansement adhésif prêt à l'emploi.</li>
+  <li><strong>Plaie plus large, genou écorché</strong> : compresse stérile et sparadrap.</li>
+  <li><strong>Ampoule ou frottement</strong> : pansement hydrocolloïde « seconde peau ».</li>
+  <li><strong>Coupure nette dont les bords s'écartent</strong> : sutures cutanées adhésives, si elle est peu profonde et propre.</li>
+  <li><strong>Petite brûlure</strong> : refroidissez d'abord à l'eau ; pour une brûlure du 2<sup>e</sup> degré peu étendue, l'Assurance Maladie conseille un pansement gras de type « interface » plutôt qu'un tulle gras. Demandez conseil au pharmacien : certaines brûlures nécessitent une consultation en urgence, et en cas de doute, demandez un avis médical.</li>
+</ul>
+<h3>2. Les bons gestes, dans l'ordre</h3>
+<ul>
+  <li>Lavez-vous les mains à l'eau et au savon.</li>
+  <li>Nettoyez la plaie à l'eau tiède et au savon (ou au sérum physiologique), avec une compresse stérile, pas de coton.</li>
+  <li>Pour une plaie profonde ou étendue, demandez au pharmacien quel antiseptique utiliser. Les réactions allergiques à la chlorhexidine sont rares mais peuvent être graves : en cas de malaise dans l'heure, appelez le 15.</li>
+  <li>Couvrez avec le pansement adapté, changez-le s'il est mouillé ou sale, et surveillez la cicatrisation.</li>
+</ul>
+<h3>3. Vérifiez votre vaccin contre le tétanos</h3>
+<p>Toute plaie, même petite, est une porte d'entrée pour le tétanos. Si votre vaccination n'est pas à jour, consultez votre médecin (dans les 48 heures selon l'Assurance Maladie).</p>
+<h3>4. Quand consulter ?</h3>
+<p>Appelez le <strong>15</strong> (ou le 112) en cas de saignement abondant qui ne s'arrête pas malgré la compression, de plaie profonde ou de grande taille, de malaise ou de perte de connaissance. Consultez rapidement (dans les 6 heures) pour une plaie profonde, longue ou aux bords déchiquetés, une plaie au visage, au cou, près d'une articulation ou sous la plante du pied, une perte de sensibilité, un corps étranger, une morsure ou un objet souillé. Consultez dans la journée en cas de diabète ou d'immunodépression, ou si la plaie s'infecte (rougeur, gonflement, douleur, pus, fièvre). Une plaie qui ne cicatrise pas au bout de deux semaines doit aussi être montrée à un médecin. Pour les gestes de base, voir notre rayon <a href="/rayon/petites-plaies-coupures/">petites plaies, coupures et écorchures</a> ; pour compléter la trousse de la maison, notre guide <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>.</p>""",
+    "faq": [
+        ("Faut-il utiliser du coton pour nettoyer une plaie ?", "<p>Non. L'Assurance Maladie conseille de préférer des compresses stériles : des fibres de coton peuvent rester dans la plaie.</p>"),
+        ("Faut-il percer une ampoule ?", "<p>En général, non : une petite ampoule fermée se protège simplement. Si elle est déjà ouverte, ne retirez pas la peau, nettoyez-la et couvrez-la, par exemple avec un pansement hydrocolloïde. Les personnes diabétiques, immunodéprimées ou souffrant d'artérite doivent demander un avis médical.</p>"),
+        ("Tous les combien changer un pansement ?", "<p>Pour une plaie simple soignée à la maison, l'Assurance Maladie conseille de le changer tous les jours pendant 2 à 3 jours, puis tous les 2 jours si la plaie est propre, et à chaque fois qu'il est mouillé ou sale. Pour un hydrocolloïde, suivez la notice du fabricant.</p>"),
+        ("Quand utiliser des strips plutôt qu'un pansement ?", "<p>Quand la coupure est peu profonde, peu étendue et bien propre, mais que ses bords s'écartent un peu. Les sutures adhésives se posent dans les 6 heures. Une coupure profonde, longue ou au visage doit être vue par un médecin.</p>"),
+        ("Une petite plaie peut-elle donner le tétanos ?", "<p>Oui, toute plaie est une porte d'entrée possible. Vérifiez votre carnet de vaccination et, si votre rappel n'est pas à jour, consultez votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : comment bien soigner une plaie ?", "https://www.ameli.fr/assure/sante/bons-gestes/soins/soigner-plaie"),
+        ("Assurance Maladie : coupure cutanée", "https://www.ameli.fr/assure/sante/urgence/accidents-domestiques/coupure-cutanee"),
+        ("Assurance Maladie : ampoules, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/ampoules-cloques/que-faire-quand-consulter"),
+        ("Assurance Maladie : pansements complexes", "https://www.ameli.fr/assure/sante/bons-gestes/soins/pansements-complexes"),
+        ("Santé.fr : ampoule", "https://www.sante.fr/ampoule"),
+    ],
+},
+{
     "slug": "quel-thermometre-choisir",
     "title": "Quel thermomètre choisir ? Rectal, auriculaire, frontal",
     "h1": "Quel thermomètre choisir pour toute la famille ?",

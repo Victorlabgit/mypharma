@@ -83,6 +83,8 @@ _SEARCH = {
     "Amazon thermometre auriculaire": "thermometre auriculaire infrarouge", "Amazon thermometre frontal infrarouge": "thermometre frontal infrarouge",
     "Amazon thermometre gallium": "thermometre sans mercure gallium",
     "Amazon gants menage doublure coton": "gants menage doublure coton",
+    "Amazon pansement ampoule hydrocolloide": "pansement hydrocolloide ampoule",
+    "Amazon sutures cutanees adhesives": "sutures cutanees adhesives",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
