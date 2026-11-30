@@ -7,7 +7,7 @@ Version B2B de la pharmacienne virtuelle, **séparée du site grand public** : r
 ## Ce que la pharmacie obtient
 | | Widget site web | Borne en officine |
 |---|---|---|
-| Installation | 1 ligne `<script>` sur le site de la pharmacie | Borne totem tactile 22" verticale (ou tout écran tactile) en mode kiosque, ouvre une URL |
+| Installation | 1 ligne `<script>` sur le site de la pharmacie | Borne totem tactile 22" verticale achetée par l'officine (ou tout écran tactile) en mode kiosque, ouvre une URL |
 | Produits proposés | **Le catalogue de la pharmacie** (pas Amazon, pas d'affiliation) | Idem + **emplacement en rayon** (« Rayon B · Dermo ») |
 | Action client | « Réserver » → prénom + téléphone → la pharmacie rappelle | « Ajouter à ma liste » → code comptoir `MP-1234` |
 | Confidentialité | La question de santé n'est jamais transmise avec la réservation | Rien n'est enregistré, remise à zéro après 90 s d'inactivité |
@@ -53,10 +53,11 @@ cd pro && python3 -m http.server 8000
 - **Worker IA** : autoriser (CORS) les domaines des pharmacies clientes, ajouter une clé par pharmacie et une limite d'appels, et lire le champ `pharmacie` envoyé par le widget (facturation, statistiques). Le Worker n'est pas dans ce dépôt.
 - **Webhook réservations** : petit endpoint (Worker) qui transmet à la pharmacie par e-mail/SMS (Brevo).
 - **Juridique** : contrat de sous-traitance RGPD avec chaque pharmacie (prénom + téléphone), mentions sur le site de la pharmacie, vérifier la conformité au code de déontologie des pharmaciens (communication) avec l'Ordre.
-- **Borne matérielle** : proposer « borne à la demande » (tablette + support fournis, ou la pharmacie utilise son propre écran) pour éviter de gérer du stock au début.
+- **Borne matérielle** : achetée par l'officine (totem 22" conseillé, environ 2 200 € HT) ou son propre écran. My Pharma IA ne finance ni ne loue aucun matériel.
 
 ## Pistes de prix (à valider sur le terrain)
-- Widget : abonnement mensuel par pharmacie.
-- Borne : abonnement plus élevé + matériel en location ou fourni par la pharmacie.
+- Site : 49 €/mois (39 € avec engagement d'un an).
+- Borne : 69 €/mois de logiciel, matériel acheté par l'officine.
+- Pack site + borne : 99 €/mois.
 - Groupements : tarif réseau pour tous les adhérents.
 - Labos : mise en avant de gammes dans le catalogue des pharmacies (clairement signalée, jamais de médicament).
