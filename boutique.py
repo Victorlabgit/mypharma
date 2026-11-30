@@ -7,6 +7,8 @@ RÈGLES (ne pas enfreindre) :
   opération commerciale (Black Friday, soldes…) que si elle est vérifiée sur le site du marchand, avec des
   dates de début et de fin. Bouton honnête : « Voir les prix sur Amazon ».
 - Compléments alimentaires : jamais en bannière, jamais d'allégation santé.
+- Visuel d'une bannière : TOUJOURS une vraie photo (Unsplash sous licence, sans marque visible) ou la création
+  officielle du marchand fournie par Awin (logo, bannière). Jamais de dessin ni de pictogramme.
 - Chaque bannière porte la mention « Publicité · lien affilié » et renvoie vers /liens-affilies.html.
 
 PROMOS : bannières (bandeau du haut sur toutes les pages + carrousel). Champs : id, titre, texte, cta, q (recherche
@@ -42,7 +44,7 @@ UNIV_T = {uid: t for uid, t, _ in UNIVERS}
 
 PROMOS = [
     {"id": "optical", "titre": "Lunettes et lentilles", "texte": "Lunettes de vue, de lecture, de soleil et lentilles de contact : voir le choix d'Optical Center.",
-     "cta": "Voir chez Optical Center", "lien": "Optical Center lunettes de vue", "photo": "", "dessin": "lunettes",
+     "cta": "Voir chez Optical Center", "lien": "Optical Center lunettes de vue", "photo": UNS + "photo-1614715838608-dd527c46231d",
      "c1": "#1f3a5c", "c2": "#3c7fb1", "debut": "2026-11-30", "fin": None, "barre": "Lunettes et lentilles : voir chez Optical Center"},
     {"id": "noel", "titre": "Noël : offrez du soin", "texte": "Coffrets soins visage, mains et corps : des idées cadeaux utiles à glisser sous le sapin.",
      "cta": "Voir les coffrets", "q": "coffret cadeau soin cosmetique", "photo": UNS + "photo-1599336299664-a8c1eed19ca9",

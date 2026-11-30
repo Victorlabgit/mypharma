@@ -146,6 +146,15 @@
     });
     return best;
   }
+  // Produits des marchands partenaires (hors Amazon) : prioritaires quand la pharmacienne cite un produit qu'ils vendent
+  const estPartenaire = p => !!(p && p.marchand && p.marchand !== 'Amazon' && p.aff);
+  const PARTENAIRES = TOUS.filter(p => estPartenaire(p) && (p.mots || []).length);
+  function partenairePour(texte) {
+    const t = ' ' + norm(texte) + ' '; let best = null, lg = 0;
+    PARTENAIRES.forEach(p => p.mots.forEach(m => { if (t.includes(m) && m.length > lg) { best = p; lg = m.length; } }));
+    return best;
+  }
+  const partenairesDabord = l => l.filter(estPartenaire).concat(l.filter(p => !estPartenaire(p)));
   const TEINTES3D = [['#5fa8d3', '#e8f3fa'], ['#6aa7a0', '#f2faf8'], ['#d9a23b', '#fbecd6'], ['#c98f7a', '#fff4ef'], ['#7aa36b', '#f1ecd2'], ['#8b7fc9', '#f1effb']];
   function generique(nom, i) {
     const t = TEINTES3D[i % TEINTES3D.length];
@@ -226,8 +235,10 @@
       const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
       const trouves = rayonsPour(contexte);
       const liste = [], ajoute = p => { if (p && !liste.some(q => q.nom === p.nom)) liste.push(p); };
-      para.forEach((x, i) => ajoute(trouverProduit(x) || generique(x.trim(), i)));
+      ajoute(partenairePour(question));
+      para.forEach((x, i) => { const tp = trouverProduit(x); ajoute(estPartenaire(tp) ? tp : (partenairePour(x) || tp || generique(x.trim(), i))); });
       trouves.slice(0, 2).forEach(rx => rx.produits.forEach(ajoute));
+      const tri = partenairesDabord(liste); liste.length = 0; tri.forEach(p => liste.push(p));
       if (!liste.length && RAYON_BASE) RAYON_BASE.produits.forEach(ajoute);
       const principal = trouves[0] || (para.length ? null : RAYON_BASE);
       if (liste.length) rr = { id: principal ? principal.id : 'ia', titre: principal ? principal.titre : 'conseillé pour vous', produits: liste };
@@ -241,7 +252,8 @@
       const t = setTimeout(() => { if (monSeq === seqRayon) ouvrirRayon(base); }, 700);
       vraisProduits(termes.length ? termes : [base.titre]).then(vrais => {
         if (!vrais.length || monSeq !== seqRayon) return;
-        const fusion = { ...base, produits: vrais.slice(0, 4).concat(base.produits.filter(p => !vrais.some(v => v.nom === p.nom))).concat(vrais.slice(4)) };
+        const parts = base.produits.filter(estPartenaire), autres = base.produits.filter(p => !estPartenaire(p) && !vrais.some(v => v.nom === p.nom));
+        const fusion = { ...base, produits: parts.concat(vrais.slice(0, Math.max(0, 4 - parts.length)), autres, vrais.slice(Math.max(0, 4 - parts.length))) };
         clearTimeout(t); ouvrirRayon(fusion);
       });
     } else { seqRayon++; fermerRayon(); }

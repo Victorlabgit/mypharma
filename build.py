@@ -523,7 +523,7 @@ def rayon_json():
             l = LINKS.get(p["lien"]) or {"amazon": p["lien"].removeprefix("Amazon "), "marchand": "Amazon"}
             prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")}, "photo": p.get("photo", ""),
                           "url": link_url(l), "aff": is_aff(l), "key": p["lien"],
-                          "marchand": l.get("marchand", "le site marchand")})
+                          "marchand": l.get("marchand", "le site marchand"), "mots": p.get("mots", [])})
         data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "fallback": bool(r.get("fallback")), "produits": prods})
     return json.dumps(data, ensure_ascii=False)
 
