@@ -15,6 +15,79 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "brulure-legere-que-faire",
+    "title": "Brûlure légère : que faire et quand consulter ?",
+    "h1": "Brûlure légère : que faire tout de suite et quand consulter ?",
+    "description": "Brûlure légère : eau froide 10 à 15 minutes, ne pas percer les cloques, pansement adapté, et les signes qui imposent d'appeler le 15 ou le 112 sans attendre.",
+    "date": "2026-11-30",
+    "category": "Trousse & premiers soins",
+    "read": 5,
+    "guide": "quel-pansement-choisir",
+    "image": "/img/og/brulure-legere-que-faire.jpg",
+    "answer": """<p>Face à une brûlure légère, faites couler de l'eau froide sur la zone brûlée le plus vite possible, pendant 10 à 15 minutes, puis couvrez-la d'un tissu propre. Ne percez pas les cloques et n'appliquez ni beurre, ni huile, ni farine, ni lait. Appelez le 15 ou le 112 pour un enfant, une brûlure étendue, au visage, aux mains ou aux organes génitaux, ou causée par l'électricité ou un produit chimique.</p>""",
+    "body": """
+<p>Une éclaboussure d'huile, une casserole saisie trop vite, l'eau bouillante de la bouilloire : la <strong>brûlure légère</strong> est l'un des accidents domestiques les plus courants. Selon Santé.fr, plus de la moitié des brûlures sont dues à des liquides chauds. Les premières minutes comptent : un bon geste limite la douleur et la profondeur de la brûlure. Voici que faire tout de suite, comment soigner ensuite et quand il ne faut surtout pas attendre.</p>
+
+<h2>Le premier geste : de l'eau froide, tout de suite</h2>
+<p>Santé.fr et le Vidal sont d'accord sur l'essentiel : <strong>refroidir immédiatement la brûlure sous l'eau froide courante pendant 10 à 15 minutes</strong>, le plus vite possible après l'accident. Le Vidal précise qu'on peut prolonger tant que la douleur persiste.</p>
+<ul>
+  <li>Si un vêtement <strong>colle</strong> à la peau brûlée, n'essayez pas de le retirer.</li>
+  <li>Après le refroidissement, <strong>couvrez</strong> la brûlure avec un tissu propre pour la protéger de la saleté.</li>
+</ul>
+
+<h2>Ce qu'il ne faut pas faire</h2>
+<ul>
+  <li><strong>Ne pas percer les cloques</strong> : elles protègent la peau en dessous.</li>
+  <li><strong>Ne jamais appliquer</strong> de beurre, d'huile, de farine, de lait ni aucun autre « remède de grand-mère » sur la brûlure, comme le rappellent Santé.fr et le Vidal.</li>
+  <li>Ne pas appliquer de traitement local sur une brûlure grave sans avis médical.</li>
+</ul>
+
+<h2>Brûlure légère ou grave : comment faire la différence ?</h2>
+<p>La gravité dépend de trois éléments : la <strong>profondeur</strong> (le degré), l'<strong>étendue</strong> et la <strong>localisation</strong>.</p>
+<ul>
+  <li><strong>1er degré</strong> : peau rouge, sans cloque, comme un coup de soleil.</li>
+  <li><strong>2e degré</strong> : apparition de cloques remplies de liquide.</li>
+  <li><strong>3e degré</strong> : peau blanchâtre ou noire, insensible au toucher.</li>
+</ul>
+<p>Selon le Vidal, on peut se soigner soi-même s'il s'agit d'une <strong>simple rougeur</strong>, hors zone sensible, pas plus grande que la moitié de la paume d'un adulte (ou qu'une pièce de 2 euros chez l'enfant, mais pour un enfant, l'appel au 15 reste la règle : voir plus bas). Les zones sensibles sont notamment le visage (yeux, nez, bouche), les mains, les organes génitaux et le voisinage des orifices naturels, où la cicatrisation peut être difficile.</p>
+
+<h2>Comment soigner une brûlure légère ensuite ?</h2>
+<p>Une fois la brûlure refroidie, séchez la zone <strong>sans frotter</strong> et désinfectez-la. Pour une brûlure superficielle et peu étendue, Santé.fr et le Vidal citent plusieurs options :</p>
+<ul>
+  <li>un <strong>pansement hydrocolloïde ou hydrogel</strong>, qui forme un gel humide favorable à la cicatrisation et protège la plaie. Le Vidal conseille de le choisir assez grand pour qu'il dépasse de 2 à 3 cm la zone abîmée ; il peut rester en place plusieurs jours. Vous en trouverez parmi les {{lien:Amazon pansement hydrocolloide brulure|pansements hydrocolloïdes}} ;</li>
+  <li>une crème ou une pommade protectrice adaptée aux brûlures, recouverte si besoin d'une {{lien:Amazon compresses steriles|compresse stérile}} qui ne colle pas à la peau.</li>
+</ul>
+<p>Le choix du produit, et d'un éventuel antidouleur, se fait <strong>avec votre pharmacien</strong> : respectez la notice. Le Vidal signale que certaines pommades peuvent provoquer un eczéma de contact chez les personnes sensibles. Pour comparer les types de pansements, consultez notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a>, et pour compléter votre trousse, le rayon <a href="/rayon/petites-plaies-coupures/">petites plaies et coupures</a>.</p>
+
+<h2>Quand consulter ?</h2>
+<p><strong>Appelez immédiatement le 15 (SAMU) ou le 112</strong> si :</p>
+<ul>
+  <li>la victime est un <strong>nourrisson ou un enfant</strong> ;</li>
+  <li>la brûlure présente une ou plusieurs cloques dont la surface totale dépasse la <strong>moitié de la paume</strong> de la victime, ou la peau est blanchâtre, noire ou insensible ;</li>
+  <li>elle touche les <strong>yeux</strong>, la <strong>bouche</strong> (risque de brûlure des voies respiratoires) ou un autre orifice naturel ;</li>
+  <li>elle est due à l'<strong>électricité</strong> ou à un <strong>produit chimique</strong> ;</li>
+  <li>elle s'accompagne de fièvre, de frissons ou de troubles du comportement.</li>
+</ul>
+<p>Dans les autres cas, prenez rapidement l'avis de votre médecin traitant si la brûlure touche une zone sensible (mains, visage, organes génitaux) ou si vous hésitez sur sa gravité. Consultez aussi si une brûlure légère <strong>n'a pas cicatrisé au bout d'une semaine</strong>, ou si elle semble s'infecter : Santé.fr rappelle que l'infection est l'un des principaux risques, d'où l'importance d'une hygiène rigoureuse. <strong>Dans le doute, n'hésitez jamais à appeler le 15 ou le 112.</strong></p>
+<p>Une question sur un soin ou un produit ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, puis faites le point avec votre pharmacien.</p>
+
+<h2>Prévenir les brûlures à la maison</h2>
+<p>Santé.fr rappelle quelques réflexes simples, surtout avec de jeunes enfants : ne jamais les laisser seuls près d'une source de chaleur, vérifier la température de l'eau du bain, ne pas boire de boisson chaude avec un enfant sur les genoux et ranger les produits ménagers et de bricolage hors de portée.</p>
+""",
+    "faq": [
+        ("Combien de temps passer une brûlure sous l'eau froide ?", "<p>Santé.fr et le Vidal recommandent 10 à 15 minutes sous l'eau froide courante, le plus tôt possible après l'accident. Le Vidal précise qu'on peut continuer tant que la brûlure fait mal.</p>"),
+        ("Faut-il percer une cloque de brûlure ?", "<p>Non. Il ne faut pas percer les cloques. Si elles sont étendues (plus de la moitié de la paume de la victime au total), appelez le 15 ou le 112.</p>"),
+        ("Peut-on mettre du beurre ou de l'huile sur une brûlure ?", "<p>Non. Santé.fr déconseille formellement d'appliquer beurre, huile, farine, lait ou tout autre produit de ce type. Refroidissez à l'eau, puis demandez conseil à votre pharmacien pour le soin adapté.</p>"),
+        ("Quel pansement pour une brûlure légère ?", "<p>Après refroidissement et désinfection, un pansement hydrocolloïde ou hydrogel est une option pour une brûlure superficielle et peu étendue : il maintient un milieu humide favorable à la cicatrisation. Votre pharmacien vous aide à choisir.</p>"),
+        ("Une brûlure chez l'enfant, que faire ?", "<p>Refroidissez immédiatement à l'eau froide courante pendant 10 à 15 minutes et appelez le 15 ou le 112 : pour un nourrisson ou un enfant, Santé.fr et le Vidal recommandent d'appeler sans attendre.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : brûlure", "https://www.sante.fr/brulure"),
+        ("Vidal : comment réagir en cas de brûlure ?", "https://www.vidal.fr/maladies/peau-cheveux-ongles/brulure/que-faire.html"),
+        ("Vidal : comment soigner des brûlures légères ?", "https://www.vidal.fr/maladies/peau-cheveux-ongles/brulure/traitements.html"),
+    ],
+},
+{
     "slug": "mal-de-gorge-que-faire",
     "title": "Mal de gorge : que faire et quand consulter ?",
     "h1": "Mal de gorge : que faire pour le soulager et quand consulter ?",

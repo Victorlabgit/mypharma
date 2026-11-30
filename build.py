@@ -85,6 +85,7 @@ _SEARCH = {
     "Amazon gants menage doublure coton": "gants menage doublure coton",
     "Amazon pansement ampoule hydrocolloide": "pansement hydrocolloide ampoule",
     "Amazon sutures cutanees adhesives": "sutures cutanees adhesives",
+    "Amazon pansement hydrocolloide brulure": "pansement hydrocolloide brulure",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
