@@ -41,6 +41,9 @@ UNIV_OF = {rid: uid for uid, _, rids in UNIVERS for rid in rids}
 UNIV_T = {uid: t for uid, t, _ in UNIVERS}
 
 PROMOS = [
+    {"id": "optical", "titre": "Lunettes et lentilles", "texte": "Lunettes de vue, de lecture, de soleil et lentilles de contact : voir le choix d'Optical Center.",
+     "cta": "Voir chez Optical Center", "lien": "Optical Center lunettes de vue", "photo": "", "dessin": "lunettes",
+     "c1": "#1f3a5c", "c2": "#3c7fb1", "debut": "2026-11-30", "fin": None, "barre": "Lunettes et lentilles : voir chez Optical Center"},
     {"id": "noel", "titre": "Noël : offrez du soin", "texte": "Coffrets soins visage, mains et corps : des idées cadeaux utiles à glisser sous le sapin.",
      "cta": "Voir les coffrets", "q": "coffret cadeau soin cosmetique", "photo": UNS + "photo-1599336299664-a8c1eed19ca9",
      "c1": "#7d1f2b", "c2": "#1f5c44", "debut": "2026-11-30", "fin": "2026-12-24", "barre": "Idées cadeaux de Noël : coffrets soins"},

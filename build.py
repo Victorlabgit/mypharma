@@ -64,6 +64,10 @@ LINKS = {
     "3237 pharmacie de garde": {"url": "https://www.3237.fr/", "aff": False},
     # Awin (annonceurs approuvés)
     "Optical Center entretien lentilles": {"awin": 13327, "url": "https://www.optical-center.fr/produits_entretien_lentilles", "marchand": "Optical Center"},
+    "Optical Center lunettes lecture": {"awin": 13327, "url": "https://www.optical-center.fr/lunettes-de-vue/?var47=47", "marchand": "Optical Center"},
+    "Optical Center lunettes de vue": {"awin": 13327, "url": "https://www.optical-center.fr/lunettes-de-vue", "marchand": "Optical Center"},
+    "Optical Center lentilles": {"awin": 13327, "url": "https://www.optical-center.fr/lentilles-de-contact", "marchand": "Optical Center"},
+    "Optical Center lunettes de soleil": {"awin": 13327, "url": "https://www.optical-center.fr/lunettes-de-soleil", "marchand": "Optical Center"},
 }
 # Produits du rayon conseil (catalogue.py) : une entrée Amazon par recherche.
 _SEARCH = {
@@ -404,6 +408,17 @@ def promo_attrs(pr, place):
             f'data-umami-event="affiliate-click" data-umami-event-product="{esc(key)}" data-umami-event-place="{esc(place)}"')
 
 
+LUNETTES_SVG = ('<svg class="dessin" viewBox="0 0 240 120" aria-hidden="true"><g fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round">'
+                '<circle cx="62" cy="66" r="38"/><circle cx="178" cy="66" r="38"/><path d="M100 60q20-16 40 0"/><path d="M24 58 6 40"/><path d="M216 58l18-18"/></g>'
+                '<circle cx="50" cy="54" r="9" fill="#fff" opacity=".35"/><circle cx="166" cy="54" r="9" fill="#fff" opacity=".35"/></svg>')
+
+
+def promo_visuel(p, w, h):
+    if p.get("photo"):
+        return f'<img src="{esc(p["photo"])}?w={w}&h={h}&fit=crop&q=70&auto=format" alt="" loading="lazy" width="{w // 2}" height="{h // 2}">'
+    return LUNETTES_SVG if p.get("dessin") == "lunettes" else ""
+
+
 PUB = f'<a class="pub" href="{u("/liens-affilies.html")}">Publicité · lien affilié</a>'
 
 
@@ -424,8 +439,8 @@ def carrousel(place, compact=False):
         return ""
     slides = "".join(f"""
 <a class="banniere__slide{' actif' if i == 0 else ''}" {promo_attrs(p, place)} style="--c1:{p['c1']};--c2:{p['c2']}">
-  <span class="banniere__txt"><span class="banniere__kicker">La sélection du moment</span><strong>{esc(p['titre'])}</strong><span>{esc(p['texte'])}</span><span class="banniere__cta">{esc(p['cta'])} sur Amazon ›</span></span>
-  <span class="banniere__img"><img src="{esc(p['photo'])}?w=640&h=480&fit=crop&q=70&auto=format" alt="" loading="lazy" width="320" height="240"></span>
+  <span class="banniere__txt"><span class="banniere__kicker">La sélection du moment</span><strong>{esc(p['titre'])}</strong><span>{esc(p['texte'])}</span><span class="banniere__cta">{esc(p['cta'])}{' sur Amazon' if LINKS[promo_key(p)].get('marchand') == 'Amazon' else ''} ›</span></span>
+  <span class="banniere__img">{promo_visuel(p, 640, 480)}</span>
 </a>""" for i, p in enumerate(ps))
     dots = "".join(f'<button type="button" class="banniere__dot{" actif" if i == 0 else ""}" aria-label="Bannière {i + 1}"></button>' for i in range(len(ps))) if len(ps) > 1 else ""
     return f'<div class="banniere{" banniere--compact" if compact else ""}" data-rotation>{slides}<div class="banniere__bas">{PUB}<span class="banniere__dots">{dots}</span></div></div>'
@@ -480,7 +495,7 @@ def affiche_scene():
     if not ps:
         return ""
     slides = "".join(f'<a class="affiche__slide{" actif" if i == 0 else ""}" {promo_attrs(p, "affiche-officine")} style="--c1:{p['c1']};--c2:{p['c2']}">'
-                     f'<img src="{esc(p["photo"])}?w=420&h=260&fit=crop&q=70&auto=format" alt="" width="210" height="130">'
+                     f'<span class="affiche__img">{promo_visuel(p, 420, 260)}</span>'
                      f'<strong>{esc(p["titre"])}</strong><span>{esc(p["cta"])} ›</span></a>' for i, p in enumerate(ps))
     return f'<aside class="affiche" data-rotation aria-label="Publicité">{slides}<a class="affiche__pub" href="{u("/liens-affilies.html")}">Publicité · lien affilié</a></aside>'
 
