@@ -51,14 +51,14 @@
     VOIX = vs.find(v => /amélie|amelie|audrey|julie|marie|denise|female|google/i.test(v.name)) || vs[0] || null;
   }
   if (window.speechSynthesis) { choisirVoix(); speechSynthesis.onvoiceschanged = choisirVoix; }
-  let parleEnCours = false;
+  let parleEnCours = false, voixOk = false;
   const finParole = () => { parleEnCours = false; boucheOff(); if (window.__reprendreEcoute) window.__reprendreEcoute(); };
   function dire(t) {
     if (!son || !window.speechSynthesis || !t) { finParole(); return; }
     try {
       speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(t); u.lang = 'fr-FR'; if (VOIX) u.voice = VOIX;
-      u.onstart = () => { parleEnCours = true; boucheOn(); };
+      u.onstart = () => { parleEnCours = true; voixOk = true; boucheOn(); };
       u.onend = finParole; u.onerror = finParole;
       if (window.__pauseEcoute) window.__pauseEcoute();
       parleEnCours = true; speechSynthesis.speak(u);
@@ -322,7 +322,15 @@
   // ---------- nouvelle visite
   const accueil = () => montrer(esc(ACCUEIL) + "<div class='disc'>Je suis une intelligence artificielle : je ne pose pas de diagnostic et ne remplace pas un professionnel de santé.</div>");
   $('reset').addEventListener('click', () => { taire(); HIST = []; $('vous').textContent = ''; fermerRayon(); accueil(); });
-  setTimeout(() => { if (!HIST.length) accueil(); }, 500);
+  // Bonjour à l'oral : tout de suite si le navigateur l'autorise, sinon au premier geste du visiteur
+  let bonjourDit = false;
+  const direBonjour = () => { if (bonjourDit || HIST.length || !son) return; bonjourDit = true; dire(ACCUEIL); };
+  const bonjourGeste = () => {
+    document.removeEventListener('pointerdown', bonjourGeste, true); document.removeEventListener('keydown', bonjourGeste, true);
+    if (!voixOk) { bonjourDit = false; setTimeout(() => { if (!occupe) direBonjour(); }, 250); }
+  };
+  document.addEventListener('pointerdown', bonjourGeste, true); document.addEventListener('keydown', bonjourGeste, true);
+  setTimeout(() => { if (!HIST.length) { accueil(); direBonjour(); } }, 500);
 
   // ---------- pharmacies proches
   const tiroir = $('tiroir'); let carte = null;
