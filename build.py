@@ -62,6 +62,8 @@ LINKS = {
     "ANSM": {"url": "https://ansm.sante.fr/", "aff": False},
     "Santé publique France": {"url": "https://www.santepubliquefrance.fr/", "aff": False},
     "3237 pharmacie de garde": {"url": "https://www.3237.fr/", "aff": False},
+    # Awin (annonceurs approuvés)
+    "Optical Center entretien lentilles": {"awin": 13327, "url": "https://www.optical-center.fr/produits_entretien_lentilles", "marchand": "Optical Center"},
 }
 # Produits du rayon conseil (catalogue.py) : une entrée Amazon par recherche.
 _SEARCH = {
@@ -823,7 +825,8 @@ def build_static_pages():
   <li>Une commission ne change jamais les conseils de la pharmacienne virtuelle ni le contenu de nos guides.</li>
   <li>Nous n'inventons ni prix, ni avis, ni tests.</li>
 </ul>
-<h2>Amazon</h2><p>{AMAZON_MENTION}</p>""", "Liens affiliés")
+<h2>Amazon</h2><p>{AMAZON_MENTION}</p>
+<h2>Autres marchands (réseau Awin)</h2><p>Liens affiliés via le réseau Awin vers : {esc(", ".join(sorted({l["marchand"] for l in LINKS.values() if "awin" in l and l.get("marchand")})) or "aucun pour le moment")}.</p>""", "Liens affiliés")
 
 
 # ---------------------------------------------------------------- guides & journal

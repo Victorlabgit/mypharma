@@ -95,6 +95,7 @@ RAYONS = [
      "produits": [
          {"nom": "Sérum physiologique unidoses", "pour": "Rincer l'œil", "forme": "boite", "c1": "#3c7fb1", "c2": "#ffffff", "photo": "https://images.unsplash.com/photo-1648712789651-67268f1bb4bd", "lien": "Amazon serum physiologique"},
          {"nom": "Lingettes nettoyantes paupières", "pour": "Hygiène douce des paupières", "forme": "boite", "c1": "#8bb3cf", "c2": "#f2f7fb", "photo": "https://images.unsplash.com/photo-1588959396534-db4a48af6b04", "lien": "Amazon lingettes paupieres"},
+         {"nom": "Solution d'entretien pour lentilles", "pour": "Nettoyer et conserver ses lentilles", "forme": "flacon", "c1": "#3c7fb1", "c2": "#eef5fb", "lien": "Optical Center entretien lentilles"},
      ]},
     {"id": "piqures", "titre": "Piqûres et tiques",
      "mots": ["moustique", "piqure", "insecte", "tique", "guepe"],
