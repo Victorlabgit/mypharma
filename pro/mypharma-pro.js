@@ -66,6 +66,28 @@
     bulle.classList.add('cache');
   }
   lanceur.addEventListener('click', function () { ouvrir(!panneau.classList.contains('ouvert')); });
-  R.querySelector('.fermer').addEventListener('click', function () { ouvrir(false); });
-  R.querySelector('.point').addEventListener('click', function () { ouvrir(false); });
+
+  // Bonjour à voix haute : c'est la page de la pharmacie qui parle (le navigateur l'autorise après le clic),
+  // la pharmacienne de l'officine bouge les lèvres en même temps.
+  var bonjourDit = false;
+  function voixFr() {
+    var vs = (speechSynthesis.getVoices() || []).filter(function (v) { return /^fr/i.test(v.lang || ''); });
+    return vs.find(function (v) { return /amélie|amelie|audrey|julie|marie|denise|female|google/i.test(v.name); }) || vs[0] || null;
+  }
+  addEventListener('message', function (e) {
+    var f = panneau.querySelector('iframe');
+    if (!f || e.source !== f.contentWindow || !e.data || e.data.mp !== 'pret' || bonjourDit) return;
+    bonjourDit = true;
+    if (!e.data.bonjour || !window.speechSynthesis || !panneau.classList.contains('ouvert')) return;
+    var bouche = function (on) { try { f.contentWindow.postMessage({ mp: 'bouche', on: on }, '*'); } catch (_) {} };
+    try {
+      var u = new SpeechSynthesisUtterance(String(e.data.bonjour).slice(0, 400)); u.lang = 'fr-FR';
+      var v = voixFr(); if (v) u.voice = v;
+      u.onstart = function () { bouche(true); }; u.onend = u.onerror = function () { bouche(false); };
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (_) {}
+  });
+  if (window.speechSynthesis) { try { speechSynthesis.getVoices(); } catch (_) {} }
+  R.querySelector('.fermer').addEventListener('click', function () { ouvrir(false); try { speechSynthesis.cancel(); } catch (_) {} });
+  R.querySelector('.point').addEventListener('click', function () { ouvrir(false); try { speechSynthesis.cancel(); } catch (_) {} });
 })();

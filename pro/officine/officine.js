@@ -328,5 +328,5 @@
   setTimeout(() => { if (!HIST.length) accueil(); }, 500);
 
   // ---------- Pro : réservation / liste, borne (voir pro.js)
-  if (window.__proInit) window.__proInit({ $, esc, taire, fermerRayon, accueil, ouvrirRayon });
+  if (window.__proInit) window.__proInit({ $, esc, taire, fermerRayon, accueil, ouvrirRayon, dire, boucheOn, boucheOff });
 })();

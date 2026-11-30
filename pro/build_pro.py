@@ -46,7 +46,7 @@ js = remplace(js,
 i = js.find("  // ---------- pharmacies proches")
 if i < 0:
     sys.exit("[build_pro] repère « pharmacies proches » introuvable")
-js = js[:i] + "  // ---------- Pro : réservation / liste, borne (voir pro.js)\n  if (window.__proInit) window.__proInit({ $, esc, taire, fermerRayon, accueil, ouvrirRayon });\n})();\n"
+js = js[:i] + "  // ---------- Pro : réservation / liste, borne (voir pro.js)\n  if (window.__proInit) window.__proInit({ $, esc, taire, fermerRayon, accueil, ouvrirRayon, dire, boucheOn, boucheOff });\n})();\n"
 entete = "/* GÉNÉRÉ par pro/build_pro.py à partir de docs/js/officine.js : ne pas modifier à la main. */\n"
 open(os.path.join(OUT, "officine.js"), "w", encoding="utf-8").write(entete + js)
 

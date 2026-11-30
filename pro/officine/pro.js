@@ -110,12 +110,21 @@
     }
     if (BORNE) {
       veille.hidden = false;
-      var reveil = function () { veille.hidden = true; relance(); };
+      var reveil = function () { veille.hidden = true; relance(); setTimeout(function () { api.dire(C.accueil); }, 350); };
       veille.addEventListener('click', reveil);
       veille.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') reveil(); });
       var relance = function () { clearTimeout(minuteur); if (veille.hidden) minuteur = setTimeout(remiseAZero, C.inactivite); };
       ['pointerdown', 'keydown', 'input'].forEach(function (ev) { document.addEventListener(ev, relance, true); });
       new MutationObserver(relance).observe($('bulle'), { childList: true });
+    }
+    // Site : la page de la pharmacie (qui a reçu le clic) dit bonjour ; ici on anime la bouche.
+    if (!BORNE && window.parent !== window) {
+      window.addEventListener('message', function (e) {
+        if (e.source !== window.parent || !e.data || e.data.mp !== 'bouche') return;
+        if (e.data.on) api.boucheOn(); else api.boucheOff();
+      });
+      var son = true; try { son = localStorage.getItem('mp-son') !== '0'; } catch (_) {}
+      window.parent.postMessage({ mp: 'pret', bonjour: son ? C.accueil : '' }, '*');
     }
     maj();
   };

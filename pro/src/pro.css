@@ -53,3 +53,24 @@ body{font:400 17px/1.65 Inter,system-ui,sans-serif;color:#22332c;background:#efe
   .lea-wrap{height:44vh}
 }
 .mode-site .tiroir{width:100%}
+
+/* ===== panneau du site de la pharmacie : mise en page compacte, tout tient de 480 à 900 px de haut ===== */
+.mode-site .officine{height:100vh;min-height:0}
+.mode-site .bulle{left:12px;right:56px;width:auto;transform:none;top:12px;max-height:calc(100% - 300px);min-height:0;font-size:14.5px;padding:12px 16px}
+.mode-site .bulle.cache{transform:translateY(8px)}
+.mode-site .lea-wrap{height:min(50%,380px);bottom:150px}
+.mode-site .comptoir{height:172px}
+.mode-site .deco{bottom:172px}
+.mode-site .ctrl{bottom:24px;gap:8px}
+.mode-site .vous{min-height:0;font-size:13px}.mode-site .vous:empty{display:none}
+.mode-site .legal-scene{bottom:5px;padding:0 10px;font-size:10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mode-site .rayon{bottom:118px;width:calc(100% - 16px)}
+.mode-site .rayon__produits{min-height:0}
+.mode-site .scene3d{height:84px;transform:scale(.66);transform-origin:bottom;margin-bottom:2px}
+.mode-site .prod{width:118px}.mode-site .prod__pour{display:none}.mode-site .prod__nom{font-size:12px}
+.mode-site .prod__cta{padding:5px 11px;font-size:11.5px;margin-top:4px}
+.mode-site .rayon__note{display:none}
+.mode-site .rayon__tete{padding:6px 10px 4px}
+.mode-site .officine:has(.rayon.ouvert) .bulle{max-height:max(96px,calc(100% - 420px))}
+.mode-site .officine:has(.rayon.ouvert) .lea-wrap{opacity:.35}
+@media (max-height:560px){.mode-site .puces{display:none}.mode-site .rayon{bottom:96px}.mode-site .officine:has(.rayon.ouvert) .bulle{max-height:max(80px,calc(100% - 380px))}}
