@@ -34,7 +34,7 @@ js = open(os.path.join(RACINE, "docs/js/officine.js"), encoding="utf-8").read()
 js = remplace(js, 'const ACCUEIL = "', 'const ACCUEIL = CFG.accueil || "', "accueil")
 js = remplace(js,
     "`<a class=\"prod\" ${lienProduit(p, 'rayon')}>${objet3d(p)}<span class=\"prod__nom\">${esc(p.nom)}</span><span class=\"prod__pour\">${esc(p.pour)}</span><span class=\"prod__cta\">Voir sur ${esc(p.marchand)} ›</span></a>`",
-    "(window.__proProduit ? window.__proProduit(p, objet3d(p)) : '')",
+    "`<a class=\"prod\" href=\"#\" data-ajout=\"${esc(p.nom)}\">${objet3d(p)}<span class=\"prod__nom\">${esc(p.nom)}</span><span class=\"prod__pour\">${esc(CFG.borne && p.emplacement ? '📍 ' + p.emplacement : p.pour)}</span><span class=\"prod__cta\">${esc(CFG.cta)} ›</span></a>`",
     "produit du rayon")
 js = remplace(js, "$('tiroir-produits').innerHTML = `", "if (window.__proRayon) window.__proRayon(r); else $('tiroir-produits').innerHTML = `", "rayon complet")
 js = remplace(js, "function generique(nom, i) {", "function generique(nom, i) {\n    if (CFG.pro) return null; // Pro : uniquement les produits de la pharmacie", "generique")

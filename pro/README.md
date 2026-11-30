@@ -13,17 +13,8 @@ Version B2B de la pharmacienne virtuelle, **séparée du site grand public** : r
 | Confidentialité | La question de santé n'est jamais transmise avec la réservation | Rien n'est enregistré, remise à zéro après 90 s d'inactivité |
 
 Même IA et mêmes règles que le site : IA sans prénom, jamais présentée comme pharmacienne, niveaux
-vert / orange / rouge / urgence (15-112).
-
-### Médicaments (règle appliquée automatiquement)
-- `"ordonnance": true` sur un produit : **jamais affiché**, nulle part (vente en ligne interdite).
-- `"medicament": true` (sans ordonnance) : affiché avec le badge « Médicament ».
-  - **Borne** : s'ajoute à la liste, délivré au comptoir après conseil du pharmacien.
-  - **Site** : réservable seulement si `"vente_medicaments_en_ligne": true` dans la configuration, c'est-à-dire si le site
-    de l'officine est autorisé par l'ARS (art. L.5125-33 et suivants du CSP). Sinon : « À demander au comptoir ».
-- `"type": "parapharmacie"` : **aucun médicament** affiché (monopole officinal, même sans ordonnance).
-- Publicité labos pour un médicament : seulement s'il est non remboursé et avec un visa GP de l'ANSM.
-- Exemple de configuration parapharmacie : `pharmacies/demo-para.json`.
+vert / orange / rouge / urgence (15-112), parapharmacie uniquement (`"medicament": true` dans le
+catalogue = produit ignoré).
 
 ## La même pharmacienne que le site grand public
 `pro/officine/` est **généré** depuis l'officine du site (`docs/js/officine.js`, `docs/css/officine.css`, le personnage `LEA_SVG` de `build.py`), qui n'est jamais modifiée :
@@ -71,4 +62,4 @@ cd pro && python3 -m http.server 8000
 - Borne totem 22" vendue 3 000 € HT, livrée et installée (coût ≈ 2 330 €), payée à la commande.
 - Publicité des laboratoires sur les bornes et mises en avant sur les sites : 30 % reversés à l'officine.
 - Groupements : tarif réseau pour tous les adhérents.
-- Labos : mise en avant de gammes dans le catalogue des pharmacies (clairement signalée ; pour un médicament sans ordonnance non remboursé, uniquement avec le visa GP de l’ANSM).
+- Labos : mise en avant de gammes dans le catalogue des pharmacies (clairement signalée, jamais de médicament).
