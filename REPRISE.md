@@ -38,13 +38,14 @@ Site français de santé du quotidien https://mypharmaia.com : une « pharmacien
 - Exclus volontairement : DoktorABC, CBD, minceur, NMN, lentilles de couleur. Easyparapharmacie 13174 fermé.
 - TradeTracker (Newpharma) : inscription bloquée à l'étape 4 (SMS jamais reçu) → Victor appelle le bureau de Lille (03 66 72 23 96).
 
-## Tâches programmées (Europe/Paris)
-- Article du blog — 9 h 19 / 12 h 19 / 15 h 19 (trig_01S9sopcwVK7NpArGn6cQem7).
-- Nouveau guide (dim, mer, ven) — 17 h 56 / 19 h 56 / 21 h 56 (trig_01BaLTSMJV6w1uSvjsHEmXEo).
-- Réponses aux commentaires — 14 h 43 / 20 h 43 (trig_01EHRFGbfEru6LcfvQt5Loxc).
-- Affiliations — 17 h 58 / 20 h 58 (trig_01T26mKo6f8v3xKbAQq3Xnf2) : suit les 24 programmes, pose les liens dès validation, prévient Victor à la 1re validation (coordonnées bancaires) ou si Awin est déconnecté.
+## Tâches programmées (Europe/Paris) — allégées le 30/11 (62 → 19 passages/semaine)
+- Contenu du jour — 9 h 19 chaque jour (trig_01S9sopcwVK7NpArGn6cQem7) : article du Journal + guide comparatif dim/mer/ven ; deux comptes rendus Drive (« Article du blog », « Nouveau guide »).
+- Nouveau guide (trig_01BaLTSMJV6w1uSvjsHEmXEo) : DÉSACTIVÉ le 30/11 (fusionné dans Contenu du jour).
+- Réponses aux commentaires — 20 h 43 (trig_01EHRFGbfEru6LcfvQt5Loxc) : s'arrête tout de suite si la boîte Business Suite n'a rien de nouveau.
+- Affiliations — lun/mer/ven 20 h 58 (trig_01T26mKo6f8v3xKbAQq3Xnf2) : suit les 24 programmes, pose les liens dès validation, prévient Victor à la 1re validation (coordonnées bancaires) ou si Awin est déconnecté.
 - Newsletter du mercredi — 8 h 31 (trig_01WS2MetqiDV2HFyAfjwfxts) : campagne Brevo programmée à 10 h ; s'arrête si autre compte Brevo connecté ou 0 abonné.
-- Rapport du lundi — 10 h 02 / 14 h 02 / 18 h 02 (trig_01F29PKpBfiWVo9BpePJ5peT) : corrigé le 28/11 (pharmacienne sans prénom, Brevo).
+- Rapport du lundi — 14 h 02 (trig_01F29PKpBfiWVo9BpePJ5peT).
+- Toutes ces tâches : vérification rapide avant tout clonage, lecture des pages en texte (captures seulement en dernier recours). Modèle : toujours Opus (impossible à changer à distance pour les tâches liées au PC ; à faire dans les réglages de la tâche si souhaité).
 - Récap du soir — 22 h 31 (trig_01NFAbWre9XcnAzT1B7rargy).
 - Post du jour (trig_01CaZGXcghA5nPH4UiSfCfgq) : DÉSACTIVÉ ; remplacé par « Réseaux sociaux — production hebdo » (toutes marques, dim/lun 8 h 37 / 19 h 37, repo Victorlabgit/mon-qg, social/PLAYBOOK.md) et « Réseaux sociaux — contrôle quotidien » (21 h 13).
 - Les tâches qui utilisent le navigateur intégré exigent l'ordinateur allumé avec l'app Claude ouverte.
