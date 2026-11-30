@@ -31,6 +31,8 @@
     if (window.MYPHARMA_PRO) return Promise.resolve(window.MYPHARMA_PRO);
     var url = A('data-config');
     if (!url) return Promise.reject(new Error('data-config manquant'));
+    // data-config="votre-officine" → pharmacies/votre-officine.json à côté du script
+    if (!/[\/.]/.test(url) && script && script.src) url = new URL('pharmacies/' + encodeURIComponent(url) + '.json', script.src).href;
     return fetch(url, { cache: 'no-cache' }).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
   }
 
