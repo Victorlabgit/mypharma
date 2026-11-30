@@ -57,7 +57,7 @@ open(os.path.join(OUT, "officine.css"), "w", encoding="utf-8").write("/* GÉNÉR
 shutil.copy(os.path.join(ICI, "src/pro.js"), os.path.join(OUT, "pro.js"))
 
 # ---------------------------------------------------------------- avatar (visage seul, pour le bouton du widget)
-avatar = build.LEA_SVG.replace('viewBox="0 0 400 520"', 'viewBox="80 72 240 240"').replace(' id="lea"', '', 1)
+avatar = build.LEA_SVG.replace('viewBox="0 0 400 520"', 'viewBox="28 56 344 464"').replace(' id="lea"', '', 1)
 avatar = avatar.replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1)
 open(os.path.join(OUT, "avatar.svg"), "w", encoding="utf-8").write(avatar)
 

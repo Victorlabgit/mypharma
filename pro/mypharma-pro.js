@@ -23,25 +23,35 @@
   var R = hote.attachShadow({ mode: 'open' });
   R.innerHTML = '<style>' +
     ':host{all:initial}*{box-sizing:border-box;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}' +
-    '.lanceur{position:fixed;right:22px;bottom:22px;z-index:2147483000;display:flex;align-items:flex-end;gap:10px;border:0;background:none;padding:0;cursor:pointer}' +
-    '.visage{width:84px;height:84px;border-radius:50%;background:radial-gradient(circle at 50% 30%,#fbf8f2,#e6dccb);box-shadow:0 12px 30px rgba(31,60,45,.28),0 0 0 4px #fff,0 0 0 6px #2fd47c;overflow:hidden;position:relative;animation:souffle 4.5s ease-in-out infinite}' +
-    '.visage img{position:absolute;inset:0;width:100%;height:100%}' +
-    '.point{position:absolute;right:4px;top:4px;width:16px;height:16px;border-radius:50%;background:#2fd47c;border:3px solid #fff}' +
-    '.invite{max-width:200px;margin-bottom:16px;padding:10px 14px;border-radius:16px 16px 4px 16px;background:#fff;color:#22332c;font-size:14px;line-height:1.35;font-weight:500;text-align:left;box-shadow:0 10px 26px rgba(31,60,45,.18);transition:opacity .3s,transform .3s}' +
-    '.invite.cache{opacity:0;transform:translateY(6px);pointer-events:none}' +
-    '.panneau{position:fixed;right:122px;bottom:22px;z-index:2147483001;width:440px;height:min(860px,calc(100vh - 44px));border-radius:22px;overflow:hidden;background:#efe8dc;box-shadow:0 24px 60px rgba(20,35,28,.32);opacity:0;transform:translateY(14px) scale(.98);transform-origin:bottom right;pointer-events:none;transition:opacity .25s,transform .25s}' +
+    '.lanceur{position:fixed;right:18px;bottom:0;z-index:2147483000;display:flex;align-items:flex-end;gap:4px;border:0;background:none;padding:0;cursor:pointer}' +
+    '.perso{display:block;width:118px;height:159px;transform:translateY(14px);transition:transform .35s cubic-bezier(.2,.9,.3,1.2);filter:drop-shadow(0 10px 18px rgba(20,35,28,.32)) drop-shadow(0 2px 3px rgba(20,35,28,.18))}' +
+    '.perso svg,.perso img{width:100%;height:100%;display:block}' +
+    '.lanceur:hover .perso,.lanceur:focus-visible .perso{transform:translateY(2px)}' +
+    '.perso #yeux{transform-origin:200px 211px;transition:transform .12s}.perso #yeux.cligne{transform:scaleY(.08)}' +
+    '.invite{position:relative;max-width:210px;margin-bottom:92px;padding:11px 15px;border-radius:16px;background:#fff;color:#22332c;font-size:14px;line-height:1.35;font-weight:500;text-align:left;box-shadow:0 12px 30px rgba(20,35,28,.18);transition:opacity .35s,transform .35s}' +
+    '.invite:after{content:"";position:absolute;right:-7px;bottom:14px;border:8px solid transparent;border-left-color:#fff;border-right:0}' +
+    '.invite b{display:block;font-size:11px;font-weight:600;letter-spacing:.04em;color:#1f5c44;margin-bottom:2px}' +
+    '.invite.cache{opacity:0;transform:translateX(8px);pointer-events:none}' +
+    '.panneau{position:fixed;right:150px;bottom:22px;z-index:2147483001;width:440px;height:min(860px,calc(100vh - 44px));border-radius:22px;overflow:hidden;background:#efe8dc;box-shadow:0 24px 60px rgba(20,35,28,.32);opacity:0;transform:translateY(14px) scale(.98);transform-origin:bottom right;pointer-events:none;transition:opacity .25s,transform .25s}' +
     '.panneau.ouvert{opacity:1;transform:none;pointer-events:auto}' +
     '.panneau iframe{width:100%;height:100%;border:0;display:block}' +
     '.fermer{position:absolute;right:10px;top:10px;z-index:2;width:34px;height:34px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#1f5c44;font-size:18px;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.12)}' +
-    '.lanceur:focus-visible .visage,.fermer:focus-visible{outline:3px solid #2fd47c;outline-offset:3px}' +
-    '@keyframes souffle{50%{transform:translateY(-3px)}}' +
-    '@media(max-width:620px){.panneau{right:0;bottom:0;width:100vw;height:100%;border-radius:0}.panneau.ouvert~.lanceur{display:none}.invite{max-width:150px;font-size:13px}.visage{width:70px;height:70px}}' +
-    '@media(prefers-reduced-motion:reduce){.visage{animation:none}}' +
+    '.lanceur:focus-visible{outline:none}.lanceur:focus-visible .perso{outline:3px solid #2fd47c;outline-offset:2px;border-radius:12px}.fermer:focus-visible{outline:3px solid #2fd47c;outline-offset:3px}' +
+    '@media(max-width:620px){.panneau{right:0;bottom:0;width:100vw;height:100%;border-radius:0}.panneau.ouvert~.lanceur{display:none}.invite{max-width:150px;font-size:13px;margin-bottom:72px}.perso{width:92px;height:124px}}' +
+    '@media(prefers-reduced-motion:reduce){.perso,.invite{transition:none}}' +
     '</style>' +
     '<div class="panneau" role="dialog" aria-label="Pharmacienne virtuelle (IA)"><button class="fermer" type="button" aria-label="Fermer">✕</button></div>' +
     '<button class="lanceur" type="button" aria-expanded="false" aria-label="Parler à la pharmacienne virtuelle (IA)">' +
-      '<span class="invite cache">' + invite.replace(/[&<>"']/g, '') + '</span>' +
-      '<span class="visage"><img src="' + base + 'officine/avatar.svg" alt=""><span class="point"></span></span></button>';
+      '<span class="invite cache"><b>Pharmacienne virtuelle (IA)</b>' + invite.replace(/[&<>"']/g, '') + '</span>' +
+      '<span class="perso"><img src="' + base + 'officine/avatar.svg" alt=""></span></button>';
+
+  // Le personnage en SVG intégré (si le serveur l'autorise) pour qu'elle cligne des yeux, comme dans l'officine
+  fetch(base + 'officine/avatar.svg').then(function (r) { return r.ok ? r.text() : Promise.reject(); }).then(function (svg) {
+    if (!/^\s*<svg[\s>]/.test(svg) || /<script/i.test(svg)) return;
+    var perso = R.querySelector('.perso'); perso.innerHTML = svg;
+    var yeux = perso.querySelector('#yeux');
+    if (yeux && !matchMedia('(prefers-reduced-motion: reduce)').matches) setInterval(function () { yeux.classList.add('cligne'); setTimeout(function () { yeux.classList.remove('cligne'); }, 130); }, 4300);
+  }).catch(function () {});
 
   var panneau = R.querySelector('.panneau'), lanceur = R.querySelector('.lanceur'), bulle = R.querySelector('.invite'), charge = false;
   setTimeout(function () { if (!panneau.classList.contains('ouvert')) bulle.classList.remove('cache'); }, 1500);

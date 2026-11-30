@@ -56,11 +56,17 @@ p{margin:0}
 
 /* démo */
 .demo{padding:56px 0 96px}
-.demo-tete{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;margin-bottom:28px;flex-wrap:wrap}
-.demo-tete p{max-width:30em;color:var(--gris)}
-.onglets{display:inline-flex;padding:5px;border-radius:999px;background:#fff;box-shadow:inset 0 0 0 1px var(--trait)}
-.onglets button{border:0;background:none;border-radius:999px;padding:11px 20px;font:600 15px var(--texte);color:var(--gris);cursor:pointer}
-.onglets button[aria-selected=true]{background:var(--encre);color:#fff}
+.demo-titre{max-width:none;margin-bottom:28px}
+.onglets{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:18px}
+.onglets button{display:flex;align-items:center;gap:18px;text-align:left;border:0;border-radius:18px;padding:20px 24px;background:#fff;color:var(--encre);cursor:pointer;
+  box-shadow:inset 0 0 0 1.5px var(--trait);transition:background .2s,box-shadow .2s,transform .2s}
+.onglets button:hover{box-shadow:inset 0 0 0 2px var(--officine)}
+.onglets svg{width:44px;height:44px;flex:none;color:var(--officine)}
+.onglets b{display:block;font:800 24px/1.1 var(--display);letter-spacing:-.01em}
+.onglets small{display:block;margin-top:4px;font-size:15px;color:var(--gris)}
+.onglets button[aria-selected=true]{background:var(--encre);color:#fff;box-shadow:0 18px 40px -22px rgba(19,36,29,.7)}
+.onglets button[aria-selected=true] svg{color:var(--led);filter:drop-shadow(0 0 6px rgba(25,194,107,.6))}
+.onglets button[aria-selected=true] small{color:#b7c8bf}
 .scene{position:relative;border-radius:22px;background:var(--blouse);padding:40px;display:grid;place-items:center;min-height:640px}
 .navigateur{width:100%;max-width:1040px;border-radius:14px;overflow:hidden;background:#fff;box-shadow:0 40px 80px -40px rgba(19,36,29,.45)}
 .navigateur .barre{display:flex;align-items:center;gap:7px;height:40px;padding:0 14px;background:#f4f6f5;border-bottom:1px solid #e3e8e5}
@@ -86,6 +92,35 @@ p{margin:0}
 .borne-txt li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--officine)}
 .scene [hidden]{display:none!important}
 .essai{margin-top:18px;font-size:15px;color:var(--gris)}
+
+
+/* borne : la scène d'officine */
+.scene:has(#v-borne:not([hidden])){padding:0;overflow:hidden;background:#e9e3d8}
+.borne-vue{position:relative;padding:60px 56px 44px;isolation:isolate}
+.salle{position:absolute;inset:0;z-index:-1;overflow:hidden}
+.salle__mur{position:absolute;left:0;right:0;top:0;height:64%;background:linear-gradient(180deg,#f6f2eb,#ebe4d8)}
+.salle__etagere{position:absolute;top:9%;height:74%;display:flex;flex-direction:column;justify-content:space-between;padding:0 14px;
+  background:linear-gradient(90deg,#f2ede4,#fbf8f3 50%,#ece5d9);box-shadow:inset 0 0 0 1px #e2d9ca,0 10px 30px rgba(80,60,30,.08);filter:blur(1.6px) saturate(.92)}
+#et1{left:3%;width:30%}#et2{left:37%;width:22%}
+.salle__etagere .planche{height:20%;display:flex;align-items:flex-end;gap:7px;position:relative}
+.salle__etagere .planche:after{content:"";position:absolute;left:-14px;right:-14px;bottom:-6px;height:6px;background:linear-gradient(#e8dfcf,#c9bba2);box-shadow:0 5px 8px rgba(80,60,30,.15)}
+.salle__etagere i{display:block;border-radius:3px 3px 1px 1px;box-shadow:inset -3px 0 0 rgba(0,0,0,.07),inset 2px 0 0 rgba(255,255,255,.4)}
+.salle__croix{position:absolute;right:9%;top:10%;width:64px;fill:var(--led);filter:drop-shadow(0 0 10px var(--led)) drop-shadow(0 0 30px rgba(25,194,107,.55));animation:neonp 4s ease-in-out infinite}
+@keyframes neonp{0%,46%,54%,100%{opacity:1}48%{opacity:.6}51%{opacity:.85}}
+.salle__comptoir{position:absolute;right:4%;bottom:0;width:30%;height:34%;background:linear-gradient(180deg,#fdfbf7,#efe7da);border-radius:4px 4px 0 0;box-shadow:0 -6px 24px rgba(60,45,25,.1);filter:blur(.8px)}
+.salle__comptoir:before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:linear-gradient(#fff,#e6ddcf)}
+.salle__comptoir span{position:absolute;left:0;right:0;top:12px;height:3px;background:linear-gradient(90deg,transparent,var(--led),transparent);opacity:.6}
+.salle__sol{position:absolute;left:-20%;right:-20%;bottom:0;height:36%;transform-origin:top;transform:perspective(500px) rotateX(48deg);
+  background:repeating-linear-gradient(90deg,transparent 0 118px,rgba(120,110,95,.16) 118px 120px),repeating-linear-gradient(0deg,transparent 0 118px,rgba(120,110,95,.16) 118px 120px),linear-gradient(#e4ddd1,#d6cdbf)}
+.salle__lumiere{position:absolute;left:12%;top:-10%;width:46%;height:110%;background:radial-gradient(ellipse at 50% 30%,rgba(255,252,240,.75),transparent 60%);pointer-events:none}
+.salle__plante{position:absolute;left:2%;bottom:6%;width:90px;height:170px;filter:blur(.6px)}
+.salle__plante:before{content:"";position:absolute;bottom:0;left:22px;width:46px;height:58px;border-radius:4px 4px 10px 10px;background:#efe9df;box-shadow:inset 0 0 0 1px #cfc6b6}
+.salle__plante:after{content:"";position:absolute;bottom:52px;left:0;width:90px;height:118px;background:radial-gradient(ellipse at 30% 70%,#5f8f6f 0 30%,transparent 31%),radial-gradient(ellipse at 70% 55%,#4f7f60 0 30%,transparent 31%),radial-gradient(ellipse at 50% 22%,#6c9c7b 0 26%,transparent 27%)}
+.totem{position:relative;filter:drop-shadow(0 30px 30px rgba(40,30,20,.25))}
+.totem__ombre{position:absolute;left:50%;bottom:-16px;width:480px;height:44px;margin-left:-240px;border-radius:50%;background:radial-gradient(rgba(40,30,20,.38),transparent 68%);z-index:-1}
+.borne-txt{background:rgba(255,255,255,.82);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-radius:20px;padding:30px 30px 32px;box-shadow:0 20px 50px -30px rgba(40,30,20,.45)}
+@media (prefers-reduced-motion:reduce){.salle__croix{animation:none}}
+@media (max-width:960px){.onglets{grid-template-columns:1fr}.onglets button{padding:16px 18px}.onglets b{font-size:20px}.borne-vue{padding:32px 16px}.salle__comptoir,.salle__croix{display:none}}
 
 /* parcours client */
 .parcours{padding:96px 0;background:#fff}
@@ -203,14 +238,14 @@ footer a{color:#cfe0d6}
 
 <section class="demo" id="demo">
   <div class="l">
-    <div class="demo-tete">
-      <h2>Essayez-la comme vos patients.</h2>
-      <div>
-        <div class="onglets" role="tablist" aria-label="Choisir la démo">
-          <button role="tab" aria-selected="true" aria-controls="v-site" id="t-site">Sur votre site</button>
-          <button role="tab" aria-selected="false" aria-controls="v-borne" id="t-borne">En officine</button>
-        </div>
-      </div>
+    <h2 class="demo-titre">Essayez-la comme vos patients.</h2>
+    <div class="onglets" role="tablist" aria-label="Choisir la démo">
+      <button role="tab" aria-selected="true" aria-controls="v-site" id="t-site">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="4" y="8" width="40" height="30" rx="4" fill="none" stroke="currentColor" stroke-width="3"/><path d="M4 16h40" stroke="currentColor" stroke-width="3"/><circle cx="36" cy="30" r="5" fill="currentColor"/></svg>
+        <span><b>Sur votre site</b><small>La pharmacienne en bas de chaque page</small></span></button>
+      <button role="tab" aria-selected="false" aria-controls="v-borne" id="t-borne">
+        <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="14" y="3" width="20" height="30" rx="3" fill="none" stroke="currentColor" stroke-width="3"/><path d="M17 33h14v9H17z" fill="currentColor"/><path d="M10 45h28" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></svg>
+        <span><b>En officine</b><small>La borne totem tactile, dans votre espace de vente</small></span></button>
     </div>
     <div class="scene">
       <div class="navigateur" id="v-site" role="tabpanel" aria-labelledby="t-site">
@@ -218,6 +253,12 @@ footer a{color:#cfe0d6}
         <iframe title="Démo : site d'une pharmacie avec l'assistante" src="demo/site-pharmacie.html" loading="lazy"></iframe>
       </div>
       <div id="v-borne" class="borne-vue" role="tabpanel" aria-labelledby="t-borne" hidden>
+        <div class="salle" aria-hidden="true">
+          <div class="salle__mur"><div class="salle__etagere" id="et1"></div><div class="salle__etagere" id="et2"></div>
+            <svg class="salle__croix" viewBox="0 0 60 60"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z"/></svg>
+            <div class="salle__comptoir"><span></span></div></div>
+          <div class="salle__sol"></div><div class="salle__lumiere"></div><div class="salle__plante"></div>
+        </div>
         <figure class="totem">
           <div class="totem__tete"><span class="totem__cam" aria-hidden="true"></span>
             <div class="totem__ecran"><iframe title="Démo : borne en officine" data-src="officine/?p=demo&amp;mode=borne&amp;api=demo" allow="microphone; autoplay"></iframe></div></div>
@@ -225,6 +266,7 @@ footer a{color:#cfe0d6}
             <svg viewBox="0 0 60 60"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z" fill="currentColor"/></svg>
             <b>Pharmacie des Tilleuls</b><span>Une question ? Demandez à la pharmacienne virtuelle</span></div>
           <div class="totem__pied" aria-hidden="true"></div>
+          <div class="totem__ombre" aria-hidden="true"></div>
         </figure>
         <div class="borne-txt">
           <h3>Une borne totem dans l’officine</h3>
@@ -343,6 +385,16 @@ footer a{color:#cfe0d6}
     h += '<i' + (dedans ? ' class="on" style="--d:' + d * 3 + '"' : '') + '></i>';
   }
   c.innerHTML = h;
+})();
+/* Étagères de la scène d'officine (couleurs de parapharmacie, aléatoire stable) */
+(function () {
+  var g = 11, a = function () { return (g = (g * 9301 + 49297) % 233280) / 233280; };
+  var T = ['#e8f1ec', '#f4e7d7', '#dfe8f1', '#f6dedb', '#ffffff', '#e9e2f2', '#d6ebe1', '#f1ecd2', '#cfe3ef', '#f3d9c4'];
+  ['et1', 'et2'].forEach(function (id) {
+    var m = document.getElementById(id), n = id === 'et1' ? 12 : 9, h = '';
+    for (var s = 0; s < 4; s++) { h += '<div class="planche">'; for (var b = 0; b < n; b++) h += '<i style="width:' + (12 + a() * 12).toFixed(0) + 'px;height:' + (40 + a() * 52).toFixed(0) + '%;background:' + T[Math.floor(a() * T.length)] + '"></i>'; h += '</div>'; }
+    m.innerHTML = h;
+  });
 })();
 /* En-tête : filet au défilement */
 (function () { var t = document.querySelector('.tete'); addEventListener('scroll', function () { t.classList.toggle('ombre', scrollY > 10); }, { passive: true }); })();
