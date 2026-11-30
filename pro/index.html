@@ -67,10 +67,24 @@ p{margin:0}
 .navigateur .barre b{width:11px;height:11px;border-radius:50%;background:#d5dcd8}
 .navigateur .barre span{margin-left:14px;flex:1;max-width:360px;height:24px;border-radius:7px;background:#fff;font:13px/24px var(--texte);color:#7b8a83;padding:0 10px;box-shadow:inset 0 0 0 1px #e3e8e5}
 .navigateur iframe{display:block;width:100%;height:600px;border:0}
-.tablette{margin:0 auto;width:min(900px,100%);aspect-ratio:4/3;border-radius:34px;padding:22px;background:#1b2621;box-shadow:0 40px 80px -40px rgba(19,36,29,.6),inset 0 0 0 2px #2f3d36}
-.tablette iframe{display:block;width:100%;height:100%;border:0;border-radius:14px;background:#0f3d2d}
-.socle{width:140px;height:70px;margin:-2px auto 0;background:linear-gradient(#2f3d36,#1b2621);clip-path:polygon(30% 0,70% 0,100% 100%,0 100%)}
-.scene [hidden]{display:none}
+.borne-vue{display:grid;grid-template-columns:auto minmax(0,380px);gap:64px;align-items:center;justify-content:center;width:100%}
+.totem{margin:0;display:flex;flex-direction:column;align-items:center;filter:drop-shadow(0 40px 40px rgba(19,36,29,.28))}
+.totem__tete{position:relative;padding:26px 16px 18px;border-radius:26px 26px 8px 8px;background:linear-gradient(90deg,#d9dfdc,#f7f9f8 40%,#e3e8e5);box-shadow:inset 0 0 0 1px #c5cdc8}
+.totem__cam{position:absolute;top:10px;left:50%;width:8px;height:8px;margin-left:-4px;border-radius:50%;background:#2b3631}
+.totem__ecran{width:302px;height:538px;overflow:hidden;border-radius:6px;background:#0f3326;box-shadow:0 0 0 6px #1a221e}
+.totem__ecran iframe{width:432px;height:768px;border:0;display:block;transform:scale(.6991);transform-origin:0 0}
+.totem__facade{width:334px;height:210px;margin-top:-2px;border-radius:8px 8px 4px 4px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;padding:0 26px;
+  background:linear-gradient(160deg,#1f7a5a,#0f4a36);color:#fff;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12),inset 0 -30px 40px rgba(0,0,0,.18)}
+.totem__facade svg{width:40px;height:40px;color:var(--led);filter:drop-shadow(0 0 8px rgba(25,194,107,.8))}
+.totem__facade b{font:700 21px var(--display);letter-spacing:-.01em}
+.totem__facade span{font-size:14px;opacity:.85;line-height:1.35}
+.totem__pied{width:400px;height:26px;margin-top:-2px;border-radius:6px 6px 50% 50%/6px 6px 100% 100%;background:linear-gradient(#cfd6d2,#9aa59f)}
+.borne-txt h3{font-size:30px;margin-bottom:14px}
+.borne-txt p{color:var(--gris);margin-bottom:20px}
+.borne-txt ul{margin:0;padding:0;list-style:none;display:grid;gap:12px}
+.borne-txt li{padding-left:22px;position:relative}
+.borne-txt li::before{content:"";position:absolute;left:0;top:.62em;width:8px;height:8px;border-radius:2px;background:var(--officine)}
+.scene [hidden]{display:none!important}
 .essai{margin-top:18px;font-size:15px;color:var(--gris)}
 
 /* parcours client */
@@ -148,6 +162,7 @@ footer a{color:#cfe0d6}
   .croix{width:min(280px,70vw);order:-1;justify-self:start}
   .etapes{grid-template-columns:1fr 1fr;gap:40px 0}
   .scene{padding:16px;min-height:0}
+  .borne-vue{grid-template-columns:1fr;gap:36px;justify-items:center}
   .tete nav a:not(.btn){display:none}
   .tete .btn{padding:10px 16px;font-size:14px}
 }
@@ -156,7 +171,7 @@ footer a{color:#cfe0d6}
   .etapes{grid-template-columns:1fr}
   form{grid-template-columns:1fr;padding:26px}
   .navigateur iframe{height:560px}
-  .tablette{padding:10px;border-radius:20px;aspect-ratio:3/4}
+  .totem{transform:scale(.82);transform-origin:top center;margin-bottom:-150px}
   .bloc{padding:26px}
 }
 @media (prefers-reduced-motion:reduce){.croix i.on{animation:none}html{scroll-behavior:auto}}
@@ -202,12 +217,28 @@ footer a{color:#cfe0d6}
         <div class="barre"><b></b><b></b><b></b><span>pharmacie-des-tilleuls.fr</span></div>
         <iframe title="Démo : site d'une pharmacie avec l'assistante" src="demo/site-pharmacie.html" loading="lazy"></iframe>
       </div>
-      <div id="v-borne" role="tabpanel" aria-labelledby="t-borne" hidden style="width:100%">
-        <div class="tablette"><iframe title="Démo : borne en officine" data-src="demo/borne.html"></iframe></div>
-        <div class="socle" aria-hidden="true"></div>
+      <div id="v-borne" class="borne-vue" role="tabpanel" aria-labelledby="t-borne" hidden>
+        <figure class="totem">
+          <div class="totem__tete"><span class="totem__cam" aria-hidden="true"></span>
+            <div class="totem__ecran"><iframe title="Démo : borne en officine" data-src="officine/?p=demo&amp;mode=borne&amp;api=demo" allow="microphone; autoplay"></iframe></div></div>
+          <div class="totem__facade" aria-hidden="true">
+            <svg viewBox="0 0 60 60"><path d="M21 3h18v18h18v18H39v18H21V39H3V21h18z" fill="currentColor"/></svg>
+            <b>Pharmacie des Tilleuls</b><span>Une question ? Demandez à la pharmacienne virtuelle</span></div>
+          <div class="totem__pied" aria-hidden="true"></div>
+        </figure>
+        <div class="borne-txt">
+          <h3>Une borne totem dans l’officine</h3>
+          <p>Écran tactile vertical de 22 pouces, sur pied, avec une façade aimantée à l’image de la pharmacie ou du groupement.</p>
+          <ul>
+            <li>La même pharmacienne qu’en ligne, avec la voix</li>
+            <li>L’emplacement de chaque produit en rayon</li>
+            <li>Un code à donner au comptoir, puis tout s’efface</li>
+            <li>Votre propre écran, ou une borne fournie à la demande</li>
+          </ul>
+        </div>
       </div>
     </div>
-    <p class="essai" id="essai">Cliquez sur « Une question ? » en bas à droite du site, puis essayez « J’ai la peau sèche » ou « Mon nez est bouché ». Pharmacie fictive, réponses de démonstration.</p>
+    <p class="essai" id="essai">Cliquez sur le visage de la pharmacienne en bas à droite du site, puis sur une suggestion. Pharmacie fictive, réponses de démonstration.</p>
   </div>
 </section>
 
@@ -248,7 +279,7 @@ footer a{color:#cfe0d6}
     <dl>
       <div><dt>Aux couleurs du groupement</dt><dd>Logo, teinte et ton communs ; chaque officine garde son nom, son téléphone et ses horaires.</dd></div>
       <div><dt>Un catalogue réseau, ajusté par officine</dt><dd>Vos gammes et vos marques partenaires en base commune ; chaque titulaire retire ou ajoute ce qu’il a en rayon.</dd></div>
-      <div><dt>Site et borne, au choix de chaque adhérent</dt><dd>Le widget sur le site de l’officine, la borne sur sa propre tablette ou fournie à la demande.</dd></div>
+      <div><dt>Site et borne, au choix de chaque adhérent</dt><dd>Le widget sur le site de l’officine, la borne totem sur son propre écran ou fournie à la demande.</dd></div>
       <div><dt>Un interlocuteur pour tout le réseau</dt><dd>Mise en place, formation des équipes et suivi assurés pour l’ensemble des officines.</dd></div>
     </dl>
   </div>
@@ -259,15 +290,15 @@ footer a{color:#cfe0d6}
     <h2 id="h-installer">En place en une journée.</h2>
     <div class="bloc">
       <h3>Sur le site de l’officine</h3>
-      <p>Une ligne à coller, ou à transmettre à votre prestataire web. La bulle apparaît sur toutes les pages.</p>
+      <p>Une ligne à coller, ou à transmettre à votre prestataire web. Le visage de la pharmacienne apparaît en bas de toutes les pages.</p>
 <pre>&lt;script src="https://pro.mypharmaia.com/mypharma-pro.js"
   data-config="<em>votre-officine</em>" defer&gt;&lt;/script&gt;</pre>
     </div>
     <div class="bloc">
       <h3>En borne dans l’officine</h3>
-      <p>Une tablette ou un écran tactile, en mode kiosque.</p>
+      <p>Une borne totem tactile, ou n’importe quel écran tactile en mode kiosque.</p>
       <ul>
-        <li>Votre tablette, ou une borne fournie à la demande</li>
+        <li>Borne totem 22 pouces fournie à la demande, ou votre propre écran</li>
         <li>Écran d’accueil à votre nom, effacement automatique après chaque patient</li>
         <li>Emplacement des produits en rayon et code à donner au comptoir</li>
       </ul>
@@ -318,8 +349,8 @@ footer a{color:#cfe0d6}
 /* Onglets de démo */
 (function () {
   var tabs = document.querySelectorAll('[role=tab]'), essai = document.getElementById('essai');
-  var textes = { 't-site': 'Cliquez sur « Une question ? » en bas à droite du site, puis essayez « J’ai la peau sèche » ou « Mon nez est bouché ». Pharmacie fictive, réponses de démonstration.',
-                 't-borne': 'Touchez l’écran de la borne, puis une suggestion. Ajoutez un produit à la liste pour voir le code comptoir. Pharmacie fictive, réponses de démonstration.' };
+  var textes = { 't-site': 'Cliquez sur le visage de la pharmacienne en bas à droite du site, puis sur une suggestion. Pharmacie fictive, réponses de démonstration.',
+                 't-borne': 'Touchez l’écran de la borne, puis une suggestion. Ajoutez un produit et ouvrez « Ma liste » pour voir le code comptoir. Pharmacie fictive, réponses de démonstration.' };
   tabs.forEach(function (t) {
     t.addEventListener('click', function () {
       tabs.forEach(function (u) { var on = u === t; u.setAttribute('aria-selected', on); document.getElementById(u.getAttribute('aria-controls')).hidden = !on; });

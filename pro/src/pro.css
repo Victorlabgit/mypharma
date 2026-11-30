@@ -1,0 +1,55 @@
+/* ===== Pro (ajouté après officine.css par build_pro.py) ===== */
+*,*::before,*::after{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{font:400 17px/1.65 Inter,system-ui,sans-serif;color:#22332c;background:#efe8dc;overflow:hidden}
+.officine{--entete:4px}
+.petit{font-size:14px;color:#5d6b63}
+.btn{display:inline-block;background:#1f5c44;color:#fff;text-decoration:none;border:0;border-radius:40px;padding:12px 22px;font:600 15px Inter,sans-serif;cursor:pointer}
+.btn:hover{background:#16482f}
+
+/* enseigne de la pharmacie sous la croix (grands écrans) */
+.enseigne{position:absolute;top:calc(4.5% + 70px);left:50%;transform:translateX(-50%);z-index:1;margin:0;white-space:nowrap;
+  font:600 14px Inter,sans-serif;letter-spacing:.04em;color:#1f5c44;background:rgba(255,255,255,.72);padding:5px 16px;border-radius:999px;box-shadow:0 4px 14px rgba(60,45,25,.08)}
+@media (max-width:1199px){.enseigne{display:none}}
+
+/* produit ajouté */
+.prod.ok .prod__cta{background:#2fd47c;color:#0f2a1d}
+#ouvrir.plein{color:#1f5c44;font-weight:700}
+
+/* tiroir : réservation / liste */
+.tiroir h2{font-family:Inter,sans-serif;font-weight:600;font-size:20px;letter-spacing:-.01em}
+.panier{list-style:none;margin:8px 0 14px;padding:0}
+.panier li{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.panier small{display:block;color:#5d6b63;font-size:13px}
+.retirer,.mini-ajout{flex:none;width:34px;height:34px;border-radius:50%;border:1px solid #cfd9d3;background:#fff;color:#1f5c44;font:600 15px Inter,sans-serif;cursor:pointer}
+.mini-ajout.ok{background:#1f5c44;border-color:#1f5c44;color:#fff}
+.tiroir .ligne{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px solid #eee}
+.tiroir .liste__txt{flex:1;line-height:1.35}
+.vignette--c{display:inline-block;width:44px;height:44px;border-radius:10px;flex:none;opacity:.85}
+.resa label{display:block;margin:10px 0;font-weight:600;font-size:14px}
+.resa input{display:block;width:100%;box-sizing:border-box;margin-top:4px;border:1.5px solid #d6e0db;border-radius:10px;padding:11px;font:16px Inter,sans-serif}
+.resa input:focus{outline:none;border-color:#1f5c44}
+.code{font-size:16px;margin:10px 0 4px}.code b{display:block;font-size:34px;letter-spacing:.08em;color:#1f5c44}
+.merci{background:#e2f4ea;color:#1c6b45;border-radius:12px;padding:12px 14px}
+
+/* borne : écran de veille */
+.veille{position:fixed;inset:0;z-index:80;display:flex;align-items:flex-end;justify-content:center;text-align:center;cursor:pointer;
+  background:linear-gradient(180deg,rgba(15,51,38,0) 34%,rgba(15,51,38,.55) 52%,rgba(15,51,38,.94) 72%);color:#fff}
+.veille[hidden]{display:none}
+.veille__in{max-width:680px;padding:28px 28px calc(env(safe-area-inset-bottom) + 44px)}
+.veille__nom{font:600 15px Inter,sans-serif;letter-spacing:.06em;opacity:.85;margin:0}
+.veille h1{font:600 clamp(28px,6vw,52px)/1.12 Inter,sans-serif;letter-spacing:-.02em;margin:22px 0 14px}
+.veille p{font-size:clamp(16px,2.6vw,22px);opacity:.9;margin:0}
+.veille__btn{display:inline-block;margin-top:30px;padding:16px 40px;border-radius:999px;background:#fff;color:#1f5c44;font:700 clamp(17px,2.6vw,22px) Inter,sans-serif;animation:respire 2.4s ease-in-out infinite}
+@keyframes respire{50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.veille__btn{animation:none}}
+
+/* écrans peu hauts (panneau du site, borne 22") : le rayon ne doit pas recouvrir la réponse */
+@media (max-width:1199px) and (max-height:860px){
+  .bulle{max-height:26vh}
+  .rayon{bottom:calc(env(safe-area-inset-bottom) + 132px)}
+  .rayon__produits{min-height:118px}.scene3d{height:92px;transform:scale(.72)}
+  .rayon__note{display:none}.prod__nom{font-size:12px}
+  .lea-wrap{height:44vh}
+}
+.mode-site .tiroir{width:100%}

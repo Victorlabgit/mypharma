@@ -7,7 +7,7 @@ Version B2B de la pharmacienne virtuelle, **séparée du site grand public** : r
 ## Ce que la pharmacie obtient
 | | Widget site web | Borne en officine |
 |---|---|---|
-| Installation | 1 ligne `<script>` sur le site de la pharmacie | Tablette / écran tactile en mode kiosque, ouvre une URL |
+| Installation | 1 ligne `<script>` sur le site de la pharmacie | Borne totem tactile 22" verticale (ou tout écran tactile) en mode kiosque, ouvre une URL |
 | Produits proposés | **Le catalogue de la pharmacie** (pas Amazon, pas d'affiliation) | Idem + **emplacement en rayon** (« Rayon B · Dermo ») |
 | Action client | « Réserver » → prénom + téléphone → la pharmacie rappelle | « Ajouter à ma liste » → code comptoir `MP-1234` |
 | Confidentialité | La question de santé n'est jamais transmise avec la réservation | Rien n'est enregistré, remise à zéro après 90 s d'inactivité |
@@ -16,11 +16,21 @@ Même IA et mêmes règles que le site : IA sans prénom, jamais présentée com
 vert / orange / rouge / urgence (15-112), parapharmacie uniquement (`"medicament": true` dans le
 catalogue = produit ignoré).
 
+## La même pharmacienne que le site grand public
+`pro/officine/` est **généré** depuis l'officine du site (`docs/js/officine.js`, `docs/css/officine.css`, le personnage `LEA_SVG` de `build.py`), qui n'est jamais modifiée :
+```bash
+python3 pro/build_pro.py   # à relancer après chaque évolution de la pharmacienne côté grand public
+```
+Adaptations Pro (dans `pro/src/`) : produits du catalogue de la pharmacie au lieu d'Amazon et d'Open Beauty Facts, « Réserver » / « Ajouter à ma liste », réservation ou code comptoir au lieu de « Pharmacies proches », écran de veille et remise à zéro de la borne, micro coupé par défaut sur la borne (lieu public), mode démo hors ligne.
+
 ## Fichiers
-- `mypharma-pro.js` : tout le produit, un seul fichier, Shadow DOM (aucun conflit avec le CSS du site hôte).
+- `mypharma-pro.js` : le lanceur du site de la pharmacie (le visage de la pharmacienne en bas à droite ; un clic ouvre l'officine dans un panneau).
+- `officine/` : l'officine générée (`?p=<id>&mode=site|borne&api=demo`). Borne = `officine/?p=<id>&mode=borne` en plein écran.
+- `src/` : les sources des adaptations Pro (`officine.html`, `pro.js`, `pro.css`).
 - `pharmacies/<id>.json` : une pharmacie = un fichier (nom, couleur, logo, téléphone, suggestions, catalogue, réservation, réglages borne).
 - `demo/site-pharmacie.html` : faux site de pharmacie avec le widget (pour les rendez-vous commerciaux).
-- `demo/borne.html` : la borne plein écran.
+- `demo/borne.html` : la borne plein écran (redirige vers `officine/?mode=borne`).
+- `index.html` : la page vitrine (pro.mypharmaia.com), avec la démo du site et la borne totem 22" verticale.
 
 `data-api="demo"` = réponses de démonstration hors ligne (aucun appel réseau) : pratique pour une démo
 en rendez-vous ou sur une borne sans connexion. Sans cet attribut, le script appelle le Worker IA.
@@ -34,8 +44,8 @@ cd pro && python3 -m http.server 8000
 ## Installer chez une pharmacie
 1. Copier `pharmacies/demo.json` → `pharmacies/<id>.json`, remplir nom, couleur, logo, téléphone, catalogue (produits réellement en rayon, mots-clés sans accents).
 2. Site web : coller sur toutes les pages
-   `<script src="https://pro.mypharmaia.com/mypharma-pro.js" data-config="https://pro.mypharmaia.com/pharmacies/<id>.json" defer></script>`
-3. Borne : ouvrir `…/borne.html?…` (ou une page identique à `demo/borne.html` avec `data-config` de la pharmacie) en mode kiosque.
+   `<script src="https://pro.mypharmaia.com/mypharma-pro.js" data-config="<id>" defer></script>`
+3. Borne : ouvrir `https://pro.mypharmaia.com/officine/?p=<id>&mode=borne` en mode kiosque.
 4. Réservations : `reservation.webhook` (URL qui reçoit `{pharmacie, prenom, telephone, produits[]}` en JSON) ou, à défaut, `reservation.email` (ouvre un e-mail pré-rempli).
 
 ## À faire avant la mise en production (hors de ce dossier)
