@@ -53,11 +53,13 @@ cd pro && python3 -m http.server 8000
 - **Worker IA** : autoriser (CORS) les domaines des pharmacies clientes, ajouter une clé par pharmacie et une limite d'appels, et lire le champ `pharmacie` envoyé par le widget (facturation, statistiques). Le Worker n'est pas dans ce dépôt.
 - **Webhook réservations** : petit endpoint (Worker) qui transmet à la pharmacie par e-mail/SMS (Brevo).
 - **Juridique** : contrat de sous-traitance RGPD avec chaque pharmacie (prénom + téléphone), mentions sur le site de la pharmacie, vérifier la conformité au code de déontologie des pharmaciens (communication) avec l'Ordre.
-- **Borne matérielle** : achetée par l'officine (totem 22" conseillé, environ 2 200 € HT) ou son propre écran. My Pharma IA ne finance ni ne loue aucun matériel.
+- **Borne matérielle** : revendue à l'officine 3 000 € HT, livrée et installée, payée à la commande (ou son propre écran). My Pharma IA n'avance ni ne loue aucun matériel.
 
 ## Pistes de prix (à valider sur le terrain)
-- Site : 49 €/mois (39 € avec engagement d'un an).
-- Borne : 69 €/mois de logiciel, matériel acheté par l'officine.
-- Pack site + borne : 99 €/mois.
+- Site : 69 €/mois (59 € avec engagement d'un an).
+- Borne : 99 €/mois de logiciel.
+- Pack site + borne : 149 €/mois.
+- Borne totem 22" vendue 3 000 € HT, livrée et installée (coût ≈ 2 330 €), payée à la commande.
+- Publicité des laboratoires sur les bornes et mises en avant sur les sites : 30 % reversés à l'officine.
 - Groupements : tarif réseau pour tous les adhérents.
 - Labos : mise en avant de gammes dans le catalogue des pharmacies (clairement signalée, jamais de médicament).
