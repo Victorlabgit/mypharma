@@ -9,6 +9,7 @@ rm -rf __pycache__
 ```
 
 - `build.py` : configuration (BRAND, SITE, API_URL, UMAMI_ID, NEWSLETTER_BREVO_URL (formulaire Brevo), SOCIAL, AMAZON_TAG, AWIN_ID, LINKS), gabarits, pages fixes, sitemap.
+- `boutique.py` : bannières publicitaires (PROMOS) et produits en plus pour la boutique /rayon/ (EXTRA).
 - `catalogue.py` : rayon conseil (parapharmacie uniquement, JAMAIS de médicament).
 - `content.py` : guides (`GUIDES`) → /guides/. `blog.py` : Journal (`POSTS`) → /journal/.
 - `docs/css/officine.css`, `docs/js/officine.js` : l'officine interactive.
