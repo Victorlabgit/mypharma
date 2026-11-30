@@ -233,3 +233,11 @@ body.accueil .officine{height:calc(100svh - 38px);min-height:600px}
 .affiche__img img{width:100%;height:120px;object-fit:cover;display:block}
 .affiche__img .dessin{width:70%}
 .affiche__slide .affiche__img{background:none;margin:0;padding:0;border-radius:0;align-self:stretch;color:inherit}
+/* carrousel : glissement latéral + flèches */
+.banniere__slide.actif{animation:glisse .55s cubic-bezier(.2,.7,.2,1)}
+@keyframes glisse{from{opacity:.2;transform:translateX(48px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.banniere__slide.actif{animation:none}}
+.banniere__fleche{position:absolute;top:calc(50% - 26px);width:40px;height:40px;border-radius:50%;border:0;background:rgba(255,255,255,.9);color:#17281f;font:600 24px/1 Inter,sans-serif;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.18);z-index:2;display:grid;place-items:center;padding-bottom:3px}
+.banniere__fleche:hover{background:#fff}
+.banniere__fleche--prec{left:-14px}.banniere__fleche--suiv{right:-14px}
+@media (max-width:640px){.banniere__fleche{width:34px;height:34px;font-size:20px;top:60px}.banniere__fleche--prec{left:6px}.banniere__fleche--suiv{right:6px}}

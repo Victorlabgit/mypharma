@@ -1,7 +1,6 @@
 /* Bannières (rotation) et filtres du rayon boutique. Sans dépendance. */
 (function () {
   'use strict';
-  var reduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
   // ---------- rotation : bandeau du haut et carrousels
   document.querySelectorAll('[data-rotation]').forEach(function (box) {
@@ -14,8 +13,12 @@
       i = (n + items.length) % items.length;
       items[i].classList.add('actif'); if (dots[i]) dots[i].classList.add('actif');
     }
-    function lance() { if (!reduit) minuteur = setInterval(function () { if (!pause && !document.hidden) montre(i + 1); }, box.classList.contains('promo-barre') ? 4500 : 6500); }
-    dots.forEach(function (d, n) { d.addEventListener('click', function (e) { e.preventDefault(); montre(n); }); });
+    function lance() { minuteur = setInterval(function () { if (!pause && !document.hidden) montre(i + 1); }, box.classList.contains('promo-barre') ? 4000 : 5000); }
+    var prec = box.querySelector('.banniere__fleche--prec'), suiv = box.querySelector('.banniere__fleche--suiv');
+    function relance() { clearInterval(minuteur); lance(); }
+    if (prec) prec.addEventListener('click', function (e) { e.preventDefault(); montre(i - 1); relance(); });
+    if (suiv) suiv.addEventListener('click', function (e) { e.preventDefault(); montre(i + 1); relance(); });
+    dots.forEach(function (d, n) { d.addEventListener('click', function (e) { e.preventDefault(); montre(n); relance(); }); });
     box.addEventListener('mouseenter', function () { pause = true; });
     box.addEventListener('mouseleave', function () { pause = false; });
     box.addEventListener('focusin', function () { pause = true; });
@@ -25,7 +28,7 @@
     box.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
     box.addEventListener('touchend', function (e) {
       if (x0 === null) return; var dx = e.changedTouches[0].clientX - x0; x0 = null;
-      if (Math.abs(dx) > 40) montre(i + (dx < 0 ? 1 : -1));
+      if (Math.abs(dx) > 40) { montre(i + (dx < 0 ? 1 : -1)); relance(); }
     });
     lance();
   });

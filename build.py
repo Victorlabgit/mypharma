@@ -443,7 +443,9 @@ def carrousel(place, compact=False):
   <span class="banniere__img">{promo_visuel(p, 640, 480)}</span>
 </a>""" for i, p in enumerate(ps))
     dots = "".join(f'<button type="button" class="banniere__dot{" actif" if i == 0 else ""}" aria-label="Bannière {i + 1}"></button>' for i in range(len(ps))) if len(ps) > 1 else ""
-    return f'<div class="banniere{" banniere--compact" if compact else ""}" data-rotation>{slides}<div class="banniere__bas">{PUB}<span class="banniere__dots">{dots}</span></div></div>'
+    fleches = ('<button type="button" class="banniere__fleche banniere__fleche--prec" aria-label="Bannière précédente">‹</button>'
+               '<button type="button" class="banniere__fleche banniere__fleche--suiv" aria-label="Bannière suivante">›</button>') if len(ps) > 1 else ""
+    return f'<div class="banniere{" banniere--compact" if compact else ""}" data-rotation>{slides}{fleches}<div class="banniere__bas">{PUB}<span class="banniere__dots">{dots}</span></div></div>'
 
 
 def visuel(p, w=360):
@@ -491,7 +493,7 @@ def vitrine_article(texte, place):
 
 def affiche_scene():
     """Affiche publicitaire posée sur l'étagère de gauche de l'officine (grands écrans)."""
-    ps = promos_actives()
+    ps = [p for p in promos_actives() if p["id"] == "noel"] or promos_actives()[:1]  # accueil : la bannière de Noël
     if not ps:
         return ""
     slides = "".join(f'<a class="affiche__slide{" actif" if i == 0 else ""}" {promo_attrs(p, "affiche-officine")} style="--c1:{p['c1']};--c2:{p['c2']}">'
