@@ -41,7 +41,7 @@ js = remplace(js, "function generique(nom, i) {", "function generique(nom, i) {\
 js = remplace(js, "async function vraisProduits(termes) {", "async function vraisProduits(termes) {\n    if (CFG.pro) return []; // Pro : pas de produits externes", "vraisProduits")
 js = remplace(js,
     "const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14) }) });\n      if (!res.ok) throw new Error(res.status);\n      const d = await res.json();",
-    "const d = CFG.demo ? await CFG.demo(x) : await (async () => {\n        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14), pharmacie: CFG.id || '' }) });\n        if (!res.ok) throw new Error(res.status); return res.json(); })();",
+    "const d = CFG.demo ? await CFG.demo(x, HIST) : await (async () => {\n        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14), pharmacie: CFG.id || '' }) });\n        if (!res.ok) throw new Error(res.status); return res.json(); })();",
     "appel API")
 i = js.find("  // ---------- pharmacies proches")
 if i < 0:
