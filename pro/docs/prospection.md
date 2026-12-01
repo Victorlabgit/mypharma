@@ -150,8 +150,25 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Relances (dans le même fil, tous segments)
-Relance 1 (J+5) :
+### Relances (dans le même fil)
+Relance 1 (J+5) — Groupements :
+
+Bonjour,
+
+Je me permets de revenir vers vous avec deux points qui intéressent souvent un groupement :
+– le panier moyen de vos pharmacies : la pharmacienne virtuelle propose des produits complémentaires quand le besoin le justifie ;
+– des opérations trade supplémentaires : vos marques partenaires mises en avant sur le site des officines et sur l'écran d'accueil des bornes.
+
+Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+
+Un échange de 15 minutes vous conviendrait-il ?
+
+Bien cordialement,
+Victor, My Pharma IA
+
+Pour ne plus recevoir nos messages, répondez simplement STOP.
+
+Relance 1 (J+5) — tous les autres segments :
 
 Bonjour,
 
@@ -164,7 +181,7 @@ Victor, My Pharma IA
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-Relance 2 (J+12) :
+Relance 2 (J+12) — tous segments :
 
 Bonjour,
 
