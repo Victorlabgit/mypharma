@@ -56,9 +56,10 @@ cd pro && python3 -m http.server 8000
 - **Borne matérielle** : revendue à l'officine 3 000 € HT, livrée et installée, payée à la commande (ou son propre écran). My Pharma IA n'avance ni ne loue aucun matériel.
 
 ## Pistes de prix (à valider sur le terrain)
-- Site : 69 €/mois (59 € avec engagement d'un an).
-- Borne : 99 €/mois de logiciel.
-- Pack site + borne : 149 €/mois.
+- Site : 99 €/mois.
+- Borne : 179 €/mois de logiciel.
+- Pack site + borne : 249 €/mois.
+- (Anciennes pistes : 69 / 99 / 149 €, revalorisées le 01/12/2026.)
 - Borne totem 22" vendue 3 000 € HT, livrée et installée (coût ≈ 2 330 €), payée à la commande.
 - Publicité des laboratoires sur les bornes et mises en avant sur les sites : 30 % reversés à l'officine.
 - Groupements : tarif réseau pour tous les adhérents.
