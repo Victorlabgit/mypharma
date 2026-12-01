@@ -1,6 +1,6 @@
 # Prospection My Pharma IA Pro
 
-Plan complet (stratégie par cible, Leclerc, scripts, calendrier) : https://claude.ai/artifact/Lh5bLp3A6HE8MicNxg7zT5 — les modèles d'e-mails de ce plan font foi.
+Plan complet (stratégie par cible, Leclerc, scripts, calendrier) : https://claude.ai/artifact/Lh5bLp3A6HE8MicNxg7zT5 — pour les e-mails, ce sont les modèles ci-dessous qui font foi (ceux du plan sont plus anciens).
 
 Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Feu vert donné par Victor le 01/12/2026. Première salve (10 groupements) envoyée le 01/12/2026 à la main ; la tâche planifiée prend le relais dès le 02/12/2026.**
 
@@ -21,23 +21,28 @@ Source « internet (liste de Victor) » : adresses publiques collectées par Vic
 - Une personne ne reçoit qu'un seul fil. Pas plus de 3 contacts par structure.
 - Nouveaux contacts (5 à 15/jour) uniquement depuis des sources publiques : site du groupement ou du labo (page contact, presse, partenaires), annuaires professionnels publics, communiqués. Email générique de préférence. Jamais d'email deviné. URL de la source dans la colonne source.
 
-## Modèles (validés par Victor le 01/12/2026 — à utiliser tels quels)
-Seuls changent : le nom de la structure, et pour les pharmacies en ligne la 1re phrase. Pas de mention « IA » dans les e-mails (choix de Victor). La ligne STOP est obligatoire.
+## Modèles (version du 01/12/2026 au soir, validée par Victor — à utiliser tels quels)
+Seuls changent : le nom de la structure, et pour les pharmacies en ligne la 1re phrase. Pas de mention « IA » dans les e-mails (choix de Victor). La ligne STOP est obligatoire. Les listes à puces s'écrivent avec un tiret long « – » en début de ligne.
+Chiffres autorisés : uniquement ceux ci-dessous (sourcés sur le site ou calcul affiché avec ses hypothèses). Jamais d'autre chiffre, jamais de client cité.
 
 ### 1. Groupements
-Objet : <Groupement> : un service digital clé en main pour vos adhérents
+Objet : <Groupement> : un renfort pour les comptoirs de vos adhérents
 
 Bonjour,
 
-Je me permets de vous écrire au sujet des services proposés aux officines du réseau <Groupement>.
+Vos adhérents vivent la même tension : des équipes difficiles à recruter (près de 15 000 postes non pourvus en officine), de nouvelles missions qui prennent du temps au comptoir, et des patients qui cherchent conseil en ligne, souvent chez des concurrents.
 
-My Pharma IA propose aux officines une pharmacienne virtuelle sur leur site et en borne tactile : elle conseille les patients sur les petits soucis du quotidien, les oriente vers le pharmacien quand il le faut, et met en avant les produits sélectionnés par l'officine, y compris des produits complémentaires quand c'est justifié.
+My Pharma IA propose aux officines une pharmacienne virtuelle sur leur site et en borne tactile : elle conseille les patients sur les petits soucis du quotidien, les oriente vers le pharmacien quand il le faut, et met en avant les produits de l'officine.
 
-Pour un groupement, c'est un service différenciant pour vos adhérents : à vos couleurs, avec un catalogue commun que chaque officine ajuste, et un tarif réseau.
+Pour votre réseau :
+– un panier moyen plus élevé dans vos pharmacies, grâce aux produits complémentaires proposés quand le besoin le justifie ;
+– des opérations trade supplémentaires : vos marques partenaires mises en avant sur le site des officines et sur l'écran d'accueil des bornes ;
+– un catalogue commun qui met en avant vos gammes, ajusté par chaque officine ;
+– un service différenciant pour vos adhérents, déployé une fois, à vos couleurs, avec un tarif réseau et un interlocuteur unique.
 
 Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 
-Pourrions-nous en parler quelques minutes avec la personne en charge des services aux adhérents ?
+Pourrions-nous en parler 15 minutes avec la personne en charge des services aux adhérents ?
 
 Bien cordialement,
 Victor, My Pharma IA
@@ -46,21 +51,24 @@ contact@mypharmaia.com
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
 ### 2. Pharmacies (onglets « Pharmacies (ta liste) » et « Pharmacies en ligne (Ordre) »)
-Objet : <Pharmacie> : une pharmacienne virtuelle pour vos patients, même quand vous êtes fermés
+Objet : <Pharmacie> : vos patients cherchent conseil quand vous êtes fermés
 
 Bonjour,
 
-Le soir et le week-end, vos patients cherchent un conseil en ligne et achètent souvent ailleurs.
+Un comptoir plein, une équipe difficile à compléter, et le soir vos patients cherchent conseil sur internet… puis achètent sur un site concurrent.
 
-My Pharma IA est une pharmacienne virtuelle qui conseille vos patients sur les petits soucis du quotidien et les oriente vers les produits de votre officine : sur votre site 24h/24 et, si vous le souhaitez, sur une borne tactile en pharmacie. Quand il le faut, elle les oriente vers le pharmacien.
+My Pharma IA est une pharmacienne virtuelle aux couleurs de votre officine, sur votre site 24h/24 et, si vous le souhaitez, sur une borne tactile en pharmacie. Elle répond aux petits soucis du quotidien, propose vos produits et oriente vers le pharmacien quand il le faut.
 
-Elle renforce votre équipe et vous aide à développer vos ventes, avec vos produits et vos marques.
+Ce que vous y gagnez :
+– des ventes conseillées le soir et le week-end, sur vos produits et pas ceux d'un concurrent ;
+– un panier plus complet quand le besoin le justifie, avec des produits complémentaires de votre catalogue ;
+– moins de questions courantes au comptoir, donc plus de temps pour la vaccination, les entretiens et le conseil.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie
+Offre de lancement : 69 € HT par mois pour le site. Avec un panier de 20 € et 30 % de marge, une douzaine de ventes par mois couvrent l'abonnement.
 
-Offre de lancement : 69 € HT par mois pour votre site, installation par une simple ligne de code.
+Démo et simulateur avec vos propres chiffres : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie#simulateur
 
-Seriez-vous disponible quelques minutes cette semaine pour en parler ?
+Seriez-vous disponible 10 minutes cette semaine pour en parler ?
 
 Bien cordialement,
 Victor, My Pharma IA
@@ -68,18 +76,21 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-Pharmacies en ligne (Ordre) : la 1re phrase devient « J'ai vu que votre officine vend aussi en ligne sur <nom du site>. » (puis le reste à l'identique).
+Pharmacies en ligne (Ordre) : la 1re phrase devient « Votre officine vend déjà en ligne sur <nom du site> : quand un visiteur hésite le soir, personne n'est là pour le conseiller, et il repart souvent ailleurs. » (puis le reste à l'identique).
 
 ### 3. Parapharmacies et grandes surfaces (rayon parapharmacie uniquement, jamais de médicament)
-Objet : <Enseigne> : un conseil parapharmacie disponible en permanence pour vos clients
+Objet : <Enseigne> : vos clients parapharmacie repartent sans conseil
 
 Bonjour,
 
-Je me permets de vous écrire au sujet de votre espace parapharmacie.
+Au rayon parapharmacie, un client qui hésite entre trois soins et ne trouve pas de conseiller disponible repart souvent les mains vides, ou achète en ligne.
 
-My Pharma IA est une conseillère virtuelle sur votre site et en borne tactile dans votre magasin : elle répond aux questions de vos clients sur les soins du quotidien (peau, bébé, solaire, hygiène) et les oriente vers les produits de votre rayon, y compris des produits complémentaires quand c'est justifié.
+My Pharma IA est une conseillère virtuelle, en borne tactile dans votre magasin et sur votre site : elle répond aux questions sur les soins du quotidien (peau, bébé, solaire, hygiène) et oriente vers les produits de votre rayon.
 
-Vos clients sont accompagnés même quand vos conseillers sont occupés, et vos gammes gagnent en visibilité.
+Ce que vous y gagnez :
+– un conseil disponible à tout moment, même quand vos conseillers sont occupés ;
+– des ventes complémentaires quand le besoin le justifie : une routine complète plutôt qu'un seul produit ;
+– plus de visibilité pour les gammes et les marques de votre rayon.
 
 Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
 
@@ -92,15 +103,18 @@ contact@mypharmaia.com
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
 ### 4. Laboratoires
-Objet : <Labo> : vos produits conseillés au moment où le patient décrit son besoin
+Objet : <Labo> : être recommandé au moment où le patient choisit
 
 Bonjour,
 
-Je me permets de vous écrire au sujet de la visibilité de vos gammes en officine.
+Devant le rayon conseil, le patient choisit souvent au hasard ou prend la marque la plus visible. Sans conseil au bon moment, une bonne gamme ne ressort pas.
 
-Sur les sites et les bornes des pharmacies équipées de My Pharma IA, la pharmacienne virtuelle conseille le patient puis lui présente les produits adaptés à son besoin.
+Sur le site et la borne d'une pharmacie équipée de My Pharma IA, la pharmacienne virtuelle écoute le besoin du patient puis présente les produits adaptés.
 
-Nous ouvrons des partenariats de mise en avant (rayon conseil, écran d'accueil des bornes) pour des marques de parapharmacie et de conseil, dans le respect des règles de publicité santé.
+Pour une marque :
+– être proposée au moment précis où le besoin est exprimé ;
+– une visibilité sur l'écran d'accueil des bornes et dans le rayon conseil ;
+– dans le respect des règles de publicité santé.
 
 Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
 
@@ -113,15 +127,18 @@ contact@mypharmaia.com
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
 ### 5. Plateformes et partenaires (logiciels d'officine, distributeurs, agences web santé)
-Objet : My Pharma IA : un partenariat pour vos clients pharmaciens ?
+Objet : My Pharma IA : un service de plus à proposer à vos clients pharmaciens
 
 Bonjour,
 
-Vous accompagnez des pharmacies au quotidien. Nous leur proposons un service complémentaire.
+Vos clients pharmaciens font face à la même équation : des équipes difficiles à recruter et des patients qui cherchent conseil en ligne, souvent ailleurs que chez eux.
 
 My Pharma IA est une pharmacienne virtuelle sur le site et en borne tactile des officines : elle conseille les patients, les oriente vers le pharmacien quand il le faut, et met en avant les produits de l'officine.
 
-Nous cherchons des partenaires pour la proposer à leurs clients, sous forme de recommandation, de revente ou d'intégration.
+Pour vous :
+– une offre complémentaire à proposer à votre base de pharmacies ;
+– recommandation, revente ou intégration, selon votre modèle ;
+– une installation légère : une ligne de code sur le site, aucune connexion au logiciel de caisse.
 
 Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
 
@@ -138,7 +155,9 @@ Relance 1 (J+5) :
 
 Bonjour,
 
-Je me permets de revenir vers vous : la démo prend une minute (https://pro.mypharmaia.com). Un échange de quelques minutes vous conviendrait-il ?
+Je me permets de revenir vers vous avec un outil concret : le simulateur estime en une minute ce que la pharmacienne virtuelle peut rapporter à un point de vente, avec ses propres chiffres (fréquentation, panier, marge) : https://pro.mypharmaia.com/#simulateur
+
+Un échange de 10 minutes vous conviendrait-il ?
 
 Bien cordialement,
 Victor, My Pharma IA
@@ -149,7 +168,7 @@ Relance 2 (J+12) :
 
 Bonjour,
 
-Dernier message de ma part : si le sujet vous intéresse plus tard, il suffit de répondre à cet e-mail.
+Dernier message de ma part. Si le conseil hors horaires ou la charge au comptoir deviennent un sujet pour vous, il suffit de répondre à cet e-mail.
 
 Bien cordialement,
 Victor, My Pharma IA
