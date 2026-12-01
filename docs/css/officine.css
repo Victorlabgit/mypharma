@@ -174,7 +174,7 @@
   .rayon__tete{background:rgba(255,255,255,.88);border-radius:14px 14px 0 0;padding:8px 10px 6px;margin-bottom:-1px}
 }
 @media (prefers-reduced-motion:reduce){.carte3d,.carte3d__reflet,.objet3d,.lea-wrap,.neon .croix{animation:none}.prod{animation:none;opacity:1;transform:none}}
-@media (max-width:600px){.ctrl__bas{gap:12px}.lien-mini{font-size:11px;letter-spacing:.03em;white-space:nowrap}.son span{display:none}.son svg{width:20px;height:20px}}
+@media (max-width:600px){.ctrl__bas{gap:12px}.lien-mini{font-size:11px;letter-spacing:.03em;white-space:nowrap}}
 
 /* Rayon : jusqu'à 4 produits + accès au rayon complet */
 .prod:nth-child(4){animation-delay:.36s}
@@ -217,3 +217,11 @@
 @media (prefers-reduced-motion:reduce){.micro__ondes i{animation:none;height:12px}.micro[data-etat="ecoute"]{animation:none}}
 @media (max-width:600px){.micro{padding:0 12px 0 10px;font-size:13px}.micro[data-etat="pause"] .micro__txt,.micro[data-etat="coupe"] .micro__txt{max-width:74px;overflow:hidden;text-overflow:ellipsis}}
 @media (max-width:600px){.micro[data-etat="ecoute"] .micro__ondes{display:none}}
+/* ---------- bouton voix : posé sur le comptoir, à droite de la pharmacienne */
+.son{position:absolute;left:calc(50% + min(15vw,190px));bottom:calc(29% + 10px);z-index:6;display:inline-flex;align-items:center;gap:8px;
+  background:#fff;color:#1f5c44;border:1.5px solid #cfe3d8;border-radius:30px;padding:9px 16px 9px 12px;font:600 14px Inter,sans-serif;cursor:pointer;
+  box-shadow:0 8px 22px rgba(31,60,45,.18);transition:background .2s,color .2s,transform .2s}
+.son:hover{transform:translateY(-2px)}
+.son svg{width:20px;height:20px}
+.son.off{background:#a14a3c;color:#fff;border-color:#a14a3c}
+@media (max-width:600px){.son{left:auto;right:10px;padding:7px 12px 7px 10px;font-size:12.5px}.son svg{width:17px;height:17px}}

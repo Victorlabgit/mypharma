@@ -603,6 +603,7 @@ def build_home():
   </div>
   <div class="lea-wrap">{LEA_SVG}</div>
   {affiche_scene()}
+  <button type="button" class="son" id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="ondes" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="barre" d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Voix activée</span></button>
   <div class="comptoir" aria-hidden="true"><div class="comptoir__plateau"></div></div>
   <div class="deco deco--1" aria-hidden="true"></div><div class="deco deco--2" aria-hidden="true"></div><div class="deco deco--plante" aria-hidden="true"></div>
 
@@ -633,7 +634,6 @@ def build_home():
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l16-8-6 16-2.5-6.5z" fill="currentColor"/></svg></button>
     </form>
     <div class="ctrl__bas">
-      <button type="button" class="lien-mini son" id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="ondes" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="barre" d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Voix activée</span></button>
       <button type="button" class="lien-mini" id="reset">↺ Nouvelle visite</button>
       <button type="button" class="lien-mini" id="ouvrir">Pharmacies proches ›</button>
     </div>
