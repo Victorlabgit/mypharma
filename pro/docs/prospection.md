@@ -2,7 +2,7 @@
 
 Plan complet (stratégie par cible, Leclerc, scripts, calendrier) : https://claude.ai/artifact/Lh5bLp3A6HE8MicNxg7zT5 — les modèles d'e-mails de ce plan font foi.
 
-Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Feu vert donné par Victor le 01/12/2026 : premiers envois le mercredi 02/12/2026.**
+Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Feu vert donné par Victor le 01/12/2026. Première salve (10 groupements) envoyée le 01/12/2026 à la main ; la tâche planifiée prend le relais dès le 02/12/2026.**
 
 ## Tableau de suivi
 Google Sheet « Prospection My Pharma IA » (Drive de victor.andre.wagner@gmail.com) :
@@ -21,15 +21,17 @@ Source « internet (liste de Victor) » : adresses publiques collectées par Vic
 - Une personne ne reçoit qu'un seul fil. Pas plus de 3 contacts par structure.
 - Nouveaux contacts (5 à 15/jour) uniquement depuis des sources publiques : site du groupement ou du labo (page contact, presse, partenaires), annuaires professionnels publics, communiqués. Email générique de préférence. Jamais d'email deviné. URL de la source dans la colonne source.
 
-## Modèles (validés par Victor le 01/12/2026 — texte exact, seuls [crochets] et la 1re phrase changent)
+## Modèles (validés par Victor le 01/12/2026 — à utiliser tels quels)
+Seuls changent : le nom de la structure, et pour les pharmacies en ligne la 1re phrase. Pas de mention « IA » dans les e-mails (choix de Victor). La ligne STOP est obligatoire.
 
-### Groupement
+### 1. Groupements
 Objet : <Groupement> : un service digital clé en main pour vos adhérents
+
 Bonjour,
 
 Je me permets de vous écrire au sujet des services proposés aux officines du réseau <Groupement>.
 
-My Pharma IA propose aux officines une pharmacienne virtuelle (IA) sur leur site et en borne tactile : elle conseille les patients sur les petits soucis du quotidien, les oriente vers le pharmacien quand il le faut, et met en avant les produits sélectionnés par l'officine, y compris des produits complémentaires quand c'est justifié.
+My Pharma IA propose aux officines une pharmacienne virtuelle sur leur site et en borne tactile : elle conseille les patients sur les petits soucis du quotidien, les oriente vers le pharmacien quand il le faut, et met en avant les produits sélectionnés par l'officine, y compris des produits complémentaires quand c'est justifié.
 
 Pour un groupement, c'est un service différenciant pour vos adhérents : à vos couleurs, avec un catalogue commun que chaque officine ajuste, et un tarif réseau.
 
@@ -43,12 +45,12 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Pharmacie (ta liste et pharmacies en ligne de l'Ordre)
+### 2. Pharmacies (onglets « Pharmacies (ta liste) » et « Pharmacies en ligne (Ordre) »)
 Objet : <Pharmacie> : une pharmacienne virtuelle pour vos patients, même quand vous êtes fermés
+
 Bonjour,
 
 Le soir et le week-end, vos patients cherchent un conseil en ligne et achètent souvent ailleurs.
-(Pharmacies en ligne : remplacer cette 1re phrase par « J'ai vu que votre officine vend aussi en ligne sur <nom du site>. »)
 
 My Pharma IA est une pharmacienne virtuelle qui conseille vos patients sur les petits soucis du quotidien et les oriente vers les produits de votre officine : sur votre site 24h/24 et, si vous le souhaitez, sur une borne tactile en pharmacie. Quand il le faut, elle les oriente vers le pharmacien.
 
@@ -66,8 +68,11 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Parapharmacie et grande surface (rayon parapharmacie uniquement, jamais de médicament)
+Pharmacies en ligne (Ordre) : la 1re phrase devient « J'ai vu que votre officine vend aussi en ligne sur <nom du site>. » (puis le reste à l'identique).
+
+### 3. Parapharmacies et grandes surfaces (rayon parapharmacie uniquement, jamais de médicament)
 Objet : <Enseigne> : un conseil parapharmacie disponible en permanence pour vos clients
+
 Bonjour,
 
 Je me permets de vous écrire au sujet de votre espace parapharmacie.
@@ -86,8 +91,9 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Laboratoire
+### 4. Laboratoires
 Objet : <Labo> : vos produits conseillés au moment où le patient décrit son besoin
+
 Bonjour,
 
 Je me permets de vous écrire au sujet de la visibilité de vos gammes en officine.
@@ -106,8 +112,9 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Plateforme et partenaire (logiciels d'officine, distributeurs, agences web santé)
+### 5. Plateformes et partenaires (logiciels d'officine, distributeurs, agences web santé)
 Objet : My Pharma IA : un partenariat pour vos clients pharmaciens ?
+
 Bonjour,
 
 Vous accompagnez des pharmacies au quotidien. Nous leur proposons un service complémentaire.
@@ -126,8 +133,9 @@ contact@mypharmaia.com
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-### Relances (dans le même fil)
-R1 (J+5) :
+### Relances (dans le même fil, tous segments)
+Relance 1 (J+5) :
+
 Bonjour,
 
 Je me permets de revenir vers vous : la démo prend une minute (https://pro.mypharmaia.com). Un échange de quelques minutes vous conviendrait-il ?
@@ -137,7 +145,8 @@ Victor, My Pharma IA
 
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
-R2 (J+12) :
+Relance 2 (J+12) :
+
 Bonjour,
 
 Dernier message de ma part : si le sujet vous intéresse plus tard, il suffit de répondre à cet e-mail.
