@@ -4,7 +4,7 @@ Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche p
 
 ## Tableau de suivi
 Google Sheet « Prospection My Pharma IA » (Drive de victor.andre.wagner@gmail.com) :
-https://docs.google.com/spreadsheets/d/1Lewfg-hxX0L_FNUUmvS25GWju29R8UG1RUEiVz9wnfU/edit
+https://docs.google.com/spreadsheets/d/196vA7HbjZkVXyAyeBibenVya7j2GSGb6mwJyU09Tju4/edit
 
 Colonnes : segment, structure, contact, email, type_adresse, site, source, statut, date_envoi, relance_1, relance_2, reponse, notes.
 
