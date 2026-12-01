@@ -4,12 +4,12 @@ Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche p
 
 ## Tableau de suivi
 Google Sheet « Prospection My Pharma IA » (Drive de victor.andre.wagner@gmail.com) :
-https://docs.google.com/spreadsheets/d/1takYEk3cMF03EoTtzCgGpgLP5xAWWJICAi3jmW51uOs/edit
+https://docs.google.com/spreadsheets/d/1Lewfg-hxX0L_FNUUmvS25GWju29R8UG1RUEiVz9wnfU/edit
 
 Colonnes : segment, structure, contact, email, type_adresse, site, source, statut, date_envoi, relance_1, relance_2, reponse, notes.
 
 Statuts : à enrichir → à contacter → contacté → relancé 1 → relancé 2 → sans réponse (clos) ; ou intéressé / démo prévue / client / refus / désinscrit.
-« en attente (origine à confirmer) » : liste fournie par Victor, **jamais envoyée** tant que Victor n'a pas confirmé que ces contacts n'ont pas été pris dans des fichiers d'un employeur ou d'un groupement.
+Source « internet (liste de Victor) » : adresses publiques collectées par Victor, prêtes à contacter.
 
 ## Envois
 - Depuis **contact@mypharmaia.com** (adresse configurée dans Gmail, « Envoyer en tant que »). Vérifier le compte et l'expéditeur avant chaque envoi. Libellé Gmail « prospection pro » sur chaque fil.
