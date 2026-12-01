@@ -4,9 +4,10 @@ Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche p
 
 ## Tableau de suivi
 Google Sheet « Prospection My Pharma IA » (Drive de victor.andre.wagner@gmail.com) :
-https://docs.google.com/spreadsheets/d/196vA7HbjZkVXyAyeBibenVya7j2GSGb6mwJyU09Tju4/edit
+https://docs.google.com/spreadsheets/d/1YuE7wXH6zW9YzmKY2i2oloai9Q-RzVFfDiyb006n1bw/edit
 
-Colonnes : segment, structure, contact, email, type_adresse, site, source, statut, date_envoi, relance_1, relance_2, reponse, notes.
+Onglets : Synthèse, Groupements, Parapharmacies & GMS, Labos, Pharmacies en ligne (Ordre), Pharmacies (ta liste), Plateformes & partenaires. Colonnes : Segment, Structure, Ville / Dép., Région, E-mail, Type d'adresse, Site, Source, Statut, Date envoi, Relance 1, Relance 2, Réponse, Notes. Un e-mail n'apparaît qu'une fois dans tout le classeur.
+Priorité d'envoi : Groupements → Parapharmacies & GMS → Pharmacies en ligne (Ordre) → Pharmacies (ta liste) → Labos. Leclerc et GMS : parapharmacie uniquement, jamais de médicaments.
 
 Statuts : à enrichir → à contacter → contacté → relancé 1 → relancé 2 → sans réponse (clos) ; ou intéressé / démo prévue / client / refus / désinscrit.
 Source « internet (liste de Victor) » : adresses publiques collectées par Victor, prêtes à contacter.
