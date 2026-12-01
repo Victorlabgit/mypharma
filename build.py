@@ -623,8 +623,10 @@ def build_home():
     <div id="vous" class="vous"></div>
     <div class="puces" id="puces">{chips_html}</div>
     <form id="f" class="saisie" autocomplete="off">
-      <button id="micro" type="button" class="micro" title="Couper l'écoute" aria-label="Écoute du micro (activer ou couper)" hidden>
-        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></button>
+      <button id="micro" type="button" class="micro" data-etat="attente" aria-live="polite" hidden>
+        <span class="micro__ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0014 0M12 18v3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path class="micro__barre" d="M4 4l16 16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></span>
+        <span class="micro__ondes" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+        <span class="micro__txt">Parler</span></button>
       <label class="sr" for="q">Décrivez ce que vous ressentez</label>
       <input id="q" placeholder="Décrivez ce que vous ressentez…" enterkeyhint="send" maxlength="600">
       <button id="envoi" type="submit" class="envoi" aria-label="Envoyer">

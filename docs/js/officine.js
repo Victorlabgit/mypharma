@@ -295,36 +295,57 @@
   const SR = window.SpeechRecognition || window.webkitSpeechRecognition, micro = $('micro');
   if (SR) {
     const r = new SR(); r.lang = 'fr-FR'; r.interimResults = true; r.continuous = false;
-    let ecoute = true, actif = false, fin = '', bloque = false;
+    let ecoute = true, actif = false, fin = '', bloque = false, entend = false, demarre = false;
     try { ecoute = localStorage.getItem('mp-ecoute') !== '0'; } catch (_) {}
     micro.hidden = false;
-    const majMicro = () => { micro.classList.toggle('on', ecoute && actif); micro.classList.toggle('coupe', !ecoute);
-      micro.title = ecoute ? "Couper l'écoute" : "Réactiver l'écoute"; micro.setAttribute('aria-pressed', String(ecoute)); };
+    // États du bouton : un texte clair + une couleur, mis à jour en continu
+    const ETATS = {
+      ecoute:  ["Je vous écoute", "Le micro est ouvert : parlez. Touchez pour couper le micro."],
+      entend:  ["Je vous entends…", "Vous parlez : la question part toute seule quand vous vous arrêtez."],
+      pause:   ["Elle répond…", "Micro en pause pendant la réponse. Touchez pour l'interrompre et parler."],
+      coupe:   ["Micro coupé", "Le micro est coupé. Touchez pour parler à la pharmacienne."],
+      attente: ["Parler", "Touchez pour parler à la pharmacienne (votre navigateur demandera l'accès au micro)."],
+    };
+    const etat = () => !ecoute ? 'coupe' : actif ? (entend ? 'entend' : 'ecoute') : !demarre || bloque ? 'attente' : (occupe || parleEnCours) ? 'pause' : 'ecoute';
+    const majMicro = () => {
+      const e = etat(); if (micro.dataset.etat === e) return;
+      micro.dataset.etat = e; micro.querySelector('.micro__txt').textContent = ETATS[e][0];
+      micro.title = ETATS[e][1]; micro.setAttribute('aria-label', ETATS[e][0] + '. ' + ETATS[e][1]);
+      micro.setAttribute('aria-pressed', String(e === 'ecoute' || e === 'entend'));
+    };
+    setInterval(majMicro, 250);
     const demarrer = () => {
       if (!ecoute || bloque || actif || occupe || parleEnCours || document.hidden) return;
-      try { fin = ''; r.start(); actif = true; majMicro(); if (!$('vous').textContent || /écoute/.test($('vous').textContent)) $('vous').textContent = 'Je vous écoute… parlez quand vous voulez.'; } catch (_) {}
+      try { fin = ''; entend = false; r.start(); actif = true; demarre = true; majMicro(); if (!$('vous').textContent || /écoute|micro/i.test($('vous').textContent)) $('vous').textContent = ''; } catch (_) {}
     };
-    const arreter = () => { if (actif) { try { r.abort(); } catch (_) {} } actif = false; majMicro(); };
+    const arreter = () => { if (actif) { try { r.abort(); } catch (_) {} } actif = false; entend = false; majMicro(); };
     window.__pauseEcoute = arreter;
     window.__reprendreEcoute = () => setTimeout(demarrer, 400);
-    r.onresult = e => { let part = ''; for (let i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript + ' '; else part += e.results[i][0].transcript; } $('vous').textContent = '« ' + (fin + part).trim() + ' »'; };
+    r.onspeechstart = () => { entend = true; majMicro(); };
+    r.onspeechend = () => { entend = false; majMicro(); };
+    r.onresult = e => { entend = true; let part = ''; for (let i = e.resultIndex; i < e.results.length; i++) { if (e.results[i].isFinal) fin += e.results[i][0].transcript + ' '; else part += e.results[i][0].transcript; } $('vous').textContent = '« ' + (fin + part).trim() + ' »'; };
     r.onerror = e => {
-      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { bloque = true; $('vous').textContent = "Touchez l'écran ou le micro pour autoriser l'écoute (ou écrivez votre question)."; }
+      if (e.error === 'not-allowed' || e.error === 'service-not-allowed') { bloque = true; demarre = false; $('vous').textContent = "Le micro n'est pas autorisé : touchez « Parler » puis acceptez, ou écrivez votre question."; }
     };
     r.onend = async () => {
-      actif = false; majMicro();
+      actif = false; entend = false; majMicro();
       const t = fin.trim(); fin = '';
       if (t && ecoute) { await repondre(t); if (!son || !parleEnCours) window.__reprendreEcoute(); }
       else window.__reprendreEcoute();
     };
+    const memo = v => { try { localStorage.setItem('mp-ecoute', v ? '1' : '0'); } catch (_) {} };
     micro.addEventListener('click', () => {
-      bloque = false; ecoute = !ecoute; try { localStorage.setItem('mp-ecoute', ecoute ? '1' : '0'); } catch (_) {}
-      track('ecoute-toggle', { on: ecoute ? 'oui' : 'non' });
-      if (ecoute) { taire(); $('vous').textContent = ''; demarrer(); } else { arreter(); $('vous').textContent = 'Écoute coupée. Touchez le micro pour la réactiver.'; }
+      const e = etat(); bloque = false;
+      if (e === 'ecoute' || e === 'entend') {          // micro ouvert → on le coupe
+        ecoute = false; memo(false); arreter(); $('vous').textContent = 'Micro coupé. Touchez « Micro coupé » pour reparler, ou écrivez.';
+      } else {                                          // coupé, en attente ou pendant la réponse → on parle
+        ecoute = true; memo(true); taire(); $('vous').textContent = ''; setTimeout(demarrer, 150);
+      }
+      track('ecoute-toggle', { on: ecoute ? 'oui' : 'non', depuis: e });
       majMicro();
     });
     // 1re interaction : autorise le micro et la voix (règles des navigateurs)
-    const premiere = () => { bloque = false; demarrer(); };
+    const premiere = ev => { if (ev && ev.target && ev.target.closest && ev.target.closest('#micro')) return; bloque = false; demarrer(); };
     document.addEventListener('pointerdown', premiere, { once: true });
     document.addEventListener('keydown', premiere, { once: true });
     document.addEventListener('visibilitychange', () => { if (document.hidden) arreter(); else window.__reprendreEcoute(); });
