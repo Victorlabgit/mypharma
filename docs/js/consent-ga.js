@@ -66,7 +66,7 @@
     if (bar) return;
     bar = document.createElement("div");
     bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Cookies");
-    bar.style.cssText = "position:fixed;left:16px;bottom:16px;z-index:2147483000;max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;" +
+    bar.style.cssText = "position:fixed;" + "left:16px;" + (document.body.classList.contains("accueil") && innerWidth > 900 ? "bottom:180px;width:300px;" : "bottom:16px;") + "z-index:2147483000;max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;" +
       "background:" + K.bg + ";color:" + K.fg + ";font-family:" + K.font + ";font-size:" + K.size + ";line-height:1.45;font-weight:400;" +
       "border:1px solid " + K.border + ";border-radius:" + K.radius + ";box-shadow:" + K.shadow + ";padding:12px 14px;text-align:left";
     var p = document.createElement("div"); p.textContent = T.msg + " ";

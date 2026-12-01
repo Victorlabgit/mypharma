@@ -15,6 +15,84 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "comment-mieux-dormir",
+    "title": "Comment mieux dormir : conseils et quand consulter",
+    "h1": "Comment mieux dormir ? Les bons réflexes et quand consulter",
+    "description": "Comment mieux dormir ? Horaires réguliers, pas de café après 16 h, écrans coupés le soir, chambre fraîche et sombre, et les signes qui doivent faire consulter.",
+    "date": "2026-12-01",
+    "category": "Sommeil & bien-être",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/comment-mieux-dormir.jpg",
+    "answer": """<p>Pour mieux dormir, couchez-vous et levez-vous à heures régulières, évitez café, thé et sodas après 16 h et l'alcool le soir, coupez les écrans bien avant le coucher et gardez une chambre sombre, calme, entre 18 et 20 °C. Si le sommeil ne vient pas, levez-vous pour une activité calme. Consultez si les nuits difficiles reviennent plusieurs fois par semaine depuis plusieurs semaines.</p>""",
+    "body": """
+<p>Difficulté à s'endormir, réveils au milieu de la nuit, fatigue au lever : se demander <strong>comment mieux dormir</strong> est très courant. Santé.fr indique qu'un Français sur trois se plaint d'insomnie et que l'insomnie chronique touche près de 20 % de la population. Bonne nouvelle : dans beaucoup de cas, quelques habitudes simples, appelées « hygiène du sommeil », suffisent à améliorer les nuits. Voici les conseils de Santé.fr et du Vidal, et les signes qui doivent amener à consulter.</p>
+
+<h2>Insomnie passagère ou chronique : de quoi parle-t-on ?</h2>
+<p>Santé.fr distingue deux situations :</p>
+<ul>
+  <li>l'<strong>insomnie aiguë</strong> (ou passagère), qui dure d'une nuit à quelques semaines, souvent liée à un stress, un bruit, un déménagement, une douleur ;</li>
+  <li>l'<strong>insomnie chronique</strong>, quand les troubles surviennent au moins 3 nuits par semaine pendant au moins 3 mois.</li>
+</ul>
+<p>Ce qui compte, ce n'est pas seulement le nombre d'heures dormies, mais les conséquences dans la journée : fatigue, difficultés de concentration, irritabilité, troubles de la mémoire. Parmi les causes fréquentes, Santé.fr cite l'anxiété et le stress, le bruit, les ronflements du conjoint, les douleurs, une literie inadaptée ou un excès de caféine ou d'alcool.</p>
+
+<h2>Les habitudes de la journée qui préparent la nuit</h2>
+<ul>
+  <li><strong>Des horaires réguliers</strong> : se coucher et se lever à peu près à la même heure, y compris le week-end, aide l'horloge biologique.</li>
+  <li><strong>La lumière du jour le matin</strong> : le Vidal conseille de s'exposer à la lumière naturelle dès le lever.</li>
+  <li><strong>Du sport, mais pas trop tard</strong> : l'activité physique dans la journée favorise le sommeil ; Santé.fr et le Vidal conseillent d'éviter le sport après 20 h.</li>
+  <li><strong>Pas d'excitants l'après-midi</strong> : café, thé, sodas caféinés et boissons énergisantes sont à éviter après 16 h. Le soir, évitez aussi l'alcool, qui perturbe le sommeil, et le tabac.</li>
+  <li><strong>Une sieste courte</strong> : une vingtaine de minutes en début d'après-midi peut aider ; au-delà de 30 minutes ou trop tard, elle risque de gêner la nuit suivante.</li>
+</ul>
+
+<h2>Le soir : écrans, dîner et rituel du coucher</h2>
+<ul>
+  <li><strong>Couper les écrans</strong> : le Vidal recommande d'éviter téléphone, tablette et ordinateur dans l'heure et demie qui précède le coucher, et de ne pas regarder la télévision au lit.</li>
+  <li><strong>Dîner léger</strong>, ni trop copieux ni trop tard.</li>
+  <li><strong>Un rituel calme</strong> : lecture, musique douce, bain tiède. Santé.fr et le Vidal citent aussi une tisane ou un bol de lait pour leur effet relaxant ; une {{lien:Amazon tisane tilleul verveine|tisane tilleul-verveine}} peut faire partie de ce rituel, sans en attendre un effet sur le sommeil lui-même.</li>
+  <li><strong>Se coucher quand le sommeil arrive</strong> : bâillements, paupières lourdes, nuque qui se relâche. Santé.fr conseille de ne pas lutter contre ces signaux.</li>
+</ul>
+
+<h2>Une chambre qui aide à dormir</h2>
+<ul>
+  <li><strong>Température</strong> : entre 18 et 20 °C, selon Santé.fr et le Vidal. Aérez la pièce chaque jour.</li>
+  <li><strong>Obscurité</strong> : le Vidal conseille de faire le noir, l'obscurité favorisant la sécrétion de mélatonine, l'hormone du sommeil. Si vous ne pouvez pas occulter la fenêtre, un {{lien:Amazon masque de nuit|masque de nuit occultant}} est une solution simple.</li>
+  <li><strong>Calme</strong> : rue bruyante, voisins, ronflements ? Des {{lien:Amazon bouchons oreilles mousse|bouchons d'oreilles en mousse}} peuvent limiter le bruit.</li>
+  <li><strong>Literie</strong> : un lit ni trop mou ni trop dur, un oreiller adapté.</li>
+  <li><strong>Pas de réveil sous les yeux</strong> : le Vidal rappelle que regarder l'heure trop souvent entretient l'insomnie.</li>
+</ul>
+<p>Ces accessoires sont regroupés dans le rayon <a href="/rayon/mal-dormir-sommeil/">mal dormir et sommeil</a>. Si c'est un rhume qui vous gâche les nuits en ce moment, voyez aussi nos conseils pour <a href="/journal/mal-de-gorge-que-faire.html">soulager un mal de gorge</a>.</p>
+
+<h2>Et si on ne s'endort pas ?</h2>
+<p>Inutile de rester à tourner dans son lit en regardant l'heure : le Vidal conseille de se lever et d'avoir une activité calme (lire, écouter de la musique douce), puis de retourner se coucher quand le sommeil revient.</p>
+<p>Plantes, compléments alimentaires, somnifères : <strong>ne vous traitez pas seul</strong>. Santé.fr rappelle que les somnifères ne doivent jamais être pris sans avis médical, qu'ils exposent à une accoutumance et à une dépendance, et que leur durée doit rester courte. Le Vidal souligne que les remèdes à base de plantes n'ont pas de preuve scientifique solide d'efficacité. Avant tout produit, même vendu sans ordonnance, demandez conseil à votre pharmacien, surtout en cas de grossesse, d'allaitement, de traitement en cours ou chez l'enfant, et respectez la notice. Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a> pour préparer cet échange.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Parlez-en à votre médecin traitant, selon les critères du Vidal et de Santé.fr, si :</p>
+<ul>
+  <li>vous dormez mal <strong>plus de trois fois par semaine depuis plus de trois semaines</strong>, ou si les bons réflexes et l'automédication n'apportent pas d'amélioration au bout de quelques jours ;</li>
+  <li>vous vous réveillez fatigué ou êtes <strong>somnolent dans la journée</strong> (attention au volant) ;</li>
+  <li>vous <strong>ronflez fort</strong>, avec maux de tête au réveil : ce sont des signes possibles d'apnée du sommeil ;</li>
+  <li>vous avez des impatiences ou des mouvements des jambes la nuit ;</li>
+  <li>les troubles sont apparus avec un <strong>nouveau médicament</strong> ;</li>
+  <li>vous vous réveillez très tôt sans pouvoir vous rendormir, vous vous sentez triste, anxieux ou sans énergie : les troubles du sommeil peuvent révéler une dépression, qui se soigne.</li>
+</ul>
+<p>Si vous avez des idées noires, appelez le <strong>3114</strong> (numéro national de prévention du suicide, 24 h/24). En cas d'urgence, appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Combien de temps avant de dormir faut-il arrêter les écrans ?", "<p>Le Vidal recommande d'éviter les écrans dans l'heure et demie qui précède le coucher, et de ne pas regarder la télévision au lit.</p>"),
+        ("Quelle est la bonne température pour dormir ?", "<p>Santé.fr et le Vidal conseillent une chambre entre 18 et 20 °C, aérée chaque jour, calme et sombre.</p>"),
+        ("Que faire quand on n'arrive pas à se rendormir ?", "<p>Plutôt que de rester au lit à regarder l'heure, levez-vous pour une activité calme (lecture, musique douce) et recouchez-vous dès que le sommeil revient.</p>"),
+        ("La sieste empêche-t-elle de bien dormir ?", "<p>Pas si elle est courte : une vingtaine de minutes en début d'après-midi. Une sieste de plus de 30 minutes ou trop tardive peut gêner l'endormissement le soir.</p>"),
+        ("Peut-on prendre un somnifère sans ordonnance ?", "<p>Santé.fr rappelle de ne jamais prendre de somnifère sans avis médical. Pour tout produit en vente libre (plantes, compléments), demandez conseil à votre pharmacien et lisez la notice ; si les troubles persistent, consultez votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : insomnie", "https://www.sante.fr/insomnie"),
+        ("Vidal : quelques conseils pour bien dormir", "https://www.vidal.fr/maladies/psychisme/insomnie/que-faire.html"),
+        ("Santé publique France : sommeil, les enjeux de santé", "https://www.santepubliquefrance.fr/sommeil/les-enjeux-de-sante"),
+    ],
+},
+{
     "slug": "brulure-legere-que-faire",
     "title": "Brûlure légère : que faire et quand consulter ?",
     "h1": "Brûlure légère : que faire tout de suite et quand consulter ?",

@@ -23,6 +23,7 @@ Site français de santé du quotidien https://mypharmaia.com : une « pharmacien
 - Domaine chez IONOS ; DNS : GitHub Pages, Forward Email, Brevo (brevo-code, DKIM brevo1/brevo2, _dmarc p=none).
 - Adresse postale (pied d'e-mails) : 257 Rue du Faubourg Saint-Honoré, 75008 Paris.
 - Dossier social/ : visuels réseaux (profil, couvertures, posts programmés).
+- boutique.py (30/11) : bannières pub affiliées (PROMOS, avec dates de début/fin ; bandeau du haut sur toutes les pages, affiche dans l'officine, carrousels accueil/rayon/guides/journal/articles) et boutique /rayon/ (141 produits = catalogue.py + EXTRA, filtres par univers + recherche ; docs/js/boutique.js). Jamais de médicament, ni de prix/remise inventés ; une opération commerciale (Black Friday, soldes) seulement si vérifiée chez le marchand, avec dates.
 
 ## Comptes (aucun secret ici)
 - Brevo dédié : contact@mypharmaia.com (gratuit 300 e-mails/j) ; liste « My Pharma IA — La Lettre » (#3), 1 contact de test seulement ; modèles « La Lettre — confirmation » et « La Lettre — bienvenue ».
@@ -51,6 +52,7 @@ Site français de santé du quotidien https://mypharmaia.com : une « pharmacien
 - Les tâches qui utilisent le navigateur intégré exigent l'ordinateur allumé avec l'app Claude ouverte.
 
 ## Reste à faire
+- Bannières : dès qu'un programme Awin est validé, ajouter sa bannière dans PROMOS (lien = clé Awin de LINKS) — consigne ajoutée à la tâche Affiliations.
 - TikTok (en cours) : Victor doit résoudre le puzzle CAPTCHA et cliquer « J'ai compris » (nouvelles conditions) sur tiktok.com. Ensuite Claude : renommer @roasting_chicken → @mypharmaia, nom « My Pharma IA », photo = logo, bio « Votre pharmacienne virtuelle (IA) », créer et programmer 3 vidéos/semaine (15–25 s, 9:16 : situation type → 3 bons réflexes sourcés → quand consulter → « Posez votre question sur mypharmaia.com » ; label « contenu généré par IA » activé ; pas de faux clients), puis ajouter TikTok My Pharma IA à la tâche « Réseaux sociaux — production hebdo » (+ PLAYBOOK de mon-qg).
 - Victor : appeler TradeTracker ; être connecté au Brevo My Pharma IA avant chaque mercredi matin ; créer le compte Umami gratuit ; saisir ses coordonnées bancaires sur Awin à la 1re validation.
 - Claude : Umami (après création du compte, mettre UMAMI_ID) ; optionnel : bannière LinkedIn, Bing Webmaster Tools, sources officielles des 7 rayons beauté, marques de pharmacie dans le rayon Open Beauty Facts.
