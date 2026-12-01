@@ -43,6 +43,7 @@ js = remplace(js,
     "const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14) }) });\n      if (!res.ok) throw new Error(res.status);\n      const d = await res.json();",
     "const d = CFG.demo ? await CFG.demo(x, HIST) : await (async () => {\n        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14), pharmacie: CFG.id || '' }) });\n        if (!res.ok) throw new Error(res.status); return res.json(); })();",
     "appel API")
+js = remplace(js, "const direBonjour = () => { if (bonjourDit", "const direBonjour = () => { if (CFG.pro) return; // Pro : bonjour géré par pro.js (borne : après « Commencer » ; site : par le widget)\n    if (bonjourDit", "bonjour oral")
 i = js.find("  // ---------- pharmacies proches")
 if i < 0:
     sys.exit("[build_pro] repère « pharmacies proches » introuvable")
