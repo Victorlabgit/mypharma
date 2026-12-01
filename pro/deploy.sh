@@ -6,7 +6,7 @@ CIBLE="${1:?dossier du clone mypharma-pro}"
 ICI="$(cd "$(dirname "$0")" && pwd)"
 python3 "$ICI/build_pro.py"
 find "$CIBLE" -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
-cp -r "$ICI/index.html" "$ICI/mypharma-pro.js" "$ICI/officine" "$ICI/pharmacies" "$ICI/demo" "$CIBLE/"
+cp -r "$ICI/index.html" "$ICI/consent-ga.js" "$ICI/mypharma-pro.js" "$ICI/officine" "$ICI/pharmacies" "$ICI/demo" "$CIBLE/"
 echo "pro.mypharmaia.com" > "$CIBLE/CNAME"
 touch "$CIBLE/.nojekyll"
 printf 'User-agent: *\nDisallow: /officine/\nDisallow: /demo/\nDisallow: /pharmacies/\n' > "$CIBLE/robots.txt"
