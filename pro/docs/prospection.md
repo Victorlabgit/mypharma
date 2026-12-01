@@ -2,7 +2,7 @@
 
 Plan complet (stratégie par cible, Leclerc, scripts, calendrier) : https://claude.ai/artifact/Lh5bLp3A6HE8MicNxg7zT5 — les modèles d'e-mails de ce plan font foi.
 
-Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Tout est en pause tant que Victor n'a pas donné le feu vert.**
+Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Feu vert donné par Victor le 01/12/2026 : premiers envois le mercredi 02/12/2026.**
 
 ## Tableau de suivi
 Google Sheet « Prospection My Pharma IA » (Drive de victor.andre.wagner@gmail.com) :
@@ -26,9 +26,9 @@ Source « internet (liste de Victor) » : adresses publiques collectées par Vic
 ### Pharmacie (titulaire)
 Objet : <Pharmacie> : une pharmacienne virtuelle pour vos clients, même quand vous êtes fermés
 Bonjour,
-Le soir et le week-end, vos clients cherchent un conseil sur Google… et achètent ailleurs. My Pharma IA installe sur votre site (et, si vous le souhaitez, sur une borne en officine) une pharmacienne virtuelle qui conseille pour les petits soucis du quotidien, oriente vers le 15 si besoin, et propose les produits de VOTRE officine en réservation.
+Le soir et le week-end, vos patients cherchent un conseil en ligne… et achètent ailleurs. My Pharma IA est une pharmacienne virtuelle (une IA) qui conseille vos patients sur les petits soucis du quotidien et les oriente vers les produits de VOTRE officine, sur votre site 24h/24 et, si vous le souhaitez, sur une borne tactile en officine. Elle oriente vers un médecin ou le 15 quand il le faut.
 Démo en 1 minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie
-Installation : une ligne de code, sans engagement le premier mois.
+Offre de lancement : 69 € HT/mois pour le site, installation par une ligne de code.
 Seriez-vous d'accord pour un échange de 15 minutes cette semaine ?
 Victor Wagner — My Pharma IA
 Vous recevez ce message car vous dirigez une officine. Pour ne plus être contacté, répondez simplement STOP.
@@ -36,7 +36,7 @@ Vous recevez ce message car vous dirigez une officine. Pour ne plus être contac
 ### Groupement
 Objet : <Groupement> : un service digital clé en main pour vos adhérents
 Bonjour,
-My Pharma IA propose aux officines une pharmacienne virtuelle (IA) sur leur site et en borne, qui conseille, oriente et pousse les produits référencés de l'officine en réservation. Pour un groupement : un service différenciant pour vos adhérents, à vos couleurs, avec des conditions réseau et la mise en avant de vos marques propres.
+My Pharma IA propose aux officines une pharmacienne virtuelle (IA) sur leur site et en borne : elle conseille les patients, les oriente et met en avant les produits sélectionnés par l'officine, y compris des produits complémentaires quand c'est justifié. Pour un groupement : un service différenciant pour vos adhérents, à vos couleurs, avec un catalogue commun et un tarif réseau.
 Démo : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 Pourrions-nous en parler 20 minutes avec la personne en charge des services aux adhérents ?
 Victor Wagner — My Pharma IA
@@ -45,7 +45,7 @@ Pour ne plus être contacté, répondez simplement STOP.
 ### Laboratoire
 Objet : <Labo> : vos produits conseillés au moment où le client décrit son besoin
 Bonjour,
-Sur les bornes et sites d'officines équipés de My Pharma IA, la pharmacienne virtuelle conseille le client puis lui montre les produits adaptés. Nous ouvrons des partenariats de mise en avant (rayon conseil, écran de veille des bornes) pour des marques de parapharmacie et de conseil, dans le respect des règles de publicité santé.
+Sur les bornes et sites d'officines équipés de My Pharma IA, la pharmacienne virtuelle conseille le client puis lui montre les produits adaptés. Nous ouvrons des partenariats de mise en avant (rayon conseil, écran d'accueil des bornes) pour des marques de parapharmacie et de conseil, dans le respect des règles de publicité santé.
 Démo : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
 Qui chez vous suit le trade marketing officine ? Je serais ravi d'échanger 15 minutes.
 Victor Wagner — My Pharma IA
@@ -56,7 +56,7 @@ R1 (J+5) : « Je me permets de revenir vers vous : la démo prend une minute (li
 R2 (J+12) : « Dernier message de ma part : si le sujet vous intéresse plus tard, il suffit de répondre à cet e-mail. » + mention STOP.
 
 ## Réponses
-Répondre soi-même aux questions simples (fonctionnement, prix publics : site 69 €/mois ou 59 € avec engagement, borne 99 €/mois + borne 3 000 € HT, pack 149 €/mois). Demande de démo, de devis sur mesure, partenariat, juridique, presse → ne pas répondre, signaler à Victor dans le compte rendu.
+Répondre soi-même aux questions simples (fonctionnement, prix publics de lancement : site 69 € HT/mois, borne 99 € HT/mois + borne 3 000 € HT ou écran du client, pack 149 € HT/mois ; groupements : tarif réseau sur demande). Demande de démo, de devis sur mesure, partenariat, juridique, presse → ne pas répondre, signaler à Victor dans le compte rendu.
 
 ## LinkedIn
 Page entreprise « My Pharma IA » : 3 posts/semaine (lun/mer/ven), publiés depuis la vue admin de la page. Pas d'automatisation de messages ni d'invitations sur le profil de Victor : il les envoie lui-même.
