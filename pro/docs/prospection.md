@@ -1,5 +1,7 @@
 # Prospection My Pharma IA Pro
 
+Plan complet (stratégie par cible, Leclerc, scripts, calendrier) : https://claude.ai/artifact/Lh5bLp3A6HE8MicNxg7zT5 — les modèles d'e-mails de ce plan font foi.
+
 Même fonctionnement que jefaismesheures.com : un tableau de suivi, une tâche planifiée qui envoie les e-mails en semaine, une page LinkedIn qui publie. **Tout est en pause tant que Victor n'a pas donné le feu vert.**
 
 ## Tableau de suivi
