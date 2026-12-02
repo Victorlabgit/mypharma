@@ -18,6 +18,96 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "bouillotte-coussin-chauffant-poche-chaud-froid",
+    "title": "Bouillotte, coussin chauffant ou poche chaud-froid ?",
+    "h1": "Bouillotte, coussin chauffant ou poche chaud-froid : que choisir ?",
+    "description": "Bouillotte ou coussin chauffant ? Eau chaude, graines, gel chaud-froid, électrique ou patch : usages, précautions contre les brûlures et quand consulter.",
+    "date": "2026-12-02",
+    "read": 7,
+    "image": "/img/og/bouillotte-coussin-chauffant-poche-chaud-froid.jpg",
+    "intro": """<p>Dos raide, nuque tendue, ventre douloureux pendant les règles, pieds glacés le soir, ou au contraire une bosse après un choc : <strong>bouillotte ou coussin chauffant</strong>, poche chaud-froid, coussin électrique, patch chauffant… Ces accessoires ne remplissent pas tous le même rôle. Le Vidal cite la chaleur (bains, sachets chauffants) pour détendre des muscles du dos raidis, et l'ANSM mentionne la bouillotte pour les douleurs de règles légères à modérées. Le froid, lui, se réserve plutôt aux coups et aux entorses, selon le Vidal et Santé.fr.</p>
+<p>Ce comparatif présente les types de produits, leurs usages et leurs limites. Point commun à tous : la <strong>brûlure</strong> est le principal risque. La DGCCRF (répression des fraudes) a relevé lors de ses contrôles des bouillottes dangereuses et de nombreux incidents avec les modèles à chauffer au micro-ondes. Lisez toujours la notice du fabricant.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour se réchauffer le lit ou le ventre, sans électricité</strong> : la <strong>bouillotte à eau</strong> classique, en bon état et avec sa housse.</li>
+  <li><strong>Pour une chaleur douce qui épouse la nuque ou les épaules</strong> : le <strong>coussin à graines</strong> (bouillotte sèche), en respectant strictement le temps et la puissance de chauffe.</li>
+  <li><strong>Pour avoir du chaud et du froid avec un seul produit</strong> : la <strong>poche chaud-froid en gel</strong>, utile dans la trousse familiale pour les bosses et les petits chocs.</li>
+  <li><strong>Pour une chaleur réglable et longue à la maison</strong> : le <strong>coussin chauffant électrique</strong>, avec arrêt automatique.</li>
+  <li><strong>Pour bouger avec une chaleur discrète</strong> : le <strong>patch chauffant</strong> autoadhésif, en suivant la durée maximale indiquée.</li>
+  <li>Enfants, personnes âgées, diabétiques ou ayant une sensibilité diminuée : prudence renforcée, jamais de source chaude ou froide laissée sans surveillance.</li>
+</ul>""",
+    "options": [
+        {"id": "bouillotte-eau", "name": "Bouillotte à eau (caoutchouc ou PVC)",
+         "best_for": "Réchauffer le lit, les pieds ou le ventre ; chaleur sans électricité",
+         "watch": "Risque de brûlure si l'enveloppe se déchire ou si le bouchon fuit",
+         "body": """<p>C'est la bouillotte traditionnelle : une poche souple qu'on remplit d'eau chaude du robinet ou de la bouilloire, selon les consignes de la notice. Elle garde la chaleur un bon moment et ne demande ni prise ni micro-ondes. L'ANSM cite l'application d'un objet chaud comme une bouillotte parmi les solutions envisageables pour des douleurs de règles légères à modérées.</p>
+<p>Lors de ses contrôles, la DGCCRF a relevé un <strong>réel risque de brûlure</strong> avec ce type de produit, lié à des enveloppes qui se déchirent ou à des soudures trop faibles. Respectez la température d'eau et le niveau de remplissage indiqués par le fabricant, vérifiez l'absence de fuite et l'état du caoutchouc avant chaque usage, et remplacez une bouillotte craquelée ou ancienne. Utilisez-la dans sa housse, jamais directement sur la peau. {{lien:Amazon bouillotte housse|voir des modèles}}</p>""",
+         "pros": ["Sans électricité ni micro-ondes", "Chaleur qui dure un moment", "Simple et facile à ranger"],
+         "cons": ["Risque de brûlure en cas de déchirure ou de fuite", "Caoutchouc qui vieillit : à surveiller et à remplacer", "Peu adaptée aux zones courbes comme la nuque"]},
+        {"id": "graines", "name": "Coussin à graines ou bouillotte sèche (micro-ondes)",
+         "best_for": "Nuque, épaules, bas du dos : chaleur douce qui épouse la forme du corps",
+         "watch": "Surchauffe possible : respecter le temps et la puissance de chauffe de la notice",
+         "body": """<p>Garni de graines (blé, épeautre, noyaux de cerise, lin…) ou de billes de silicone, ce coussin se chauffe au micro-ondes ou au four selon les modèles. Il se moule bien sur la nuque et les épaules, ce qui en fait un choix pratique pour un dos raidi : le Vidal indique que la chaleur aide à détendre une musculature raidie et endolorie.</p>
+<p>La DGCCRF signale de <strong>nombreux incidents de brûlure</strong> avec les bouillottes micro-ondables, et des notices qui manquaient d'informations sur le temps de chauffe, la puissance et la conduite à tenir en cas de surchauffe. Choisissez un modèle avec une notice complète en français, suivez-la à la lettre, ne réchauffez pas plusieurs fois de suite sans laisser refroidir, et testez la chaleur sur l'avant-bras avant de l'appliquer. Certains modèles peuvent aussi se placer au congélateur : vérifiez-le sur la notice. {{lien:Amazon coussin chauffant graines|voir des modèles}}</p>""",
+         "pros": ["Épouse la nuque et les épaules", "Sans eau, donc sans risque de fuite", "Chaleur douce, souvent une housse lavable"],
+         "cons": ["Risque de surchauffe et de brûlure au micro-ondes", "Garde la chaleur moins longtemps qu'une bouillotte à eau", "Garnissage qui peut vieillir ou sentir le brûlé"]},
+        {"id": "gel-chaud-froid", "name": "Poche chaud-froid en gel réutilisable",
+         "best_for": "Froid après un coup ou une petite entorse, chaud sur un muscle tendu",
+         "watch": "Ne jamais appliquer le froid ou le chaud directement sur la peau",
+         "body": """<p>Cette poche contient un gel qui se place au congélateur ou au réfrigérateur pour le froid, ou se réchauffe (bain d'eau chaude ou micro-ondes, selon la notice) pour le chaud. C'est l'accessoire polyvalent de la trousse familiale. Le Vidal indique qu'on peut appliquer de la glace sur un hématome, et Santé.fr rappelle la règle « GREC » en cas d'entorse : Glace, Repos, Élévation du membre, Compression.</p>
+<p>Le froid aussi peut abîmer la peau : enveloppez toujours la poche dans un linge fin ou une housse, appliquez-la par périodes courtes et surveillez la peau. Une poche percée ou qui fuit se jette. Elle ne remplace pas un avis médical si la douleur est forte ou si l'on ne peut plus marcher. {{lien:Amazon poche chaud froid|voir des modèles}}</p>""",
+         "pros": ["Chaud ou froid avec un seul produit", "Réutilisable, se garde au congélateur", "Pratique pour les bosses et les petits chocs"],
+         "cons": ["Brûlure possible par le chaud comme par le froid", "Chaleur et froid de courte durée", "Gel à surveiller : jeter la poche si elle fuit"]},
+        {"id": "electrique", "name": "Coussin chauffant électrique",
+         "best_for": "Chaleur réglable et prolongée à la maison, assis ou allongé",
+         "watch": "Ne pas s'endormir dessus ; vérifier le câble et l'arrêt automatique",
+         "body": """<p>Branché sur secteur, ce coussin (ou cette ceinture chauffante pour le dos ou le ventre) offre plusieurs niveaux de température et chauffe aussi longtemps qu'on le souhaite. C'est le plus confortable pour une séance de chaleur dans le canapé.</p>
+<p>Lors de ses contrôles, la DGCCRF a aussi trouvé une bouillotte électrique non conforme présentant un risque de choc électrique. Choisissez un appareil portant le <strong>marquage CE</strong>, avec une notice en français et, de préférence, un <strong>arrêt automatique</strong>. Commencez par le niveau le plus bas, ne vous endormez pas dessus, n'utilisez pas un appareil dont le câble ou la housse est abîmé, et ne le laissez jamais sur un enfant ou une personne qui ne peut pas le retirer seule. {{lien:Amazon coussin chauffant electrique|voir des modèles}}</p>""",
+         "pros": ["Température réglable", "Chaleur constante, sans recharge", "Formes adaptées : dos, ventre, nuque"],
+         "cons": ["Nécessite une prise : peu mobile", "Brûlure possible en cas d'usage prolongé ou d'endormissement", "Câble et housse à surveiller"]},
+        {"id": "patch", "name": "Patch ou ceinture chauffante autoadhésive (jetable)",
+         "best_for": "Chaleur discrète pendant plusieurs heures en restant mobile",
+         "watch": "Respecter la durée maximale et ne pas le porter la nuit sauf mention contraire",
+         "body": """<p>Ces patchs à usage unique chauffent au contact de l'air, sans électricité ni micro-ondes, et se collent sur les vêtements ou la peau selon les modèles, au niveau du dos, de la nuque ou du ventre. Ils permettent de garder une chaleur douce en se déplaçant.</p>
+<p>La DGCCRF range les patchs et compresses chauffants parmi les produits à surveiller pour le risque de brûlure : la chaleur s'applique longtemps au même endroit. Suivez précisément la notice (durée maximale, contact avec la peau ou non, usage nocturne), retirez le patch au moindre inconfort et ne l'utilisez pas sur une peau abîmée, avec une crème ou sous un vêtement serré. Ils produisent aussi plus de déchets qu'une solution réutilisable. {{lien:Amazon patch chauffant|voir des modèles}}</p>""",
+         "pros": ["Discret, on peut bouger et sortir", "Chaleur longue sans recharge", "Aucune préparation"],
+         "cons": ["Jetable : coût et déchets", "Risque de brûlure en cas de port prolongé", "Pas d'usage chez l'enfant sans avis"]},
+    ],
+    "how_to_choose": """<h3>1. Chaud ou froid ?</h3>
+<p>La <strong>chaleur</strong> sert à détendre un muscle raidi (dos, nuque) et peut soulager des règles douloureuses, selon le Vidal et l'ANSM. Le <strong>froid</strong> s'applique plutôt juste après un coup, une bosse ou une entorse (règle GREC). Ne mettez pas de chaleur sur une zone gonflée, rouge et chaude après un choc. Une poche chaud-froid permet d'avoir les deux à la maison.</p>
+<h3>2. Où et comment l'utiliser</h3>
+<ul>
+  <li>Dans le lit ou sur le ventre : bouillotte à eau ou coussin à graines.</li>
+  <li>Sur la nuque ou les épaules : coussin à graines, qui épouse la forme.</li>
+  <li>Longtemps à la maison : coussin électrique à arrêt automatique.</li>
+  <li>En bougeant : patch chauffant.</li>
+</ul>
+<h3>3. Les règles de sécurité communes</h3>
+<ul>
+  <li>Une <strong>notice complète en français</strong> est indispensable ; la DGCCRF conseille de s'en méfier dans le cas contraire, ainsi que des allégations thérapeutiques non justifiées.</li>
+  <li>Jamais directement sur la peau : housse ou linge entre la peau et la source chaude ou froide.</li>
+  <li>Testez la température sur l'avant-bras ; ne vous endormez pas avec une source de chaleur.</li>
+  <li>Vigilance renforcée pour les enfants, les personnes âgées, les personnes diabétiques ou qui sentent moins bien le chaud et le froid.</li>
+  <li>Remplacez tout produit abîmé (caoutchouc craquelé, fuite, câble endommagé).</li>
+</ul>
+<p>En cas de brûlure, refroidissez immédiatement la zone sous l'eau froide courante : voir notre article <a href="/journal/brulure-legere-que-faire.html">brûlure légère : que faire</a>. Ces accessoires sont aussi présentés dans notre rayon <a href="/rayon/mal-de-dos-courbatures/">mal de dos et courbatures</a>.</p>
+<h3>4. Quand consulter ?</h3>
+<p>Selon le Vidal, consultez dans la journée en cas de douleur de dos violente, accompagnée de fièvre, de frissons, de fourmillements ou de faiblesse dans un bras ou une jambe, ou de troubles urinaires ; et dans les jours qui viennent si la douleur dure plus de 4 semaines ou ne s'améliore pas après 2 semaines. Après une entorse, Santé.fr conseille de consulter dans la journée si l'on ne peut plus marcher, si la douleur est violente ou l'articulation très gonflée. Parlez de règles douloureuses à votre médecin ou à votre sage-femme. Une douleur dans la poitrine, le bras gauche ou la mâchoire, avec sueurs ou malaise, n'est pas un mal de dos : appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>.</p>""",
+    "faq": [
+        ("Bouillotte ou coussin chauffant : lequel est le plus sûr ?", "<p>Aucun n'est sans risque : la DGCCRF a relevé des risques de brûlure avec les bouillottes à eau (déchirure, soudures) comme avec les modèles à chauffer au micro-ondes. Le plus sûr est celui qui a une notice complète en français, que l'on respecte, et que l'on utilise toujours dans sa housse.</p>"),
+        ("Chaud ou froid pour le mal de dos ?", "<p>Le Vidal cite la chaleur (bains, sachets chauffants) pour détendre une musculature du dos raidie. Le froid se réserve plutôt aux suites immédiates d'un coup ou d'une entorse.</p>"),
+        ("Peut-on dormir avec une bouillotte ?", "<p>Mieux vaut l'utiliser pour réchauffer le lit puis la retirer avant de s'endormir : pendant le sommeil, on ne sent pas forcément qu'elle devient trop chaude. C'est encore plus important pour un enfant ou une personne âgée.</p>"),
+        ("Peut-on mettre une poche de froid directement sur la peau ?", "<p>Non : enveloppez-la dans un linge fin ou une housse et appliquez-la par périodes courtes, en surveillant la peau. Le froid peut lui aussi abîmer la peau.</p>"),
+        ("Une bouillotte soulage-t-elle les règles douloureuses ?", "<p>L'ANSM indique que l'application d'un objet chaud comme une bouillotte peut être envisagée pour des douleurs de règles légères à modérées. Si les douleurs sont fortes ou vous empêchent d'avoir vos activités, parlez-en à votre médecin ou à votre sage-femme.</p>"),
+    ],
+    "sources": [
+        ("DGCCRF : contrôle de la sécurité des bouillottes", "https://www.economie.gouv.fr/dgccrf/controle-de-la-securite-des-bouillottes"),
+        ("Vidal : que faire en cas de mal de dos ?", "https://vidal.fr/maladies/appareil-locomoteur/mal-dos-lombalgie/que-faire.html"),
+        ("ANSM : douleurs menstruelles (dysménorrhées)", "https://ansm.sante.fr/dossiers-thematiques/types-de-douleurs/douleurs-menstruelles-dysmenorrhees"),
+        ("Vidal : que faire en cas d'hématome ou d'ecchymose ?", "https://www.vidal.fr/maladies/appareil-locomoteur/hematome-ecchymose/que-faire.html"),
+        ("Santé.fr : que faire en cas d'entorse ?", "https://www.sante.fr/entorse"),
+    ],
+},
+{
     "slug": "quel-pansement-choisir",
     "title": "Quel pansement choisir ? Classique, hydrocolloïde, strips",
     "h1": "Quel pansement choisir pour une coupure, une écorchure ou une ampoule ?",

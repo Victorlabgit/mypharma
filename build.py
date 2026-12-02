@@ -93,6 +93,11 @@ _SEARCH = {
     "Amazon pansement ampoule hydrocolloide": "pansement hydrocolloide ampoule",
     "Amazon sutures cutanees adhesives": "sutures cutanees adhesives",
     "Amazon pansement hydrocolloide brulure": "pansement hydrocolloide brulure",
+    "Amazon boite rangement medicaments": "boite rangement medicaments couvercle",
+    "Amazon trousse isotherme medicaments": "trousse isotherme medicaments",
+    "Amazon bouillotte housse": "bouillotte eau housse",
+    "Amazon coussin chauffant electrique": "coussin chauffant electrique arret automatique",
+    "Amazon patch chauffant": "patch chauffant dos",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

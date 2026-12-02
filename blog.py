@@ -15,6 +15,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "comment-conserver-ses-medicaments",
+    "title": "Comment conserver ses médicaments à la maison ?",
+    "h1": "Comment conserver ses médicaments à la maison : les bons réflexes",
+    "description": "Comment conserver ses médicaments : boîte d'origine et notice, à l'abri de la chaleur et de l'humidité, hors de portée des enfants, et retour en pharmacie.",
+    "date": "2026-12-02",
+    "category": "Bon usage",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/comment-conserver-ses-medicaments.jpg",
+    "answer": """<p>Pour bien conserver ses médicaments, gardez-les dans leur boîte d'origine avec la notice, regroupés en un seul endroit, hors de portée des enfants, à l'abri de la lumière, de la chaleur et de l'humidité, et respectez la température indiquée sur l'emballage (certains vont au réfrigérateur). Triez-les deux à trois fois par an et rapportez en pharmacie ceux qui sont périmés, inutilisés ou dont l'aspect a changé.</p>""",
+    "body": """
+<p>Boîtes entamées, sirop ouvert l'hiver dernier, collyre qui traîne dans la salle de bains : savoir <strong>comment conserver ses médicaments</strong> à la maison évite qu'ils perdent leur efficacité, qu'un enfant les avale par accident ou qu'on reprenne un traitement qui n'est plus adapté. Voici les règles données par l'ANSM (Agence nationale de sécurité du médicament), Santé.fr et le Vidal.</p>
+
+<h2>Un seul endroit, fermé et hors de portée des enfants</h2>
+<p>Santé.fr conseille de <strong>regrouper tous les médicaments au même endroit</strong>, hors de portée des enfants, à l'abri de la lumière, de l'humidité et de la chaleur. Concrètement :</p>
+<ul>
+  <li>choisissez un meuble ou une boîte <strong>en hauteur</strong>, idéalement qui ferme, plutôt qu'un tiroir accessible ou le dessus de la table de nuit ;</li>
+  <li>évitez les pièces où la température et l'humidité varient beaucoup : une salle de bains embuée ou le dessus d'un radiateur ne sont pas de bons endroits ;</li>
+  <li>ne laissez pas traîner un médicament « pour ne pas oublier de le prendre » : c'est souvent ainsi qu'un tout-petit y accède.</li>
+</ul>
+<p>Une {{lien:Amazon boite rangement medicaments|boîte de rangement à couvercle}}, rangée en hauteur, suffit souvent à garder l'ensemble au même endroit. Pour savoir quoi y mettre, voyez aussi notre rayon <a href="/rayon/armoire-a-pharmacie/">l'armoire à pharmacie idéale</a>.</p>
+
+<h2>Toujours dans la boîte d'origine, avec la notice</h2>
+<p>L'ANSM recommande de garder chaque médicament <strong>dans sa boîte d'origine, avec sa notice et son dispositif d'administration</strong> (pipette, cuillère-mesure, seringue doseuse). La boîte permet d'identifier le médicament, son dosage, son numéro de lot et sa date de péremption ; la notice indique comment le prendre, les contre-indications et les conditions de conservation. Le Vidal insiste : ne jetez pas les notices.</p>
+<p>Évitez de mélanger des comprimés de plusieurs boîtes ou de découper les plaquettes au point de perdre le nom et la date. Un pilulier sert à préparer quelques jours de traitement, pas à stocker des médicaments sur la durée.</p>
+
+<h2>Température : lisez l'emballage</h2>
+<p>Santé.fr et l'ANSM distinguent trois cas, indiqués sur la boîte :</p>
+<ul>
+  <li><strong>à conserver entre 2 et 8 °C</strong> : au réfrigérateur. Une fois sorti, le médicament doit être utilisé assez rapidement, sans le laisser longtemps hors du froid ;</li>
+  <li><strong>à conserver en dessous de 25 °C ou de 30 °C</strong> : à la maison, dans sa boîte, à l'abri du soleil direct ;</li>
+  <li><strong>sans mention particulière</strong> : la température ambiante convient.</li>
+</ul>
+<p>En déplacement, l'ANSM conseille une trousse ou un sac isotherme (avec des éléments réfrigérants, sans contact direct ni congélation, pour les médicaments qui se conservent au froid) et rappelle qu'une voiture garée au soleil peut être dangereuse pour les médicaments. En avion, gardez votre traitement en bagage cabine, dans sa boîte, avec la notice et l'ordonnance. Une {{lien:Amazon trousse isotherme medicaments|trousse isotherme}} peut être utile pour les trajets.</p>
+
+<h2>Dates de péremption et produits déjà ouverts</h2>
+<p>Avant de prendre un médicament, vérifiez <strong>qu'il n'est pas périmé</strong>, comme le rappelle l'ANSM. Certains produits se gardent moins longtemps une fois ouverts : la notice précise alors le délai d'utilisation après ouverture. Notez la date d'ouverture sur la boîte au feutre, c'est un réflexe simple.</p>
+<p>Le Vidal conseille de <strong>ne pas conserver les collyres déjà utilisés ni les antibiotiques en suspension buvable</strong> une fois le traitement terminé. Et si l'aspect d'un médicament a changé (couleur, odeur, comprimé qui s'effrite, sirop trouble), ne le prenez pas.</p>
+<p>Enfin, Santé.fr rappelle qu'avant de réutiliser un médicament prescrit pour un épisode précédent, il faut en parler à un médecin : un traitement adapté hier ne l'est pas forcément aujourd'hui. En cas de doute sur un produit, demandez à votre pharmacien, ou <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a> pour préparer cet échange.</p>
+
+<h2>Trier et rapporter en pharmacie</h2>
+<p>Le Vidal recommande de <strong>trier son armoire à pharmacie deux à trois fois par an</strong>. Les médicaments à usage humain non utilisés, périmés ou non, entamés ou non (comprimés, gélules, sirops, ampoules, aérosols, crèmes et pommades), se rapportent en pharmacie, qui les collecte gratuitement. Selon le ministère de la Transition écologique, ils sont ensuite incinérés pour produire de l'énergie. Les <strong>cartons et les notices</strong>, eux, vont dans la poubelle de tri.</p>
+<p>Ne jetez jamais de médicaments à la poubelle, dans l'évier ou les toilettes : ils polluent et peuvent intoxiquer un enfant ou un animal. Pour un vieux thermomètre à mercure, voyez notre guide <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>.</p>
+
+<h2>Quand consulter ?</h2>
+<ul>
+  <li><strong>Un enfant (ou un adulte) a avalé un médicament par erreur</strong> : appelez sans attendre le <strong>15</strong> (SAMU), le <strong>112</strong> ou un centre antipoison, même s'il ne présente aucun symptôme, en gardant la boîte à portée de main.</li>
+  <li><strong>Un médicament conservé au froid est resté longtemps à température ambiante</strong>, a gelé ou a été exposé à une forte chaleur : demandez à votre pharmacien s'il peut encore être utilisé.</li>
+  <li><strong>Les symptômes d'une ancienne maladie reviennent</strong> : consultez votre médecin plutôt que de reprendre seul un reste de traitement.</li>
+  <li>Vous avez un doute sur un médicament (aspect, date, mélange de boîtes) : ne le prenez pas et montrez-le au pharmacien.</li>
+</ul>
+""",
+    "faq": [
+        ("Peut-on ranger ses médicaments dans la salle de bains ?", "<p>Ce n'est pas l'endroit idéal : Santé.fr conseille de les garder à l'abri de l'humidité et de la chaleur, ce qui est rarement le cas d'une salle de bains après une douche. Préférez un placard fermé, en hauteur, dans une pièce tempérée.</p>"),
+        ("Faut-il garder la boîte et la notice ?", "<p>Oui. L'ANSM recommande de conserver chaque médicament dans sa boîte d'origine avec sa notice et son dispositif d'administration (pipette, cuillère-mesure) : c'est ce qui permet de l'identifier et de savoir comment l'utiliser.</p>"),
+        ("Peut-on prendre un médicament périmé ?", "<p>Non : vérifiez toujours la date de péremption avant la prise, et rapportez les médicaments périmés en pharmacie. Pour certains produits, la notice fixe aussi un délai d'utilisation après ouverture.</p>"),
+        ("Où jeter ses médicaments périmés ?", "<p>À la pharmacie, qui reprend gratuitement les médicaments à usage humain, périmés ou non, entamés ou non. Les cartons et notices vont dans la poubelle de tri. Jamais à la poubelle ordinaire, dans l'évier ni dans les toilettes.</p>"),
+        ("Un médicament à conserver au frigo est resté dehors : que faire ?", "<p>Ne l'utilisez pas sans avis : demandez à votre pharmacien, en lui précisant combien de temps et à quelle température il est resté hors du réfrigérateur.</p>"),
+    ],
+    "sources": [
+        ("ANSM : transport et conservation des médicaments", "https://ansm.sante.fr/dossiers-thematiques/transport-et-conservation-des-medicaments"),
+        ("ANSM : médicaments, les bons réflexes (dépliant)", "https://ansm.sante.fr/uploads/2023/06/06/depliant-bon-usage.pdf"),
+        ("Santé.fr : bon usage du médicament", "https://sante.fr/bon-usage-du-medicament"),
+        ("Vidal : la pharmacie à la maison", "https://www.vidal.fr/medicaments/pharmacie-familiale/pharmacie-maison.html"),
+        ("Ministère de la Transition écologique : que faire de mes médicaments non utilisés ?", "https://www.ecologie.gouv.fr/je-veux-savoir-faire-mes-medicaments-non-utilises"),
+    ],
+},
+{
     "slug": "comment-mieux-dormir",
     "title": "Comment mieux dormir : conseils et quand consulter",
     "h1": "Comment mieux dormir ? Les bons réflexes et quand consulter",
