@@ -329,7 +329,7 @@ POSTS = [
 </ul>
 
 <h2>Hydrater : le geste qui change tout</h2>
-<p>Le soin de base de la peau sèche, c'est l'hydratation. Appliquez une {{lien:Amazon creme mains reparatrice|crème réparatrice pour les mains}} <strong>après chaque lavage</strong>, en massant bien les doigts, le dos des mains et le pourtour des ongles. Santé.fr précise que les produits pénètrent plus facilement sur une peau encore légèrement humide.</p>
+<p>Le soin de base de la peau sèche, c'est l'hydratation. Appliquez une {{lien:Flaconi crème mains|crème réparatrice pour les mains}} <strong>après chaque lavage</strong>, en massant bien les doigts, le dos des mains et le pourtour des ongles. Santé.fr précise que les produits pénètrent plus facilement sur une peau encore légèrement humide.</p>
 <p>Le soir, une couche plus généreuse laissée toute la nuit aide la peau à se réparer. Pour les zones très sèches du corps, une {{lien:Amazon creme emolliente peau seche|crème émolliente}} adaptée à toute la famille peut aussi servir. Lisez la notice du produit et demandez conseil à votre pharmacien si votre peau est très réactive : un produit parfumé peut irriter une peau abîmée.</p>
 
 <h2>Protéger ses mains du froid et des produits ménagers</h2>
