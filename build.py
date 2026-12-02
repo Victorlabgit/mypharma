@@ -836,10 +836,12 @@ def build_static_pages():
 
     simple("/mentions-legales.html", f"Mentions légales | {BRAND}", f"Mentions légales du site {BRAND}.", "Mentions légales", f"""
 <h2>Éditeur</h2>
-<ul><li>{BRAND}, site d'information sur la santé du quotidien et la parapharmacie.</li>
+<ul><li>Victor Wagner EI, nom commercial « W. », micro-entrepreneur. SIREN 832 267 801, SIRET 832 267 801 00013, immatriculé au Registre national des entreprises.</li>
+<li>Site : {BRAND}, site d'information sur la santé du quotidien et la parapharmacie.</li>
+<li>Adresse : 14 route de Cercy-la-Tour, 58300 Saint-Hilaire-Fontaine, France</li>
 <li>Contact : <a href="mailto:{EMAIL}">{EMAIL}</a></li>
-<li>Adresse de correspondance : {POSTAL}</li>
-<li>Directeur de la publication : le représentant légal de l'éditeur.</li></ul>
+<li>TVA non applicable, article 293 B du Code général des impôts.</li>
+<li>Directeur de la publication : Victor Wagner</li></ul>
 <h2>Hébergement</h2>
 <p>GitHub, Inc. (GitHub Pages), 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis. Le service de conversation de la pharmacienne virtuelle est hébergé par Cloudflare, Inc., 101 Townsend St, San Francisco, CA 94107, États-Unis.</p>
 <h2>Nature du service</h2>
