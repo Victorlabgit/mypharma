@@ -15,6 +15,83 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "gastro-enfant-que-faire",
+    "title": "Gastro chez l'enfant : que faire et quand consulter ?",
+    "h1": "Gastro chez l'enfant : que faire pour éviter la déshydratation ?",
+    "description": "Gastro chez l'enfant : solution de réhydratation orale, lait et repas à poursuivre, signes de déshydratation à surveiller et quand consulter sans tarder.",
+    "date": "2026-12-03",
+    "category": "Bébé & enfant",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/gastro-enfant-que-faire.jpg",
+    "answer": """<p>En cas de gastro chez l'enfant, le plus important est d'éviter la déshydratation : proposez une solution de réhydratation orale (SRO, en pharmacie) par petites quantités et souvent, continuez l'allaitement ou le lait habituel et une alimentation normale. Consultez rapidement un bébé de moins de 2 ans qui a déjà eu au moins trois selles liquides en quelques heures, et appelez le 15 (ou le 112) devant un enfant très fatigué, pâle, qui ne boit plus ou vomit tout.</p>""",
+    "body": """
+<p>Diarrhée soudaine, vomissements, ventre qui fait mal : l'hiver est la saison de la <strong>gastro chez l'enfant</strong>, qui circule surtout dans les crèches et les écoles. Elle guérit en général seule ; le vrai danger, surtout chez le nourrisson, c'est la déshydratation. Voici les bons gestes recommandés par l'Assurance Maladie (ameli.fr) et Santé.fr</p>
+
+<h2>Gastro de l'enfant : de quoi parle-t-on ?</h2>
+<p>On parle de diarrhée quand les selles deviennent plus fréquentes et plus liquides, au-delà de trois par jour. La gastro-entérite s'accompagne souvent de vomissements brutaux, de douleurs au ventre, de nausées, d'une perte d'appétit, de fièvre et de fatigue.</p>
+<p>Selon l'Assurance Maladie, il s'agit le plus souvent d'une <strong>infection virale</strong> ; le rotavirus est le virus le plus fréquent chez les moins de 5 ans. Les vomissements durent en général un à deux jours, la diarrhée peut persister une à deux semaines. Santé.fr rappelle que les antibiotiques ne servent à rien dans la plupart des gastros, puisqu'elles sont virales.</p>
+
+<h2>Faire boire : la solution de réhydratation orale</h2>
+<p>La <strong>solution de réhydratation orale (SRO)</strong> est le traitement de base. Vendue en pharmacie sous forme de sachets de poudre à diluer, elle apporte l'eau, le sucre et le sel perdus. Sur prescription, elle est prise en charge par l'Assurance Maladie chez l'enfant de moins de 5 ans. Préparez-la exactement comme indiqué sur la notice : ne changez jamais la dilution.</p>
+<ul>
+  <li>Commencez dès les premières selles liquides, avant même la consultation, et poursuivez tant que dure la gastro.</li>
+  <li>Proposez-la en <strong>très petites quantités, plusieurs fois par heure</strong>, puis augmentez peu à peu, selon la soif de l'enfant.</li>
+  <li>S'il vomit, donnez-la bien fraîche, à petites gorgées ou à la cuillère, très régulièrement, puis laissez-le boire à sa soif.</li>
+</ul>
+<p>À éviter, selon l'Assurance Maladie : l'eau pure seule (pas assez salée ni sucrée), les sodas et les boissons uniquement sucrées. Pour les quantités adaptées à l'âge de votre enfant, demandez au médecin ou au pharmacien.</p>
+
+<h2>Que donner à manger ?</h2>
+<p>On ne met plus l'enfant « à la diète ». L'Assurance Maladie conseille :</p>
+<ul>
+  <li><strong>bébé allaité</strong> : continuez l'allaitement comme d'habitude et proposez la SRO entre les tétées ;</li>
+  <li><strong>bébé nourri au lait en poudre</strong> : la SRO remplace le lait pendant quelques heures seulement, puis on reprend le lait habituel, avec la SRO entre les biberons tant que le risque de déshydratation persiste ;</li>
+  <li><strong>enfant qui mange de tout</strong> : gardez une alimentation variée en évitant les aliments difficiles à digérer ou laxatifs (légumes verts, fruits acides). Riz, pomme râpée ou en compote, banane, compote de coing, pain grillé sont de bonnes options, avec des bouillons de légumes pour boire.</li>
+</ul>
+<p>Une fois la diarrhée terminée, revenez progressivement aux repas habituels sur trois à quatre jours.</p>
+
+<h2>Surveiller votre enfant et les médicaments à éviter</h2>
+<p>Chez le nourrisson, l'Assurance Maladie conseille de le <strong>peser</strong> (une perte de poids est un signe de déshydratation), de prendre sa température avec un {{lien:Amazon thermometre digital|thermomètre électronique}}, de noter le nombre de selles, de vomissements et ce qu'il a bu, et d'observer son comportement (voir notre guide <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>).</p>
+<p>Ne donnez <strong>aucun médicament de vous-même</strong> : l'Assurance Maladie déconseille chez l'enfant les médicaments contre les vomissements, les antidiarrhéiques et les antiseptiques intestinaux vendus sans ordonnance, ainsi que les argiles avant 2 ans. En cas de fièvre, les anti-inflammatoires sont contre-indiqués si l'enfant est déshydraté. Demandez toujours conseil au médecin ou au pharmacien, et lisez la notice. Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a> pour préparer cet échange.</p>
+
+<h2>Limiter la contagion à la maison</h2>
+<p>Les virus de la gastro passent par les mains, les objets et les surfaces, et un enfant peut rester contagieux quelques jours après avoir guéri. Les gestes conseillés par l'Assurance Maladie et Santé.fr :</p>
+<ul>
+  <li>lavez-vous les mains <strong>à l'eau et au savon</strong>, et celles de l'enfant, après les toilettes, après chaque change et avant les repas. Le gel hydroalcoolique ne dépanne que sur des mains propres ;</li>
+  <li>nettoyez les toilettes, le pot et les surfaces souillées, en portant des gants jetables, et lavez à part, à haute température, le linge sali ;</li>
+  <li>ne partagez ni verres, ni couverts, ni brosses à dents ; une personne malade ne prépare pas les repas ;</li>
+  <li>gardez l'enfant à la maison pendant la phase aiguë plutôt que de l'envoyer à la crèche ou à l'école.</li>
+</ul>
+<p>Un <strong>vaccin contre le rotavirus</strong>, qui se boit, est recommandé pour tous les nourrissons de 6 semaines à 6 mois : parlez-en à votre médecin ou à votre sage-femme. Il ne protège pas contre les autres virus de la gastro.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong> en cas de signes de déshydratation : enfant anormalement agité ou au contraire mou, somnolent, difficile à réveiller, qui gémit ; teint pâle, yeux cernés, langue sèche, respiration rapide, peu d'urines, perte de poids rapide ; ou vomissements qui continuent malgré la SRO. Les bébés de moins de 6 mois et les enfants atteints d'une maladie chronique se déshydratent plus vite.</p>
+<p>Consultez un médecin <strong>sans tarder</strong> si :</p>
+<ul>
+  <li>votre bébé a moins de 2 ans et a eu au moins trois selles liquides en quelques heures, avec ou sans vomissements ;</li>
+  <li>l'enfant ne mange plus et ne boit plus, ou vomit à chaque prise ;</li>
+  <li>la fièvre dépasse 38,5 °C ;</li>
+  <li>les selles contiennent des glaires ou du sang ;</li>
+  <li>la diarrhée dure plus de deux jours ou s'aggrave ;</li>
+  <li>vous revenez d'un voyage dans un pays tropical, ou son comportement vous inquiète.</li>
+</ul>
+""",
+    "faq": [
+        ("Combien de temps dure une gastro chez l'enfant ?", "<p>Selon l'Assurance Maladie, les vomissements durent en général un à deux jours et la diarrhée peut persister une à deux semaines. Consultez si la diarrhée dure plus de deux jours ou s'aggrave, et toujours rapidement chez un bébé de moins de 2 ans.</p>"),
+        ("Peut-on donner de l'eau à un enfant qui a la gastro ?", "<p>L'eau seule ne suffit pas : elle n'apporte ni le sel ni le sucre perdus. L'Assurance Maladie recommande une solution de réhydratation orale, préparée selon la notice, et déconseille les sodas et boissons seulement sucrées.</p>"),
+        ("Faut-il arrêter le lait pendant une gastro ?", "<p>Non pour l'allaitement, qui se poursuit avec de la SRO entre les tétées. Pour le lait en poudre, la SRO le remplace quelques heures seulement, puis on reprend le lait habituel. Demandez conseil au médecin si votre bébé tolère mal la reprise.</p>"),
+        ("Mon enfant peut-il aller à la crèche ou à l'école ?", "<p>Pour une gastro virale, l'Assurance Maladie conseille d'éviter la collectivité pendant la phase aiguë. Pour une gastro bactérienne, le retour se fait selon l'avis du médecin, après des analyses de selles.</p>"),
+        ("Existe-t-il un vaccin contre la gastro ?", "<p>Il existe un vaccin oral contre le rotavirus, recommandé pour tous les nourrissons de 6 semaines à 6 mois et remboursé par l'Assurance Maladie. Il ne protège pas contre les autres causes de gastro. Parlez-en à votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : diarrhée et gastro-entérite de l'enfant, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/que-faire-quand-consulter"),
+        ("Assurance Maladie : symptômes et causes de la gastro-entérite chez l'enfant", "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/comprendre-gastro-enterite-enfant"),
+        ("Assurance Maladie : prévenir la gastro-entérite chez l'enfant et vaccination des nourrissons", "https://www.ameli.fr/assure/sante/themes/gastro-enterite-enfant/prevention"),
+        ("Santé.fr (Antibio'Malin) : gastro-entérite aiguë", "https://www.sante.fr/antibiomalin-pour-savoir-comment-bien-utiliser-les-antibiotiques/gastro-enterite-definition-diagnostic-traitement-prevention"),
+        ("HAS : la vaccination des nourrissons contre les infections à rotavirus", "https://www.has-sante.fr/jcms/p_3352137/fr/la-has-recommande-la-vaccination-des-nourrissons-contre-les-infections-a-rotavirus"),
+    ],
+},
+{
     "slug": "comment-conserver-ses-medicaments",
     "title": "Comment conserver ses médicaments à la maison ?",
     "h1": "Comment conserver ses médicaments à la maison : les bons réflexes",
