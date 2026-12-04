@@ -15,6 +15,77 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "soleil-au-ski-proteger-peau-yeux",
+    "title": "Soleil au ski : comment protéger sa peau et ses yeux ?",
+    "h1": "Soleil au ski : comment protéger sa peau et ses yeux en montagne ?",
+    "description": "Soleil au ski : pourquoi les UV sont plus forts en montagne, quelle crème et quelles lunettes choisir, enfants, ophtalmie des neiges et quand consulter.",
+    "date": "2026-12-04",
+    "category": "Soleil & été",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/soleil-au-ski-proteger-peau-yeux.jpg",
+    "answer": """<p>Au ski, le soleil est plus agressif qu'en plaine : les UV sont moins filtrés en altitude et la neige les renvoie fortement. Protégez la peau avec une crème à indice élevé renouvelée régulièrement, les lèvres avec un stick à filtre UV et les yeux avec des lunettes ou un masque de catégorie 3 ou 4. Un œil très douloureux qui ne supporte plus la lumière doit être vu le jour même ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Il fait froid, le ciel est parfois voilé, et pourtant on rentre de la piste avec le visage rouge et les yeux qui piquent. Le <strong>soleil au ski</strong> est trompeur : le Vidal rappelle que « le froid fait souvent oublier les dangers du soleil ». Voici comment protéger sa peau, ses lèvres et ses yeux en montagne, d'après l'Assurance Maladie (ameli.fr) et le Vidal.</p>
+
+<h2>Pourquoi le soleil est plus dangereux en montagne</h2>
+<p>Deux raisons se cumulent. D'abord l'<strong>altitude</strong> : selon le Vidal, les ultraviolets y sont moins filtrés par l'atmosphère. Ensuite la <strong>réverbération</strong> : la neige est une surface très réfléchissante, qui renvoie 85 % des UV d'après le Vidal (contre 20 % pour le sable). On reçoit donc les rayons d'en haut et d'en bas, y compris sous le menton et le nez.</p>
+<p>L'Assurance Maladie classe d'ailleurs le sol réfléchissant (neige, sable, eau) et l'altitude parmi les circonstances qui comportent un risque supplémentaire, tout comme une couverture nuageuse légère, qui donne une fausse impression de sécurité. Les nuages ne dispensent pas de se protéger.</p>
+
+<h2>Protéger la peau : crème solaire et vêtements</h2>
+<ul>
+  <li><strong>Un indice élevé</strong> : le Vidal conseille d'emporter une crème à facteur de protection d'au moins 30 pour les sports d'hiver. L'Assurance Maladie rappelle qu'aucune crème n'est un « écran total » : ce terme n'est plus autorisé.</li>
+  <li><strong>Appliquer avant de partir</strong> : une couche généreuse environ 30 minutes avant l'exposition, même par temps nuageux (ameli.fr), sans oublier le nez, les oreilles, le dessous du menton et la nuque.</li>
+  <li><strong>Renouveler</strong> : toutes les deux heures, et après un effort intense ou une transpiration abondante, selon l'Assurance Maladie. Un petit tube dans la poche de la veste facilite la chose ; pour le visage, il existe des {{lien:Flaconi crème solaire visage|crèmes solaires visage}} faciles à emporter.</li>
+  <li><strong>Couvrir</strong> : bonnet ou casque, cagoule ou tour de cou, gants. Les vêtements restent la protection la plus simple.</li>
+  <li><strong>Choisir ses heures</strong> : l'Assurance Maladie conseille d'éviter l'exposition entre 12 h et 16 h, quand les rayons sont les plus intenses. Une pause à l'ombre à midi a donc du sens.</li>
+</ul>
+<p>Et l'air froid, sec et venteux assèche aussi la peau : voyez nos conseils sur <a href="/journal/mains-seches-crevassees.html">les mains sèches et crevassées en hiver</a>.</p>
+
+<h2>Les lèvres, souvent oubliées</h2>
+<p>Exposées au vent, au froid et au soleil, les lèvres gercent et brûlent vite en altitude. Le Vidal recommande un baume pour les lèvres avec filtre UV : un {{lien:Amazon stick levres spf 50|stick lèvres SPF 50}} se glisse dans une poche et se réapplique facilement, notamment après avoir bu ou mangé.</p>
+
+<h2>Protéger les yeux : lunettes et masque</h2>
+<p>Le Vidal met en garde contre l'<strong>ophtalmie des neiges</strong>, une inflammation des yeux due à une lumière trop intense. Pour l'éviter, il conseille des lunettes intégrales (qui protègent aussi sur les côtés) avec des verres filtrants de <strong>catégorie 3 ou 4</strong>, en demandant conseil à un opticien ou dans un magasin de matériel de montagne.</p>
+<p>D'après l'Assurance Maladie :</p>
+<ul>
+  <li>les lunettes doivent porter le <strong>marquage CE</strong> et la mention <strong>UV 400</strong>, qui indique un filtrage de 100 % des UV ;</li>
+  <li>la catégorie 3 convient à une forte luminosité, la catégorie 4 à la haute montagne, mais elle <strong>n'est pas adaptée à la conduite</strong> : prévoyez une autre paire pour le trajet en voiture ;</li>
+  <li>un verre foncé ne protège pas forcément des UV, et des verres de catégorie 0 n'offrent aucune protection.</li>
+</ul>
+<p>Pour comparer les modèles, vous pouvez {{lien:Optical Center lunettes de soleil|voir des lunettes de soleil}} et vérifier ces mentions sur la fiche produit.</p>
+
+<h2>Enfants : une protection renforcée</h2>
+<p>L'Assurance Maladie rappelle que la peau des enfants est moins bien protégée et que les expositions de l'enfance pèsent sur le risque de mélanome à l'âge adulte. Un <strong>bébé de moins d'un an</strong> ne doit jamais être exposé directement au soleil. Pour les enfants à la montagne, le Vidal conseille une crème d'indice 30 au minimum sur le visage, renouvelée toutes les deux heures, un stick pour les lèvres et des lunettes intégrales attachées par un cordon pour ne pas les perdre.</p>
+<p>Une question sur un coup de soleil ou une rougeur au retour des pistes ? Vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Appelez le <strong>15</strong> (ou le <strong>112</strong>) devant des signes d'insolation ou de coup de chaleur, que le Vidal décrit comme graves : très forte fièvre, état de choc, convulsions. Même réflexe devant une personne qui fait un malaise.</p>
+<p>Consultez un médecin rapidement en cas de :</p>
+<ul>
+  <li><strong>coup de soleil étendu avec cloques</strong>, fièvre, nausées ou gonflement de la peau, des signes de forme plus grave selon le Vidal ;</li>
+  <li>coup de soleil chez un <strong>bébé ou un jeune enfant</strong> ;</li>
+  <li><strong>douleur intense de l'œil</strong>, baisse de la vision ou impossibilité de supporter la lumière : l'Assurance Maladie demande alors de voir un ophtalmologiste ou de se rendre aux urgences le jour même ;</li>
+  <li>œil rouge qui ne s'améliore pas en quelques jours.</li>
+</ul>
+<p>Pour une brûlure d'une autre origine, voyez aussi <a href="/journal/brulure-legere-que-faire.html">brûlure légère : que faire</a>. Avant d'utiliser un produit sur un coup de soleil, lisez la notice et demandez conseil à votre pharmacien.</p>
+""",
+    "faq": [
+        ("Faut-il mettre de la crème solaire au ski quand il fait gris ?", "<p>Oui. L'Assurance Maladie rappelle que les nuages ne dispensent pas de se protéger : une couverture nuageuse légère donne une fausse impression de sécurité. Appliquez la crème environ 30 minutes avant de sortir, même par temps couvert.</p>"),
+        ("Quel indice de crème solaire pour la montagne ?", "<p>Le Vidal conseille un facteur de protection d'au moins 30 pour les sports d'hiver. Renouvelez l'application toutes les deux heures et après un effort intense, selon l'Assurance Maladie.</p>"),
+        ("Quelle catégorie de lunettes pour le ski ?", "<p>Le Vidal recommande des verres de catégorie 3 ou 4, de préférence en lunettes intégrales. Vérifiez le marquage CE et la mention UV 400. La catégorie 4 ne convient pas à la conduite automobile.</p>"),
+        ("Qu'est-ce que l'ophtalmie des neiges ?", "<p>C'est une inflammation des yeux due à une lumière trop intense, notamment réfléchie par la neige, selon le Vidal. Un œil très douloureux, qui ne supporte plus la lumière ou voit moins bien, doit être examiné le jour même par un ophtalmologiste ou aux urgences.</p>"),
+        ("Peut-on emmener un bébé au soleil à la montagne ?", "<p>L'Assurance Maladie indique qu'un bébé de moins d'un an ne doit jamais être exposé directement au soleil : ombre, chapeau à larges bords et vêtements couvrants. Demandez conseil à votre médecin avant un séjour en altitude avec un nourrisson.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : dangers du soleil, comment s'en protéger ?", "https://www.ameli.fr/assure/sante/themes/coup-soleil/prevention"),
+        ("Vidal : s'équiper pour les sports d'hiver", "https://www.vidal.fr/sante/voyage/pendant-voyage/montagne-securite/equipement.html"),
+        ("Vidal : protéger ses enfants aux sports d'hiver", "https://www.vidal.fr/sante/enfants/prevention-accidents/proteger-montagne/sports-hiver.html"),
+        ("Vidal : coup de soleil (érythème solaire)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/coup-soleil-erytheme-solaire.html"),
+        ("Assurance Maladie : œil rouge, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/oeil-rouge/que-faire-quand-consulter"),
+    ],
+},
+{
     "slug": "gastro-enfant-que-faire",
     "title": "Gastro chez l'enfant : que faire et quand consulter ?",
     "h1": "Gastro chez l'enfant : que faire pour éviter la déshydratation ?",

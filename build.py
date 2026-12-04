@@ -125,6 +125,8 @@ _SEARCH = {
     "Amazon bouillotte housse": "bouillotte eau housse",
     "Amazon coussin chauffant electrique": "coussin chauffant electrique arret automatique",
     "Amazon patch chauffant": "patch chauffant dos",
+    "Amazon poire nasale bebe": "poire nasale bebe",
+    "Amazon mouche bebe electrique": "mouche bebe electrique",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

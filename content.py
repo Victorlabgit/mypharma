@@ -18,6 +18,87 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "quel-mouche-bebe-choisir",
+    "title": "Quel mouche-bébé choisir ? Buccal, poire ou électrique",
+    "h1": "Quel mouche-bébé choisir : buccal, poire ou électrique ?",
+    "description": "Quel mouche-bébé choisir : buccal avec filtre, poire, électrique, ou simple lavage de nez au sérum ? Usages, limites, entretien et quand consulter.",
+    "date": "2026-12-04",
+    "read": 6,
+    "image": "/img/og/quel-mouche-bebe-choisir.jpg",
+    "intro": """<p>Rhume, rhinopharyngite, bronchiolite : en hiver, le nez des tout-petits se bouche souvent, et un bébé qui ne sait pas se moucher dort et boit moins bien. Au rayon puériculture, on trouve plusieurs <strong>mouche-bébés</strong> : à aspiration buccale avec filtre, en forme de poire, électriques. Lequel choisir, et en a-t-on vraiment besoin ?</p>
+<p>Un point d'abord, rappelé par l'Assurance Maladie : le mouche-bébé est <strong>moins efficace que le lavage de nez</strong>, car il débouche moins bien le nez. Le geste de référence reste le lavage au sérum physiologique, détaillé dans notre article <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé, pas à pas</a>. Le mouche-bébé vient en complément, pour retirer les sécrétions une fois fluidifiées. Ce comparatif présente les types de produits, sans classement de marques, et ne remplace pas l'avis de votre médecin, de votre pédiatre ou de votre pharmacien.</p>""",
+    "verdict": """<ul>
+  <li><strong>Le geste de base, pour tous les bébés</strong> : le <strong>lavage de nez</strong> avec des dosettes de sérum physiologique, plusieurs fois par jour selon l'avis du médecin.</li>
+  <li><strong>Pour compléter le lavage, à petit budget et en contrôlant la force</strong> : le <strong>mouche-bébé à aspiration buccale</strong> avec filtre jetable.</li>
+  <li><strong>Pour un dépannage simple, sans filtre ni pile</strong> : la <strong>poire nasale</strong>, à condition de pouvoir bien la nettoyer.</li>
+  <li><strong>Pour ne pas aspirer soi-même</strong> : le <strong>mouche-bébé électrique</strong>, à piles ou à batterie.</li>
+  <li>Quel que soit le modèle : un usage ponctuel, en douceur, à l'entrée des narines, et un nettoyage après chaque utilisation.</li>
+</ul>""",
+    "options": [
+        {"id": "lavage", "name": "Lavage de nez au sérum physiologique (dosettes)",
+         "best_for": "Le geste de référence pour déboucher le nez de bébé",
+         "watch": "Apprendre le bon geste auprès du médecin, du pédiatre ou du kinésithérapeute",
+         "body": """<p>Ce n'est pas un mouche-bébé, mais c'est par là qu'il faut commencer. La fiche conseils aux parents de la Haute Autorité de santé (HAS) sur la bronchiolite décrit le geste : bébé allongé sur le dos ou sur le côté, tête maintenue sur le côté, on vide une dosette dans la narine du haut, le sérum ressort par l'autre narine avec les sécrétions, puis on recommence de l'autre côté avec une nouvelle dosette. L'Assurance Maladie conseille de demander au médecin, au pédiatre ou au kinésithérapeute comment procéder.</p>
+<p>Les dosettes à usage unique de sérum physiologique s'achètent en pharmacie et en grande surface ; lisez la notice et demandez conseil au pharmacien sur le produit adapté à l'âge de votre enfant. {{lien:Amazon serum physiologique|voir des modèles}}</p>""",
+         "pros": ["Geste recommandé par l'Assurance Maladie et la HAS", "Fluidifie et évacue les sécrétions", "Dosettes à usage unique, hygiéniques"],
+         "cons": ["Geste à apprendre, parfois mal accepté par bébé", "Dosettes jetables : déchets", "Ne retire pas toujours tout à l'entrée des narines"]},
+        {"id": "buccal", "name": "Mouche-bébé à aspiration buccale avec filtre",
+         "best_for": "Compléter le lavage en dosant soi-même la force d'aspiration",
+         "watch": "Changer le filtre à chaque utilisation ; petites pièces à garder hors de portée",
+         "body": """<p>C'est le modèle le plus répandu : un embout souple se place à l'entrée de la narine de bébé, et l'adulte aspire doucement par un embout buccal relié par un tuyau. Un <strong>filtre jetable</strong>, logé dans l'appareil, retient les sécrétions. Sur la fiche Vidal d'un modèle de ce type, il est classé dispositif médical de classe I.</p>
+<p>D'après cette fiche, on change le filtre à chaque utilisation, on rince l'appareil à l'eau chaude et on le sèche soigneusement avant le premier usage et après chaque utilisation. Elle signale aussi un risque d'étouffement lié aux petites pièces et conseille un avis médical en cas de malformation ou de lésion du nez, ou d'opération récente. Comme tout mouche-bébé, il peut irriter s'il est utilisé trop souvent. {{lien:Amazon mouche bebe|voir des modèles}}</p>""",
+         "pros": ["Force d'aspiration contrôlée par l'adulte", "Simple, sans pile", "Filtre jetable entre l'enfant et l'adulte"],
+         "cons": ["Achat régulier de filtres", "Moins efficace que le lavage de nez", "Pièces à rincer et sécher après chaque usage"]},
+        {"id": "poire", "name": "Poire nasale (aspiration par pression)",
+         "best_for": "Dépannage simple : on presse la poire, puis on relâche pour aspirer",
+         "watch": "Nettoyage de l'intérieur : choisir un modèle qui s'ouvre ou se rince facilement",
+         "body": """<p>La poire est une petite ampoule souple terminée par un embout. On la presse avant de placer l'embout à l'entrée de la narine, puis on relâche doucement : l'aspiration se fait sans souffler et sans pile. C'est l'accessoire le plus basique.</p>
+<p>Sa limite tient à l'hygiène : les sécrétions entrent dans la poire, et l'intérieur se rince et se sèche moins facilement qu'un modèle démontable. Privilégiez un modèle que la notice permet d'ouvrir ou de nettoyer à fond, suivez les consignes d'entretien du fabricant et remplacez-la si elle se décolore ou se fissure. Comme pour les autres modèles, l'embout reste à l'entrée de la narine. {{lien:Amazon poire nasale bebe|voir des modèles}}</p>""",
+         "pros": ["Aucun filtre ni pile à racheter", "Petit format, facile à emporter", "Utilisable d'une seule main"],
+         "cons": ["Intérieur difficile à nettoyer et sécher sur certains modèles", "Force d'aspiration peu réglable", "Moins efficace que le lavage de nez"]},
+        {"id": "electrique", "name": "Mouche-bébé électrique ou électronique",
+         "best_for": "Parents qui ne veulent pas aspirer eux-mêmes",
+         "watch": "Lire la notice : niveaux d'aspiration, âge minimal, embouts adaptés, nettoyage",
+         "body": """<p>Fonctionnant à piles ou sur batterie selon les modèles, il aspire seul quand on appuie sur le bouton. Plusieurs références figurent dans la base parapharmacie du Vidal. Certains proposent plusieurs niveaux d'aspiration ou des embouts de tailles différentes : la notice indique comment les utiliser et à partir de quel âge.</p>
+<p>Commencez au niveau le plus doux, gardez l'embout à l'entrée de la narine et arrêtez si bébé se débat. Démontez et nettoyez les pièces en contact avec les sécrétions après chaque usage, comme l'indique le fabricant, et ne laissez pas l'appareil ni ses embouts à portée de l'enfant. Il ne dispense pas du lavage de nez. {{lien:Amazon mouche bebe electrique|voir des modèles}}</p>""",
+         "pros": ["Pas besoin d'aspirer soi-même", "Aspiration régulière, souvent réglable", "Embouts de rechange sur certains modèles"],
+         "cons": ["Piles ou recharge nécessaires", "Bruit qui peut surprendre bébé", "Plus de pièces à démonter et nettoyer"]},
+    ],
+    "how_to_choose": """<h3>1. D'abord le lavage, ensuite le mouche-bébé</h3>
+<p>L'Assurance Maladie présente le mouche-bébé comme moins efficace que le lavage de nez. L'ordre logique : lavage au sérum physiologique pour fluidifier, puis, si des sécrétions restent à l'entrée des narines, un passage de mouche-bébé. Pas besoin d'en avoir plusieurs.</p>
+<h3>2. Critères de choix</h3>
+<ul>
+  <li><strong>Hygiène</strong> : un modèle démontable, avec filtre jetable ou pièces lavables, est plus simple à garder propre.</li>
+  <li><strong>Contrôle de la force</strong> : l'aspiration buccale et les modèles électriques à plusieurs niveaux permettent d'aller en douceur.</li>
+  <li><strong>Notice en français</strong>, mention de dispositif médical et âge d'utilisation indiqués clairement.</li>
+  <li><strong>Consommables</strong> : filtres ou embouts de rechange disponibles, piles ou câble de recharge.</li>
+</ul>
+<h3>3. Les règles communes</h3>
+<ul>
+  <li>Se laver les mains avant et après.</li>
+  <li>Un usage ponctuel : utilisé trop souvent, le mouche-bébé peut irriter le nez.</li>
+  <li>Toujours à l'entrée de la narine, sans forcer.</li>
+  <li>Nettoyer et sécher après chaque utilisation, ranger hors de portée des enfants.</li>
+  <li>Pièce de la maison à environ 19 °C et personne qui fume à côté de bébé, comme le rappelle la HAS.</li>
+</ul>
+<p>Ces produits figurent aussi dans notre rayon <a href="/rayon/nez-bouche-rhume/">nez bouché et rhume</a>.</p>
+<h3>4. Quand consulter ?</h3>
+<p>Appelez le <strong>15</strong> (ou le <strong>112</strong>) si votre bébé fait un malaise ou des pauses respiratoires, devient bleu autour de la bouche, ne réagit plus, est très fatigué ou dort tout le temps, respire lentement en restant très gêné, ou refuse de boire ses biberons ou le sein : ce sont les signes d'alerte listés par la HAS.</p>
+<p>Reconsultez votre médecin si, malgré le lavage de nez, il est fatigué, moins réactif ou très agité, respire plus vite, creuse son thorax pour respirer ou boit moins bien sur plusieurs repas de suite. En cas de fièvre chez un bébé de moins de 3 mois, appelez aussi le 15 (voir notre guide <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>). Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Le mouche-bébé est-il utile ?", "<p>Il peut retirer des sécrétions à l'entrée des narines, mais l'Assurance Maladie le juge moins efficace que le lavage de nez, qui reste le geste de référence. Utilisez-le en complément, après le lavage.</p>"),
+        ("Mouche-bébé buccal : risque-t-on d'attraper le rhume de bébé ?", "<p>Les modèles à aspiration buccale comportent un filtre jetable qui retient les sécrétions. Changez-le à chaque utilisation, comme l'indique la notice, et lavez-vous les mains avant et après.</p>"),
+        ("Combien de fois par jour utiliser un mouche-bébé ?", "<p>Le moins possible : utilisé trop souvent, il peut irriter le nez. Le rythme des soins de nez dépend de l'état de votre bébé ; demandez conseil à votre médecin, à votre pédiatre ou à votre pharmacien.</p>"),
+        ("Comment nettoyer un mouche-bébé ?", "<p>Suivez la notice du fabricant. Pour un modèle buccal, la fiche Vidal d'un produit de ce type indique de rincer à l'eau chaude et de sécher soigneusement après chaque usage, et de jeter le filtre usagé.</p>"),
+        ("À partir de quand faut-il s'inquiéter d'un nez bouché chez bébé ?", "<p>Si bébé boit moins bien sur plusieurs repas, respire plus vite ou creuse son thorax, reconsultez. Appelez le 15 ou le 112 en cas de pauses respiratoires, de lèvres bleues, de malaise ou s'il ne réagit plus.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : comment pratiquer un lavage de nez chez un enfant ?", "https://www.ameli.fr/assure/sante/bons-gestes/soins/pratiquer-lavage-nez-enfant"),
+        ("HAS : 1er épisode de bronchiolite aiguë, conseils aux parents (fiche outil)", "https://www.has-sante.fr/upload/docs/application/pdf/2019-11/hascnpp_bronchiolite_fiche_outil_conseils_surveillance_parents_2019.pdf"),
+        ("Vidal parapharmacie : fiche d'un mouche-bébé à aspiration buccale avec filtres", "https://www.vidal.fr/parapharmacie/respimer-mouche-bebe-5-filtres-225171.html"),
+    ],
+},
+{
     "slug": "bouillotte-coussin-chauffant-poche-chaud-froid",
     "title": "Bouillotte, coussin chauffant ou poche chaud-froid ?",
     "h1": "Bouillotte, coussin chauffant ou poche chaud-froid : que choisir ?",
