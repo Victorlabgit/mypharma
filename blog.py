@@ -15,6 +15,90 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "engelures-que-faire",
+    "title": "Engelures : que faire et quand consulter ?",
+    "h1": "Engelures : que faire et comment les éviter cet hiver ?",
+    "description": "Engelures aux doigts et aux orteils : reconnaître les plaques rouges qui démangent, réchauffer sans danger, les éviter et savoir quand consulter un médecin.",
+    "date": "2026-12-05",
+    "category": "Peau",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/engelures-que-faire.jpg",
+    "answer": """<p>Une engelure se reconnaît à de petites plaques rouges ou violacées, gonflées, qui démangent surtout au réchauffement, le plus souvent sur les doigts et les orteils. Réchauffez la zone progressivement (sous l'aisselle, dans une couverture ou dans un bain tiède), sans frotter ni utiliser de chaleur sèche, puis protégez mains et pieds du froid. Une peau blanche, cireuse ou insensible doit être vue par un médecin, et une peau cloquée ou noirâtre relève des urgences : appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Les doigts qui gonflent, rougissent et démangent après une promenade dans le froid : en décembre, les <strong>engelures</strong> font partie des petits maux de saison. Elles sont le plus souvent bénignes, mais il faut savoir les distinguer des gelures, bien plus graves. Voici ce qu'il faut faire, ce qu'il faut éviter et quand consulter, d'après l'Assurance Maladie (ameli.fr), Santé.fr et le Vidal.</p>
+
+<h2>Engelure ou gelure : quelle différence ?</h2>
+<p>Les deux mots se ressemblent, mais ils ne décrivent pas la même chose. Selon l'Assurance Maladie :</p>
+<ul>
+  <li>l'<strong>engelure</strong> vient d'une contraction des petits vaisseaux de la peau face au froid, et non du gel des tissus. Elle touche surtout les doigts et les orteils ;</li>
+  <li>la <strong>gelure</strong> est une lésion des tissus due au gel. Elle atteint les parties les plus exposées (pieds, mains, oreilles, nez, visage) et peut, dans les cas graves, toucher les tissus profonds : nerfs, muscles, tendons.</li>
+</ul>
+<p>Le Vidal précise que les symptômes peuvent n'apparaître que plusieurs minutes après l'exposition au froid : on s'en rend souvent compte une fois rentré au chaud.</p>
+
+<h2>Reconnaître une engelure</h2>
+<p>L'Assurance Maladie décrit de <strong>petites plaques rouges, voire violacées</strong>, qui gonflent et démangent. Les démangeaisons s'intensifient au moment du réchauffement, ce qui est typique.</p>
+<p>Une gelure qui débute se présente autrement : la peau devient <strong>blanche</strong>, avec un léger engourdissement et des picotements, sans douleur. Pour l'Assurance Maladie, c'est un signal d'alerte qui invite à mieux se protéger tout de suite. Si l'exposition continue, la zone devient rouge et gonflée, puis des cloques peuvent apparaître : le traitement est alors urgent.</p>
+
+<h2>Que faire en cas d'engelure ?</h2>
+<p>Pour une engelure ou un début de gelure, l'Assurance Maladie conseille de <strong>réchauffer progressivement</strong> la zone :</p>
+<ul>
+  <li>en glissant les mains sous les aisselles, ou en enveloppant la zone dans une couverture ;</li>
+  <li>ou dans un <strong>bain tiède</strong>, dont on augmente doucement la température sans jamais dépasser 42 °C, surtout s'il y a des plaies. On laisse la zone dans l'eau jusqu'à ce qu'elle redevienne rougeâtre ;</li>
+  <li>en faisant revenir le sang vers les extrémités : moulinets des bras, frapper dans ses mains, piétiner sur place.</li>
+</ul>
+<p>Une fois la peau réchauffée et sèche, une {{lien:Amazon creme mains reparatrice|crème mains réparatrice}} aide à garder une peau souple face au froid sec, comme nous l'expliquons dans notre article sur <a href="/journal/mains-seches-crevassees.html">les mains sèches et crevassées en hiver</a>. Ne mettez pas de crème sur une peau abîmée, avec cloques ou plaies, et demandez conseil à votre pharmacien avant d'appliquer un produit sur une engelure : lisez toujours la notice.</p>
+
+<h2>Les gestes à éviter</h2>
+<p>Certains réflexes aggravent les lésions. L'Assurance Maladie déconseille de :</p>
+<ul>
+  <li><strong>frotter, masser ou manipuler</strong> la zone atteinte, ce qui risque de détruire les tissus ;</li>
+  <li>utiliser une <strong>chaleur sèche</strong> : sèche-cheveux, radiateur soufflant. Elle peut aggraver les lésions, d'autant qu'une peau engourdie sent mal la chaleur et se brûle facilement (voir <a href="/journal/brulure-legere-que-faire.html">brûlure légère : que faire</a>) ;</li>
+  <li>boire de l'<strong>alcool</strong> pour « se réchauffer » : il dilate les vaisseaux et augmente la perte de chaleur. Le Vidal rappelle qu'il ne protège pas du froid et favorise l'hypothermie.</li>
+</ul>
+<p>Un doute sur une rougeur ou une démangeaison qui ne passe pas ? Vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien ou votre médecin.</p>
+
+<h2>Prévenir les engelures cet hiver</h2>
+<p>Selon l'Assurance Maladie, on évite les engelures en protégeant correctement les mains et les pieds du froid. Concrètement, d'après le Vidal et Santé.fr :</p>
+<ul>
+  <li><strong>superposer plusieurs couches</strong> de vêtements secs : chaque couche d'air isole du froid ;</li>
+  <li>porter des <strong>gants fourrés</strong>, un bonnet qui couvre les oreilles, une écharpe ou un cache-nez, et ne pas laisser les mains découvertes ;</li>
+  <li>choisir des <strong>chaussures larges et souples</strong> et des chaussettes en laine <strong>non serrées</strong> : le Vidal souligne que des chaussures ou chaussettes trop serrées favorisent les engelures ;</li>
+  <li><strong>changer au plus vite les vêtements mouillés</strong> (neige, pluie, transpiration), car l'humidité amplifie l'action du froid ;</li>
+  <li>ne pas rester immobile face au vent, manger suffisamment et boire chaud.</li>
+</ul>
+<p>Si vos doigts deviennent soudain très blancs et froids par crises, l'Assurance Maladie conseille aussi de préférer les moufles aux gants et d'arrêter le tabac : c'est le cas du phénomène de Raynaud, qui mérite d'en parler à son médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>, ou rendez-vous aux urgences, si :</p>
+<ul>
+  <li>la peau est <strong>insensible, bleu-noirâtre ou cloquée</strong> : ce sont des signes de gelure grave selon Santé.fr, qui nécessitent des soins à l'hôpital ;</li>
+  <li>une personne qui a eu froid parle lentement, semble confuse, perd sa coordination ou est très fatiguée : ce sont des signes d'hypothermie.</li>
+</ul>
+<p>Consultez votre médecin :</p>
+<ul>
+  <li>si la peau est <strong>blanche ou jaune-gris, ferme, cireuse et engourdie</strong> (Santé.fr) ;</li>
+  <li>si les lésions ne s'améliorent pas, s'ouvrent ou forment une plaie ;</li>
+  <li>si les engelures reviennent souvent, ou si vous avez une maladie chronique (diabète, maladie cardiaque ou respiratoire), car Santé.fr range ces personnes parmi les plus exposées au froid ;</li>
+  <li>si vos doigts blanchissent par crises, d'un seul côté, sans froid, ou si les épisodes s'aggravent (Assurance Maladie, phénomène de Raynaud).</li>
+</ul>
+<p>Chez un bébé ou un jeune enfant, au moindre doute, demandez l'avis du médecin.</p>
+""",
+    "faq": [
+        ("Comment reconnaître une engelure ?", "<p>Selon l'Assurance Maladie, l'engelure forme de petites plaques rouges, voire violacées, qui gonflent et démangent, surtout sur les doigts et les orteils. Les démangeaisons augmentent quand la peau se réchauffe.</p>"),
+        ("Faut-il frotter une engelure pour la réchauffer ?", "<p>Non. L'Assurance Maladie déconseille de frotter ou de masser la zone, ce qui peut abîmer les tissus. Réchauffez-la progressivement, sous l'aisselle, dans une couverture ou dans un bain tiède, sans dépasser 42 °C.</p>"),
+        ("Peut-on utiliser un sèche-cheveux sur une engelure ?", "<p>Non. La chaleur sèche (sèche-cheveux, radiateur soufflant) peut aggraver les lésions, selon l'Assurance Maladie. Une peau engourdie sent mal la chaleur et se brûle facilement.</p>"),
+        ("Quelle est la différence entre engelure et gelure ?", "<p>L'engelure vient d'une contraction des petits vaisseaux de la peau au froid ; la gelure est une lésion des tissus due au gel, qui peut être profonde. Une peau insensible, noirâtre ou cloquée évoque une gelure grave : appelez le 15 ou le 112.</p>"),
+        ("Comment éviter les engelures ?", "<p>Protégez mains et pieds : gants fourrés, plusieurs couches de vêtements secs, chaussures larges et chaussettes en laine non serrées, et changez vite les vêtements mouillés, conseillent l'Assurance Maladie et le Vidal.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : les gelures, des lésions à traiter rapidement", "https://www.ameli.fr/assure/sante/themes/froid-pathologies-sante/gelures"),
+        ("Santé.fr (ministère chargé de la santé) : grand froid, information du public", "https://www.sante.fr/grand-froid-information-du-public"),
+        ("Vidal : se protéger du froid", "https://www.vidal.fr/sante/voyage/pendant-voyage/protection-froid.html"),
+        ("Assurance Maladie : doigts blancs et froids, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/phenomene-raynaud/bons-reflexes-cas-faut-consulter-que-faire"),
+    ],
+},
+{
     "slug": "soleil-au-ski-proteger-peau-yeux",
     "title": "Soleil au ski : comment protéger sa peau et ses yeux ?",
     "h1": "Soleil au ski : comment protéger sa peau et ses yeux en montagne ?",
