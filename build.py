@@ -127,6 +127,8 @@ _SEARCH = {
     "Amazon patch chauffant": "patch chauffant dos",
     "Amazon poire nasale bebe": "poire nasale bebe",
     "Amazon mouche bebe electrique": "mouche bebe electrique",
+    "Amazon spray eau de mer hypertonique": "spray nasal eau de mer hypertonique",
+    "Amazon kit lavage nasal": "kit lavage nasal irrigation sachets",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

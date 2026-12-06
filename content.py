@@ -18,6 +18,85 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "eau-de-mer-serum-physiologique-lavage-nasal",
+    "title": "Eau de mer, sérum physiologique ou lavage nasal ?",
+    "h1": "Eau de mer, sérum physiologique ou lavage nasal : que choisir pour le nez ?",
+    "description": "Sérum physiologique en dosettes, spray d'eau de mer isotonique ou hypertonique, kit de lavage nasal : différences, usages, précautions et quand consulter.",
+    "date": "2026-12-06",
+    "read": 6,
+    "image": "/img/og/eau-de-mer-serum-physiologique-lavage-nasal.jpg",
+    "intro": """<p>Rhume, nez bouché, saison des virus : laver son nez fait partie des premiers gestes conseillés. L'ANSM recommande d'humidifier l'intérieur du nez avec des solutions de lavage, comme le <strong>sérum physiologique</strong> ou les <strong>sprays d'eau de mer ou d'eau thermale</strong>, et le Vidal cite aussi les <strong>kits d'irrigation nasale</strong>. Au rayon, ces produits se ressemblent mais ne s'utilisent pas tout à fait de la même façon.</p>
+<p>Ce comparatif présente les grands types de solutions, sans classement de marques. Ce ne sont en général pas des médicaments : ces produits sont le plus souvent vendus comme dispositifs médicaux (la mention figure sur l'emballage). Il ne remplace pas l'avis de votre médecin ou de votre pharmacien, et pour un tout-petit, voyez plutôt notre article <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé, pas à pas</a>. Pour les autres gestes contre le rhume, lisez <a href="/journal/rhume-que-faire.html">rhume : que faire pour se soulager</a>.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour toute la famille, en dépannage et en voyage</strong> : le <strong>sérum physiologique en dosettes</strong>, à usage unique et hygiénique.</li>
+  <li><strong>Pour l'hygiène du nez au quotidien chez l'adulte et l'enfant</strong> : le <strong>spray d'eau de mer isotonique</strong>, en choisissant une version adaptée à l'âge.</li>
+  <li><strong>Pour un nez encombré pendant un rhume</strong> : le <strong>spray d'eau de mer hypertonique</strong>, en vérifiant l'âge minimal et la composition sur la notice.</li>
+  <li><strong>Pour un lavage abondant, sur conseil d'un médecin</strong> (sinusite, rhinite chronique) : le <strong>kit de lavage nasal à grand volume</strong>.</li>
+  <li>Quel que soit le produit : un flacon ou un kit par personne, un embout nettoyé après chaque usage, et un avis médical si le nez reste bouché plus d'une dizaine de jours.</li>
+</ul>""",
+    "options": [
+        {"id": "serum", "name": "Sérum physiologique en dosettes",
+         "best_for": "Un lavage simple et hygiénique, pour toute la famille",
+         "watch": "Dosette à usage unique : la jeter après usage, ne pas la garder ouverte",
+         "body": """<p>Le sérum physiologique est une solution salée à la même concentration que les liquides du corps (chlorure de sodium à 0,9 %). Vendu en <strong>dosettes à usage unique</strong>, il sert à laver le nez, mais aussi à rincer les yeux ou nettoyer une petite plaie selon les produits. Le Vidal recommande ce conditionnement en dosettes pour le lavage du nez pendant un rhume.</p>
+<p>C'est la solution de référence chez le bébé, avec le geste décrit par l'Assurance Maladie. Chez l'adulte, une dosette contient un petit volume : elle humidifie et fluidifie, sans « rincer » en profondeur. Une dosette ouverte se jette, même si elle n'est pas vide. {{lien:Amazon serum physiologique|voir des modèles}}</p>""",
+         "pros": ["Usage unique, donc hygiénique", "Convient à tous les âges, y compris les nourrissons", "Pratique à emporter"],
+         "cons": ["Petit volume, lavage peu abondant chez l'adulte", "Beaucoup d'emballages jetables", "Geste un peu moins pratique qu'un spray"]},
+        {"id": "isotonique", "name": "Spray d'eau de mer isotonique",
+         "best_for": "L'hygiène du nez au quotidien, pendant et en dehors des rhumes",
+         "watch": "Choisir la version adaptée à l'âge : le jet adulte est trop fort pour un nourrisson",
+         "body": """<p>Ces sprays contiennent de l'<strong>eau de mer</strong> ramenée à la même concentration en sel que le corps (isotonique). Sur la fiche Vidal d'une gamme de ce type, ils sont classés dispositifs médicaux et présentés pour le lavage et l'hygiène du nez, avec un effet fluidifiant sur le mucus.</p>
+<p>La même fiche distingue plusieurs versions selon l'âge : une diffusion douce pour les bébés, un spray à partir de 2 ans, un jet plus puissant pour les plus grands, car la pression d'un jet adulte est jugée trop forte pour un nourrisson. Elle conseille de laver l'embout à l'eau chaude après chaque utilisation puis de bien le sécher, et de consulter si les symptômes persistent au-delà de 10 jours chez l'adulte. {{lien:Amazon spray eau de mer|voir des modèles}}</p>""",
+         "pros": ["Spray pratique, utilisable plusieurs fois par jour selon la notice", "Versions bébé, enfant et adulte", "Flacon qui dure plus qu'une dosette"],
+         "cons": ["Embout à nettoyer après chaque usage", "Un flacon par personne pour éviter de partager les microbes", "Jet parfois inconfortable au début"]},
+        {"id": "hypertonique", "name": "Spray d'eau de mer hypertonique",
+         "best_for": "Un nez encombré pendant un rhume",
+         "watch": "Âge minimal, picotements possibles, composition (huiles essentielles, menthol) à vérifier",
+         "body": """<p>Plus concentrée en sel que le corps, l'eau de mer <strong>hypertonique</strong> est présentée par les fabricants comme décongestionnant la muqueuse du nez par effet osmotique. D'après la fiche Vidal d'un spray de ce type, il s'agit d'un dispositif médical réservé aux adultes et aux enfants à partir de 2 ans ; un léger picotement est possible à la première application si la muqueuse est très irritée.</p>
+<p>Certaines formules ajoutent des huiles essentielles, du menthol ou de l'alcool : la notice indique alors des contre-indications propres (par exemple grossesse, allaitement ou asthme pour l'une d'elles). Lisez-la attentivement et demandez conseil à votre pharmacien en cas de doute. Ce n'est pas un vasoconstricteur, et il ne remplace pas une consultation si le nez reste bouché. {{lien:Amazon spray eau de mer hypertonique|voir des modèles}}</p>""",
+         "pros": ["Pensé pour le nez bouché", "Pas un médicament vasoconstricteur", "Format spray facile à utiliser"],
+         "cons": ["Pas avant l'âge indiqué sur la notice", "Picotements possibles", "Formules avec additifs à éviter chez certaines personnes"]},
+        {"id": "irrigation", "name": "Kit de lavage nasal à grand volume (irrigation)",
+         "best_for": "Rincer abondamment les fosses nasales, souvent sur conseil d'un médecin",
+         "watch": "Utiliser uniquement les sachets de sels prévus ; respecter les contre-indications de la notice",
+         "body": """<p>Le kit comprend un flacon souple et des <strong>sachets de sels</strong> à dissoudre : on fait passer un grand volume de solution d'une narine à l'autre. Sur la fiche Vidal d'un kit de ce type (dispositif médical de classe I), il est indiqué notamment pour les rhinites et sinusites aiguës ou chroniques et les soins après une chirurgie du nez, pour les adultes et les enfants de plus de 4 ans.</p>
+<p>La fiche fixe des règles précises : ne pas utiliser d'eau de source ou minérale sans sachet, ne pas remplacer les sachets par une préparation maison, un dispositif par personne. Elle le contre-indique notamment en cas de nez totalement bouché, de forte hémorragie nasale, d'otite ou de troubles de l'équilibre. Suivez la notice pour l'eau à utiliser et le nettoyage, et demandez d'abord l'avis de votre médecin ou de votre pharmacien. {{lien:Amazon kit lavage nasal|voir des modèles}}</p>""",
+         "pros": ["Lavage abondant", "Sachets dosés, sans calcul", "Flacon réutilisable"],
+         "cons": ["Geste à apprendre, un peu salissant", "Contre-indications à connaître", "Pas pour les jeunes enfants"]},
+    ],
+    "how_to_choose": """<h3>1. Partez de l'âge de la personne</h3>
+<p>Pour un nourrisson, le sérum physiologique en dosettes reste la référence, avec le geste montré par le médecin ou le pharmacien. Les sprays et kits portent un âge minimal sur la notice : à respecter.</p>
+<h3>2. Puis de l'usage</h3>
+<ul>
+  <li>Hygiène du nez au quotidien : spray isotonique ou dosettes.</li>
+  <li>Nez encombré pendant un rhume : spray isotonique ou hypertonique.</li>
+  <li>Sinusite, rhinite qui dure, après une opération : kit d'irrigation, sur conseil médical.</li>
+</ul>
+<h3>3. Les bons réflexes d'hygiène</h3>
+<ul>
+  <li>Un flacon ou un kit par personne, jamais partagé.</li>
+  <li>Embout lavé et séché après chaque usage, dosette ouverte jetée.</li>
+  <li>Se moucher dans un mouchoir à usage unique et se laver les mains après.</li>
+</ul>
+<p>Ces produits figurent aussi dans notre rayon <a href="/rayon/nez-bouche-rhume/">nez bouché et rhume</a>.</p>
+<h3>4. Quand consulter ?</h3>
+<p>Appelez le <strong>15</strong> ou le <strong>112</strong> en cas de difficulté importante à respirer, de malaise, ou si un bébé respire mal ou refuse de boire. Consultez un médecin dans la journée en cas de forte fièvre, de douleur d'oreille, de violents maux de tête ou de gêne respiratoire, et dans les jours qui viennent si le rhume ne passe pas après une dizaine de jours ou si les sécrétions sont régulièrement teintées de sang, comme l'indique le Vidal. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Quelle différence entre sérum physiologique et eau de mer ?", "<p>Le sérum physiologique est une solution de chlorure de sodium à 0,9 %, souvent en dosettes. Les sprays d'eau de mer utilisent de l'eau de mer, isotonique ou hypertonique. Les deux servent à laver le nez ; l'ANSM cite l'un et l'autre parmi les solutions de lavage en cas de rhume.</p>"),
+        ("Isotonique ou hypertonique : lequel choisir ?", "<p>L'isotonique convient à l'hygiène quotidienne. L'hypertonique est proposé pour le nez bouché, avec un âge minimal et parfois des picotements. Le Vidal ne tranche pas entre les deux : demandez conseil à votre pharmacien selon votre situation.</p>"),
+        ("Un spray d'eau de mer est-il un médicament ?", "<p>En général non : les sprays d'eau de mer et les kits de lavage nasal présentés dans ce guide sont des dispositifs médicaux, ce que précise l'emballage. Ils ne contiennent pas de vasoconstricteur, ces médicaments contre le nez bouché que l'ANSM déconseille en cas de rhume.</p>"),
+        ("Peut-on préparer soi-même sa solution de lavage de nez ?", "<p>Mieux vaut éviter. La fiche Vidal d'un kit d'irrigation demande de ne pas remplacer les sachets par des préparations maison et de ne pas utiliser d'eau de source ou minérale seule. Utilisez les produits prévus et suivez leur notice.</p>"),
+        ("Combien de temps peut-on laver son nez ?", "<p>Suivez la notice du produit. Si le nez reste bouché ou si les symptômes persistent au-delà d'une dizaine de jours chez l'adulte, consultez un médecin.</p>"),
+    ],
+    "sources": [
+        ("ANSM : vous avez un rhume, que faire ? (document d'information patients)", "https://ansm.sante.fr/uploads/2021/09/13/information-pour-les-patients-vous-avez-un-rhume-que-faire-2.pdf"),
+        ("Vidal : comment soigner un rhume ?", "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhume-rhinite/traitements.html"),
+        ("Vidal : comment réagir en cas de rhume ?", "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhume-rhinite/que-faire.html"),
+        ("Vidal parapharmacie : fiche d'une gamme de solutions nasales à l'eau de mer", "https://www.vidal.fr/parapharmacie/physiomer-sol-nasal-adulte-enfant-49426.html"),
+        ("Vidal parapharmacie : fiche d'un kit d'irrigation nasale", "https://www.vidal.fr/parapharmacie/respimer-netiflow-kit-d-irrigation-nasale-122571.html"),
+    ],
+},
+{
     "slug": "quel-mouche-bebe-choisir",
     "title": "Quel mouche-bébé choisir ? Buccal, poire ou électrique",
     "h1": "Quel mouche-bébé choisir : buccal, poire ou électrique ?",
