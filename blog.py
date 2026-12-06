@@ -15,6 +15,79 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "rhume-que-faire",
+    "title": "Rhume : que faire pour se soigner sans risque ?",
+    "h1": "Rhume : que faire pour se soulager quand on est adulte ?",
+    "description": "Rhume de l'adulte : que faire pour soulager un nez qui coule ou bouché, pourquoi éviter les vasoconstricteurs oraux, combien de temps il dure, quand consulter.",
+    "date": "2026-12-06",
+    "category": "Rhume & ORL",
+    "read": 5,
+    "guide": "eau-de-mer-serum-physiologique-lavage-nasal",
+    "image": "/img/og/rhume-que-faire.jpg",
+    "answer": """<p>Un rhume est une infection virale bénigne qui guérit d'elle-même : les antibiotiques n'y changent rien. Pour se soulager, on lave son nez (sérum physiologique ou spray d'eau de mer), on boit bien, on dort la tête surélevée dans une pièce fraîche et aérée, et on évite les médicaments vasoconstricteurs par voie orale, déconseillés par l'ANSM. Consultez si les symptômes ne s'améliorent pas, s'aggravent ou s'accompagnent de forte fièvre ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Nez qui coule, éternuements, tête lourde : en décembre, le <strong>rhume</strong> fait partie du quotidien. Alors, que faire quand on est enrhumé ? Bonne nouvelle, les gestes qui soulagent sont simples et sans risque. Moins bonne nouvelle : certains médicaments très connus contre le nez bouché sont aujourd'hui déconseillés. Voici ce qu'il faut savoir, d'après l'Assurance Maladie (ameli.fr), l'Agence nationale de sécurité du médicament (ANSM) et le Vidal.</p>
+
+<h2>Rhume : de quoi parle-t-on ?</h2>
+<p>Pour l'Assurance Maladie, le rhume, aussi appelé rhinopharyngite ou rhinite aiguë, est une <strong>infection virale bénigne</strong> de la muqueuse du nez et de l'arrière-nez. Plusieurs virus peuvent en être la cause, dont les rhinovirus. Il est <strong>contagieux</strong>, et la vie en communauté, en famille comme au travail, favorise sa transmission.</p>
+<p>Typiquement, il commence par une légère fatigue, des frissons et une sensation de tête lourde. Viennent ensuite des démangeaisons du nez avec éternuements, des yeux qui pleurent, puis un nez bouché et un écoulement clair, parfois abondant. La fièvre est en général absente ou faible.</p>
+
+<h2>Combien de temps dure un rhume ?</h2>
+<p>L'Assurance Maladie indique qu'un rhume dure en général <strong>de 5 à 20 jours</strong> selon les personnes ; l'ANSM rappelle qu'il guérit le plus souvent spontanément en 7 à 10 jours. Après deux ou trois jours, les sécrétions deviennent souvent plus épaisses et jaune-verdâtre : selon l'Assurance Maladie, <strong>ce changement de couleur ne signifie pas</strong> une infection bactérienne. Elles s'éclaircissent ensuite, puis le nez se débouche.</p>
+<p>Le Vidal le rappelle : les <strong>antibiotiques sont inutiles</strong> contre un rhume, car ils ne le raccourcissent pas. Ils ne se justifient qu'en cas de complication bactérienne diagnostiquée par un médecin.</p>
+
+<h2>Que faire pour soulager un rhume ?</h2>
+<p>Les conseils de l'ANSM et du Vidal se rejoignent :</p>
+<ul>
+  <li><strong>laver son nez</strong> régulièrement avec une solution adaptée : sérum physiologique, spray d'eau de mer ou d'eau thermale. Nous comparons ces solutions dans notre guide <a href="/guides/eau-de-mer-serum-physiologique-lavage-nasal.html">eau de mer, sérum physiologique ou lavage nasal</a> ;</li>
+  <li><strong>se moucher</strong> dans des mouchoirs à usage unique, jetés aussitôt ; des {{lien:Amazon mouchoirs doux|mouchoirs extra-doux}} ménagent le nez irrité ;</li>
+  <li><strong>boire suffisamment</strong> tout au long de la journée ;</li>
+  <li><strong>dormir la tête surélevée</strong> ;</li>
+  <li>garder la chambre et les pièces de vie <strong>fraîches, autour de 18 à 20 °C</strong>, et les aérer régulièrement ;</li>
+  <li>éviter le tabac et la fumée des autres, ainsi que la climatisation, qui assèche les muqueuses (ANSM).</li>
+</ul>
+<p>Si ces gestes ne suffisent pas, l'ANSM conseille de <strong>demander l'avis de votre pharmacien avant de prendre un médicament</strong>, et de toujours lire la notice. Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer cet échange.</p>
+
+<h2>Vasoconstricteurs oraux : pourquoi les éviter ?</h2>
+<p>Certains comprimés « rhume » associent un antidouleur à un <strong>vasoconstricteur</strong> (comme la pseudoéphédrine), qui décongestionne le nez. L'ANSM recommande de ne pas les utiliser pour soigner un rhume, en raison de risques rares mais graves : infarctus du myocarde, accident vasculaire cérébral et certains troubles neurologiques, qui peuvent survenir quels que soient la dose et la durée du traitement.</p>
+<p>Depuis le <strong>11 décembre 2024</strong>, les médicaments à base de pseudoéphédrine ne sont plus délivrés <strong>que sur ordonnance</strong>, selon l'ANSM : leur utilisation nécessite désormais un avis médical. Si l'un de ces médicaments vous a été prescrit, suivez la prescription et la notice, et ne l'associez jamais à un autre médicament contre le rhume sans en parler à votre pharmacien.</p>
+
+<h2>Éviter de transmettre son rhume</h2>
+<p>Pour protéger son entourage, l'ANSM conseille de :</p>
+<ul>
+  <li>se <strong>laver les mains</strong> régulièrement, à l'eau et au savon ;</li>
+  <li><strong>tousser et éternuer dans son coude</strong> ;</li>
+  <li>utiliser des <strong>mouchoirs à usage unique</strong> ;</li>
+  <li>porter un <strong>masque</strong> quand on est malade, surtout près des personnes fragiles et des bébés.</li>
+</ul>
+<p>Si c'est un tout-petit qui est enrhumé, voyez notre article <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé, pas à pas</a>, et si la gorge s'y met aussi, nos conseils pour <a href="/journal/mal-de-gorge-que-faire.html">soulager un mal de gorge</a>.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong> en cas de difficulté importante à respirer, de malaise, ou de signes d'AVC (bouche déformée, faiblesse d'un côté du corps, trouble de la parole, mal de tête brutal et intense, baisse de la vision) ou d'infarctus (douleur dans la poitrine en étau, sueurs, essoufflement), en particulier après la prise d'un médicament vasoconstricteur.</p>
+<p>Consultez un médecin <strong>dans la journée</strong>, selon le Vidal, en cas de forte fièvre, de douleur d'oreille, de violents maux de tête ou de gêne respiratoire.</p>
+<p>Prenez rendez-vous <strong>dans les jours qui viennent</strong> si :</p>
+<ul>
+  <li>les symptômes ne s'améliorent pas ou persistent après une dizaine de jours ;</li>
+  <li>les sécrétions sont régulièrement teintées de sang ;</li>
+  <li>la gêne est très importante, ou de nouveaux symptômes apparaissent ;</li>
+  <li>vous êtes enceinte, allaitez, avez une maladie chronique ou un traitement au long cours : demandez conseil avant tout médicament.</li>
+</ul>
+""",
+    "faq": [
+        ("Combien de temps dure un rhume ?", "<p>L'Assurance Maladie indique de 5 à 20 jours selon les personnes, et l'ANSM rappelle qu'il guérit le plus souvent spontanément en 7 à 10 jours. Consultez s'il ne s'améliore pas ou s'il s'aggrave.</p>"),
+        ("Faut-il des antibiotiques pour un rhume ?", "<p>Non. Le rhume est dû à des virus, et le Vidal rappelle que les antibiotiques ne le raccourcissent pas. Seul un médecin peut en prescrire en cas de complication bactérienne.</p>"),
+        ("Un mouchoir vert ou jaune, c'est grave ?", "<p>Pas forcément. Selon l'Assurance Maladie, les sécrétions deviennent souvent épaisses et jaune-verdâtre après deux ou trois jours de rhume, sans que cela signale une infection bactérienne. Consultez si cela s'accompagne de fièvre élevée, de douleurs ou si cela dure.</p>"),
+        ("Peut-on encore acheter des médicaments à la pseudoéphédrine sans ordonnance ?", "<p>Non. Depuis le 11 décembre 2024, l'ANSM impose une ordonnance pour toute délivrance de médicament à base de pseudoéphédrine, et elle déconseille les vasoconstricteurs oraux pour soigner un rhume.</p>"),
+        ("Comment éviter de contaminer ses proches ?", "<p>Lavez-vous les mains régulièrement, toussez et éternuez dans votre coude, utilisez des mouchoirs jetables et portez un masque quand vous êtes malade, comme le conseille l'ANSM.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : reconnaître la rhinopharyngite de l'adulte", "https://www.ameli.fr/assure/sante/themes/rhinopharyngite-adulte/symptomes"),
+        ("ANSM : rhume, ordonnance obligatoire pour toute dispensation de médicament à base de pseudoéphédrine", "https://ansm.sante.fr/actualites/rhume-ordonnance-obligatoire-pour-toute-dispensation-de-medicament-a-base-de-pseudoephedrine"),
+        ("ANSM : vous avez un rhume, que faire ? (document d'information patients)", "https://ansm.sante.fr/uploads/2021/09/13/information-pour-les-patients-vous-avez-un-rhume-que-faire-2.pdf"),
+        ("Vidal : comment réagir en cas de rhume ?", "https://www.vidal.fr/maladies/nez-gorge-oreilles/rhume-rhinite/que-faire.html"),
+    ],
+},
+{
     "slug": "engelures-que-faire",
     "title": "Engelures : que faire et quand consulter ?",
     "h1": "Engelures : que faire et comment les éviter cet hiver ?",
