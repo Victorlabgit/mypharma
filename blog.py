@@ -15,6 +15,100 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "saignement-de-nez-que-faire",
+    "title": "Saignement de nez : que faire et quand consulter ?",
+    "h1": "Saignement de nez : que faire pour l'arrêter ?",
+    "description": "Saignement de nez : les bons gestes pour l'arrêter (tête penchée en avant, compression 10 minutes), les erreurs à éviter, la prévention et quand consulter.",
+    "date": "2026-12-07",
+    "category": "Trousse & premiers soins",
+    "read": 5,
+    "guide": "eau-de-mer-serum-physiologique-lavage-nasal",
+    "image": "/img/og/saignement-de-nez-que-faire.jpg",
+    "answer": """<p>En cas de saignement de nez, asseyez-vous, penchez la tête légèrement en avant et pincez le bas du nez, juste sous l'os, pendant au moins 10 minutes en respirant par la bouche, sans relâcher pour vérifier. Ne penchez pas la tête en arrière et ne mettez pas de coton dans le nez. Consultez si le saignement ne s'arrête pas malgré deux compressions, s'il est abondant, se répète ou suit un choc au visage ; appelez le 15 ou le 112 en cas de saignement important avec malaise ou pâleur.</p>""",
+    "body": """
+<p>Un mouchoir taché de sang au réveil, quelques gouttes après s'être mouché un peu fort : en hiver, avec le chauffage et l'air sec, le <strong>saignement de nez</strong> est fréquent. Il impressionne, mais il est bénin dans la grande majorité des cas, à condition d'avoir les bons gestes. Voici que faire, ce qu'il faut éviter et quand consulter, d'après l'Assurance Maladie (ameli.fr), Santé.fr et le Vidal.</p>
+
+<h2>Saignement de nez : d'où vient-il ?</h2>
+<p>Le saignement de nez, appelé <strong>épistaxis</strong> par les médecins, est une hémorragie de la muqueuse qui tapisse l'intérieur du nez. Selon l'Assurance Maladie, il vient le plus souvent de l'<strong>avant du nez</strong>, d'une petite zone très riche en vaisseaux sanguins, facile à atteindre et donc à blesser. Environ 60 % des personnes en font au moins un dans leur vie, enfants comme adultes.</p>
+<p>Santé.fr indique que, souvent, <strong>aucune cause n'est retrouvée</strong>, notamment chez l'enfant et pendant la grossesse. Il peut aussi être favorisé par :</p>
+<ul>
+  <li>une petite lésion de la muqueuse : choc, doigt dans le nez, éternuement violent bouche fermée ;</li>
+  <li>l'<strong>air trop sec</strong>, un rhume ou une allergie ;</li>
+  <li>certains médicaments ou produits pris par le nez ;</li>
+  <li>plus rarement, une hypertension artérielle, un trouble de la coagulation ou un traitement qui fluidifie le sang (anticoagulant, antiagrégant plaquettaire).</li>
+</ul>
+
+<h2>Que faire pour arrêter un saignement de nez ?</h2>
+<p>Les consignes de l'Assurance Maladie, de Santé.fr et du Vidal se rejoignent :</p>
+<ol>
+  <li><strong>Mouchez-vous très doucement, une seule fois</strong>, pour évacuer les caillots.</li>
+  <li><strong>Asseyez-vous et penchez la tête légèrement en avant</strong>, en respirant par la bouche. Recrachez le sang qui coule dans la bouche plutôt que de l'avaler.</li>
+  <li><strong>Pincez le bas du nez</strong> entre le pouce et l'index, juste sous la partie osseuse.</li>
+  <li>Maintenez la pression <strong>au moins 10 minutes</strong>, montre en main, <strong>sans relâcher pour vérifier</strong> : l'Assurance Maladie rappelle que la coagulation prend au moins 7 minutes.</li>
+  <li>Vous pouvez appliquer du <strong>froid</strong> (de la glace, ou une {{lien:Amazon poche chaud froid|poche de froid}} enveloppée dans un linge) sur le haut du nez, pour aider les vaisseaux à se resserrer.</li>
+</ol>
+<p>Si le saignement reprend, mouchez-vous doucement pour retirer les caillots, puis <strong>recommencez la compression</strong>. Selon Santé.fr et le Vidal, si le saignement persiste après cette seconde tentative bien menée, il faut consulter un médecin.</p>
+
+<h2>Les erreurs à éviter</h2>
+<p>Certains réflexes, pourtant très répandus, sont déconseillés :</p>
+<ul>
+  <li><strong>pencher la tête en arrière</strong> : le sang descend dans la gorge, on l'avale, et on ne voit plus s'il s'arrête (Assurance Maladie) ;</li>
+  <li><strong>introduire un objet dans le nez</strong> : coton, compresse imbibée d'eau oxygénée ou d'un autre produit. Le Vidal fait une seule exception, les mèches de coton hémostatique vendues en pharmacie, à demander à votre pharmacien ;</li>
+  <li>se moucher fort, se frotter le nez ou <strong>gratter les croûtes</strong> qui se forment ;</li>
+  <li>prendre de l'<strong>aspirine ou un anti-inflammatoire</strong> sans avis médical : l'Assurance Maladie les déconseille après un saignement de nez. Pour tout médicament, demandez conseil à votre pharmacien et lisez la notice.</li>
+</ul>
+
+<h2>Après le saignement : les bons réflexes</h2>
+<p>Une fois le saignement arrêté, le caillot reste fragile. L'Assurance Maladie conseille de :</p>
+<ul>
+  <li><strong>ne pas se moucher pendant au moins 12 heures</strong>, puis le faire délicatement, une narine à la fois ;</li>
+  <li><strong>éternuer et tousser la bouche ouverte</strong> ;</li>
+  <li>éviter les efforts physiques, le port de charges lourdes et le fait de pencher la tête vers le bas pendant deux semaines ;</li>
+  <li>dormir la tête surélevée quelques jours si le saignement a été long ou difficile à arrêter.</li>
+</ul>
+
+<h2>Prévenir les saignements de nez en hiver</h2>
+<p>Le chauffage assèche l'air et la muqueuse du nez, qui devient plus fragile. Pour limiter les récidives, l'Assurance Maladie et Santé.fr conseillent de :</p>
+<ul>
+  <li><strong>humidifier l'air</strong> de la maison, en particulier la chambre, par exemple avec un {{lien:Amazon humidificateur air chambre|humidificateur d'air}} bien entretenu ;</li>
+  <li>garder la muqueuse humide avec du <strong>sérum physiologique</strong> : notre guide <a href="/guides/eau-de-mer-serum-physiologique-lavage-nasal.html">eau de mer, sérum physiologique ou lavage nasal</a> vous aide à choisir ;</li>
+  <li>se moucher doucement, d'un côté à la fois, et éviter de mettre les doigts dans le nez ;</li>
+  <li>limiter les gouttes et sprays décongestionnants pour le nez, et faire contrôler régulièrement sa tension artérielle ;</li>
+  <li>si vous prenez un anticoagulant ou un antiagrégant, respecter les bilans prévus par votre médecin.</li>
+</ul>
+<p>Si votre nez saigne pendant un rhume, relisez aussi nos conseils pour <a href="/journal/rhume-que-faire.html">soulager un rhume sans risque</a>. Une question sur votre situation ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien ou votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>, selon l'Assurance Maladie, en cas de :</p>
+<ul>
+  <li>saignement important par les <strong>deux narines</strong> et vers l'arrière-gorge ;</li>
+  <li>saignement accompagné de <strong>pâleur, sueurs, malaise, pouls rapide</strong> ou agitation, en particulier chez une personne âgée fragile ;</li>
+  <li>saignement abondant chez une personne qui a un trouble de la coagulation ou prend un anticoagulant ou un antiagrégant ;</li>
+  <li>saignement après un <strong>choc violent au visage</strong>.</li>
+</ul>
+<p>Consultez un médecin <strong>dans la journée</strong>, selon Santé.fr et le Vidal, si :</p>
+<ul>
+  <li>le saignement est abondant ou se répète souvent ;</li>
+  <li>il ne s'arrête pas après 10 minutes de compression, malgré plusieurs tentatives ;</li>
+  <li>il semble lié à un coup reçu sur le visage ou la tête ;</li>
+  <li>vous prenez un médicament qui fluidifie le sang (anticoagulant ou aspirine).</li>
+</ul>
+<p>Des saignements de nez à répétition méritent aussi un avis médical : le médecin cherche leur origine et peut orienter vers un ORL.</p>
+""",
+    "faq": [
+        ("Faut-il pencher la tête en arrière quand on saigne du nez ?", "<p>Non. L'Assurance Maladie le déconseille : le sang descend dans la gorge. Asseyez-vous, penchez la tête légèrement en avant et pincez le bas du nez au moins 10 minutes en respirant par la bouche.</p>"),
+        ("Combien de temps faut-il pincer le nez ?", "<p>Au moins 10 minutes, montre en main, sans relâcher pour vérifier. Si le saignement reprend, mouchez-vous doucement puis recommencez. S'il persiste après une seconde compression bien faite, consultez un médecin.</p>"),
+        ("Peut-on mettre du coton dans le nez ?", "<p>Le Vidal déconseille d'introduire coton ou compresse dans le nez. Seules les mèches de coton hémostatique vendues en pharmacie font exception : demandez conseil à votre pharmacien.</p>"),
+        ("Pourquoi saigne-t-on plus du nez en hiver ?", "<p>L'air sec, notamment avec le chauffage, fragilise la muqueuse du nez, tout comme les rhumes à répétition. Santé.fr conseille de bien humidifier les pièces et d'hydrater le nez avec du sérum physiologique.</p>"),
+        ("Un saignement de nez chez l'enfant, est-ce grave ?", "<p>Le plus souvent non : Santé.fr indique qu'aucune cause n'est souvent retrouvée chez l'enfant. Les gestes sont les mêmes. Consultez s'il est abondant, se répète ou suit un choc, et appelez le 15 en cas de malaise ou de pâleur.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : saignement de nez ou épistaxis", "https://www.ameli.fr/assure/sante/urgence/pathologies/epistaxis-saignement-de-nez"),
+        ("Santé.fr : saignement de nez (épistaxis)", "https://www.sante.fr/saignement-de-nez-epistaxis"),
+        ("Vidal : comment réagir en cas de saignement de nez ?", "https://www.vidal.fr/maladies/nez-gorge-oreilles/saignement-nez/que-faire.html"),
+    ],
+},
+{
     "slug": "rhume-que-faire",
     "title": "Rhume : que faire pour se soigner sans risque ?",
     "h1": "Rhume : que faire pour se soulager quand on est adulte ?",
