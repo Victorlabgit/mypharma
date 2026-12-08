@@ -1,4 +1,4 @@
-# My Pharma IA — fichier de reprise (état au 30/11/2026)
+# My Pharma IA — fichier de reprise (état au 30/11/2026 ; tâches et TikTok mis à jour le 08/12 — l'état à jour est dans mon-qg/ops)
 
 > À la racine du dépôt (pas dans `docs/`, qui est publié tel quel sur mypharmaia.com).
 
@@ -39,21 +39,12 @@ Site français de santé du quotidien https://mypharmaia.com : une « pharmacien
 - Exclus volontairement : DoktorABC, CBD, minceur, NMN, lentilles de couleur. Easyparapharmacie 13174 fermé.
 - TradeTracker (Newpharma) : inscription bloquée à l'étape 4 (SMS jamais reçu) → Victor appelle le bureau de Lille (03 66 72 23 96).
 
-## Tâches programmées (Europe/Paris) — allégées le 30/11 (62 → 19 passages/semaine)
-- Contenu du jour — 9 h 19 chaque jour (trig_01S9sopcwVK7NpArGn6cQem7) : article du Journal + guide comparatif dim/mer/ven ; deux comptes rendus Drive (« Article du blog », « Nouveau guide »).
-- Nouveau guide (trig_01BaLTSMJV6w1uSvjsHEmXEo) : DÉSACTIVÉ le 30/11 (fusionné dans Contenu du jour).
-- Réponses aux commentaires — 20 h 43 (trig_01EHRFGbfEru6LcfvQt5Loxc) : s'arrête tout de suite si la boîte Business Suite n'a rien de nouveau.
-- Affiliations — lun/mer/ven 20 h 58 (trig_01T26mKo6f8v3xKbAQq3Xnf2) : suit les 24 programmes, pose les liens dès validation, prévient Victor à la 1re validation (coordonnées bancaires) ou si Awin est déconnecté.
-- Newsletter du mercredi — 8 h 31 (trig_01WS2MetqiDV2HFyAfjwfxts) : campagne Brevo programmée à 10 h ; s'arrête si autre compte Brevo connecté ou 0 abonné.
-- Rapport du lundi — 14 h 02 (trig_01F29PKpBfiWVo9BpePJ5peT).
-- Toutes ces tâches : vérification rapide avant tout clonage, lecture des pages en texte (captures seulement en dernier recours). Modèle : toujours Opus (impossible à changer à distance pour les tâches liées au PC ; à faire dans les réglages de la tâche si souhaité).
-- Récap du soir — 22 h 31 (trig_01NFAbWre9XcnAzT1B7rargy).
-- Post du jour (trig_01CaZGXcghA5nPH4UiSfCfgq) : DÉSACTIVÉ ; remplacé par « Réseaux sociaux — production hebdo » (toutes marques, dim/lun 8 h 37 / 19 h 37, repo Victorlabgit/mon-qg, social/PLAYBOOK.md) et « Réseaux sociaux — contrôle quotidien » (21 h 13).
-- Les tâches qui utilisent le navigateur intégré exigent l'ordinateur allumé avec l'app Claude ouverte.
+## Tâches programmées
+Depuis le 02/12/2026, tout est piloté par le QG : dépôt Victorlabgit/mon-qg, dossier ops/ (regles.md, planning.md, marques/my-pharma-ia.md, a-faire-pc.md). Les anciennes tâches My Pharma IA sont désactivées (pas supprimées). Contenu du jour → tâche « Matin » ; commentaires → « Suivi » ; affiliations, prospection Pro, LinkedIn Pro, rapport hebdo, indexations → « Séance PC » (lun et jeu).
 
 ## Reste à faire
 - Bannières : dès qu'un programme Awin est validé, ajouter sa bannière dans PROMOS (lien = clé Awin de LINKS) — consigne ajoutée à la tâche Affiliations.
-- TikTok (en cours) : Victor doit résoudre le puzzle CAPTCHA et cliquer « J'ai compris » (nouvelles conditions) sur tiktok.com. Ensuite Claude : renommer @roasting_chicken → @mypharmaia, nom « My Pharma IA », photo = logo, bio « Votre pharmacienne virtuelle (IA) », créer et programmer 3 vidéos/semaine (15–25 s, 9:16 : situation type → 3 bons réflexes sourcés → quand consulter → « Posez votre question sur mypharmaia.com » ; label « contenu généré par IA » activé ; pas de faux clients), puis ajouter TikTok My Pharma IA à la tâche « Réseaux sociaux — production hebdo » (+ PLAYBOOK de mon-qg).
+- TikTok : ABANDONNÉ pour My Pharma IA (l'ancien compte est devenu « Face à Face », voir mon-qg ops/marques/autres.md). Ancienne note : Victor doit résoudre le puzzle CAPTCHA et cliquer « J'ai compris » (nouvelles conditions) sur tiktok.com. Ensuite Claude : renommer @roasting_chicken → @mypharmaia, nom « My Pharma IA », photo = logo, bio « Votre pharmacienne virtuelle (IA) », créer et programmer 3 vidéos/semaine (15–25 s, 9:16 : situation type → 3 bons réflexes sourcés → quand consulter → « Posez votre question sur mypharmaia.com » ; label « contenu généré par IA » activé ; pas de faux clients), puis ajouter TikTok My Pharma IA à la tâche « Réseaux sociaux — production hebdo » (+ PLAYBOOK de mon-qg).
 - Victor : appeler TradeTracker ; être connecté au Brevo My Pharma IA avant chaque mercredi matin ; créer le compte Umami gratuit ; saisir ses coordonnées bancaires sur Awin à la 1re validation.
 - Claude : Umami (après création du compte, mettre UMAMI_ID) ; optionnel : bannière LinkedIn, Bing Webmaster Tools, sources officielles des 7 rayons beauté, marques de pharmacie dans le rayon Open Beauty Facts.
 
