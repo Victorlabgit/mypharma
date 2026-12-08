@@ -15,6 +15,87 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "ronflement-que-faire",
+    "title": "Ronflement : que faire et quand consulter ?",
+    "h1": "Ronflement : que faire pour moins ronfler, et quand consulter ?",
+    "description": "Ronflement : d'où il vient, les gestes qui aident à moins ronfler (côté, alcool, tabac, poids), le cas de l'enfant et les signes d'apnée du sommeil à consulter.",
+    "date": "2026-12-08",
+    "category": "Sommeil & bien-être",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/ronflement-que-faire.jpg",
+    "answer": """<p>Pour moins ronfler, l'Assurance Maladie conseille de dormir sur le côté, de limiter l'alcool le soir, d'arrêter de fumer et de perdre du poids en cas de surpoids ; les médicaments pris au coucher qui relâchent les muscles peuvent aussi jouer, à voir avec votre pharmacien ou votre médecin. Consultez si le ronflement persiste, s'accompagne de pauses respiratoires, de réveils avec sensation d'étouffement ou de somnolence dans la journée : ce sont des signes possibles d'apnée du sommeil.</p>""",
+    "body": """
+<p>Un bruit rauque qui réveille la chambre, un conjoint qui part dormir sur le canapé : le <strong>ronflement</strong> est très fréquent et souvent pris à la légère. Selon l'Assurance Maladie, il touche de façon régulière plus de 40 % des adultes de plus de 50 ans, et il peut aussi concerner les enfants. Le plus souvent, il est bénin, mais il peut révéler une apnée du sommeil. Voici d'où il vient, que faire pour moins ronfler et quand consulter, d'après l'Assurance Maladie (ameli.fr) et le Vidal.</p>
+
+<h2>Pourquoi ronfle-t-on ?</h2>
+<p>Pendant le sommeil profond, les muscles de l'arrière-gorge, du voile du palais et de la langue se relâchent. Ces tissus prennent plus de place et rétrécissent le passage de l'air. À l'inspiration, l'air passe plus difficilement et les fait vibrer : c'est le ronflement. L'Assurance Maladie indique que ce bruit peut atteindre 100 décibels, l'équivalent d'un camion qui passe.</p>
+<p>Plusieurs facteurs le favorisent, selon l'Assurance Maladie :</p>
+<ul>
+  <li><strong>le sexe et l'âge</strong> : les hommes ronflent plus que les femmes, et le ronflement augmente avec les années ;</li>
+  <li><strong>le surpoids et l'obésité</strong>, qui favorisent les ronflements quotidiens, avec ou sans apnées ;</li>
+  <li><strong>la position sur le dos</strong> ;</li>
+  <li><strong>l'alcool</strong>, surtout le soir ;</li>
+  <li><strong>le tabac</strong>, qui entretient une inflammation des voies respiratoires ;</li>
+  <li>un <strong>nez bouché</strong> (rhume, allergie) ;</li>
+  <li>certains <strong>médicaments pris au coucher</strong> (somnifères, tranquillisants, antihistaminiques), qui diminuent le tonus des muscles.</li>
+</ul>
+
+<h2>Que faire pour moins ronfler ?</h2>
+<p>L'Assurance Maladie rappelle qu'une bonne hygiène de vie peut diminuer, voire faire disparaître, les ronflements. Ses conseils pour l'adulte :</p>
+<ul>
+  <li><strong>Dormir sur le côté</strong> plutôt que sur le dos.</li>
+  <li><strong>Limiter l'alcool</strong>, surtout le soir, et si possible le supprimer au dîner : il aide à s'endormir mais perturbe la seconde partie de la nuit.</li>
+  <li><strong>Arrêter de fumer</strong> : votre pharmacien ou votre médecin peuvent vous accompagner.</li>
+  <li><strong>Perdre du poids</strong> en cas de surpoids, en adaptant son alimentation et en bougeant davantage.</li>
+  <li>Si vous prenez des <strong>médicaments pour dormir</strong>, ne les arrêtez pas seul : l'Assurance Maladie conseille de les arrêter progressivement en demandant conseil à votre pharmacien. Pour un traitement antidépresseur ou anxiolytique, parlez-en à votre médecin, qui pourra peut-être l'adapter.</li>
+</ul>
+<p>Un nez dégagé aide aussi à mieux respirer la nuit : en cas de rhume, nos conseils pour <a href="/journal/rhume-que-faire.html">soulager un rhume sans risque</a> et notre guide <a href="/guides/eau-de-mer-serum-physiologique-lavage-nasal.html">eau de mer, sérum physiologique ou lavage nasal</a> vous aideront. Pour le reste, les bons réflexes de notre article <a href="/journal/comment-mieux-dormir.html">comment mieux dormir</a> s'appliquent aussi.</p>
+
+<h2>Et pour celui ou celle qui partage la chambre ?</h2>
+<p>L'Assurance Maladie cite les tensions dans le couple parmi les conséquences du ronflement, et même parmi les raisons de consulter. En attendant que les mesures fassent effet, des {{lien:Amazon bouchons oreilles mousse|bouchons d'oreilles en mousse}} peuvent aider le conjoint à dormir. Le conjoint a aussi un rôle précieux : c'est souvent lui qui remarque les <strong>pauses respiratoires</strong> pendant la nuit, note le Vidal. S'il en observe, parlez-en à votre médecin.</p>
+<p>En pharmacie, on trouve des sprays et d'autres dispositifs vendus contre le ronflement. Demandez conseil à votre pharmacien avant de les utiliser, et lisez la notice : ils ne remplacent pas un avis médical si des signes d'apnée du sommeil sont présents. Vous hésitez ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien ou votre médecin.</p>
+
+<h2>Ronflement de l'enfant : ce qu'il faut savoir</h2>
+<p>Un enfant peut ronfler, notamment pendant une rhinopharyngite. Dans ce cas, l'Assurance Maladie conseille de lui <strong>laver le nez</strong> pour dégager les voies respiratoires (voir <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé, pas à pas</a>) ; le ronflement cesse en général à la guérison. Il faut aussi éviter le <strong>tabagisme passif</strong>.</p>
+<p>En revanche, des ronflements importants et prolongés peuvent altérer le sommeil de l'enfant, son comportement et ses apprentissages. Si les ronflements durent, consultez le médecin traitant ou le pédiatre, qui recherchera la cause.</p>
+
+<h2>Ronflement ou apnée du sommeil ?</h2>
+<p>Le ronflement devient un problème quand il s'accompagne de <strong>pauses respiratoires</strong> : c'est le syndrome d'apnées du sommeil. Selon l'Assurance Maladie, un ronflement sévère, présent chaque nuit depuis longtemps, est retrouvé dans 95 % des cas d'apnée du sommeil. Les autres signes à connaître :</p>
+<ul>
+  <li>la nuit : respiration haletante, réveils en sursaut avec sensation d'étouffement, sommeil agité, sueurs, envies d'uriner ;</li>
+  <li>le jour : sommeil non réparateur, fatigue, maux de tête le matin, difficultés de concentration, irritabilité ;</li>
+  <li>une <strong>somnolence</strong> : s'endormir devant la télévision, en réunion ou au volant.</li>
+</ul>
+<p>Le Vidal précise que si vous dormez seul, c'est souvent la somnolence dans la journée qui alerte. Seul un enregistrement du sommeil, prescrit par le médecin, permet de confirmer le diagnostic. Tant qu'une apnée avec somnolence excessive n'est pas traitée, le Vidal déconseille de conduire.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Consultez votre <strong>médecin traitant</strong>, selon l'Assurance Maladie, si :</p>
+<ul>
+  <li>les ronflements persistent malgré les conseils ci-dessus ;</li>
+  <li>ils altèrent la qualité de votre sommeil, ou celui de votre entourage, au point de créer des tensions ;</li>
+  <li>votre conjoint remarque des pauses respiratoires ou une respiration haletante, ou vous vous réveillez en sursaut avec une sensation d'étouffement ;</li>
+  <li>vous vous réveillez fatigué et la fatigue s'accentue dans la journée ;</li>
+  <li>vous vous assoupissez dans la journée, en particulier au volant : dans ce cas, évitez de conduire en attendant l'avis médical ;</li>
+  <li>chez l'enfant, les ronflements durent.</li>
+</ul>
+<p>Le médecin recherche une cause (médicament, problème ORL, allergie) et peut orienter vers un ORL ou un centre du sommeil. En cas d'<strong>urgence</strong>, par exemple une difficulté à respirer, une douleur dans la poitrine ou un malaise, appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Pourquoi ronfle-t-on plus sur le dos ?", "<p>Sur le dos, les tissus relâchés de l'arrière-gorge et la langue gênent davantage le passage de l'air. L'Assurance Maladie conseille de dormir sur le côté.</p>"),
+        ("L'alcool fait-il ronfler ?", "<p>Oui, l'alcool fait partie des facteurs qui favorisent le ronflement. L'Assurance Maladie conseille de le limiter le soir et, si possible, de le supprimer au dîner.</p>"),
+        ("Le ronflement est-il dangereux ?", "<p>Le plus souvent, il est bénin mais peut gêner le sommeil et le couple. Il doit faire consulter s'il s'accompagne de pauses respiratoires, de réveils avec sensation d'étouffement ou de somnolence dans la journée, signes possibles d'apnée du sommeil.</p>"),
+        ("Mon enfant ronfle, faut-il s'inquiéter ?", "<p>Pendant un rhume, c'est fréquent : laver le nez aide et le ronflement cesse en général à la guérison. S'il dure, consultez le médecin ou le pédiatre, car des ronflements prolongés peuvent gêner le sommeil et les apprentissages.</p>"),
+        ("Les sprays anti-ronflement vendus en pharmacie sont-ils utiles ?", "<p>Demandez conseil à votre pharmacien et lisez la notice. Ces produits ne remplacent pas un avis médical : en cas de pauses respiratoires ou de somnolence dans la journée, consultez votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : comprendre le ronflement et ses causes", "https://www.ameli.fr/assure/sante/themes/ronflements/comprendre-ronflement"),
+        ("Assurance Maladie : ronflement de l'adulte et de l'enfant, que faire ?", "https://www.ameli.fr/assure/sante/themes/ronflements/bons-relexes"),
+        ("Assurance Maladie : symptômes et diagnostic de l'apnée du sommeil", "https://www.ameli.fr/assure/sante/themes/apnee-du-sommeil/symptomes-diagnostic-evolution"),
+        ("Vidal : est-ce que je souffre d'apnée du sommeil ?", "https://www.vidal.fr/maladies/voies-respiratoires/apnee-sommeil-saos/diagnostic.html"),
+    ],
+},
+{
     "slug": "saignement-de-nez-que-faire",
     "title": "Saignement de nez : que faire et quand consulter ?",
     "h1": "Saignement de nez : que faire pour l'arrêter ?",
