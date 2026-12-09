@@ -18,6 +18,89 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "brosse-a-dents-manuelle-ou-electrique",
+    "title": "Brosse à dents manuelle ou électrique : que choisir ?",
+    "h1": "Brosse à dents manuelle ou électrique, fil ou brossettes : que choisir ?",
+    "description": "Brosse à dents manuelle souple ou électrique, fil dentaire, brossettes interdentaires, hydropulseur : à quoi sert chacun, pour qui, et quand voir le dentiste.",
+    "date": "2026-12-09",
+    "read": 6,
+    "image": "/img/og/brosse-a-dents-manuelle-ou-electrique.jpg",
+    "intro": """<p>Au rayon hygiène bucco-dentaire, le choix ne se limite plus à la couleur du manche : <strong>brosse à dents manuelle</strong> à poils souples, <strong>brosse à dents électrique</strong>, fil dentaire, brossettes interdentaires, hydropulseur. Tous ces produits servent le même but, retirer la plaque dentaire pour prévenir les caries et les maladies des gencives, mais ils ne nettoient pas les mêmes zones.</p>
+<p>Ce comparatif présente les grands types de produits, sans classement de marques, d'après les conseils de l'Assurance Maladie, de Santé.fr et du Vidal. Il ne remplace pas l'avis de votre chirurgien-dentiste ou de votre pharmacien, en particulier si vous avez des gencives fragiles, un appareil dentaire ou des implants.</p>""",
+    "verdict": """<ul>
+  <li><strong>La base, pour tout le monde</strong> : une <strong>brosse à dents à poils souples</strong> et à petite tête, manuelle ou électrique, avec un dentifrice fluoré, au moins deux fois par jour pendant deux minutes.</li>
+  <li><strong>Pour être aidé dans le geste</strong> : la <strong>brosse électrique</strong>, que Santé.fr juge plus efficace sur la plaque qu'un brossage manuel ; le bon geste reste nécessaire.</li>
+  <li><strong>Entre des dents serrées</strong> : le <strong>fil dentaire</strong>, une fois par jour.</li>
+  <li><strong>Espaces larges, gencives fragiles, appareil orthodontique</strong> : les <strong>brossettes interdentaires</strong>, à la bonne taille.</li>
+  <li><strong>En plus, jamais à la place</strong> : l'<strong>hydropulseur</strong>, à discuter avec votre dentiste.</li>
+</ul>""",
+    "options": [
+        {"id": "manuelle", "name": "Brosse à dents manuelle à poils souples",
+         "best_for": "Le brossage de tous les jours, à la maison comme en voyage",
+         "watch": "Poils souples et petite tête ; à changer tous les trois mois ou dès que les poils s'évasent",
+         "body": """<p>L'Assurance Maladie recommande une brosse à <strong>poils souples</strong>, qui préserve les gencives et l'émail, et une <strong>petite tête</strong> qui atteint les dents du fond. Il existe aussi des brosses à poils moyens ou durs, rappelle Santé.fr, mais ce sont les poils souples qui sont conseillés.</p>
+<p>Le geste compte plus que l'outil : brosse inclinée à 45 degrés par rapport aux dents, en commençant toujours dans le même ordre, deux minutes au moins deux fois par jour, sans oublier la langue. On la remplace tous les trois mois, ou plus tôt si les poils se courbent. Une version extra-souple convient aux gencives sensibles. {{lien:Amazon brosse a dents extra souple|voir des modèles}}</p>""",
+         "pros": ["Simple, sans batterie ni recharge", "Légère et facile à emporter", "Choix large de tailles et de souplesses"],
+         "cons": ["L'efficacité dépend entièrement du geste", "Pas de minuteur pour tenir les deux minutes", "Ne nettoie pas bien entre les dents"]},
+        {"id": "electrique", "name": "Brosse à dents électrique",
+         "best_for": "Ceux qui veulent un brossage plus régulier, ou qui ont du mal avec le geste",
+         "watch": "Tête de brosse souple, à changer aussi régulièrement ; ne pas frotter fort",
+         "body": """<p>Les brosses électriques font tourner ou vibrer la tête à la place de la main. Selon Santé.fr, leur efficacité sur la plaque est supérieure à celle d'un brossage manuel ; le Vidal note pour les enfants qu'elles recréent un mouvement circulaire à la bonne cadence et sont assez efficaces, et conseille de demander au dentiste un modèle adapté à l'âge.</p>
+<p>Il en existe à tête ronde qui oscille et tourne, et à tête allongée qui vibre (dites « soniques ») : les sources officielles consultées ne départagent pas ces technologies. Les mêmes règles s'appliquent : tête à poils souples, deux minutes au moins deux fois par jour, tête changée dès qu'elle s'use. Certains modèles ont un minuteur, pratique pour tenir la durée. Lisez la notice si vous portez un dispositif médical implanté ou un appareil dentaire. {{lien:Amazon brosse a dents electrique|voir des modèles}}</p>""",
+         "pros": ["Plus efficace sur la plaque selon Santé.fr", "Minuteur sur certains modèles", "Aide les personnes qui ont du mal à faire le geste"],
+         "cons": ["Têtes de rechange à racheter", "Recharge ou piles", "Plus encombrante en voyage"]},
+        {"id": "fil", "name": "Fil dentaire",
+         "best_for": "Nettoyer entre des dents serrées, là où la brosse ne passe pas",
+         "watch": "Glisser le fil sans le faire claquer sur la gencive",
+         "body": """<p>La brosse ne nettoie pas les espaces entre les dents. L'Assurance Maladie conseille de les nettoyer avec du fil dentaire : on en découpe 30 à 40 centimètres, on l'enroule autour des doigts et on nettoie les deux côtés de chaque dent, sans oublier l'arrière des dernières molaires. Santé.fr recommande de l'utiliser au moins une fois par jour.</p>
+<p>Il existe du fil ciré, non ciré ou en ruban, et des porte-fil jetables plus faciles à manier. Les gencives peuvent saigner un peu au début : selon l'Assurance Maladie, le saignement s'arrête en général après quelques jours, sinon consultez votre dentiste. {{lien:Amazon fil dentaire|voir des modèles}}</p>""",
+         "pros": ["Passe entre les dents les plus serrées", "Peu encombrant", "Utile en complément de toutes les brosses"],
+         "cons": ["Geste à apprendre", "Moins pratique avec un appareil dentaire", "Peut blesser la gencive s'il est forcé"]},
+        {"id": "brossettes", "name": "Brossettes interdentaires",
+         "best_for": "Espaces entre les dents larges, gencives fragiles, appareil orthodontique",
+         "watch": "Choisir la bonne taille, sans forcer ; plusieurs tailles possibles dans une même bouche",
+         "body": """<p>Ce sont de petites brosses coniques ou cylindriques montées sur un manche. L'Assurance Maladie les préconise en cas d'espaces entre les dents larges, de problèmes de gencives ou de traitement orthodontique, en remplacement du fil. La taille doit permettre de passer <strong>sans forcer</strong> ; on l'humidifie et on l'introduit perpendiculairement entre les dents.</p>
+<p>Une brossette se change lorsqu'elle est abîmée et au minimum tous les 15 jours, selon l'Assurance Maladie. Votre dentiste ou votre pharmacien peut vous aider à trouver les tailles qui conviennent. {{lien:Amazon brossettes interdentaires|voir des modèles}}</p>""",
+         "pros": ["Remplacent le fil quand les espaces sont larges", "Adaptées aux appareils et aux espaces larges", "Plusieurs tailles disponibles"],
+         "cons": ["Taille à bien choisir", "Ne passent pas entre des dents très serrées", "À renouveler souvent"]},
+        {"id": "hydropulseur", "name": "Hydropulseur (jet dentaire)",
+         "best_for": "Un complément, par exemple avec un appareil dentaire, sur avis du dentiste",
+         "watch": "Ne remplace ni la brosse ni le nettoyage entre les dents",
+         "body": """<p>L'hydropulseur envoie un jet d'eau entre les dents et le long des gencives. Les conseils de l'Assurance Maladie consultés pour ce guide reposent sur la brosse et sur le fil ou les brossettes, et ne citent pas l'hydropulseur : considérez-le comme un appareil en plus, pas comme un substitut.</p>
+<p>Si vous portez un appareil orthodontique, des implants ou avez une maladie des gencives, demandez à votre chirurgien-dentiste s'il est utile dans votre cas et comment l'utiliser. Suivez la notice pour le réglage de la pression et l'entretien du réservoir. {{lien:Amazon hydropulseur|voir des modèles}}</p>""",
+         "pros": ["Jet d'eau, sans geste fin à maîtriser", "Peut compléter l'hygiène sur avis du dentiste"],
+         "cons": ["Pas un substitut au brossage ni au fil", "Encombrant, prise ou batterie nécessaire", "Réservoir à nettoyer"]},
+    ],
+    "how_to_choose": """<h3>1. Commencez par la brosse</h3>
+<p>Manuelle ou électrique, les règles sont les mêmes : poils souples, petite tête, deux minutes au moins deux fois par jour avec un dentifrice fluoré, et une brosse ou une tête changée tous les trois mois. Si vous avez du mal à tenir la durée ou à atteindre toutes les faces, une brosse électrique peut aider.</p>
+<h3>2. Ajoutez le nettoyage entre les dents</h3>
+<ul>
+  <li>Dents serrées : fil dentaire, une fois par jour.</li>
+  <li>Espaces plus larges, gencives fragiles, bagues : brossettes interdentaires, à la bonne taille.</li>
+  <li>Hydropulseur : seulement en complément, sur avis du dentiste.</li>
+</ul>
+<h3>3. Pour les enfants</h3>
+<p>L'Assurance Maladie conseille de nettoyer les dents dès leur apparition, vers 6 mois ; entre 0 et 3 ans le brossage est fait par un adulte, entre 3 et 6 ans il est fait ou aidé par un adulte selon les capacités de l'enfant. Choisissez une brosse à petite tête adaptée à l'âge, et demandez au dentiste avant de passer à l'électrique.</p>
+<p>Ces produits figurent aussi dans notre rayon <a href="/rayon/aphtes-gencives-dents/">aphtes, gencives et dents</a>. Pour vos autres achats de trousse, voyez notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a>.</p>
+<h3>4. Quand consulter ?</h3>
+<p>L'Assurance Maladie conseille un examen chez le chirurgien-dentiste <strong>au moins une fois par an</strong>. Consultez-le dans les jours qui viennent en cas de dent sensible au chaud et au froid ou douloureuse à la pression, ou si vos gencives saignent encore après quelques jours de bon brossage ; dans la journée en cas de douleur insupportable ou de dent cassée, déplacée ou tombée après un choc.</p>
+<p>Appelez le <strong>15</strong> ou le <strong>112</strong> en cas de difficulté à avaler ou à respirer, de visage ou de cou très enflé d'un côté, ou de choc violent à la tête avec perte de connaissance ou vomissements, comme l'indique l'Assurance Maladie. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Brosse à dents électrique ou manuelle : laquelle est la meilleure ?", "<p>Selon Santé.fr, la brosse électrique est plus efficace sur la plaque qu'un brossage manuel. Une brosse manuelle souple bien utilisée, deux minutes au moins deux fois par jour, reste une bonne solution : l'important est le geste et la régularité.</p>"),
+        ("Quand faut-il changer de brosse à dents ?", "<p>Tous les trois mois, ou plus tôt si les poils s'évasent ou se courbent, selon l'Assurance Maladie. Pour une brosse électrique, la même règle s'applique à la tête de brosse.</p>"),
+        ("Poils souples, moyens ou durs ?", "<p>Souples. L'Assurance Maladie recommande une brosse à poils souples, qui préserve les gencives et l'émail des dents.</p>"),
+        ("Fil dentaire ou brossettes interdentaires ?", "<p>Le fil convient aux dents serrées. L'Assurance Maladie préconise les brossettes en cas d'espaces larges, de problèmes de gencives ou d'appareil orthodontique. Votre dentiste peut vous dire lequel convient à votre bouche.</p>"),
+        ("Mes gencives saignent quand je me brosse les dents, que faire ?", "<p>Continuez un brossage doux avec une brosse souple et nettoyez entre les dents : selon l'Assurance Maladie, le saignement s'arrête en général après quelques jours. S'il persiste, consultez votre dentiste.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : comment bien se brosser les dents ?", "https://www.ameli.fr/assure/sante/bons-gestes/quotidien/brosser-dents"),
+        ("Assurance Maladie : prévenir la maladie des gencives", "https://www.ameli.fr/assure/sante/themes/maladie-gencives/prevention"),
+        ("Assurance Maladie : mal de dent et douleurs de la bouche, que faire et quand consulter ?", "https://www.ameli.fr/assure/sante/themes/douleurs-dentaires-bouche/bons-reflexes-quand-consulter"),
+        ("Santé.fr : une bonne hygiène dentaire", "https://www.sante.fr/node/1248371"),
+        ("Vidal : l'hygiène dentaire des enfants", "https://www.vidal.fr/sante/enfants/suivi-medical/proteger-dents/hygiene-dentaire.html"),
+    ],
+},
+{
     "slug": "eau-de-mer-serum-physiologique-lavage-nasal",
     "title": "Eau de mer, sérum physiologique ou lavage nasal ?",
     "h1": "Eau de mer, sérum physiologique ou lavage nasal : que choisir pour le nez ?",
