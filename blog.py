@@ -15,6 +15,70 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "pharmacie-de-garde-comment-la-trouver",
+    "title": "Pharmacie de garde : comment la trouver ?",
+    "h1": "Pharmacie de garde : comment la trouver la nuit, le dimanche et les jours fériés ?",
+    "description": "Pharmacie de garde : comment la trouver (3237, MonPharmacien, mairie), le passage par le commissariat la nuit, l'ordonnance à prévoir et quand appeler le 15.",
+    "date": "2026-12-09",
+    "category": "Bon usage",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/pharmacie-de-garde-comment-la-trouver.jpg",
+    "answer": """<p>Pour trouver une pharmacie de garde, consultez le site 3237.fr ou appelez le 3237 ; en Île-de-France, le service MonPharmacien de l'ARS donne aussi la pharmacie ouverte la plus proche, et la mairie peut fournir la liste des gardes. La nuit, dans de nombreuses villes, il faut d'abord passer par le commissariat, avec une ordonnance du jour. En cas d'urgence grave ou de doute sur la gravité, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Une fièvre qui monte un dimanche soir, une boîte de traitement oubliée pendant un week-end prolongé, un jour férié où tout est fermé : savoir trouver une <strong>pharmacie de garde</strong> évite de perdre du temps quand on en a besoin. Voici comment la trouver, ce qu'il faut emporter et quand il vaut mieux appeler le 15, d'après Service-Public.fr, les agences régionales de santé (ARS) et Santé.fr.</p>
+
+<h2>Qu'est-ce qu'une pharmacie de garde ?</h2>
+<p>Les pharmacies d'officine sont tenues d'assurer un service de garde et d'urgence, rappelle l'ARS Nouvelle-Aquitaine. Concrètement, quand les autres pharmacies sont fermées (la nuit, le dimanche et les jours fériés), une pharmacie du secteur reste disponible à tour de rôle. Selon l'ARS Île-de-France, les gardes sont organisées dans chaque département par les instances représentatives des pharmaciens, et <strong>les modalités varient d'un département à l'autre</strong> : horaires, accès de nuit, consignes de sécurité.</p>
+<p>C'est l'équivalent, côté pharmacie, de la permanence des soins des médecins, qui couvre selon Santé.fr les soirs de 20 h à 8 h, le samedi à partir de midi, les dimanches et les jours fériés.</p>
+
+<h2>Comment trouver la pharmacie de garde la plus proche ?</h2>
+<ul>
+  <li><strong>Le 3237</strong> : le service RésoGardes se consulte sur le site {{lien:3237 pharmacie de garde|3237.fr}} ou par téléphone au 3237. Selon Santé.fr, la recherche sur le site est gratuite, alors que l'appel au numéro est payant.</li>
+  <li><strong>MonPharmacien en Île-de-France</strong> : l'ARS Île-de-France soutient ce service, accessible en ligne et sur application, qui indique la pharmacie de garde la plus proche.</li>
+  <li><strong>La mairie</strong> : Service-Public.fr indique qu'on peut obtenir auprès d'elle la liste des médecins et pharmacies de garde.</li>
+</ul>
+<p>Avant de vous déplacer, l'ARS Île-de-France conseille de <strong>toujours vérifier les consignes d'accès</strong>, car elles changent selon le lieu et l'heure.</p>
+
+<h2>La nuit : pourquoi passer par le commissariat ?</h2>
+<p>Pour des raisons de sécurité, la nuit, beaucoup de pharmacies de garde ne sont accessibles qu'après un passage par la police ou la gendarmerie. L'ARS Île-de-France indique que, de 20 h à 8 h et hors Paris, les coordonnées de la pharmacie de garde sont généralement communiquées par le commissariat. L'ARS Nouvelle-Aquitaine cite plusieurs villes (Poitiers, Niort, La Rochelle, Angoulême…) où il faut contacter le commissariat avant de se présenter à la pharmacie.</p>
+<p>Ce qu'il faut emporter, selon l'ARS Île-de-France :</p>
+<ul>
+  <li>une <strong>pièce d'identité</strong> ;</li>
+  <li>une <strong>ordonnance datée du jour</strong> : pour une urgence de nuit, elle est généralement exigée ;</li>
+  <li>votre <strong>carte Vitale</strong> et, si possible, votre attestation de mutuelle.</li>
+</ul>
+<p>En journée, le dimanche ou un jour férié, l'ARS précise qu'on peut en revanche venir sans ordonnance pour des besoins courants. Santé.fr rappelle aussi que la prise en charge des frais liés à la délivrance hors des horaires habituels est subordonnée à la présentation d'une ordonnance.</p>
+
+<h2>Bien utiliser la pharmacie de garde</h2>
+<p>La pharmacie de garde est là pour les besoins qui ne peuvent pas attendre. Quelques réflexes évitent d'y aller en pleine nuit :</p>
+<ul>
+  <li><strong>Anticiper les renouvellements</strong> de traitement avant un week-end ou des vacances.</li>
+  <li><strong>Tenir à jour une petite trousse</strong> pour les maux courants : thermomètre, pansements, sérum physiologique, désinfectant. Nos guides <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a> et <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a> vous aident à la composer, et notre article <a href="/journal/comment-conserver-ses-medicaments.html">comment conserver ses médicaments</a> explique comment la ranger.</li>
+  <li><strong>Demander conseil</strong> : selon l'ARS Île-de-France, un pharmacien peut vous conseiller et vous orienter selon votre situation. Ne prenez pas de médicament sans avoir lu la notice.</li>
+</ul>
+<p>Vous hésitez sur ce qu'il faut faire d'ici l'ouverture ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a> : c'est une IA qui vous aide à y voir plus clair, sans remplacer un pharmacien ni un médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>La pharmacie de garde ne remplace pas un médecin. Selon l'ARS Île-de-France, le premier réflexe reste de contacter votre <strong>médecin traitant</strong> ; s'il n'est pas disponible, un autre professionnel de santé ou un pharmacien peut vous orienter. Le soir et le week-end, le <strong>116 117</strong>, numéro national d'accès au médecin de garde, peut vous orienter là où il est en service.</p>
+<p>Appelez le <strong>15</strong> (Samu) en cas d'urgence vitale, de doute sur la gravité ou d'absence de solution : un médecin régulateur évalue la situation et vous oriente, y compris vers le service d'accès aux soins (SAS). Selon Service-Public.fr, vous pouvez aussi composer le <strong>112</strong>, qui vous oriente vers le bon service ; les personnes sourdes ou malentendantes peuvent joindre le <strong>114</strong>, 24 h sur 24 et 7 jours sur 7. Une difficulté à respirer, une douleur dans la poitrine, un malaise ou une personne qui ne réagit plus justifient d'appeler sans attendre.</p>
+""",
+    "faq": [
+        ("Comment savoir quelle pharmacie est de garde aujourd'hui ?", "<p>Consultez le site 3237.fr ou appelez le 3237 ; en Île-de-France, utilisez aussi le service MonPharmacien de l'ARS. La mairie peut aussi fournir la liste des pharmacies de garde, selon Service-Public.fr.</p>"),
+        ("Faut-il une ordonnance pour aller à la pharmacie de garde ?", "<p>La nuit, pour une urgence, une ordonnance datée du jour est généralement exigée, selon l'ARS Île-de-France. En journée, le dimanche ou un jour férié, on peut venir sans ordonnance pour des besoins courants.</p>"),
+        ("Le 3237 est-il gratuit ?", "<p>Selon Santé.fr, la recherche sur le site 3237.fr est gratuite, mais l'appel au numéro 3237 est payant.</p>"),
+        ("Pourquoi la police m'envoie-t-elle à la pharmacie de garde ?", "<p>Pour des raisons de sécurité, dans de nombreuses villes, l'accès à la pharmacie de garde la nuit passe par le commissariat ou la gendarmerie, qui donne l'adresse. Munissez-vous d'une pièce d'identité et de votre ordonnance.</p>"),
+        ("Que faire si c'est grave ?", "<p>N'allez pas chercher une pharmacie : appelez le 15 (Samu) ou le 112. En cas de doute sur la gravité, appelez aussi le 15, un médecin régulateur vous orientera.</p>"),
+    ],
+    "sources": [
+        ("Service-Public.fr : quels sont les numéros en cas d'urgence ? (vérifié le 3 décembre 2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"),
+        ("ARS Île-de-France : trouver la pharmacie de garde la plus proche avec MonPharmacien", "https://www.iledefrance.ars.sante.fr/trouver-la-pharmacie-de-garde-la-plus-proche-monpharmacien?rubrique=18115"),
+        ("ARS Île-de-France : besoin de soins ou de consultation urgente, les bons réflexes", "https://www.iledefrance.ars.sante.fr/besoin-de-soins"),
+        ("ARS Nouvelle-Aquitaine : pharmacies de garde de nuits, dimanches et jours fériés", "https://www.nouvelle-aquitaine.ars.sante.fr/pharmacies-de-garde-de-nuits-dimanches-et-jours-feries"),
+        ("Santé.fr : permanence des soins, comment accéder aux soins en dehors des horaires classiques ?", "https://www.sante.fr/node/771729"),
+    ],
+},
+{
     "slug": "ronflement-que-faire",
     "title": "Ronflement : que faire et quand consulter ?",
     "h1": "Ronflement : que faire pour moins ronfler, et quand consulter ?",
