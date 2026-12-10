@@ -15,6 +15,70 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "croutes-de-lait-bebe-que-faire",
+    "title": "Croûtes de lait : que faire et quand consulter ?",
+    "h1": "Croûtes de lait chez bébé : que faire, et quand consulter ?",
+    "description": "Croûtes de lait chez bébé : d'où elles viennent, les gestes doux pour les faire partir (shampooing, vaseline, brosse), les erreurs à éviter et quand consulter.",
+    "date": "2026-12-10",
+    "category": "Bébé & enfant",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/croutes-de-lait-bebe-que-faire.jpg",
+    "answer": """<p>Les croûtes de lait sont des plaques blanchâtres ou jaunâtres sur le cuir chevelu du nourrisson, dues à un excès de sébum et sans aucun rapport avec le lait. Elles ne sont ni graves ni gênantes : un shampooing doux, de la vaseline laissée la nuit pour les ramollir puis un brossage délicat suffisent le plus souvent. Consultez si elles persistent malgré les soins, s'étendent au corps ou s'infectent ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Des petites plaques grasses, blanchâtres ou jaunâtres, collées au cuir chevelu de votre bébé : les <strong>croûtes de lait</strong> inquiètent souvent les jeunes parents, alors qu'elles sont très courantes et bénignes. Voici d'où elles viennent, comment les faire partir en douceur et quand consulter, d'après le Vidal et Santé.fr, le service public d'information en santé.</p>
+
+<h2>Que sont les croûtes de lait ?</h2>
+<p>Leur nom médical est <strong>dermite (ou dermatite) séborrhéique du nourrisson</strong>. Selon le Vidal, elles apparaissent souvent au cours des six premiers mois de vie. Ce sont des plaques le plus souvent blanchâtres, qui adhèrent à la peau, surtout sur le cuir chevelu à partir de la fontanelle, parfois aussi sur le visage (sourcils, front, derrière les oreilles).</p>
+<p>Elles ne démangent pas et le bébé ne semble pas gêné. Santé.fr le résume ainsi : ni graves ni gênantes, elles peuvent néanmoins persister, s'étendre ou s'infecter. D'où l'intérêt de s'en occuper avec des gestes doux.</p>
+
+<h2>D'où viennent-elles ?</h2>
+<p>Malgré leur nom, ces croûtes <strong>n'ont aucun rapport avec le lait</strong> : ni l'allaitement, ni le lait infantile n'en sont la cause. Le Vidal et Santé.fr les attribuent à un <strong>excès de production de sébum</strong> par la peau du bébé. Elles ne sont pas non plus le signe d'un manque d'hygiène.</p>
+<p>Santé.fr conseille en revanche de n'utiliser que des <strong>produits de toilette conçus pour les bébés</strong>, de préférence hypoallergéniques : des produits pour adultes, trop agressifs pour une peau aussi fragile, peuvent favoriser leur apparition.</p>
+
+<h2>Comment enlever les croûtes de lait en douceur ?</h2>
+<p>Le Vidal et Santé.fr décrivent la même routine, simple et sans danger :</p>
+<ul>
+  <li><strong>Laver la tête</strong> de l'enfant avec un {{lien:Amazon shampooing doux bebe|shampooing doux pour bébé}}, y compris au niveau de la fontanelle : elle ne craint pas un lavage délicat.</li>
+  <li><strong>Ramollir les croûtes</strong> : appliquer de la vaseline sur les zones concernées en massant doucement, et la laisser agir toute la nuit.</li>
+  <li><strong>Le lendemain matin</strong>, laver de nouveau la tête, puis brosser délicatement avec une {{lien:Amazon brosse bebe poils doux|brosse à poils très doux}} (en soie, par exemple) pour détacher les croûtes.</li>
+  <li><strong>Recommencer</strong> ces gestes tant que les croûtes sont présentes.</li>
+</ul>
+<p>Selon le Vidal, les croûtes disparaissent habituellement en quelques jours ou quelques semaines. La perte de quelques cheveux au passage est sans gravité : ils repoussent vite. Les zones traitées peuvent d'abord paraître un peu rouges, puis plus claires, avant de retrouver leur couleur normale.</p>
+<p>En pharmacie, il existe aussi des produits d'hygiène pour bébé, hydratants ou kératorégulateurs, qui aident à éliminer les croûtes. Demandez conseil à votre pharmacien et suivez le mode d'emploi indiqué sur l'emballage.</p>
+
+<h2>Les erreurs à éviter</h2>
+<ul>
+  <li><strong>Gratter ou arracher les croûtes</strong> avec les ongles ou un peigne dur : on risque d'irriter la peau et de favoriser une infection. Le brossage doit rester délicat.</li>
+  <li><strong>Utiliser des produits pour adultes</strong> (shampooing antipelliculaire, savon parfumé) : préférez les produits spécifiques pour bébé.</li>
+  <li><strong>Appliquer une crème ou une pommade sans avis</strong> : si les soins d'hygiène ne suffisent pas, c'est au médecin de juger si un traitement est utile.</li>
+</ul>
+<p>Pour prévenir leur retour, Santé.fr conseille de laver la tête du bébé deux à trois fois par semaine avec un shampooing doux et de la brosser chaque jour avec une brosse très douce. D'autres petits soins du quotidien vous attendent : notre article <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé, pas à pas</a> détaille les bons gestes. Une question sur la peau de votre enfant ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Le Vidal et Santé.fr conseillent de consulter un médecin (médecin traitant ou pédiatre) <strong>dans les jours qui viennent</strong> si :</p>
+<ul>
+  <li>les croûtes <strong>persistent malgré les soins</strong> (au-delà de deux semaines selon le Vidal) ;</li>
+  <li>elles <strong>s'étendent au reste du corps</strong>, ou les fesses de l'enfant deviennent rouges ;</li>
+  <li>elles <strong>s'infectent</strong> : rougeur qui s'étend, suintement, croûtes qui changent d'aspect.</li>
+</ul>
+<p>Le Vidal précise que les croûtes de lait peuvent, dans certains cas, évoluer vers un eczéma : des plaques qui démangent et rendent l'enfant inconfortable justifient aussi un avis médical. Le diagnostic repose sur l'examen de la peau, sans examen complémentaire ; si nécessaire, le médecin peut prescrire un traitement local adapté.</p>
+<p>Chez un nourrisson, une fièvre, un bébé qui refuse de boire, qui est anormalement somnolent ou qui respire mal justifient d'appeler un médecin sans attendre. En cas d'urgence ou de doute sur la gravité, appelez le <strong>15</strong> (Samu) ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Les croûtes de lait sont-elles dues au lait ?", "<p>Non. Selon le Vidal et Santé.fr, elles sont liées à un excès de sébum produit par la peau du bébé et n'ont aucun rapport avec le lait, qu'il soit maternel ou infantile.</p>"),
+        ("Peut-on toucher la fontanelle en lavant la tête de bébé ?", "<p>Oui, avec douceur. Le Vidal conseille de laver la tête avec un shampooing doux, y compris au niveau de la fontanelle.</p>"),
+        ("Combien de temps durent les croûtes de lait ?", "<p>Avec des soins réguliers, elles disparaissent habituellement en quelques jours ou quelques semaines, selon le Vidal. Si elles persistent malgré les soins, consultez votre médecin.</p>"),
+        ("Faut-il gratter les croûtes de lait ?", "<p>Non. Ramollissez-les plutôt avec de la vaseline laissée la nuit, puis brossez délicatement avec une brosse très douce après le shampooing. Gratter peut irriter la peau et favoriser une infection.</p>"),
+        ("Les croûtes de lait sont-elles contagieuses ou dues à un manque d'hygiène ?", "<p>Ce n'est pas une question d'hygiène : il s'agit d'une dermite séborrhéique, fréquente chez le nourrisson. Utilisez simplement des produits de toilette conçus pour les bébés.</p>"),
+    ],
+    "sources": [
+        ("Vidal : croûtes de lait (dermite séborrhéique), que faire ?", "https://www.vidal.fr/maladies/chez-les-enfants/croutes-lait-dermite-seborrheique/que-faire.html"),
+        ("Vidal : croûtes de lait (dermite séborrhéique)", "https://www.vidal.fr/maladies/chez-les-enfants/croutes-lait-dermite-seborrheique.html"),
+        ("Santé.fr : croûtes de lait (dermite séborrhéique)", "https://www.sante.fr/croutes-de-lait-dermite-seborrheique"),
+    ],
+},
+{
     "slug": "pharmacie-de-garde-comment-la-trouver",
     "title": "Pharmacie de garde : comment la trouver ?",
     "h1": "Pharmacie de garde : comment la trouver la nuit, le dimanche et les jours fériés ?",
