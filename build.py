@@ -134,6 +134,8 @@ _SEARCH = {
     "Amazon hydropulseur": "hydropulseur dentaire",
     "Amazon brosse bebe poils doux": "brosse bebe poils naturels doux",
     "Amazon shampooing doux bebe": "shampooing doux bebe",
+    "Amazon hygrometre interieur": "thermometre hygrometre interieur",
+    "Amazon deshumidificateur": "deshumidificateur",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

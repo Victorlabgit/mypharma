@@ -18,6 +18,91 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "humidificateur-deshumidificateur-purificateur-air",
+    "title": "Humidificateur, déshumidificateur ou purificateur ?",
+    "h1": "Humidificateur, déshumidificateur ou purificateur d'air : que choisir ?",
+    "description": "Air trop sec ou trop humide, pollution intérieure : hygromètre, humidificateur, déshumidificateur, purificateur d'air. Ce que disent Santé.fr et l'Anses.",
+    "date": "2026-12-11",
+    "read": 6,
+    "image": "/img/og/humidificateur-deshumidificateur-purificateur-air.jpg",
+    "intro": """<p>En hiver, les fenêtres restent fermées et le chauffage tourne : l'air de la maison paraît tantôt trop sec (nez irrité, peau qui tiraille), tantôt trop humide (buée, odeur de renfermé, moisissures). Au rayon, trois appareils promettent d'y remédier : l'<strong>humidificateur</strong>, le <strong>déshumidificateur</strong> et le <strong>purificateur d'air</strong>, sans oublier le simple <strong>hygromètre</strong> qui mesure l'humidité.</p>
+<p>Ce comparatif présente ces types d'appareils, sans classement de marques, d'après Santé.fr (le service public d'information en santé), Santé publique France et l'Anses (Agence nationale de sécurité sanitaire). Retenez d'emblée leur message commun : aucun appareil ne remplace l'<strong>aération</strong> et la réduction des sources de pollution. Ce guide ne remplace pas l'avis de votre médecin si vous êtes asthmatique, allergique ou si vous avez une maladie respiratoire.</p>""",
+    "verdict": """<ul>
+  <li><strong>D'abord, mesurer</strong> : un <strong>hygromètre</strong> dit si l'air est vraiment trop sec ou trop humide. Santé.fr situe l'humidité idéale entre 40 et 60 %, dans une pièce chauffée entre 18 et 22 °C.</li>
+  <li><strong>Air durablement trop sec</strong> (chambre surchauffée, nez qui saigne) : un <strong>humidificateur</strong> bien entretenu, sans dépasser la zone conseillée.</li>
+  <li><strong>Air durablement trop humide</strong> malgré l'aération : chercher la cause (fuite, infiltration, linge qui sèche), puis éventuellement un <strong>déshumidificateur</strong>.</li>
+  <li><strong>Purificateur d'air</strong> : efficacité variable, voire faible en conditions réelles selon Santé.fr ; jamais à la place de l'aération.</li>
+  <li><strong>À éviter</strong> : les appareils à ozone, plasma, photocatalyse ou ionisation, dont l'Anses n'a pas pu démontrer l'efficacité ni l'innocuité.</li>
+</ul>""",
+    "options": [
+        {"id": "hygrometre", "name": "Hygromètre (thermo-hygromètre)",
+         "best_for": "Savoir si l'air est trop sec ou trop humide avant d'acheter un appareil",
+         "watch": "Le placer loin d'un radiateur, d'une fenêtre ou de la salle de bains pour une mesure représentative",
+         "body": """<p>C'est un petit boîtier qui affiche le taux d'humidité de l'air, souvent avec la température. Santé.fr indique que l'humidité se mesure avec un hygromètre et situe la zone idéale <strong>entre 40 et 60 %</strong>, dans une pièce chauffée entre 18 et 22 °C.</p>
+<p>C'est le premier achat logique : il évite d'humidifier un air qui ne le demande pas, ou de déshumidifier à l'aveugle. Observez la mesure sur plusieurs jours, à différents moments, plutôt que de réagir à un chiffre ponctuel après une douche ou la cuisine. {{lien:Amazon hygrometre interieur|voir des modèles}}</p>""",
+         "pros": ["Peu encombrant, sans entretien particulier", "Évite des achats inutiles", "Aide à régler aération et chauffage"],
+         "cons": ["Ne corrige rien par lui-même", "Mesure sensible à l'emplacement", "Précision variable selon les modèles"]},
+        {"id": "humidificateur", "name": "Humidificateur d'air",
+         "best_for": "Un air durablement trop sec, souvent la chambre en période de chauffage",
+         "watch": "Ne pas dépasser la zone conseillée ; nettoyage et changement d'eau selon la notice",
+         "body": """<p>L'humidificateur diffuse de la vapeur d'eau ou une fine brume pour remonter le taux d'humidité. Santé.fr conseille de bien humidifier les pièces lorsque l'air sec, notamment avec le chauffage, fragilise la muqueuse du nez : c'est l'une des causes de saignement de nez en hiver (voir notre article <a href="/journal/saignement-de-nez-que-faire.html">saignement de nez : que faire</a>).</p>
+<p>Attention à l'excès inverse : au-delà de la zone conseillée, l'humidité favorise les moisissures, que Santé.fr associe à des réactions allergiques, des irritations et une aggravation de l'asthme. Gardez un œil sur l'hygromètre, et suivez la notice du fabricant pour le nettoyage du réservoir, le changement de l'eau et l'ajout éventuel de produits (huiles essentielles notamment). {{lien:Amazon humidificateur air chambre|voir des modèles}}</p>""",
+         "pros": ["Soulage la sensation d'air sec", "Utile dans une chambre surchauffée", "Nombreux formats, du petit modèle de chevet à la pièce entière"],
+         "cons": ["Risque d'humidité excessive si mal réglé", "Réservoir à nettoyer régulièrement", "Ne remplace pas une température modérée dans la chambre"]},
+        {"id": "deshumidificateur", "name": "Déshumidificateur",
+         "best_for": "Une pièce durablement trop humide (buée, odeur de renfermé), une fois la cause recherchée",
+         "watch": "Ne traite pas la cause : fuite, infiltration ou ventilation insuffisante doivent être réglées",
+         "body": """<p>Électrique ou à absorbeur (sels qui captent l'eau), il retire une partie de l'humidité de l'air. Il peut dépanner dans une pièce mal ventilée, un sous-sol ou pendant le séchage du linge à l'intérieur.</p>
+<p>Santé.fr insiste toutefois sur les causes : activités quotidiennes (cuisson, toilette, linge), fuites, infiltrations, remontées par le sol, ponts thermiques. Elle conseille d'aérer pendant la cuisine et après la toilette, de faire sécher le linge dehors ou fenêtre ouverte, et de faire intervenir un professionnel en cas de fuite ou d'infiltration. Les moisissures se nettoient avec masque et gants, sans les repeindre ni les gratter à sec. {{lien:Amazon deshumidificateur|voir des modèles}}</p>""",
+         "pros": ["Fait baisser l'humidité d'une pièce", "Utile en complément d'une aération insuffisante", "Version à absorbeur sans électricité"],
+         "cons": ["Ne règle ni fuite ni infiltration", "Bac ou recharge à vider et remplacer", "Modèles électriques encombrants et parfois bruyants"]},
+        {"id": "purificateur-filtre", "name": "Purificateur d'air à filtres",
+         "best_for": "Un complément, jamais un substitut à l'aération",
+         "watch": "Efficacité variable en conditions réelles ; filtres à entretenir et remplacer selon la notice",
+         "body": """<p>Ces appareils font passer l'air à travers des filtres qui piègent une partie des particules. Santé.fr est prudente : l'efficacité des purificateurs est <strong>variable, voire faible</strong>, et « même si l'efficacité peut être démontrée en laboratoire, elle ne l'est plus dans la pièce d'un logement ». Sans entretien, un appareil peut même dégrader la qualité de l'air.</p>
+<p>Si vous en utilisez un, choisissez-le adapté à la taille de la pièce, suivez scrupuleusement la notice pour les filtres et continuez d'aérer. Pour les allergies aux acariens ou au pollen, voyez aussi notre rayon <a href="/rayon/allergies-pollen-acariens/">allergies, pollen et acariens</a> et parlez-en à votre médecin. {{lien:Amazon purificateur air chambre|voir des modèles}}</p>""",
+         "pros": ["Technique de piégeage, sans réaction chimique recherchée", "Fonctionne en continu, fenêtres fermées", "Peut compléter l'aération dans une chambre"],
+         "cons": ["Efficacité réelle non garantie selon Santé.fr", "Filtres à changer, appareil à entretenir", "Ne traite ni l'humidité ni la cause de la pollution"]},
+        {"id": "epurateurs-chimiques", "name": "Appareils à ozone, plasma, photocatalyse ou ionisation",
+         "best_for": "À éviter dans l'état actuel des connaissances",
+         "watch": "Risque de former des polluants secondaires ; prudence particulière en cas d'asthme",
+         "body": """<p>Ces appareils cherchent à détruire ou transformer les polluants plutôt qu'à les filtrer. Dans un avis publié le 17/10/2017, l'Anses a conclu que les données disponibles ne permettent pas de démontrer l'<strong>efficacité</strong> ni l'<strong>innocuité</strong> de l'ozonation, du plasma, de la photocatalyse et de l'ionisation en conditions réelles d'utilisation.</p>
+<p>L'Anses signale qu'une dégradation incomplète des polluants peut former des composés plus nocifs que ceux de départ, que des matériaux photocatalytiques pourraient libérer des nanoparticules en vieillissant, et que l'état des personnes asthmatiques peut s'aggraver, notamment avec des appareils produisant de l'ozone. Santé.fr évoque aussi la formation de polluants secondaires. Nous ne proposons donc pas de lien vers ce type d'appareil.</p>""",
+         "pros": ["Aucun avantage démontré en conditions réelles selon l'Anses"],
+         "cons": ["Efficacité et innocuité non démontrées", "Polluants secondaires possibles", "Aggravation possible de l'asthme selon l'Anses"]},
+    ],
+    "how_to_choose": """<h3>1. Mesurez avant d'acheter</h3>
+<p>Un hygromètre placé dans la pièce concernée, observé quelques jours : en dessous de 40 %, l'air est sec ; au-dessus de 60 %, il est trop humide, d'après la zone conseillée par Santé.fr.</p>
+<h3>2. Aérez et réduisez les sources, gratuitement</h3>
+<ul>
+  <li>Aérer au moins 10 minutes deux fois par jour, fenêtre grande ouverte, et pendant la cuisine, le ménage, la toilette ou le bricolage (Santé.fr, Santé publique France).</li>
+  <li>Ne jamais boucher les entrées et sorties d'air, entretenir la ventilation, faire vérifier chaque année les appareils de chauffage à combustion (Santé publique France).</li>
+  <li>Éviter tabac, encens, bougies et sprays parfumés à l'intérieur, limiter les produits ménagers.</li>
+</ul>
+<h3>3. Ensuite seulement, l'appareil adapté</h3>
+<ul>
+  <li>Air sec qui persiste : humidificateur, en surveillant l'hygromètre.</li>
+  <li>Air humide qui persiste, cause recherchée : déshumidificateur.</li>
+  <li>Purificateur à filtres : en complément, avec un entretien rigoureux ; pas d'appareil à ozone, plasma, photocatalyse ou ionisation.</li>
+</ul>
+<h3>4. Quand consulter ?</h3>
+<p>Consultez votre médecin si une toux, une gêne respiratoire, des crises d'asthme ou des symptômes allergiques s'installent ou s'aggravent, notamment dans un logement humide ou avec des moisissures, et si des saignements de nez se répètent. Appelez le <strong>15</strong> ou le <strong>112</strong> en cas de difficulté importante à respirer ou de malaise. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Quel est le bon taux d'humidité dans une maison ?", "<p>Santé.fr situe l'humidité idéale entre 40 et 60 %, dans une pièce chauffée entre 18 et 22 °C. Un hygromètre permet de la mesurer.</p>"),
+        ("Un humidificateur est-il utile quand on a le nez sec ou qui saigne ?", "<p>Il peut aider si l'air est réellement trop sec : Santé.fr conseille de bien humidifier les pièces, car l'air sec fragilise la muqueuse du nez. Vérifiez avec un hygromètre pour ne pas dépasser la zone conseillée, et consultez si les saignements se répètent.</p>"),
+        ("Les purificateurs d'air sont-ils efficaces ?", "<p>Selon Santé.fr, leur efficacité est variable, voire faible : démontrée en laboratoire, elle ne l'est pas toujours dans une pièce d'habitation. Ils ne remplacent pas l'aération ni la réduction des sources de pollution.</p>"),
+        ("Pourquoi éviter les purificateurs à ozone, plasma ou photocatalyse ?", "<p>Dans son avis du 17/10/2017, l'Anses a conclu que leur efficacité et leur innocuité ne sont pas démontrées en conditions réelles, et qu'ils peuvent former des composés plus nocifs que les polluants de départ.</p>"),
+        ("Combien de temps faut-il aérer en hiver ?", "<p>Santé.fr conseille d'aérer 10 minutes deux fois par jour, fenêtre grande ouverte, et Santé publique France au moins 10 minutes par jour, en hiver comme en été, ainsi que pendant la cuisine, le ménage et après la douche.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : les purificateurs d'air améliorent-ils la qualité de l'air intérieur chez soi ? (mis à jour le 06/07/2026)", "https://www.sante.fr/les-purificateurs-dair-ameliorent-ils-la-qualite-de-lair-interieur-chez-soi"),
+        ("Santé.fr : comment limiter l'humidité dans son logement ? (mis à jour le 06/07/2026)", "https://www.sante.fr/comment-limiter-lhumidite-dans-son-logement"),
+        ("Santé publique France : comment réduire les polluants de l'air intérieur ? (mis à jour le 30/01/2024)", "https://inpes.santepubliquefrance.fr/air-et-environnements-interieurs/comment-peut-reduire-les-polluants-de-lair-interieur"),
+        ("Anses : épurateurs d'air intérieur, une efficacité encore à démontrer (17/10/2017)", "https://www.anses.fr/fr/content/epurateurs-dair-interieur-une-efficacite-encore-demontrer"),
+        ("Santé.fr : saignement de nez (épistaxis)", "https://www.sante.fr/saignement-de-nez-epistaxis"),
+    ],
+},
+{
     "slug": "brosse-a-dents-manuelle-ou-electrique",
     "title": "Brosse à dents manuelle ou électrique : que choisir ?",
     "h1": "Brosse à dents manuelle ou électrique, fil ou brossettes : que choisir ?",
