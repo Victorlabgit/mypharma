@@ -15,6 +15,74 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "coup-de-soleil-que-faire",
+    "title": "Coup de soleil : que faire et quand consulter ?",
+    "h1": "Coup de soleil : que faire, et quand faut-il consulter ?",
+    "description": "Coup de soleil : les bons gestes (eau tempérée, hydratation), cloques à ne pas percer, zones fragiles, signes d'insolation et quand consulter un médecin.",
+    "date": "2026-12-11",
+    "category": "Soleil & été",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/coup-de-soleil-que-faire.jpg",
+    "answer": """<p>Un coup de soleil est une brûlure de la peau : arrêtez tout de suite l'exposition, rafraîchissez la zone environ 15 minutes à l'eau tempérée, buvez beaucoup et surveillez votre température. Ne percez pas les cloques et ne vous réexposez pas pendant plusieurs jours. Consultez si la brûlure est étendue, touche le visage, les mains ou les organes génitaux, ou s'accompagne de fièvre, de maux de tête ou de confusion ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Une après-midi en terrasse, une journée au ski ou à la plage, et le soir la peau est rouge, chaude et douloureuse : le <strong>coup de soleil</strong> est une vraie brûlure, et l'Assurance Maladie comme le Vidal demandent de la prendre en charge comme telle. Voici que faire, les erreurs à éviter et quand consulter, d'après ces deux sources officielles.</p>
+
+<h2>Coup de soleil : les premiers gestes</h2>
+<p>Quelle que soit l'intensité du coup de soleil, l'Assurance Maladie (ameli.fr) recommande les mêmes réflexes :</p>
+<ul>
+  <li><strong>Arrêter immédiatement l'exposition</strong> : rentrer, ou au moins se mettre à l'ombre et se couvrir.</li>
+  <li><strong>Rafraîchir la peau</strong> avec de l'eau du robinet tempérée, entre 15 et 25 °C, pendant environ 15 minutes, jusqu'à ce que la douleur diminue. Si la zone est étendue, un bain tiède (pas froid) convient. Le Vidal précise de le faire seulement en l'absence de fièvre ou de frissons, et propose un linge mouillé pour une petite zone.</li>
+  <li><strong>Boire abondamment</strong>, pour prévenir la déshydratation.</li>
+  <li><strong>Surveiller sa température</strong> : la fièvre fait partie des signes qui doivent alerter.</li>
+</ul>
+<p>Contre la douleur ou les maux de tête, un antalgique peut soulager : demandez conseil à votre pharmacien, qui vous indiquera celui qui vous convient, et lisez attentivement la notice.</p>
+
+<h2>Coup de soleil léger ou avec cloques : les soins</h2>
+<p>Selon l'Assurance Maladie, on peut se soigner soi-même si la brûlure est du <strong>premier degré</strong> (peau rouge, sans cloque) ou du <strong>deuxième degré superficiel</strong> (avec des cloques), et peu étendue.</p>
+<ul>
+  <li><strong>Peau rouge sans cloque</strong> : une pommade apaisante peut être conseillée par le pharmacien. Une fois la peau refroidie, un {{lien:Flaconi après-soleil|soin après-soleil}} hydratant apporte du confort. Ne tirez pas sur la peau qui pèle.</li>
+  <li><strong>Avec des cloques</strong> : nettoyez la zone au savon, avec un antiseptique pour la peau, et <strong>ne percez jamais les cloques</strong>. L'Assurance Maladie explique qu'elles peuvent s'infecter, car le soleil ne détruit pas les bactéries de la peau comme le fait une brûlure par contact. Si elles se rompent, le Vidal conseille de les désinfecter. Demandez à votre pharmacien quel pansement utiliser et couvrez la zone ; notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a> présente les grands types.</li>
+</ul>
+<p>Une brûlure du <strong>deuxième degré profond</strong> ne se soigne pas seul : elle doit être vue par un médecin.</p>
+
+<h2>Les erreurs à éviter</h2>
+<ul>
+  <li><strong>Se réexposer trop vite</strong> : l'Assurance Maladie demande de ne pas s'exposer pendant plusieurs jours. Si c'est inévitable, couvrez les zones brûlées avec des vêtements amples en coton et appliquez une {{lien:Amazon creme solaire spf 50|crème solaire de très haute protection}} sur les zones découvertes, en la renouvelant toutes les deux heures.</li>
+  <li><strong>Percer les cloques ou arracher la peau</strong> qui pèle : c'est ouvrir la porte à une infection.</li>
+  <li><strong>Prendre une douche glacée</strong> : l'eau doit être tempérée, et le bain tiède pour une grande surface.</li>
+  <li><strong>Appliquer n'importe quel produit</strong> sur une peau brûlée : demandez conseil à votre pharmacien avant d'utiliser une crème ou une pommade.</li>
+</ul>
+
+<h2>Prévenir le prochain coup de soleil</h2>
+<p>L'Assurance Maladie rappelle les principes de base, valables en été comme à la montagne : éviter l'exposition entre 12 h et 16 h, privilégier l'ombre et les vêtements couvrants, appliquer la crème solaire environ 30 minutes avant de sortir et la renouveler toutes les deux heures, même par temps voilé. Un bébé de moins d'un an ne doit jamais être exposé directement au soleil. En altitude, la neige renvoie une grande partie des UV : voyez nos conseils sur <a href="/journal/soleil-au-ski-proteger-peau-yeux.html">le soleil au ski</a>. Les produits utiles sont réunis dans notre rayon <a href="/rayon/coup-de-soleil-protection-solaire/">coup de soleil et protection solaire</a>.</p>
+<p>Un doute sur une rougeur ou une cloque ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>L'Assurance Maladie et le Vidal conseillent de consulter un médecin si :</p>
+<ul>
+  <li>le coup de soleil est <strong>étendu</strong> : plus de 10 % de la surface du corps (environ un bras entier, ou dix fois la paume de la main), ou des cloques de plus de 3 cm sur 3 cm ;</li>
+  <li>il touche une <strong>zone fragile</strong> : visage et décolleté (risque de cicatrice), mains (risque d'infection), organes génitaux ;</li>
+  <li>des <strong>signes d'infection</strong> apparaissent : rougeur qui s'étend, douleur, gonflement, pus ;</li>
+  <li>vous avez des <strong>signes d'insolation</strong> (maux de tête, confusion, faiblesse, étourdissements) ou de <strong>déshydratation</strong> (forte fièvre, vomissements, malaise, soif, bouche et yeux secs) ;</li>
+  <li>les <strong>yeux</strong> sont rouges, douloureux ou ne supportent plus la lumière.</li>
+</ul>
+<p>Le Vidal demande de consulter <strong>dans la journée</strong> si l'état général se dégrade (hébétude, malaise, évanouissement), en cas de fièvre ou de maux de tête intenses, ou de grosses bulles, et dans les jours qui viennent si des cloques crevées s'infectent ou si la douleur devient trop vive. Chez un jeune enfant, demandez l'avis d'un médecin. En cas de malaise, de confusion ou de doute sur la gravité, appelez le <strong>15</strong> (Samu) ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Combien de temps faut-il rafraîchir un coup de soleil ?", "<p>Environ 15 minutes, avec de l'eau tempérée entre 15 et 25 °C, jusqu'à ce que la douleur diminue, selon l'Assurance Maladie. Pour une grande surface, préférez un bain tiède, pas froid.</p>"),
+        ("Faut-il percer les cloques d'un coup de soleil ?", "<p>Non. L'Assurance Maladie et le Vidal sont formels : les cloques ne doivent pas être percées, car elles peuvent s'infecter. Si elles se rompent, désinfectez la zone et demandez conseil à votre pharmacien pour le pansement.</p>"),
+        ("Peut-on retourner au soleil après un coup de soleil ?", "<p>Mieux vaut l'éviter pendant plusieurs jours. Si c'est inévitable, couvrez les zones brûlées avec des vêtements amples en coton et protégez les zones découvertes avec une crème solaire de très haute protection, renouvelée toutes les deux heures (ameli.fr).</p>"),
+        ("Quand un coup de soleil est-il grave ?", "<p>Quand il est étendu (plus d'un bras entier), qu'il forme de grosses cloques, touche le visage, les mains ou les organes génitaux, ou s'accompagne de fièvre, de maux de tête, de confusion ou de malaise. Consultez alors un médecin, et appelez le 15 ou le 112 en cas d'urgence.</p>"),
+        ("Un coup de soleil peut-il arriver en hiver ?", "<p>Oui, notamment en montagne : selon le Vidal, les UV sont moins filtrés en altitude et la neige les réfléchit fortement. Les mêmes gestes s'appliquent, et la protection reste nécessaire même par temps nuageux.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : coup de soleil, que faire et quand consulter ? (publié le 10/03/2026)", "https://www.ameli.fr/assure/sante/themes/coup-soleil/bons-reflexes-consultation-medicale"),
+        ("Vidal : comment réagir en cas de coup de soleil ? (mis à jour le 09/07/2026)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/coup-soleil-erytheme-solaire/que-faire.html"),
+        ("Assurance Maladie : dangers du soleil, comment s'en protéger ?", "https://www.ameli.fr/assure/sante/themes/coup-soleil/prevention"),
+    ],
+},
+{
     "slug": "croutes-de-lait-bebe-que-faire",
     "title": "Croûtes de lait : que faire et quand consulter ?",
     "h1": "Croûtes de lait chez bébé : que faire, et quand consulter ?",
