@@ -15,6 +15,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "poux-comment-s-en-debarrasser",
+    "title": "Poux : comment s'en débarrasser efficacement ?",
+    "h1": "Poux : comment s'en débarrasser, et quand consulter ?",
+    "description": "Poux : comment les repérer, traiter toute la famille, passer le peigne fin, laver le linge et éviter la récidive. Les conseils de Santé.fr et du Vidal.",
+    "date": "2026-12-13",
+    "category": "Peau",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/poux-comment-s-en-debarrasser.jpg",
+    "answer": """<p>Pour se débarrasser des poux, on associe un produit antipoux, choisi avec le pharmacien et appliqué selon sa notice, à un peignage soigneux au peigne à dents très fines, puis une seconde application la semaine suivante. On traite toute la famille si besoin, on lave le linge de tête et la literie, et on prévient l'école. Consultez un médecin si les poux persistent malgré un traitement bien suivi ou si le cuir chevelu s'infecte ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Un enfant qui se gratte la tête, un mot de l'école : les <strong>poux</strong> font partie des petits tracas de l'hiver comme du reste de l'année. Ils sont gênants mais, comme le rappelle Santé.fr, inoffensifs en eux-mêmes ; le vrai risque vient du grattage, qui peut infecter la peau. Voici comment les repérer, s'en débarrasser et éviter qu'ils reviennent, d'après Santé.fr (le service public d'information en santé) et le Vidal.</p>
+
+<h2>Comment savoir si c'est bien des poux ?</h2>
+<p>Le signe qui alerte, ce sont les <strong>démangeaisons du cuir chevelu</strong>. Santé.fr décrit des poux gris de 2 à 4 mm et des <strong>lentes</strong> (les œufs) ovales, blanchâtres, d'environ 1 mm, collées près de la racine des cheveux. Cherchez-les à la lisière des cheveux, à la base du cou et derrière les oreilles, avec un peigne fin. Chez les jeunes enfants, les poux peuvent aussi se loger dans les sourcils et les cils.</p>
+<p>Les poux ne sautent pas : ils passent d'une tête à l'autre par contact direct, ou par l'échange de bonnets, écharpes, taies d'oreiller, peignes, brosses ou barrettes. D'où leur présence fréquente en collectivité, surtout chez les enfants de 6 à 8 ans selon Santé.fr.</p>
+
+<h2>Le traitement : produit antipoux et peigne fin</h2>
+<p>Santé.fr indique que les insecticides ont été abandonnés à cause des résistances : les produits vendus aujourd'hui agissent de façon physique (par exemple à base de diméticone, d'huiles ou de cire). Il en existe beaucoup, chacun avec son mode d'emploi : demandez conseil à votre pharmacien, en lui précisant l'âge de l'enfant, une éventuelle grossesse ou un problème de peau, et suivez strictement la notice (durée de pose, rinçage, nombre d'applications).</p>
+<p>Les grands principes communs, selon Santé.fr et le Vidal :</p>
+<ul>
+  <li>appliquer le produit <strong>au plus près de la racine</strong> des cheveux en massant le cuir chevelu ; les gels qui doivent rester plusieurs heures peuvent être protégés par un bonnet de piscine ;</li>
+  <li><strong>renouveler l'application la semaine suivante</strong> : le Vidal parle de deux applications espacées de 7 à 10 jours, pour atteindre les poux sortis des lentes entre-temps ;</li>
+  <li><strong>traiter toute la famille</strong> si d'autres personnes ont des poux, au même moment ;</li>
+  <li>traiter vite : le traitement est plus efficace sur une infestation récente.</li>
+</ul>
+
+<h2>Bien passer le peigne fin</h2>
+<p>Le produit ne suffit pas toujours à décoller les lentes. Le Vidal et Santé.fr recommandent un <strong>peigne spécial aux dents très serrées</strong>, comme un {{lien:Amazon peigne anti poux metal|peigne anti-poux en métal}}. Pour faciliter le retrait des lentes, on peut rincer les cheveux à l'eau vinaigrée (une cuillère à soupe de vinaigre dans un grand bol d'eau) ou poser une serviette chaude et humide sur la tête pendant 30 minutes.</p>
+<p>Peignez sur cheveux mouillés, mèche par mèche, du cuir chevelu vers les pointes, en essuyant le peigne régulièrement. Le Vidal décrit un peignage long et soigneux, répété plusieurs fois par jour, pendant une période qui peut aller jusqu'à trois semaines. Couper les cheveux n'élimine pas les lentes, mais facilite les soins.</p>
+
+<h2>Linge, maison, école : éviter la récidive</h2>
+<ul>
+  <li><strong>Laver à 60 °C</strong> si possible draps, taies, serviettes, bonnets et écharpes. Sinon, les enfermer une dizaine de jours dans un sac-poubelle fermé puis les laver à 40 °C, ou les placer 48 heures au congélateur (Santé.fr, Vidal).</li>
+  <li><strong>Ne pas partager</strong> peignes, brosses et accessoires ; attacher les cheveux longs.</li>
+  <li><strong>Prévenir l'école</strong> ou la crèche, pour que les autres familles vérifient aussi.</li>
+  <li><strong>Pas de shampooing antipoux « préventif »</strong> : Santé.fr explique qu'ils n'ont pas montré d'intérêt et peuvent favoriser les résistances, et que l'efficacité des répulsifs préventifs n'est pas démontrée. Mieux vaut inspecter régulièrement la tête au peigne fin.</li>
+</ul>
+<p>Le week-end ou le soir, un pharmacien peut vous conseiller : voyez comment trouver <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">une pharmacie de garde</a>. Et pour une question rapide, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Le Vidal conseille de consulter un médecin :</p>
+<ul>
+  <li>en cas de <strong>doute</strong> sur la nature de ce que vous voyez ;</li>
+  <li>si le grattage a provoqué des <strong>lésions qui s'infectent</strong> (croûtes, suintement : c'est l'impétigo) ;</li>
+  <li>si les <strong>poux persistent</strong> après un traitement bien suivi ;</li>
+  <li>s'il s'agit de poux de corps ou de poux du pubis, qui relèvent d'une prise en charge médicale.</li>
+</ul>
+<p>Demandez aussi l'avis d'un médecin ou d'un pharmacien avant tout traitement chez un nourrisson, pendant la grossesse ou l'allaitement, ou si les paupières sont touchées. En cas d'urgence (réaction importante à un produit, gêne pour respirer, malaise), appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Les poux sautent-ils d'une tête à l'autre ?", "<p>Non. Selon Santé.fr, les poux ne sautent pas : ils se transmettent par contact direct entre les têtes, ou par l'échange de bonnets, écharpes, taies d'oreiller, peignes, brosses ou barrettes.</p>"),
+        ("Faut-il refaire le traitement contre les poux ?", "<p>Oui. Santé.fr et le Vidal conseillent une nouvelle application la semaine suivante ; le Vidal parle de deux applications espacées de 7 à 10 jours. Suivez la notice du produit choisi avec votre pharmacien.</p>"),
+        ("Combien de temps un pou survit-il hors de la tête ?", "<p>D'après Santé.fr, un pou adulte survit jusqu'à un jour et demi hors du corps, et une lente jusqu'à six jours. D'où l'intérêt de laver ou d'isoler le linge de tête et la literie.</p>"),
+        ("Les shampooings antipoux préventifs sont-ils utiles ?", "<p>Non : Santé.fr les déconseille, car ils n'ont pas montré d'intérêt et peuvent favoriser les résistances. L'efficacité des répulsifs préventifs n'est pas démontrée non plus. Mieux vaut vérifier régulièrement la tête au peigne fin.</p>"),
+        ("Quand faut-il voir un médecin pour des poux ?", "<p>Si les poux persistent malgré un traitement bien suivi, si le cuir chevelu s'infecte à force de grattage, en cas de doute, ou pour des poux de corps ou du pubis (Vidal). Demandez aussi conseil avant de traiter un nourrisson ou pendant la grossesse.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : tout savoir sur les poux (mis à jour le 13/08/2026)", "https://www.sante.fr/tout-savoir-surles-poux"),
+        ("Vidal : comment réagir en cas de poux ? (mis à jour le 26/08/2025)", "https://www.vidal.fr/maladies/chez-les-enfants/poux/que-faire.html"),
+    ],
+},
+{
     "slug": "coup-de-soleil-que-faire",
     "title": "Coup de soleil : que faire et quand consulter ?",
     "h1": "Coup de soleil : que faire, et quand faut-il consulter ?",
