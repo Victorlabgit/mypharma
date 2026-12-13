@@ -18,6 +18,87 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "bouchons-oreilles-mousse-cire-silicone",
+    "title": "Bouchons d'oreilles : mousse, cire ou silicone ?",
+    "h1": "Bouchons d'oreilles : mousse, cire, silicone ou casque, que choisir ?",
+    "description": "Bouchons d'oreilles en mousse, en cire, en silicone, à filtre pour la musique ou casque antibruit : lequel pour dormir, un concert ou les travaux ?",
+    "date": "2026-12-13",
+    "read": 6,
+    "image": "/img/og/bouchons-oreilles-mousse-cire-silicone.jpg",
+    "intro": """<p>Un conjoint qui ronfle, une rue passante, un concert, une perceuse chez le voisin : les <strong>bouchons d'oreilles</strong> sont l'un des accessoires les plus simples pour se protéger du bruit. Au rayon, on trouve des bouchons en <strong>mousse</strong>, en <strong>cire</strong>, en <strong>silicone</strong>, des modèles à <strong>filtre</strong> pensés pour la musique, et des <strong>casques antibruit</strong>.</p>
+<p>Ce comparatif présente ces types de protections, sans classement de marques, d'après Santé.fr (le service public d'information en santé), Santé publique France et les informations publiées par un fabricant de protections auditives. Santé publique France le rappelle : <strong>mal insérés, les bouchons n'ont aucune utilité</strong>. Et Santé.fr fixe le repère à garder en tête : à partir de <strong>85 dB(A)</strong>, le bruit présente un risque pour l'audition, et la durée d'exposition compte. Ce guide ne remplace pas l'avis de votre médecin en cas de douleur, d'acouphènes ou de baisse de l'audition.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour dormir</strong> (ronflements, bruit de la rue) : la <strong>cire</strong>, décrite comme confortable pour un port prolongé, ou la <strong>mousse</strong>, à condition de bien l'insérer.</li>
+  <li><strong>Concert, festival, répétition</strong> : des bouchons <strong>à filtre « musique »</strong>, qui baissent le volume sans trop déformer le son ; à défaut, de la mousse.</li>
+  <li><strong>Open space, transports, bruit ponctuel</strong> : la <strong>mousse</strong>, simple et facile à emporter.</li>
+  <li><strong>Tondeuse, perceuse, bricolage bruyant</strong> : un <strong>casque antibruit</strong>, comme le conseille Santé.fr.</li>
+  <li><strong>Conduit sensible</strong> ou si l'on ne supporte rien dans l'oreille : le <strong>silicone</strong> modelable, posé à l'entrée du conduit, ou le casque.</li>
+</ul>""",
+    "options": [
+        {"id": "mousse", "name": "Bouchons en mousse",
+         "best_for": "Sommeil, open space, transports, bruit ponctuel",
+         "watch": "Efficaces seulement s'ils sont bien roulés et insérés ; souvent à usage unique selon les fabricants",
+         "body": """<p>C'est le modèle le plus répandu : une petite mousse qui se comprime entre les doigts puis regonfle dans le conduit pour l'obturer. Le fabricant consulté décrit le geste : rouler le bouchon avec des doigts propres pour l'affiner, l'introduire dans le conduit en tirant le haut de l'oreille ou le lobe vers l'arrière, puis le maintenir le temps qu'il regonfle. Il existe des formats plus petits pour les conduits étroits.</p>
+<p>Leur point faible tient à la pose : Santé publique France insiste sur le fait que des bouchons mal insérés ne protègent pas. Si vous entendez presque aussi bien qu'avant, retirez-le et recommencez. Vérifiez sur l'emballage s'ils sont à usage unique. {{lien:Amazon bouchons oreilles mousse|voir des modèles}}</p>""",
+         "pros": ["Faciles à trouver et à emporter", "Conviennent à de nombreux usages", "Formats adaptés aux petits conduits"],
+         "cons": ["Pose à apprendre pour être efficaces", "Souvent jetables", "Pression ressentie par certaines personnes"]},
+        {"id": "cire", "name": "Bouchons en cire",
+         "best_for": "Port prolongé, notamment la nuit (ronflements)",
+         "watch": "Se placent à l'entrée du conduit, sans l'enfoncer ; suivre la notice pour l'hygiène",
+         "body": """<p>Les bouchons en cire (souvent mêlée de coton) se ramollissent à la chaleur des doigts et se modèlent pour fermer l'entrée du conduit. Le fabricant consulté les présente comme confortables pour un port prolongé, y compris la nuit, et les conseille notamment en cas de ronflement du partenaire. Si les ronflements sont les vôtres, notre article <a href="/journal/ronflement-que-faire.html">ronflement : que faire et quand consulter</a> fait le point.</p>
+<p>Comme pour tout bouchon, mains propres et oreilles sèches, et pas question de les pousser au fond de l'oreille. {{lien:Amazon bouchons oreilles cire|voir des modèles}}</p>""",
+         "pros": ["Confortables la nuit", "Se modèlent à chaque oreille", "Pas de pression dans le conduit"],
+         "cons": ["Peuvent coller aux cheveux ou à l'oreiller", "Moins pratiques à remettre en journée", "Hygiène à surveiller"]},
+        {"id": "silicone", "name": "Bouchons en silicone modelable",
+         "best_for": "Conduits sensibles, personnes qui ne supportent pas un bouchon inséré",
+         "watch": "À poser contre l'entrée du conduit, jamais à l'intérieur ; ne pas couper le bouchon",
+         "body": """<p>Le silicone modelable se façonne en petite galette que l'on pose contre l'entrée du conduit auditif, sur une oreille propre et sèche, en pressant les bords pour qu'il adhère. Le fabricant consulté précise de ne pas l'introduire dans le conduit et de ne pas le couper.</p>
+<p>C'est une option pour ceux que la mousse gêne. Le silicone existe aussi en versions destinées à la baignade : ce sont d'autres produits, à choisir selon l'usage indiqué sur l'emballage. {{lien:Amazon bouchons oreilles silicone|voir des modèles}}</p>""",
+         "pros": ["Rien d'enfoncé dans le conduit", "Se modèle facilement", "Discret"],
+         "cons": ["Tient moins bien en bougeant", "Souvent à usage unique", "Peut se déformer avec la chaleur"]},
+        {"id": "filtre-musique", "name": "Bouchons à filtre « musique »",
+         "best_for": "Concerts, festivals, discothèques, musiciens",
+         "watch": "Ne dispense pas de s'éloigner des enceintes et de faire des pauses",
+         "body": """<p>Réutilisables pour la plupart, ces bouchons intègrent un filtre qui abaisse le volume de façon plus régulière, pour continuer à entendre la musique sans déformation, selon la description du fabricant consulté. Santé.fr conseille de mettre des « bouchons d'oreille adaptés » en concert, en festival ou lors d'un match, et d'en porter quand on joue d'un instrument.</p>
+<p>Santé.fr rappelle aussi que la limite légale dans une salle de concert ou une discothèque est de 102 dB(A), sur 15 minutes : bien au-dessus du seuil de risque de 85 dB(A). Avec ou sans bouchons, éloignez-vous des enceintes et faites des pauses dans des zones calmes. {{lien:Amazon bouchons oreilles musique filtre|voir des modèles}}</p>""",
+         "pros": ["Son plus naturel que la mousse", "Souvent réutilisables avec un étui", "Pensés pour les concerts et la pratique musicale"],
+         "cons": ["Demandent un étui pour ne pas les perdre", "À nettoyer et ranger avec soin", "Ne conviennent pas pour dormir"]},
+        {"id": "casque", "name": "Casque antibruit",
+         "best_for": "Tondeuse, perceuse, bricolage, personnes qui ne supportent rien dans l'oreille",
+         "watch": "Ne pas confondre avec un casque audio : on ne dort pas avec un casque ou des écouteurs",
+         "body": """<p>Le casque antibruit (ou serre-tête) entoure l'oreille sans rien introduire dans le conduit. C'est la protection que Santé.fr cite pour les appareils bruyants comme la tondeuse. Il se met et s'enlève en une seconde, ce qui le rend pratique pour un bruit ponctuel.</p>
+<p>Il n'est pas fait pour dormir : Santé.fr conseille de ne pas dormir avec des écouteurs ou un casque. Le casque antibruit protège ; un casque audio ou des écouteurs, utilisés trop fort, peuvent au contraire abîmer l'audition (Santé.fr cite environ 90 dB pour l'écoute au casque). {{lien:Amazon casque antibruit|voir des modèles}}</p>""",
+         "pros": ["Rien dans le conduit auditif", "Rapide à mettre et à enlever", "Réutilisable longtemps"],
+         "cons": ["Encombrant", "Chaud en été", "Inadapté au sommeil"]},
+    ],
+    "how_to_choose": """<h3>1. Partez de la situation</h3>
+<ul>
+  <li><strong>Nuit</strong> : cire ou mousse.</li>
+  <li><strong>Musique</strong> : bouchons à filtre.</li>
+  <li><strong>Travaux, appareils bruyants</strong> : casque antibruit.</li>
+  <li><strong>Journée, transports</strong> : mousse.</li>
+</ul>
+<h3>2. Apprenez la bonne pose</h3>
+<p>Mains propres, oreilles sèches, et suivez la notice : un bouchon en mousse se roule puis s'insère, la cire et le silicone se posent à l'entrée du conduit sans l'enfoncer. Santé publique France le rappelle : un bouchon mal mis ne protège pas.</p>
+<h3>3. Pensez à vos oreilles</h3>
+<p>Santé.fr indique que le port de bouchons d'oreilles et l'usage de coton-tiges favorisent les bouchons de cérumen. Ne nettoyez que l'entrée de l'oreille, sans coton-tige, et évitez les bougies auriculaires, que les ORL déconseillent fortement selon Santé.fr. Réduisez aussi le bruit à la source : Santé.fr conseille de ne pas dépasser la moitié du volume de ses écouteurs et de limiter la durée d'écoute.</p>
+<h3>4. Quand consulter ?</h3>
+<p>Parlez-en à votre médecin en cas de bourdonnements ou de sifflements qui persistent (acouphènes), de sensation de baisse de l'audition, ou de douleur d'oreille : Santé.fr conseille alors de consulter dans les jours qui viennent. Un bouchon d'oreille coincé que vous n'arrivez pas à retirer doit être enlevé par un professionnel de santé, sans rien introduire dans le conduit. En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Quels bouchons d'oreilles choisir pour dormir ?", "<p>La cire est souvent présentée comme la plus confortable pour un port prolongé la nuit ; la mousse convient aussi si elle est bien insérée. Évitez de dormir avec des écouteurs ou un casque, comme le conseille Santé.fr.</p>"),
+        ("Dormir avec des bouchons d'oreilles est-il dangereux ?", "<p>Pas en soi, mais Santé.fr indique que le port de bouchons d'oreilles favorise les bouchons de cérumen. Mains propres, oreilles sèches, pas de coton-tige, et consultez en cas de douleur, de gêne qui persiste ou de baisse de l'audition.</p>"),
+        ("À partir de quel niveau de bruit faut-il se protéger ?", "<p>Santé.fr situe le seuil de risque pour l'audition à 85 dB(A), la durée d'exposition comptant aussi. Une rue à fort trafic est autour de 80 dB(A), et une salle de concert peut monter jusqu'à 102 dB(A).</p>"),
+        ("Quels bouchons pour un concert ?", "<p>Des bouchons à filtre « musique », qui baissent le volume en gardant un son plus fidèle ; à défaut, des bouchons en mousse bien insérés. Santé.fr conseille aussi de s'éloigner des enceintes et de faire des pauses dans des zones calmes.</p>"),
+        ("J'ai les oreilles qui sifflent après une soirée : que faire ?", "<p>Mettez vos oreilles au calme. Si les bourdonnements ou la sensation d'oreille bouchée persistent, parlez-en à votre médecin, qui pourra envisager un bilan auditif (Santé.fr).</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : comment limiter les effets du bruit sur la santé ? (mis à jour le 06/07/2026)", "https://sante.fr/comment-limiter-les-effets-du-bruit-sur-la-sante"),
+        ("Santé publique France : bouchons d'oreilles, vidéo « mode d'emploi » (24/05/2017)", "https://www.santepubliquefrance.fr/les-actualites/bouchons-doreilles-video-mode-demploi-pour-proteger-son-oreille-et-prevenir-les-risques-auditifs"),
+        ("Santé.fr : bouchon de cérumen (mis à jour le 13/08/2026)", "https://www.sante.fr/node/2055645"),
+        ("Quies (fabricant) : quelles protections auditives sont les plus adaptées pour vous ? (mis à jour le 23/12/2025)", "https://www.quies.fr/quelles-protections-auditives-sont-les-plus-adaptees-pour-vous/"),
+    ],
+},
+{
     "slug": "humidificateur-deshumidificateur-purificateur-air",
     "title": "Humidificateur, déshumidificateur ou purificateur ?",
     "h1": "Humidificateur, déshumidificateur ou purificateur d'air : que choisir ?",

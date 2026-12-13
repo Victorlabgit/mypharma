@@ -136,6 +136,10 @@ _SEARCH = {
     "Amazon shampooing doux bebe": "shampooing doux bebe",
     "Amazon hygrometre interieur": "thermometre hygrometre interieur",
     "Amazon deshumidificateur": "deshumidificateur",
+    "Amazon bouchons oreilles cire": "bouchons oreilles cire",
+    "Amazon bouchons oreilles silicone": "bouchons oreilles silicone modelable",
+    "Amazon bouchons oreilles musique filtre": "bouchons oreilles musique filtre reutilisables",
+    "Amazon casque antibruit": "casque antibruit protection auditive",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
