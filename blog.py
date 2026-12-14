@@ -15,6 +15,78 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "bouchon-de-cerumen-que-faire",
+    "title": "Bouchon de cérumen : que faire et quand consulter ?",
+    "h1": "Bouchon de cérumen : que faire, et quand consulter ?",
+    "description": "Bouchon de cérumen : comment le reconnaître, pourquoi éviter le coton-tige et les bougies, nettoyer ses oreilles et quand consulter. Conseils Santé.fr et Vidal.",
+    "date": "2026-12-14",
+    "category": "Rhume & ORL",
+    "read": 5,
+    "guide": "bouchons-oreilles-mousse-cire-silicone",
+    "image": "/img/og/bouchon-de-cerumen-que-faire.jpg",
+    "answer": """<p>Un bouchon de cérumen donne une sensation d'oreille bouchée, souvent plus nette après la douche, et parfois une baisse de l'audition. Ne cherchez pas à le retirer avec un coton-tige ou une bougie auriculaire : seul un médecin peut confirmer le bouchon et le retirer sans risque. Consultez en cas de baisse de l'audition ou de douleur d'oreille ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Une oreille qui semble « pleine », un son étouffé après la douche : le <strong>bouchon de cérumen</strong> est une gêne fréquente, le plus souvent sans gravité. Encore faut-il éviter les mauvais réflexes, qui peuvent l'enfoncer davantage. Voici comment le reconnaître, ce que l'on peut faire soi-même et quand consulter, d'après Santé.fr (le service public d'information en santé) et le Vidal.</p>
+
+<h2>Le cérumen, un nettoyant naturel de l'oreille</h2>
+<p>Le cérumen n'est pas de la saleté. Santé.fr le décrit comme une matière grasse et jaune, fabriquée par des glandes de la peau du conduit auditif. Il piège les poussières et les particules étrangères, puis sort naturellement vers l'extérieur en emportant les petites peaux mortes. L'oreille se nettoie donc en grande partie toute seule.</p>
+<p>Le problème survient quand le cérumen <strong>s'accumule</strong> au fond du conduit et forme un bouchon. Selon Santé.fr et le Vidal, plusieurs situations le favorisent :</p>
+<ul>
+  <li>le <strong>nettoyage au coton-tige</strong>, qui repousse le cérumen vers le fond : c'est une cause fréquente ;</li>
+  <li>une production de cérumen plus importante, qui varie d'une personne à l'autre et au cours de la vie ;</li>
+  <li>le port régulier de <strong>bouchons d'oreilles</strong> ou de prothèses auditives ;</li>
+  <li>le travail en milieu poussiéreux ;</li>
+  <li>un conduit auditif étroit, coudé ou très poilu, qui gêne l'évacuation naturelle.</li>
+</ul>
+
+<h2>Comment reconnaître un bouchon de cérumen ?</h2>
+<p>Les signes décrits par Santé.fr et le Vidal sont :</p>
+<ul>
+  <li>une <strong>sensation d'oreille bouchée</strong>, qui s'accentue souvent après une douche ou une baignade (le cérumen gonfle au contact de l'eau) ;</li>
+  <li>une <strong>baisse de l'audition</strong> du côté concerné ;</li>
+  <li>parfois des <strong>bourdonnements</strong>, liés à la pression du bouchon.</li>
+</ul>
+<p>Attention : ces signes ne sont pas propres au bouchon. Une oreille bouchée peut aussi accompagner un rhume ou une otite. Le Vidal et Santé.fr rappellent que <strong>seul un médecin</strong>, en regardant dans l'oreille avec un otoscope, peut confirmer qu'il s'agit bien d'un bouchon de cérumen.</p>
+
+<h2>Ce qu'il ne faut pas faire</h2>
+<ul>
+  <li><strong>Pas de coton-tige dans le conduit</strong> : il tasse le cérumen au fond de l'oreille au lieu de l'enlever.</li>
+  <li><strong>Pas de bougie auriculaire</strong> : Santé.fr explique que cette méthode, censée « aspirer » le bouchon, est inefficace et peut provoquer des brûlures ; les ORL la déconseillent fortement. Le Vidal signale aussi des risques d'eczéma de contact ou d'aggravation du bouchon.</li>
+  <li><strong>Pas d'objet pointu</strong> (épingle, trombone, ongle) : le conduit et le tympan sont fragiles.</li>
+</ul>
+
+<h2>Que peut-on faire soi-même ?</h2>
+<p>Pour l'entretien courant, Santé.fr et le Vidal conseillent de <strong>nettoyer seulement l'entrée du conduit</strong>, par exemple avec un mouchoir en papier enroulé autour du petit doigt, sans aller plus loin. Un nettoyage tous les 8 à 10 jours suffit. Le Vidal mentionne aussi un jet d'eau tiède sous la douche ou un spray à base de sérum physiologique pour l'hygiène de l'oreille.</p>
+<p>En pharmacie, il existe des <strong>solutions d'hygiène auriculaire</strong> qui aident à fragmenter le cérumen et à le garder humide, pour faciliter son évacuation naturelle. Selon le Vidal, l'automédication n'est envisageable que si vous avez <strong>déjà eu un bouchon confirmé par un médecin</strong> et que vous en reconnaissez les symptômes. Le Vidal précise de ne pas utiliser ces produits sans avis médical en cas de douleur d'oreille, d'aérateurs transtympaniques (les « yoyos »), de problèmes d'équilibre ou d'antécédents de chirurgie de l'oreille. Demandez conseil à votre pharmacien et suivez la notice du produit.</p>
+<p>Vous portez souvent des bouchons d'oreilles pour dormir ou au travail ? Notre guide <a href="/guides/bouchons-oreilles-mousse-cire-silicone.html">bouchons d'oreilles : mousse, cire ou silicone</a> rappelle les bons gestes d'hygiène. En milieu poussiéreux, Santé.fr conseille plutôt des protections auditives de type casque que des bouchons. Et pour une question rapide, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Chez le médecin : comment est retiré le bouchon ?</h2>
+<p>Après avoir regardé dans l'oreille, le médecin (généraliste ou ORL) retire le bouchon avec un <strong>jet d'eau tiède</strong> ou un <strong>instrument adapté</strong>. Pour les personnes qui font souvent des bouchons, il peut prescrire une solution auriculaire qui ramollit le cérumen avant un lavage à la poire, en expliquant comment l'utiliser. Une fois retiré, le bouchon est généralement anodin, d'après Santé.fr et le Vidal.</p>
+
+<h2>Quand consulter ?</h2>
+<p>D'après Santé.fr et le Vidal, consultez un médecin dans les jours qui viennent :</p>
+<ul>
+  <li>en cas de <strong>baisse de l'audition</strong> ou de <strong>douleur d'oreille</strong> ;</li>
+  <li>si l'automédication reste <strong>sans effet après 48 heures</strong> ;</li>
+  <li>si les gouttes prescrites par votre médecin sont inefficaces ;</li>
+  <li>si c'est la première fois : seul un examen permet d'être sûr qu'il s'agit d'un bouchon.</li>
+</ul>
+<p>Consultez aussi en cas d'écoulement de l'oreille, de fièvre, de vertiges, ou chez un enfant qui se plaint de l'oreille. En cas de perte brutale de l'audition, de vertige intense ou de malaise, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Comment savoir si j'ai un bouchon de cérumen ?", "<p>Une oreille qui paraît bouchée, surtout après la douche, une baisse de l'audition et parfois des bourdonnements peuvent l'évoquer. Mais seul un médecin, avec un otoscope, peut le confirmer : une otite ou un rhume donnent des signes proches (Santé.fr, Vidal).</p>"),
+        ("Peut-on enlever un bouchon de cérumen avec un coton-tige ?", "<p>Non. Le coton-tige pousse le cérumen au fond du conduit et peut aggraver le bouchon. Santé.fr et le Vidal conseillent de nettoyer seulement l'entrée de l'oreille, par exemple avec un mouchoir enroulé autour du petit doigt.</p>"),
+        ("Les bougies auriculaires sont-elles efficaces ?", "<p>Non. Santé.fr indique qu'elles sont inefficaces et peuvent provoquer des brûlures ; les ORL les déconseillent fortement. Le Vidal cite aussi un risque d'eczéma de contact ou d'aggravation du bouchon.</p>"),
+        ("À quelle fréquence nettoyer ses oreilles ?", "<p>Selon Santé.fr et le Vidal, un nettoyage de l'entrée du conduit tous les 8 à 10 jours suffit, sans aller plus loin. Le cérumen s'évacue en grande partie tout seul.</p>"),
+        ("Quand consulter pour une oreille bouchée ?", "<p>En cas de baisse de l'audition ou de douleur, si un produit d'hygiène reste sans effet après 48 heures, ou si c'est la première fois. Consultez aussi en cas d'écoulement, de fièvre ou de vertiges. En urgence, appelez le 15 ou le 112.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : bouchon de cérumen (mis à jour le 13/08/2026)", "https://www.sante.fr/node/2055645"),
+        ("Vidal : comment réagir en cas de bouchon de cérumen ? (mis à jour le 25/03/2021)", "https://www.vidal.fr/maladies/nez-gorge-oreilles/bouchon-cerumen/que-faire.html"),
+        ("Vidal : le traitement du bouchon de cérumen (mis à jour le 25/03/2021)", "https://www.vidal.fr/maladies/nez-gorge-oreilles/bouchon-cerumen/traitements.html"),
+    ],
+},
+{
     "slug": "poux-comment-s-en-debarrasser",
     "title": "Poux : comment s'en débarrasser efficacement ?",
     "h1": "Poux : comment s'en débarrasser, et quand consulter ?",
