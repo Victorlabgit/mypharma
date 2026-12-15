@@ -140,6 +140,7 @@ _SEARCH = {
     "Amazon bouchons oreilles silicone": "bouchons oreilles silicone modelable",
     "Amazon bouchons oreilles musique filtre": "bouchons oreilles musique filtre reutilisables",
     "Amazon casque antibruit": "casque antibruit protection auditive",
+    "Amazon chevillere elastique": "chevillere elastique maintien",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

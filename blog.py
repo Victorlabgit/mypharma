@@ -15,6 +15,84 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "entorse-de-la-cheville-que-faire",
+    "title": "Entorse de la cheville : que faire et quand consulter ?",
+    "h1": "Entorse de la cheville : que faire, et quand consulter ?",
+    "description": "Entorse de la cheville : la reconnaître, les bons réflexes (règle GREC), ce qu'il faut éviter et quand consulter dans les 24 heures. Conseils ameli et Santé.fr.",
+    "date": "2026-12-15",
+    "category": "Trousse & premiers soins",
+    "read": 5,
+    "guide": "bouillotte-coussin-chauffant-poche-chaud-froid",
+    "image": "/img/og/entorse-de-la-cheville-que-faire.jpg",
+    "answer": """<p>Après une entorse de la cheville, arrêtez tout de suite l'activité et appliquez la règle GREC : glace (avec un linge), repos, élévation de la jambe et compression légère. Consultez dans les 24 heures si la douleur est intense, si vous ne pouvez pas poser le pied, si la cheville gonfle vite ou si vous avez entendu un craquement. En cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Un trottoir glissant, une marche ratée, un creux du sol en randonnée : l'<strong>entorse de la cheville</strong> arrive souvent sur un simple faux pas, et l'hiver, avec ses sols mouillés ou gelés, n'arrange rien. La plupart sont bénignes, mais une entorse mal soignée peut récidiver. Voici comment la reconnaître, les bons réflexes et quand consulter, d'après l'Assurance Maladie (ameli.fr) et Santé.fr, le service public d'information en santé.</p>
+
+<h2>Qu'est-ce qu'une entorse de la cheville ?</h2>
+<p>Une entorse est une lésion des <strong>ligaments</strong>, ces attaches solides qui maintiennent l'articulation. À la cheville, elle survient le plus souvent quand le pied se tord vers l'intérieur lors d'une torsion brutale, souvent sans chute. Selon l'Assurance Maladie, l'entorse du ligament latéral externe, sans fracture, représente 90 % des cas.</p>
+<p>L'Assurance Maladie cite plusieurs situations qui la favorisent :</p>
+<ul>
+  <li>la <strong>marche ou la course sur un terrain glissant ou irrégulier</strong> ;</li>
+  <li>les sports de contact et de pivot, avec des changements de direction brusques ;</li>
+  <li>des <strong>chaussures instables</strong> (talons hauts), inadaptées ou usées ;</li>
+  <li>certaines particularités du pied, comme le pied plat ;</li>
+  <li>la fatigue, l'alcool ou une maladie qui perturbent la coordination.</li>
+</ul>
+
+<h2>Comment reconnaître sa gravité ?</h2>
+<p>Santé.fr et l'Assurance Maladie distinguent trois stades :</p>
+<ul>
+  <li><strong>Entorse bénigne</strong> (la « foulure ») : le ligament est étiré sans être rompu. La douleur et le gonflement restent modérés et la cheville bouge encore.</li>
+  <li><strong>Entorse moyenne</strong> : une partie du ligament est déchirée. La douleur est plus intense, la cheville gonfle vite, un bleu (ecchymose) apparaît en quelques heures et l'appui devient douloureux, voire impossible.</li>
+  <li><strong>Entorse grave</strong> : rupture complète du ligament, parfois avec un arrachement osseux. Douleur immédiate et violente, parfois avec un malaise, gonflement immédiat, cheville instable et difficile à utiliser.</li>
+</ul>
+<p>Une entorse peut aussi cacher une <strong>fracture</strong>. Seul un médecin peut évaluer la gravité. Chez l'enfant, l'Assurance Maladie précise qu'une radiographie est indispensable, car une torsion peut en réalité être une fracture du cartilage de croissance.</p>
+
+<h2>Les bons réflexes : la règle GREC</h2>
+<p>Le premier geste est d'<strong>arrêter immédiatement</strong> l'activité : continuer à marcher ou à jouer peut aggraver les lésions. Appliquez ensuite la règle <strong>GREC</strong>, recommandée par l'Assurance Maladie et Santé.fr :</p>
+<ul>
+  <li><strong>G comme Glace</strong> : refroidissez la cheville environ 20 minutes avec une poche de froid, en mettant toujours un linge entre la glace et la peau pour éviter une brûlure. Une {{lien:Amazon poche chaud froid|poche chaud-froid réutilisable}} rangée au congélateur rend service dans la trousse de la maison ;</li>
+  <li><strong>R comme Repos</strong> : évitez de forcer sur la cheville ;</li>
+  <li><strong>E comme Élévation</strong> : surélevez la jambe, par exemple sur un coussin, pour limiter le gonflement ;</li>
+  <li><strong>C comme Compression</strong> : bandez la cheville avec une bande élastique, <strong>sans trop serrer</strong>, en attendant la consultation.</li>
+</ul>
+<p>Pour comparer les accessoires chaud et froid, consultez notre guide <a href="/guides/bouillotte-coussin-chauffant-poche-chaud-froid.html">bouillotte, coussin chauffant ou poche chaud-froid</a>. Retenez que juste après un choc, c'est le <strong>froid</strong> qui convient, pas la chaleur.</p>
+
+<h2>Douleur, maintien : demandez conseil au pharmacien</h2>
+<p>Pour une entorse qui paraît bénigne, Santé.fr indique que le pharmacien peut conseiller une <strong>attelle</strong> ou une bande de maintien. L'Assurance Maladie cite la {{lien:Amazon chevillere elastique|chevillère élastique}} parmi les contentions possibles d'une entorse bénigne. Le choix du maintien dépend de la gravité : en cas de doute, faites d'abord examiner votre cheville.</p>
+<p>Pour la douleur, l'Assurance Maladie mentionne les antidouleurs et les pommades anti-inflammatoires vendues sans ordonnance, <strong>après avis de votre pharmacien</strong>. Ces médicaments ont des contre-indications : ne prenez jamais deux anti-inflammatoires en même temps et lisez la notice. Santé.fr conseille d'<strong>éviter l'aspirine</strong>, qui peut aggraver les saignements. Et pour une question rapide, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>L'Assurance Maladie conseille de <strong>consulter dans les 24 heures</strong> après une torsion de la cheville en cas de :</p>
+<ul>
+  <li>douleur intense, parfois avec un malaise, qui empêche de continuer l'activité ;</li>
+  <li><strong>impossibilité de poser le pied</strong> par terre, boiterie ou difficulté à marcher ;</li>
+  <li>gonflement qui s'étend à tout le pied en moins de 24 heures, avec parfois un bleu ;</li>
+  <li><strong>craquement</strong> ou claquement au moment du choc, impression de déchirure ou de déboîtement ;</li>
+  <li>cheville qui « a du jeu » ou ne fonctionne plus correctement ;</li>
+  <li>douleur qui ne s'estompe pas rapidement.</li>
+</ul>
+<p>Santé.fr ajoute de consulter dans les jours qui suivent si rien ne s'améliore après 48 heures de soins à la maison. Consultez aussi pour un enfant qui s'est tordu la cheville. Le médecin évalue la gravité, ne prescrit une radiographie qu'en cas de suspicion de fracture, peut vous revoir après 3 à 5 jours, et propose si besoin une contention et des séances de kinésithérapie. Cette rééducation limite les récidives et l'instabilité de la cheville, selon l'Assurance Maladie.</p>
+<p>En cas de déformation de la cheville, de plaie avec l'os visible, de malaise ou de perte de connaissance, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+
+<h2>Limiter le risque d'entorse</h2>
+<p>Santé.fr recommande de porter des <strong>chaussures adaptées</strong>, de bien s'échauffer avant le sport sans forcer, d'adapter l'activité à ses capacités et, en cas de ligaments fragiles, de porter des bandes de maintien. En hiver, des chaussures stables qui tiennent bien sur les sols glissants aident à éviter le faux pas. Après une entorse, suivez la rééducation jusqu'au bout avant de reprendre le sport.</p>
+""",
+    "faq": [
+        ("Que faire tout de suite après une entorse de la cheville ?", "<p>Arrêter l'activité, puis appliquer la règle GREC : glace (environ 20 minutes, avec un linge), repos, élévation de la jambe et compression avec une bande pas trop serrée (Assurance Maladie, Santé.fr).</p>"),
+        ("Faut-il mettre du chaud ou du froid sur une entorse ?", "<p>Du froid. La glace, toujours protégée par un linge, fait partie de la règle GREC. La chaleur ne convient pas à une articulation qui vient d'être tordue et qui gonfle.</p>"),
+        ("Comment savoir si c'est une entorse ou une fracture ?", "<p>On ne peut pas le savoir seul. Une douleur violente, l'impossibilité de poser le pied ou un craquement doivent faire consulter dans les 24 heures. Le médecin demande une radiographie s'il suspecte une fracture ; chez l'enfant, elle est indispensable (Assurance Maladie).</p>"),
+        ("Peut-on marcher avec une entorse de la cheville ?", "<p>Le repos fait partie des premiers soins. Ensuite, c'est le médecin qui dit si l'appui est autorisé selon la douleur et la gravité ; des cannes peuvent aider à se déplacer (Assurance Maladie).</p>"),
+        ("Quand consulter pour une cheville tordue ?", "<p>Dans les 24 heures en cas de douleur intense, d'appui impossible, de gonflement rapide, de craquement ou de cheville instable ; dans les jours qui suivent si rien ne s'améliore après 48 heures. En urgence, appelez le 15 ou le 112.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : entorse de la cheville, que faire et quand consulter ? (mis à jour le 02/07/2026)", "https://www.ameli.fr/assure/sante/themes/entorse-cheville/bons-reflexes-que-faire"),
+        ("Assurance Maladie : entorse de la cheville, causes, stades de gravité et symptômes", "https://www.ameli.fr/assure/sante/themes/entorse-cheville/reconnaitre-entorse-cheville"),
+        ("Assurance Maladie : entorse de la cheville, consultation et traitement (mis à jour le 03/07/2026)", "https://www.ameli.fr/assure/sante/themes/entorse-cheville/consultation-traitement"),
+        ("Santé.fr : entorse (mis à jour le 13/08/2026)", "https://www.sante.fr/entorse"),
+    ],
+},
+{
     "slug": "bouchon-de-cerumen-que-faire",
     "title": "Bouchon de cérumen : que faire et quand consulter ?",
     "h1": "Bouchon de cérumen : que faire, et quand consulter ?",
