@@ -40,7 +40,7 @@ Pour votre réseau :
 – un catalogue commun qui met en avant vos gammes, ajusté par chaque officine ;
 – un service différenciant pour vos adhérents, déployé une fois, à vos couleurs, avec un tarif réseau et un interlocuteur unique.
 
-Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 
 Pourrions-nous en parler 15 minutes avec la personne en charge des services aux adhérents ?
 
@@ -92,7 +92,7 @@ Ce que vous y gagnez :
 – des ventes complémentaires quand le besoin le justifie : une routine complète plutôt qu'un seul produit ;
 – plus de visibilité pour les gammes et les marques de votre rayon.
 
-Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
+Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
 
 Pourrions-nous en parler quelques minutes avec la personne en charge de la parapharmacie ?
 
@@ -116,7 +116,7 @@ Pour une marque :
 – une visibilité sur l'écran d'accueil des bornes et dans le rayon conseil ;
 – dans le respect des règles de publicité santé.
 
-Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
+Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
 
 Pourrions-nous en parler quelques minutes avec la personne en charge du trade marketing officine ?
 
@@ -140,7 +140,7 @@ Pour vous :
 – recommandation, revente ou intégration, selon votre modèle ;
 – une installation légère : une ligne de code sur le site, aucune connexion au logiciel de caisse.
 
-Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
+Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
 
 Pourrions-nous en parler quelques minutes ?
 
@@ -159,7 +159,7 @@ Je me permets de revenir vers vous avec deux points qui intéressent souvent un 
 – le panier moyen de vos pharmacies : la pharmacienne virtuelle propose des produits complémentaires quand le besoin le justifie ;
 – des opérations trade supplémentaires : vos marques partenaires mises en avant sur le site des officines et sur l'écran d'accueil des bornes.
 
-Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 
 Un échange de 15 minutes vous conviendrait-il ?
 
@@ -202,6 +202,6 @@ Alternance : démo (capture borne/site), chiffre sourcé du secteur officinal, c
 
 ## Depuis le 15/12/2026
 - Offre de lancement : premier mois offert (affichée sur pro.mypharmaia.com). La citer dans chaque premier e-mail et chaque relance.
-- Démo vidéo d'une minute (pharmacie fictive) : https://pro.mypharmaia.com/demo/demo-60s.mp4.
+- Démo vidéo de 1 min 30 (pharmacie fictive, vrais produits, voix off) : https://pro.mypharmaia.com/demo/demo-60s.mp4.
 - Envoi : les e-mails ne partent plus depuis Gmail mais par le robot Zoho du QG (mon-qg, mail/a-envoyer.json, marque « mypharmaia »), avec DKIM de mypharmaia.com.
 - Relance téléphonique : la Séance PC liste dans son compte rendu les pharmacies qui ont répondu ou cliqué, pour que Victor les appelle.
