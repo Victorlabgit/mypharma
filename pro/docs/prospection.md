@@ -40,7 +40,7 @@ Pour votre réseau :
 – un catalogue commun qui met en avant vos gammes, ajusté par chaque officine ;
 – un service différenciant pour vos adhérents, déployé une fois, à vos couleurs, avec un tarif réseau et un interlocuteur unique.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 
 Pourrions-nous en parler 15 minutes avec la personne en charge des services aux adhérents ?
 
@@ -64,7 +64,7 @@ Ce que vous y gagnez :
 – un panier plus complet quand le besoin le justifie, avec des produits complémentaires de votre catalogue ;
 – moins de questions courantes au comptoir, donc plus de temps pour la vaccination, les entretiens et le conseil.
 
-Offre de lancement : 69 € HT par mois pour le site. Avec un panier de 20 € et 30 % de marge, une douzaine de ventes par mois couvrent l'abonnement.
+Offre de lancement : premier mois offert, puis 69 € HT par mois pour le site. Avec un panier de 20 € et 30 % de marge, une douzaine de ventes par mois couvrent l'abonnement.
 
 Démo et simulateur avec vos propres chiffres : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie#simulateur
 
@@ -92,7 +92,7 @@ Ce que vous y gagnez :
 – des ventes complémentaires quand le besoin le justifie : une routine complète plutôt qu'un seul produit ;
 – plus de visibilité pour les gammes et les marques de votre rayon.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
+Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
 
 Pourrions-nous en parler quelques minutes avec la personne en charge de la parapharmacie ?
 
@@ -116,7 +116,7 @@ Pour une marque :
 – une visibilité sur l'écran d'accueil des bornes et dans le rayon conseil ;
 – dans le respect des règles de publicité santé.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
+Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
 
 Pourrions-nous en parler quelques minutes avec la personne en charge du trade marketing officine ?
 
@@ -140,7 +140,7 @@ Pour vous :
 – recommandation, revente ou intégration, selon votre modèle ;
 – une installation légère : une ligne de code sur le site, aucune connexion au logiciel de caisse.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
+Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
 
 Pourrions-nous en parler quelques minutes ?
 
@@ -159,7 +159,7 @@ Je me permets de revenir vers vous avec deux points qui intéressent souvent un 
 – le panier moyen de vos pharmacies : la pharmacienne virtuelle propose des produits complémentaires quand le besoin le justifie ;
 – des opérations trade supplémentaires : vos marques partenaires mises en avant sur le site des officines et sur l'écran d'accueil des bornes.
 
-Démo en une minute : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Démo en vidéo (1 min) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
 
 Un échange de 15 minutes vous conviendrait-il ?
 
@@ -193,8 +193,15 @@ Victor, My Pharma IA
 Pour ne plus recevoir nos messages, répondez simplement STOP.
 
 ## Réponses
-Répondre soi-même aux questions simples (fonctionnement, prix publics de lancement : site 69 € HT/mois, borne 99 € HT/mois + borne 3 000 € HT ou écran du client, pack 149 € HT/mois ; groupements : tarif réseau sur demande). Demande de démo, de devis sur mesure, partenariat, juridique, presse → ne pas répondre, signaler à Victor dans le compte rendu.
+Répondre soi-même aux questions simples (fonctionnement, prix publics de lancement : premier mois offert, puis site 69 € HT/mois, borne 99 € HT/mois + borne 3 000 € HT ou écran du client, pack 149 € HT/mois ; groupements : tarif réseau sur demande). Demande de démo, de devis sur mesure, partenariat, juridique, presse → ne pas répondre, signaler à Victor dans le compte rendu.
 
 ## LinkedIn
 Page entreprise « My Pharma IA » : 3 posts/semaine (lun/mer/ven), publiés depuis la vue admin de la page. Pas d'automatisation de messages ni d'invitations sur le profil de Victor : il les envoie lui-même.
 Alternance : démo (capture borne/site), chiffre sourcé du secteur officinal, cas d'usage (soir, week-end, borne), coulisses du produit, offre pilote pour les premières pharmacies.
+
+
+## Depuis le 15/12/2026
+- Offre de lancement : premier mois offert (affichée sur pro.mypharmaia.com). La citer dans chaque premier e-mail et chaque relance.
+- Démo vidéo d'une minute (pharmacie fictive) : https://pro.mypharmaia.com/demo/demo-60s.mp4.
+- Envoi : les e-mails ne partent plus depuis Gmail mais par le robot Zoho du QG (mon-qg, mail/a-envoyer.json, marque « mypharmaia »), avec DKIM de mypharmaia.com.
+- Relance téléphonique : la Séance PC liste dans son compte rendu les pharmacies qui ont répondu ou cliqué, pour que Victor les appelle.
