@@ -15,6 +15,80 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "crampes-nocturnes-que-faire",
+    "title": "Crampes la nuit : que faire et quand consulter ?",
+    "h1": "Crampes la nuit : que faire, et quand consulter ?",
+    "description": "Crampe au mollet qui réveille la nuit : les gestes qui soulagent, les étirements avant le coucher, la bonne position au lit et quand consulter. Conseils ameli.",
+    "date": "2026-12-16",
+    "category": "Sommeil & bien-être",
+    "read": 5,
+    "guide": "bouillotte-coussin-chauffant-poche-chaud-froid",
+    "image": "/img/og/crampes-nocturnes-que-faire.jpg",
+    "answer": """<p>Pendant une crampe la nuit, étirez le muscle : pour le mollet, jambe tendue, ramenez la pointe du pied vers vous, puis levez-vous et marchez quelques pas en massant. La chaleur et le massage aident aussi. Consultez votre médecin si les crampes se répètent et troublent votre sommeil, si une douleur persiste après la crampe ou si elles sont apparues avec un nouveau traitement. En cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Réveillé en pleine nuit par un mollet dur comme du bois et une douleur qui coupe le souffle : les <strong>crampes nocturnes</strong> sont fréquentes et, la plupart du temps, sans gravité. Elles peuvent pourtant gâcher les nuits quand elles reviennent souvent. Voici les gestes qui soulagent, comment limiter les récidives et quand consulter, d'après l'Assurance Maladie (ameli.fr), Santé.fr, le service public d'information en santé, et le Vidal.</p>
+
+<h2>Qu'est-ce qu'une crampe nocturne ?</h2>
+<p>L'Assurance Maladie définit la crampe comme une « contraction douloureuse, soudaine et involontaire d'un ou de plusieurs muscles ». Elle commence brutalement, sans signe annonciateur : le muscle devient très douloureux, raide, parfois déformé, et les orteils peuvent se tordre. Elle dure généralement <strong>moins de 15 minutes</strong>, peut revenir plusieurs fois, et le muscle peut rester sensible pendant plusieurs heures, jusqu'à 24 heures.</p>
+<p>La nuit, elle touche surtout le <strong>mollet et le pied</strong> et réveille la personne, qui doit se lever, marcher ou étirer le muscle. Selon l'Assurance Maladie, ces crampes deviennent plus fréquentes avec l'âge et pendant la grossesse, surtout au troisième trimestre. Les sportifs y sont aussi plus exposés.</p>
+
+<h2>D'où viennent ces crampes ?</h2>
+<p>Le plus souvent, <strong>aucune cause particulière</strong> n'est trouvée : on parle de crampes idiopathiques, bénignes même si elles altèrent la qualité de vie. L'Assurance Maladie cite cependant plusieurs facteurs qui peuvent les favoriser :</p>
+<ul>
+  <li>la <strong>déshydratation</strong>, notamment après une transpiration abondante ;</li>
+  <li>un effort intense, prolongé ou mal préparé, dans les heures qui suivent ;</li>
+  <li>certains <strong>médicaments</strong> : diurétiques, laxatifs, certains traitements contre le cholestérol ou l'ostéoporose, entre autres. Consultez la notice, mais <strong>n'arrêtez jamais un traitement</strong> sans l'avis de votre médecin ;</li>
+  <li>certaines maladies : maladie rénale chronique, hypothyroïdie, diabète, cirrhose, maladies neurologiques.</li>
+</ul>
+
+<h2>Pendant la crampe : les gestes qui soulagent</h2>
+<p>Le réflexe clé est d'<strong>étirer le muscle</strong> contracté. Pour une crampe du mollet :</p>
+<ul>
+  <li>jambe tendue, <strong>ramenez la pointe du pied vers vous</strong> ; Santé.fr et le Vidal conseillent de saisir les orteils et de tirer prudemment le pied vers le genou ;</li>
+  <li>levez-vous et marchez quelques minutes ; l'Assurance Maladie suggère de marcher sur les talons, et Santé.fr de faire quelques flexions des jambes ;</li>
+  <li><strong>massez</strong> doucement le muscle ;</li>
+  <li>appliquez de la <strong>chaleur</strong> sur le muscle tendu (bain chaud, sachet chauffant, coussin chauffant, selon Santé.fr). Un {{lien:Amazon coussin chauffant graines|coussin chauffant aux graines}} se réchauffe vite ; vérifiez toujours sa température avant de le poser sur la peau ;</li>
+  <li>buvez un verre d'eau, l'Assurance Maladie conseillant de boire abondamment.</li>
+</ul>
+<p>Si la douleur persiste, un antidouleur peut être envisagé pour une durée limitée : demandez conseil à votre pharmacien et lisez la notice. Notre guide <a href="/guides/bouillotte-coussin-chauffant-poche-chaud-froid.html">bouillotte, coussin chauffant ou poche chaud-froid</a> vous aide à choisir l'accessoire adapté.</p>
+
+<h2>Le soir et au lit : limiter les récidives</h2>
+<p>L'Assurance Maladie recommande d'<strong>étirer avant le coucher</strong> les muscles habituellement touchés :</p>
+<ul>
+  <li><strong>Mollet</strong> : face à un mur, à environ un mètre, penchez-vous vers lui en gardant les talons au sol, tenez 10 secondes, relâchez 5 secondes, puis recommencez.</li>
+  <li><strong>Arrière de la cuisse</strong> : posez la jambe tendue sur une chaise et penchez le buste vers l'avant.</li>
+</ul>
+<p>Au lit, évitez que la <strong>pointe du pied reste tendue</strong> : sur le ventre, laissez dépasser les pieds du bout du lit ou glissez un coussin sous les tibias ; sur le dos, calez la plante du pied contre un coussin au fond du lit, à angle droit avec la jambe.</p>
+<p>Dans la journée, buvez régulièrement sans attendre la soif. L'Assurance Maladie conseille une alimentation variée, riche en magnésium (riz, pain complet, noix, bananes, soja germé). Santé.fr ajoute, pour les crampes nocturnes à répétition, de boire suffisamment. Côté sport, échauffez-vous progressivement et étirez-vous après l'effort. Et pour retrouver de bonnes nuits, lisez aussi nos conseils pour <a href="/journal/comment-mieux-dormir.html">mieux dormir</a>.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Une crampe isolée, de temps en temps, ne nécessite généralement pas de consultation. L'Assurance Maladie et Santé.fr conseillent de voir un médecin, dans les jours qui viennent, si :</p>
+<ul>
+  <li>les crampes <strong>se répètent, troublent le sommeil</strong> ou cèdent de plus en plus difficilement ;</li>
+  <li>une <strong>forte douleur persiste</strong> après la disparition de la crampe ;</li>
+  <li>des douleurs musculaires sont apparues avec un <strong>nouveau traitement</strong>, notamment contre le cholestérol ;</li>
+  <li>vous avez une maladie chronique, ou vous suivez un régime pauvre en sel ou un traitement diurétique ;</li>
+  <li>les symptômes sont inhabituels : douleur sans contraction du muscle, fièvre.</li>
+</ul>
+<p>Consultez <strong>sans attendre</strong> si le pied devient froid et blanc, ou si la jambe est chaude et gonflée : ce ne sont pas des signes de crampe ordinaire. En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>. Pendant la grossesse, parlez de vos crampes à la sage-femme ou au médecin qui vous suit avant de prendre quoi que ce soit.</p>
+<p>Le médecin cherche une cause (médicament, maladie) et adapte le traitement si besoin. Pour une question rapide, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair sans remplacer votre pharmacien ni votre médecin.</p>
+""",
+    "faq": [
+        ("Que faire quand une crampe au mollet réveille la nuit ?", "<p>Étirer le muscle : jambe tendue, ramenez la pointe du pied vers vous (ou tirez doucement les orteils vers le genou), puis levez-vous, marchez quelques pas et massez. La chaleur aide aussi (Assurance Maladie, Santé.fr).</p>"),
+        ("Comment éviter les crampes nocturnes ?", "<p>Étirez mollets et cuisses avant le coucher, évitez de dormir la pointe du pied tendue, buvez régulièrement dans la journée et gardez une alimentation variée. Après le sport, pensez aux étirements (Assurance Maladie).</p>"),
+        ("Faut-il prendre du magnésium contre les crampes ?", "<p>L'Assurance Maladie conseille une alimentation riche en magnésium (riz, pain complet, noix, bananes), notamment pour les sportifs et les femmes enceintes. Avant de prendre un complément ou un médicament, demandez l'avis de votre pharmacien ou de votre médecin.</p>"),
+        ("Les crampes nocturnes sont-elles graves ?", "<p>Le plus souvent non : aucune cause n'est trouvée dans la majorité des cas. Consultez si elles se répètent et gênent le sommeil, si une douleur persiste après la crampe ou si elles ont commencé avec un nouveau traitement.</p>"),
+        ("Un médicament peut-il donner des crampes ?", "<p>Oui, selon l'Assurance Maladie : diurétiques, laxatifs, certains traitements du cholestérol ou de l'ostéoporose, entre autres. Ne l'arrêtez pas de vous-même : parlez-en à votre médecin, qui pourra l'adapter.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : crampes, que faire et quand consulter ? (12/08/2025)", "https://www.ameli.fr/assure/sante/themes/crampes-musculaires/que-faire-crampes"),
+        ("Assurance Maladie : comprendre les crampes musculaires (12/08/2025)", "https://www.ameli.fr/assure/sante/themes/crampes-musculaires/definition-fsymptomes-causes"),
+        ("Assurance Maladie : traitement des crampes musculaires (12/08/2025)", "https://www.ameli.fr/assure/sante/themes/crampes-musculaires/traitement"),
+        ("Santé.fr : douleurs musculaires, crampes et courbatures (mis à jour le 12/08/2026)", "https://www.sante.fr/douleurs-musculaires-crampes-et-courbatures"),
+        ("Vidal : que faire en cas de courbatures ou de crampes ? (mis à jour le 14/09/2023)", "https://www.vidal.fr/maladies/appareil-locomoteur/douleurs-musculaires-crampes-courbatures/que-faire.html"),
+    ],
+},
+{
     "slug": "entorse-de-la-cheville-que-faire",
     "title": "Entorse de la cheville : que faire et quand consulter ?",
     "h1": "Entorse de la cheville : que faire, et quand consulter ?",
