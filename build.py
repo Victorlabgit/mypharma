@@ -141,6 +141,9 @@ _SEARCH = {
     "Amazon bouchons oreilles musique filtre": "bouchons oreilles musique filtre reutilisables",
     "Amazon casque antibruit": "casque antibruit protection auditive",
     "Amazon chevillere elastique": "chevillere elastique maintien",
+    "Amazon creme mains texture legere": "creme mains texture legere non grasse",
+    "Amazon baume mains tres seches": "baume mains tres seches",
+    "Amazon stick crevasses mains": "stick reparateur crevasses mains",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

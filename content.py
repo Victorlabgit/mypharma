@@ -18,6 +18,86 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "creme-mains-fluide-riche-baume-stick",
+    "title": "Crème mains : fluide, riche, baume ou stick ?",
+    "h1": "Crème pour les mains : fluide, réparatrice, baume ou stick, que choisir ?",
+    "description": "Mains sèches ou crevassées en hiver : crème fluide, crème réparatrice riche, baume, stick ou gants de ménage ? Les repères pour choisir, et quand consulter.",
+    "date": "2026-12-16",
+    "read": 6,
+    "image": "/img/og/creme-mains-fluide-riche-baume-stick.jpg",
+    "intro": """<p>Froid dehors, chauffage dedans, lavages répétés : en hiver, les mains tiraillent, rougissent et finissent parfois par se fendiller. Au rayon, la <strong>crème pour les mains</strong> se décline en textures très différentes : <strong>crème fluide</strong>, <strong>crème réparatrice</strong> plus riche, <strong>baume</strong> ou cérat, <strong>stick</strong> pour les crevasses. Et la meilleure protection se met parfois par-dessus : les <strong>gants</strong>.</p>
+<p>Ce comparatif présente ces types de produits, sans classement de marques, d'après Santé.fr (le service public d'information en santé), l'Assurance Maladie et le Vidal. Le principe de base, rappelé par Santé.fr et le Vidal, est simple : une peau sèche a besoin d'être <strong>hydratée régulièrement</strong>, et les produits s'appliquent plus facilement sur une peau encore légèrement humide. Pour les gestes du quotidien (lavage, froid, ménage), lisez aussi notre article <a href="/journal/mains-seches-crevassees.html">mains sèches et crevassées</a>. Ce guide ne remplace pas l'avis de votre médecin ou de votre pharmacien si la peau est rouge, suintante ou ne s'améliore pas.</p>""",
+    "verdict": """<ul>
+  <li><strong>Dans la journée</strong>, au bureau ou après chaque lavage : une <strong>crème fluide</strong>, qui se fait vite oublier.</li>
+  <li><strong>Mains sèches qui tiraillent</strong>, le soir : une <strong>crème réparatrice</strong> plus riche, à masser jusqu'au pourtour des ongles.</li>
+  <li><strong>Mains très sèches, rugueuses</strong> : un <strong>baume</strong> ou un cérat, de préférence au coucher.</li>
+  <li><strong>Petites fissures au bout des doigts</strong> : un <strong>stick</strong> à appliquer précisément sur la zone, facile à glisser dans une poche.</li>
+  <li><strong>Vaisselle, ménage</strong> : des <strong>gants en plastique doublés de coton</strong>, comme le conseille Santé.fr, avant même la crème.</li>
+</ul>""",
+    "options": [
+        {"id": "fluide", "name": "Crème fluide ou lotion pour les mains",
+         "best_for": "Journée, mains peu sèches, lavages fréquents",
+         "watch": "Peut ne pas suffire sur une peau très sèche ou crevassée",
+         "body": """<p>Santé.fr cite les « crèmes fluides et lotions hydratantes », vendues en pharmacie comme en grande surface. Leur texture légère pénètre en général rapidement : on peut reprendre son clavier ou son téléphone peu après, ce qui facilite les applications répétées dans la journée.</p>
+<p>C'est le bon choix pour entretenir des mains simplement sèches, à condition d'en remettre après chaque lavage. Si la peau reste rêche malgré tout, passez à une texture plus riche le soir. {{lien:Amazon creme mains texture legere|voir des modèles}}</p>""",
+         "pros": ["Pénètre vite", "Pratique à réappliquer souvent", "Facile à trouver"],
+         "cons": ["Peut être trop légère pour les mains très sèches", "À réappliquer plus souvent"]},
+        {"id": "reparatrice", "name": "Crème réparatrice riche",
+         "best_for": "Mains sèches qui tiraillent, soin du soir, pourtour des ongles",
+         "watch": "Texture plus grasse : laisser pénétrer avant de toucher papier ou écran",
+         "body": """<p>Plus nourrissante, la crème réparatrice convient aux mains sèches qui tiraillent ou rougissent avec le froid. Santé.fr conseille par exemple de masser régulièrement la base des ongles avec « une crème grasse pour les mains » ; pour des ongles cassants, il mentionne une crème à base de glycérine.</p>
+<p>L'Assurance Maladie rappelle, à propos de la peau atopique, que les compositions varient et que certains composants peuvent être mal tolérés : si votre peau est réactive, demandez conseil au pharmacien et préférez un produit sans parfum. {{lien:Amazon creme mains reparatrice|voir des modèles}}</p>""",
+         "pros": ["Plus nourrissante qu'une crème fluide", "Bonne option pour le soin du soir", "Large choix en pharmacie"],
+         "cons": ["Laisse un film un moment", "Parfums parfois mal tolérés"]},
+        {"id": "baume", "name": "Baume ou cérat",
+         "best_for": "Mains très sèches, rugueuses, soin de nuit",
+         "watch": "Texture épaisse : à garder pour le soir ou pour les zones les plus abîmées",
+         "body": """<p>Parmi les produits hydratants de parapharmacie, le Vidal recense des formes très riches : baumes, cérats, concentrés. Leur texture épaisse et grasse les rend moins pratiques en journée, mais intéressants pour les mains très sèches, appliqués au coucher pour agir pendant la nuit.</p>
+<p>Attention : certains produits « protecteurs cutanés » à base de vaseline ou de glycérol sont des <strong>médicaments</strong>, à utiliser sur conseil du pharmacien. Le baume de parapharmacie, lui, est un soin cosmétique. {{lien:Amazon baume mains tres seches|voir des modèles}}</p>""",
+         "pros": ["Texture la plus riche", "Adapté au soin de nuit", "Une petite quantité suffit souvent"],
+         "cons": ["Gras au toucher", "Peu pratique en journée"]},
+        {"id": "stick", "name": "Stick pour crevasses",
+         "best_for": "Fissures localisées au bout des doigts ou autour des ongles",
+         "watch": "Ne remplace pas la crème sur l'ensemble des mains ; une crevasse qui saigne ou s'infecte se montre au médecin",
+         "body": """<p>Le Vidal cite aussi des soins en format « stick SOS » parmi les hydratants de parapharmacie. Le stick permet de cibler précisément une crevasse sans graisser toute la main, et se glisse dans une poche ou un sac pour les journées dehors.</p>
+<p>C'est un complément : la crème reste nécessaire sur le reste de la main. Si la fissure devient rouge, chaude, douloureuse ou suintante, consultez. {{lien:Amazon stick crevasses mains|voir des modèles}}</p>""",
+         "pros": ["Application précise", "Mains propres, sans film gras", "Format nomade"],
+         "cons": ["Ne couvre qu'une petite zone", "Complète la crème sans la remplacer"]},
+        {"id": "gants", "name": "Gants de ménage doublés de coton",
+         "best_for": "Vaisselle, ménage, contact avec l'eau et les produits d'entretien",
+         "watch": "Choisir la bonne taille et garder l'intérieur bien sec",
+         "body": """<p>La crème répare, les gants protègent. Santé.fr conseille de porter des gants pour la vaisselle et le ménage, et précise que les meilleurs sont « en plastique à l'extérieur et garnis d'une couche de coton à l'intérieur » : le plastique arrête l'eau et les produits, le coton absorbe la transpiration.</p>
+<p>Dehors, par temps froid, des gants chauds limitent aussi le dessèchement. Notre article sur les <a href="/journal/engelures-que-faire.html">engelures</a> rappelle les bons réflexes face au froid. {{lien:Amazon gants menage doublure coton|voir des modèles}}</p>""",
+         "pros": ["Protège de l'eau et des détergents", "Réutilisables", "Complètent n'importe quelle crème"],
+         "cons": ["À penser à chaque corvée", "Intérieur à faire sécher"]},
+    ],
+    "how_to_choose": """<h3>1. Partez de l'état de vos mains</h3>
+<ul>
+  <li><strong>Un peu sèches</strong> : crème fluide en journée.</li>
+  <li><strong>Sèches qui tiraillent</strong> : crème réparatrice, surtout le soir.</li>
+  <li><strong>Très sèches, rugueuses</strong> : baume ou cérat au coucher.</li>
+  <li><strong>Crevasses localisées</strong> : stick en complément de la crème.</li>
+</ul>
+<h3>2. Appliquez au bon moment</h3>
+<p>Santé.fr et le Vidal conseillent d'hydrater la peau <strong>au moins une fois par jour</strong> et notent que les produits s'appliquent plus facilement sur une peau encore légèrement humide : le meilleur moment est juste après le lavage. L'Assurance Maladie, à propos de la peau atopique, recommande d'appliquer les crèmes émollientes plus souvent par temps froid et sec.</p>
+<h3>3. Ménagez vos mains au lavage</h3>
+<p>Santé.fr conseille des savons ou gels « surgras », à choisir avec le pharmacien, et d'éviter l'eau trop chaude au profit de l'eau tiède. Séchez en tamponnant, sans frotter.</p>
+<h3>4. Quand consulter ?</h3>
+<p>Selon Santé.fr, consultez un médecin si la peau sèche s'accompagne de <strong>rougeurs ou d'une éruption</strong>, si les crèmes hydratantes ne soulagent pas, si les démangeaisons vous réveillent la nuit, si des lésions semblent <strong>infectées</strong>, ou si la sécheresse persiste malgré les soins : elle peut révéler un eczéma ou une autre maladie de peau. Arrêtez un produit qui provoque brûlures, rougeurs ou démangeaisons, et parlez-en à votre pharmacien (Assurance Maladie). En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Quelle crème choisir pour des mains très sèches ?", "<p>Une texture riche : crème réparatrice le soir, ou baume et cérat pour les mains les plus rugueuses. En journée, une crème fluide permet de réappliquer après chaque lavage. Votre pharmacien peut vous orienter selon l'état de votre peau.</p>"),
+        ("Quand appliquer sa crème pour les mains ?", "<p>Après chaque lavage, sur une peau encore légèrement humide, où les produits s'appliquent plus facilement (Santé.fr, Vidal), et le soir en couche plus généreuse. Par temps froid et sec, on en remet plus souvent.</p>"),
+        ("Crème, baume ou stick : quelle différence ?", "<p>C'est surtout une question de texture : la crème fluide pénètre vite, la crème réparatrice nourrit davantage, le baume ou le cérat est le plus riche, et le stick cible une crevasse précise sans graisser toute la main.</p>"),
+        ("La vaseline est-elle une crème pour les mains ?", "<p>Certaines vaselines et préparations à base de vaseline ou de glycérol vendues en pharmacie sont des médicaments, classés comme protecteurs cutanés par le Vidal. Demandez conseil à votre pharmacien avant de les utiliser.</p>"),
+        ("Mains rouges qui démangent : simple sécheresse ou eczéma ?", "<p>On ne peut pas toujours le savoir seul. Rougeurs, éruption, démangeaisons qui réveillent la nuit ou crèmes inefficaces doivent faire consulter un médecin (Santé.fr).</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : sécheresse de la peau et des ongles (mis à jour le 13/08/2026)", "https://www.sante.fr/secheresse-de-la-peau-et-des-ongles"),
+        ("Assurance Maladie : dermatite atopique, que faire et quand consulter ? (10/06/2026)", "https://www.ameli.fr/assure/sante/themes/eczema-dermatite-atopique/que-faire-quand-consulter"),
+        ("Vidal : les traitements pour soulager la peau sèche (mis à jour le 02/03/2021)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/secheresse-peau-ongles/traitements.html"),
+    ],
+},
+{
     "slug": "bouchons-oreilles-mousse-cire-silicone",
     "title": "Bouchons d'oreilles : mousse, cire ou silicone ?",
     "h1": "Bouchons d'oreilles : mousse, cire, silicone ou casque, que choisir ?",
