@@ -28,6 +28,7 @@ from content import GUIDES
 from blog import POSTS
 from catalogue import RAYONS
 from rayons_pages import PAGES_RAYON
+import bons_usages as BU
 from boutique import UNIVERS, UNIV_OF, UNIV_T, promos_actives, produits, rayon_pour_texte, norm
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -307,9 +308,9 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 """
 
 
-def header(over=False):
+def header(over=False, promo=True):
     links = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV)
-    return promo_barre() + f"""<div class="bandeau-ok" role="status" hidden>C'est confirmé : vous êtes inscrit(e) à {NEWSLETTER_NAME}. À très vite !</div>
+    return (promo_barre() if promo else "") + f"""<div class="bandeau-ok" role="status" hidden>C'est confirmé : vous êtes inscrit(e) à {NEWSLETTER_NAME}. À très vite !</div>
 <header class="entete{' entete--over' if over else ''}">
   <div class="wrap entete__in">
     <a class="logo" href="{u('/')}">{CROSS}<span>{esc(BRAND)}</span></a>
@@ -402,8 +403,8 @@ def write(path, content):
 PAGES = []
 
 
-def page(path, title, description, body, jsonld=(), lastmod=TODAY, priority="0.6", **kw):
-    write(path, head(title, description, path, jsonld, **kw) + header() + body + footer())
+def page(path, title, description, body, jsonld=(), lastmod=TODAY, priority="0.6", promo=True, extra_js="", **kw):
+    write(path, head(title, description, path, jsonld, **kw) + header(promo=promo) + body + footer(extra_js))
     PAGES.append((path, lastmod, priority))
 
 
@@ -1014,6 +1015,108 @@ INDEXNOW_KEY = "3f6c1a9e7b2d4c58a0e1f9b7c6d5e4a3"
 RAY_T = {r["id"]: r["titre"] for r in RAYONS}
 
 
+def build_bons_usages():
+    """Outil /bons-usages/ : notices officielles telles qu'écrites. Règles dans bons_usages.py.
+    Aucun lien affilié, aucune pub (promo=False), aucune posologie."""
+    N = BU.notices()
+    court = {p["cis"]: p["court"] for p in BU.PRODUITS}
+    ordre = {"alerte": 0, "contre": 1, "grossesse": 2, "precau": 3, "inter": 4}
+    noms_parties = {"contre": "Contre-indications", "grossesse": "Grossesse et allaitement",
+                    "precau": "Précautions", "inter": "Autres médicaments (interactions)", "alerte": "Encadré de la notice"}
+
+    def lignes(ls):
+        h, puces = "", []
+        for l in ls:
+            if l["puce"]:
+                puces.append(f"<li>{esc(l['t'])}</li>")
+                continue
+            if puces:
+                h += "<ul>" + "".join(puces) + "</ul>"; puces = []
+            h += f"<p>{esc(l['t'])}</p>"
+        if puces:
+            h += "<ul>" + "".join(puces) + "</ul>"
+        return h
+
+    def fiche(cis):
+        n = N[cis]
+        groupes = {}
+        for p in n["parties"]:
+            groupes.setdefault(p["type"], []).append(p)
+        blocs = ""
+        for t in sorted(groupes, key=lambda x: ordre[x]):
+            inner = "".join((f'<h4>{esc(p["titre"])}</h4>' if p["titre"] else "") + lignes(p["lignes"]) for p in groupes[t])
+            ouvert = " open" if t in ("contre", "alerte") else ""
+            blocs += (f'<details class="bu-bloc bu-bloc--{t}" data-type="{t}"{ouvert}><summary>{noms_parties[t]}</summary>'
+                      f'<div class="bu-cite">{inner}</div></details>')
+        pour = "".join(f"<p>{esc(x)}</p>" for x in n["pour"])
+        return f"""
+<article class="bu-fiche" id="m-{cis}" data-cis="{cis}">
+  <h3>{esc(n['nom'])}</h3>
+  <p class="bu-source">Texte recopié de la <strong>notice officielle</strong>, mise à jour le {esc(n['maj'])} (ANSM) ·
+    <a href="{n['url']}" target="_blank" rel="noopener">voir la notice sur la base de données publique des médicaments</a></p>
+  <details class="bu-bloc bu-bloc--pour" open><summary>Dans quels cas est-il utilisé ? (rubrique 1)</summary><div class="bu-cite">{pour}</div></details>
+  {blocs}
+  <p class="bu-poso">Cet outil n'indique <strong>aucune dose</strong> : la posologie est dans la rubrique 3 de la notice. <strong>Demandez conseil à votre pharmacien.</strong></p>
+</article>"""
+
+    def alerte(s):
+        a = s["alerte"] or next(x for x in BU.SITUATIONS if x["id"] == s.get("meme_alerte"))["alerte"]
+        intro = f"<p>{esc(a['intro'])}</p>" if a["intro"] else ""
+        items = "".join(f"<li>{esc(i)}</li>" for i in a["items"])
+        liste = f"<ul>{items}</ul>" if len(a["items"]) > 1 else f"<p>{esc(a['items'][0])}</p>"
+        return f"""
+<aside class="bu-alerte" data-sit="{s['id']}" hidden>
+  <p class="bu-alerte__titre">Signes d'alerte</p>
+  <div class="bu-cite">{intro}{liste}</div>
+  <p class="bu-source">Source : <a href="{a['url']}" target="_blank" rel="noopener">{esc(a['source'])}</a> (page du {esc(a['date'])})</p>
+  <p class="bu-15">{esc(a['urgence'])}</p>
+</aside>"""
+
+    sits = "".join(f'<button type="button" class="bu-choix" data-sit="{s["id"]}" data-produits="{" ".join(s["produits"])}"'
+                   f'{" data-grossesse=1" if s.get("grossesse_dabord") else ""} aria-pressed="false">{esc(s["titre"])}</button>'
+                   for s in BU.SITUATIONS)
+    prods = "".join(f'<button type="button" class="bu-choix bu-prod" data-cis="{p["cis"]}" aria-pressed="false" hidden>{esc(p["court"])}</button>'
+                    for p in BU.PRODUITS)
+    autres = "".join(f'<option value="{p["cis"]}">{esc(p["court"])}</option>' for p in BU.PRODUITS)
+    data = {"noms": court, "inter": BU.interactions(), "notices": {c: N[c]["url"] for c in N}, "maj": {c: N[c]["maj"] for c in N}}
+    body = f"""
+{bandeau("Bons usages : ce que dit la notice", [("Accueil", "/"), ("Bons usages", "")], kicker="Outil d'information")}
+<main class="section bu">
+  <div class="wrap">
+    <p class="chapeau">Choisissez une situation et un médicament courant sans ordonnance : vous lisez ses contre-indications et précautions <strong>telles qu'elles sont écrites dans sa notice officielle</strong>, avec le lien vers la source.</p>
+    <p class="bu-mention"><strong>Information générale, ne remplace pas un avis médical.</strong> Aucune dose, aucun conseil personnalisé : pour savoir si un médicament vous convient, demandez conseil à votre pharmacien. Urgence : 15 ou 112.</p>
+
+    <section class="bu-etape"><h2><span>1</span> La situation</h2><div class="bu-choix-liste" id="bu-sits">{sits}</div></section>
+    <section class="bu-etape" id="bu-etape2" hidden><h2><span>2</span> Le médicament</h2><div class="bu-choix-liste" id="bu-prods">{prods}</div></section>
+    <section class="bu-fiches" id="bu-fiches">{''.join(fiche(p["cis"]) for p in BU.PRODUITS)}</section>
+    {''.join(alerte(s) for s in BU.SITUATIONS)}
+
+    <section class="bu-etape bu-inter" id="bu-inter" hidden>
+      <h2><span>3</span> Vous prenez aussi un autre de ces médicaments ?</h2>
+      <label for="bu-autre">Comparer avec :</label>
+      <select id="bu-autre"><option value="">— choisir —</option>{autres}</select>
+      <div id="bu-inter-res" class="bu-inter__res" aria-live="polite"></div>
+    </section>
+
+    <section class="bu-pied">
+      <h2>Comment fonctionne cet outil</h2>
+      <ul>
+        <li>Les textes viennent de la <a href="https://base-donnees-publique.medicaments.gouv.fr/" target="_blank" rel="noopener">base de données publique des médicaments</a> (ANSM, HAS, Assurance Maladie). Ils sont recopiés sans modification, puis relus ligne par ligne contre la notice en ligne.</li>
+        <li>Seules les rubriques 1 (dans quels cas) et 2 (avant de prendre) sont reprises. La rubrique 3 (posologie) ne l'est jamais.</li>
+        <li>Une interaction n'est affichée que si la notice de l'un des deux médicaments la mentionne. Sinon : information non disponible, demandez à votre pharmacien.</li>
+        <li>Aucun médicament n'est vendu ni recommandé ici, et cette page ne contient aucun lien affilié.</li>
+      </ul>
+      <p><strong>Demandez conseil à votre pharmacien.</strong> Pharmacie de garde : 3237. Urgence : <strong>15</strong> ou <strong>112</strong>.</p>
+    </section>
+  </div>
+</main>
+<script type="application/json" id="bu-data">{json.dumps(data, ensure_ascii=False).replace("</", "<\\/")}</script>"""
+    js = f'\n<script src="{u("/js/bons-usages.js")}?v={file_version("js/bons-usages.js")}" defer></script>'
+    page("/bons-usages/", f"Bons usages des médicaments sans ordonnance : ce que dit la notice | {BRAND}",
+         "Contre-indications, précautions et interactions de médicaments courants sans ordonnance, telles qu'écrites dans la notice officielle. Sans dose ni avis personnalisé.",
+         body, [breadcrumb([("Accueil", "/"), ("Bons usages", "/bons-usages/")])], priority="0.5", promo=False, extra_js=js)
+
+
 def build_sitemap():
     urls = "".join(f"<url><loc>{SITE}{p}</loc><lastmod>{lm}</lastmod><priority>{pr}</priority></url>\n" for p, lm, pr in PAGES)
     write("/sitemap.xml", f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{urls}</urlset>\n')
@@ -1057,6 +1160,7 @@ def main():
     build_rayons()
     build_guides()
     build_blog()
+    build_bons_usages()
     build_404()
     build_sitemap()
     print(f"OK : {len(PAGES)} pages, {len(GUIDES)} guides, {len(POSTS)} articles, {sum(len(r['produits']) for r in RAYONS)} produits au rayon")

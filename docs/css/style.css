@@ -242,3 +242,36 @@ body.accueil .officine{height:calc(100svh - 38px);min-height:600px}
 .banniere__fleche:hover{background:#fff}
 .banniere__fleche--prec{left:-14px}.banniere__fleche--suiv{right:-14px}
 @media (max-width:640px){.banniere__fleche{width:34px;height:34px;font-size:20px;top:60px}.banniere__fleche--prec{left:6px}.banniere__fleche--suiv{right:6px}}
+/* Outil bons usages */
+.bu-mention{background:#fff7e6;border:1px solid #e8d3a6;border-radius:14px;padding:14px 18px;font-size:15px;max-width:760px}
+.bu-etape{margin:30px 0 10px}
+.bu-etape h2{font-size:22px;display:flex;align-items:center;gap:10px}
+.bu-etape h2 span{display:inline-grid;place-items:center;width:32px;height:32px;border-radius:50%;background:var(--vert);color:#fff;font:600 15px Inter,sans-serif}
+.bu-choix-liste{display:flex;flex-wrap:wrap;gap:10px}
+.bu-choix{background:#fff;border:1px solid #d6cdbb;border-radius:40px;padding:11px 18px;font:500 15px Inter,sans-serif;color:var(--encre);cursor:pointer}
+.bu-choix:hover{border-color:var(--vert)}
+.bu-choix[aria-pressed="true"]{background:var(--vert);border-color:var(--vert);color:#fff}
+.bu-fiche{background:#fff;border:1px solid #e4ddd0;border-radius:var(--rayon);padding:22px 24px;margin:24px 0;max-width:860px}
+.bu-js .bu-fiche{display:none}.bu-js .bu-fiche.actif{display:flex;flex-direction:column}
+.bu-fiche h3{margin:0 0 4px;font-size:21px}
+.bu-source{font-size:13px;color:var(--gris);margin:4px 0 12px}
+.bu-bloc{border-top:1px solid #eee6d8;padding:6px 0}
+.bu-bloc summary{cursor:pointer;font:600 16px Inter,sans-serif;padding:8px 0;color:var(--vert-f)}
+.bu-bloc--contre summary,.bu-bloc--alerte summary{color:#9b2c1f}
+.bu-bloc h4{font:600 15px Inter,sans-serif;margin:12px 0 4px}
+.bu-cite{border-left:3px solid #d6cdbb;padding-left:14px;font-size:15px}
+.bu-cite p,.bu-cite li{max-width:75ch}
+.bu-fiche.bu-g .bu-bloc--grossesse{order:-1;border:2px solid #c9a96e;border-radius:12px;padding:6px 12px;margin-bottom:8px}
+.bu-fiche.bu-g h3,.bu-fiche.bu-g .bu-source{order:-2}
+.bu-poso{background:#eef5f0;border-radius:12px;padding:12px 16px;margin:14px 0 0;font-size:15px}
+.bu-alerte{background:#fdecea;border:1px solid #efb3ab;border-radius:var(--rayon);padding:18px 22px;max-width:860px;margin:10px 0 24px}
+.bu-alerte__titre{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#9b2c1f;margin:0 0 8px}
+.bu-15{font:600 18px Inter,sans-serif;color:#9b2c1f;margin:10px 0 0}
+.bu-inter select{display:block;margin:8px 0 14px;padding:10px 14px;border-radius:12px;border:1px solid #d6cdbb;font:15px Inter,sans-serif;max-width:100%}
+.bu-inter__res{max-width:860px}
+.bu-ex{background:#fff;border:1px solid #e4ddd0;border-radius:14px;padding:14px 18px;margin:10px 0}
+.bu-ex blockquote{margin:8px 0}
+.bu-rub{display:block;font:600 11px Inter,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:var(--gris);margin-bottom:2px}
+.bu-nd{font-size:15px}
+.bu-pied{margin-top:40px;max-width:760px;font-size:15px}
+.bu-fiche{scroll-margin-top:90px}

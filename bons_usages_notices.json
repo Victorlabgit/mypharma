@@ -1,0 +1,2111 @@
+{
+ "63368332": {
+  "cis": "63368332",
+  "nom": "DOLIPRANE 500 mg, comprimé",
+  "maj": "25/08/2025",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/63368332/extrait#tab-notice",
+  "pour": [
+   "DOLIPRANE 500 mg, comprimé contient du paracétamol. Le paracétamol est un antalgique (calme la douleur) et un antipyrétique (fait baisser la fièvre).",
+   "Ce médicament est indiqué chez l’adulte et l’enfant à partir de 27 kg (environ 8 ans) pour faire baisser la fièvre et/ou soulager les douleurs légères à modérées (par exemple : maux de tête, états grippaux, douleurs dentaires, courbatures, règles douloureuses, poussées douloureuses de l’arthrose).",
+   "Pour les enfants de moins de 27 kg, il existe d’autres présentations de paracétamol : demandez conseil à votre médecin ou à votre pharmacien."
+  ],
+  "parties": [
+   {
+    "titre": "Ne prenez jamais DOLIPRANE 500 mg, comprimé :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique au paracétamol ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du foie.",
+      "puce": true
+     },
+     {
+      "t": "En cas de doute, demandez l’avis de votre médecin ou de votre pharmacien.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez-vous à votre médecin ou votre pharmacien avant de prendre DOLIPRANE 500 mg, comprimé :",
+      "puce": false
+     },
+     {
+      "t": "si vous êtes un adulte de moins de 50 kg,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie des reins ou du foie,",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes une personne âgée,",
+      "puce": true
+     },
+     {
+      "t": "si vous consommez régulièrement de l’alcool ou que vous avez arrêté de boire de l’alcool récemment,",
+      "puce": true
+     },
+     {
+      "t": "en cas de malnutrition chronique, jeûne, amaigrissement, anorexie ou cachexie (faibles réserves ou déficit en glutathion hépatique),",
+      "puce": true
+     },
+     {
+      "t": "en cas de déshydratation,",
+      "puce": true
+     },
+     {
+      "t": "en cas de déficience en Glucose-6-Phosphate Déshydrogénase (G6PD) (pouvant conduire à une anémie hémolytique),",
+      "puce": true
+     },
+     {
+      "t": "en cas de syndrome de Gilbert (jaunisse familiale non hémolytique).",
+      "puce": true
+     },
+     {
+      "t": "En cas d’hépatite virale aiguë, arrêtez le traitement et consultez votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Au long cours, l’utilisation incorrecte et/ou à fortes doses de ce médicament chez des patients atteints de maux de tête chroniques peut entraîner ou aggraver des maux de tête. Vous ne devez pas augmenter votre dose d'antalgiques mais consultez votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Pendant le traitement par Doliprane 500mg, comprimé, informez immédiatement votre médecin :",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez des maladies graves, y compris une insuffisance rénale grave ou un sepsis (lorsque des bactéries et leurs toxines circulent dans le sang, entraînant des lésions au niveau des organes), ou si vous êtes atteint de malnutrition, d’alcoolisme chronique ou si vous prenez également de la flucloxacilline (un antibiotique). Une affection grave appelée acidose métabolique (une anomalie du sang et des fluides corporels a été signalée chez les patients qui prennent régulièrement du paracétamol pendant une période prolongée ou qui prennent du paracétamol en association avec de la flucloxacilline. Les symptômes de l’acidose métabolique peuvent inclure : de graves difficultés respiratoires avec une respiration rapide et profonde, une somnolence, une envie de vomir (nausée) et des vomissements.",
+      "puce": true
+     },
+     {
+      "t": "Enfants et adolescents",
+      "puce": false
+     },
+     {
+      "t": "Chez un enfant traité par du paracétamol, l’association d’un autre médicament utilisé pour faire baisser la fièvre (antipyrétique) n’est justifiée qu’en cas d’inefficacité. L’association ne doit être instaurée et surveillée que par un médecin.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et DOLIPRANE 500 mg, comprimé",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou votre pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament, y compris un médicament obtenu sans ordonnance.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient du paracétamol. D'autres médicaments en contiennent.",
+      "puce": false
+     },
+     {
+      "t": "Vérifiez que vous ne prenez pas d'autres médicaments contenant du paracétamol, y compris si ce sont des médicaments obtenus sans prescription.",
+      "puce": false
+     },
+     {
+      "t": "Ne les associez pas , afin de ne pas dépasser la dose quotidienne recommandée.",
+      "puce": false
+     },
+     {
+      "t": "Consultez votre médecin ou votre pharmacien :",
+      "puce": false
+     },
+     {
+      "t": "si vous prenez des médicaments potentiellement toxiques pour le foie. La toxicité du paracétamol pourrait être augmentée.",
+      "puce": true
+     },
+     {
+      "t": "si un dosage du taux d'acide urique ou de sucre dans le sang vous a été prescrit ou à votre enfant car ce médicament peut en fausser les résultats.",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez un médicament qui ralentit la coagulation (anticoagulants oraux). A fortes doses, DOLIPRANE 500 mg, comprimé peut augmenter l'action de votre anticoagulant. Si nécessaire, votre médecin adaptera la posologie de votre anticoagulant.",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez de la flucloxacilline (antibiotique), en raison d'un risque grave d'anomalie du sang et des fluides corporels (appelée acidose métabolique), qui doit faire l'objet d'un traitement d’urgence (voir rubrique 2).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "DOLIPRANE 500 mg, comprimé avec de l’alcool",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "La consommation de boissons alcoolisées pendant le traitement est déconseillée.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre tout médicament.",
+      "puce": false
+     },
+     {
+      "t": "Grossesse et allaitement",
+      "puce": false
+     },
+     {
+      "t": "Au besoin, ce médicament peut être utilisé pendant la grossesse et l’allaitement.",
+      "puce": false
+     },
+     {
+      "t": "Vous devez utiliser la dose la plus faible possible qui permette de soulager la douleur et/ou la fièvre et la prendre pendant la durée la plus courte possible. Contactez votre médecin si la douleur et/ou la fièvre ne diminuent pas ou si vous devez prendre le médicament plus fréquemment.",
+      "puce": false
+     },
+     {
+      "t": "Fertilité",
+      "puce": false
+     },
+     {
+      "t": "Il est possible que le paracétamol puisse altérer la fertilité des femmes, de façon réversible à l'arrêt du traitement.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Le paracétamol n’a aucun effet ou qu’un effet négligeable sur l’aptitude à conduire des véhicules et à utiliser des machines.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "DOLIPRANE 500 mg, comprimé contient du sodium",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Ce médicament contient moins de 1 mmol (23 mg) de sodium par comprimé, c’est-à-dire qu’il est essentiellement « sans sodium ».",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "60234100": {
+  "cis": "60234100",
+  "nom": "DOLIPRANE 1000 mg, comprimé",
+  "maj": "25/08/2025",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/60234100/extrait#tab-notice",
+  "pour": [
+   "DOLIPRANE 1000 mg, comprimé contient du paracétamol. Le paracétamol est un antalgique (calme la douleur) et un antipyrétique (fait baisser la fièvre).",
+   "Ce médicament est indiqué chez l’adulte et l’enfant à partir de 50 kg (environ 15 ans) pour faire baisser la fièvre et/ou soulager les douleurs légères à modérées (par exemple : maux de tête, états grippaux, douleurs dentaires, courbatures, règles douloureuses, poussées douloureuses de l’arthrose).",
+   "Pour les enfants de moins de 50 kg, il existe d’autres présentations de paracétamol : demandez conseil à votre médecin ou à votre pharmacien."
+  ],
+  "parties": [
+   {
+    "titre": "Ne prenez jamais DOLIPRANE 1000 mg, comprimé :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique au paracétamol ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du foie.",
+      "puce": true
+     },
+     {
+      "t": "En cas de doute, demandez l’avis de votre médecin ou de votre pharmacien.",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez‑vous à votre médecin ou votre pharmacien avant de prendre DOLIPRANE 1000 mg, comprimé :",
+      "puce": false
+     },
+     {
+      "t": "si vous êtes un adulte de moins de 50 kg,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie des reins ou du foie,",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes une personne âgée,",
+      "puce": true
+     },
+     {
+      "t": "si vous consommez régulièrement de l’alcool ou que vous avez arrêté de boire de l’alcool récemment,",
+      "puce": true
+     },
+     {
+      "t": "en cas de malnutrition chronique, jeûne, amaigrissement, anorexie ou cachexie (faibles réserves ou déficit en glutathion hépatique),",
+      "puce": true
+     },
+     {
+      "t": "en cas de déshydratation,",
+      "puce": true
+     },
+     {
+      "t": "en cas de déficience en Glucose-6-Phosphate Déshydrogénase (G6PD) (pouvant conduire à une anémie hémolytique),",
+      "puce": true
+     },
+     {
+      "t": "en cas de syndrome de Gilbert (jaunisse familiale non hémolytique).",
+      "puce": true
+     },
+     {
+      "t": "En cas d’hépatite virale aiguë, arrêtez le traitement et consultez votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Au long cours, l’utilisation incorrecte et/ou à fortes doses de ce médicament chez des patients atteints de maux de tête chroniques peut entraîner ou aggraver des maux de tête. Vous ne devez pas augmenter votre dose d'antalgiques mais consultez votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Pendant le traitement par DOLIPRANE 1000mg, comprimé, informez immédiatement votre médecin :",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez des maladies graves, y compris une insuffisance rénale grave ou un sepsis (lorsque des bactéries et leurs toxines circulent dans le sang, entraînant des lésions au niveau des organes), ou si vous êtes atteint de malnutrition, d’alcoolisme chronique ou si vous prenez également de la flucloxacilline (un antibiotique). Une affection grave appelée acidose métabolique (une anomalie du sang et des fluides corporels) a été signalée chez les patients qui prennent régulièrement du paracétamol pendant une période prolongée ou qui prennent du paracétamol en association avec de la flucloxacilline. Les symptômes de l’acidose métabolique peuvent inclure : de graves difficultés respiratoires avec une respiration rapide et profonde, une somnolence, une envie de vomir (nausée) et des vomissements.",
+      "puce": false
+     },
+     {
+      "t": "Enfants et adolescents",
+      "puce": false
+     },
+     {
+      "t": "Chez un enfant traité par du paracétamol, l’association d’un autre médicament utilisé pour faire baisser la fièvre (antipyrétique) n’est justifiée qu’en cas d’inefficacité. L’association ne doit être instaurée et surveillée que par un médecin.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et DOLIPRANE 1000 mg, comprimé",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou votre pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament, y compris un médicament obtenu sans ordonnance.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient du paracétamol. D'autres médicaments en contiennent.",
+      "puce": false
+     },
+     {
+      "t": "Vérifiez que vous ne prenez pas d'autres médicaments contenant du paracétamol, y compris si ce sont des médicaments obtenus sans prescription.",
+      "puce": false
+     },
+     {
+      "t": "Ne les associez pas , afin de ne pas dépasser la dose quotidienne recommandée.",
+      "puce": false
+     },
+     {
+      "t": "Consultez votre médecin ou votre pharmacien :",
+      "puce": false
+     },
+     {
+      "t": "si vous prenez des médicaments potentiellement toxiques pour le foie. La toxicité du paracétamol pourrait être augmentée.",
+      "puce": true
+     },
+     {
+      "t": "si un dosage du taux d'acide urique ou de sucre dans le sang vous a été prescrit ou à votre enfant car ce médicament peut en fausser les résultats.",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez un médicament qui ralentit la coagulation (anticoagulants oraux). A fortes doses, DOLIPRANE 1000 mg, comprimé peut augmenter l'action de votre anticoagulant. Si nécessaire, votre médecin adaptera la posologie de votre anticoagulant.",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez de la flucloxacilline (antibiotique), en raison d'un risque grave d'anomalie du sang et des fluides corporels (appelée acidose métabolique) qui doit faire l'objet d'un traitement d’urgence (voir rubrique 2).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "DOLIPRANE 1000 mg, comprimé avec de l’alcool",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "La consommation de boissons alcoolisées pendant le traitement est déconseillée.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre tout médicament.",
+      "puce": false
+     },
+     {
+      "t": "Grossesse et allaitement",
+      "puce": false
+     },
+     {
+      "t": "Au besoin, ce médicament peut être utilisé pendant la grossesse et l’allaitement.",
+      "puce": false
+     },
+     {
+      "t": "Vous devez utiliser la dose la plus faible possible qui permette de soulager la douleur et/ou la fièvre et la prendre pendant la durée la plus courte possible. Contactez votre médecin si la douleur et/ou la fièvre ne diminuent pas ou si vous devez prendre le médicament plus fréquemment.",
+      "puce": false
+     },
+     {
+      "t": "Fertilité",
+      "puce": false
+     },
+     {
+      "t": "Il est possible que le paracétamol puisse altérer la fertilité des femmes, de façon réversible à l'arrêt du traitement.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Le paracétamol n’a aucun effet ou qu’un effet négligeable sur l’aptitude à conduire des véhicules et à utiliser des machines.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "DOLIPRANE 1000 mg, comprimé contient du sodium",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Ce médicament contient moins de 1 mmol (23 mg) de sodium par comprimé, c’est-à-dire qu’il est essentiellement « sans sodium ».",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "66477582": {
+  "cis": "66477582",
+  "nom": "DOLIPRANE 2,4 POUR CENT, suspension buvable",
+  "maj": "05/10/2026",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/66477582/extrait#tab-notice",
+  "pour": [
+   "DOLIPRANE 2,4 POUR CENT, suspension buvable est un antalgique (calme la douleur) et un antipyrétique (fait baisser la fièvre).",
+   "La substance active de ce médicament est le paracétamol.",
+   "Il est utilisé pour traiter la douleur et/ou la fièvre, par exemple en cas de maux de tête, d’état grippal, de douleurs dentaires, de courbatures.",
+   "Pour les enfants ayant un poids différent, il existe d’autres présentations de paracétamol dont le dosage est plus adapté. N’hésitez pas à demander conseil à votre médecin ou à votre pharmacien."
+  ],
+  "parties": [
+   {
+    "titre": "Ne donnez jamais DOLIPRANE 2,4 POUR CENT, suspension buvable :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "Si votre enfant est allergique au paracétamol ou à l’un des autres composants contenus dans DOLIPRANE 2,4 POUR CENT, suspension buvable. Vous trouverez la liste des composants à la rubrique 6.",
+      "puce": true
+     },
+     {
+      "t": "Si votre enfant a une maladie grave du foie.",
+      "puce": true
+     },
+     {
+      "t": "Ce médicament contient du paracétamol. D'autres médicaments en contiennent. Vérifiez que votre enfant ne prend pas d'autres médicaments contenant du paracétamol, y compris si ce sont des médicaments obtenus sans prescription. Ne les associez pas , afin de ne pas dépasser la dose quotidienne recommandée. (voir « Posologie » et « Si vous avez donné à votre enfant plus de DOLIPRANE 2,4 POUR CENT, suspension buvable que vous n’auriez dû »)",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez-vous à votre médecin ou à votre pharmacien avant d’utiliser DOLIPRANE 2,4 POUR CENT, suspension buvable .",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Faites attention avec DOLIPRANE 2,4 POUR CENT, suspension buvable :",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Si la douleur persiste plus de 5 jours, ou la fièvre plus de 3 jours, ou en cas d’efficacité insuffisante ou de survenue de tout autre signe, ne continuez pas le traitement sans l’avis de votre médecin.",
+      "puce": true
+     },
+     {
+      "t": "La prise de paracétamol peut entraîner des troubles du fonctionnement du foie.",
+      "puce": true
+     },
+     {
+      "t": "Vous devez demander l’avis de votre médecin avant de donner ce médicament à votre enfant :",
+      "puce": true
+     },
+     {
+      "t": "o s’il a une maladie du foie ou une maladie grave des reins,",
+      "puce": true
+     },
+     {
+      "t": "o s’il souffre de déshydratation,",
+      "puce": true
+     },
+     {
+      "t": "o s’il souffre par exemple de malnutrition chronique, s’il est en période de jeûne, s’il a perdu beaucoup de poids récemment, s’il est atteint du virus du SIDA ou d’une hépatite virale chronique, s’il souffre de mucoviscidose (maladie génétique et héréditaire caractérisée notamment par des infections respiratoires graves), ou encore s’il est atteint de la maladie de Gilbert (maladie héréditaire associée à une augmentation du taux de bilirubine dans le sang),",
+      "puce": true
+     },
+     {
+      "t": "o s’il est allergique à l’aspirine et/ou aux anti-inflammatoires non stéroïdiens.",
+      "puce": true
+     },
+     {
+      "t": "À titre informatif : la consommation de boissons alcoolisées pendant le traitement est déconseillée.",
+      "puce": true
+     },
+     {
+      "t": "En cas de sevrage récent d’un alcoolisme chronique, le risque d’atteinte hépatique est majoré.",
+      "puce": true
+     },
+     {
+      "t": "En cas d’administration chez un enfant, la dose dépend de son poids (voir rubrique 3. « Comment prendre DOLIPRANE 2,4 POUR CENT, suspension buvable ? »).",
+      "puce": true
+     },
+     {
+      "t": "En cas d’hépatite virale aiguë, arrêtez le traitement et consultez votre médecin.",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Pendant le traitement par DOLIPRANE 2,4 POUR CENT, suspension buvable, informez immédiatement votre médecin :",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Si votre enfant a des maladies graves, y compris une insuffisance rénale grave ou un sepsis (lorsque des bactéries et leurs toxines circulent dans le sang, entraînant des lésions au niveau des organes), ou si votre enfant est atteint de malnutrition, d’alcoolisme chronique ou si votre enfant prend également de la flucloxacilline (un antibiotique). Une affection grave appelée acidose métabolique (une anomalie du sang et des fluides corporels) a été signalée chez les patients qui prennent régulièrement du paracétamol pendant une période prolongée ou qui prennent du paracétamol en association avec de la flucloxacilline. Les symptômes de l’acidose métabolique peuvent inclure : de graves difficultés respiratoires avec une respiration rapide et profonde, une somnolence, une envie de vomir (nausée) et des vomissements.",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Analyses de sang",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Prévenez votre médecin si vous donnez DOLIPRANE 2,4 POUR CENT, suspension buvable à votre enfant et qu’il doit faire un test sanguin car ce médicament peut fausser les résultats du taux d’acide urique (uricémie) et de sucre (glycémie) dans le sang.",
+      "puce": false
+     },
+     {
+      "t": "EN CAS DE DOUTE NE PAS HESITER A DEMANDER L’AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Enfants",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et DOLIPRANE 2,4 POUR CENT, suspension buvable",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou votre pharmacien si votre enfant prend, a pris récemment ou pourrait prendre tout autre médicament, y compris des médicaments délivrés sans ordonnance.",
+      "puce": false
+     },
+     {
+      "t": "Ne prenez pas d’autres médicaments contenant du paracétamol. Vous risqueriez un surdosage.",
+      "puce": false
+     },
+     {
+      "t": "Ne pas associer ce médicament à la catiorésine sulfosodique (substance active utilisée en cas d’hyperkaliémie, un excès de potassium dans le sang) : l’association peut entraîner un risque de nécrose colique qui peut être fatal.",
+      "puce": false
+     },
+     {
+      "t": "Si votre enfant suit un traitement anticoagulant par voie orale (par warfarine ou antivitamines K (AVK)), la prise de DOLIPRANE 2,4 POUR CENT, suspension buvable aux doses maximales pendant plus de 4 jours nécessite une surveillance renforcée des examens biologiques dont notamment de l’INR. Dans ce cas, consultez votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "L’efficacité du paracétamol peut être diminuée si votre enfant prend simultanément des résines chélatrices – médicament qui diminue le taux de cholestérol dans le sang (respectez un intervalle de plus de 2 heures entre les 2 prises).",
+      "puce": false
+     },
+     {
+      "t": "Si votre enfant prend de la flucloxacilline (antibiotique), veuillez informer votre médecin ou pharmacien en raison d'un risque grave d'anomalie du sang et des fluides corporels (appelée acidose métabolique), qui doit faire l'objet d'un traitement d’urgence (voir rubrique 2).",
+      "puce": false
+     },
+     {
+      "t": "La toxicité du paracétamol peut être augmentée, si votre enfant prend :",
+      "puce": false
+     },
+     {
+      "t": "des médicaments potentiellement toxiques pour le foie,",
+      "puce": true
+     },
+     {
+      "t": "des médicaments qui favorisent la production du métabolite toxique du paracétamol tels que les médicaments anti-épileptiques (phénobarbital, phénytoïne, carbamazépine, topiramate),",
+      "puce": true
+     },
+     {
+      "t": "de la rifampicine (un antibiotique),",
+      "puce": true
+     },
+     {
+      "t": "de l’alcool en même temps.",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "DOLIPRANE 2,4 POUR CENT, suspension buvable avec des aliments, boissons et de l’alcool",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "La consommation de boissons alcoolisées pendant le traitement est déconseillée.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Grossesse et allaitement",
+      "puce": false
+     },
+     {
+      "t": "Au besoin, ce médicament peut être utilisé pendant la grossesse et l’allaitement. Utilisez la dose minimale permettant de réduire votre douleur et/ou votre fièvre, pendant une durée aussi courte que possible et le moins fréquemment possible. Contactez votre médecin ou votre sage-femme si la douleur et/ou fièvre ne diminuent pas ou si vous avez besoin de prendre ce médicament plus fréquemment au cours de votre grossesse.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Fertilité",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Il est possible que le paracétamol puisse altérer la fertilité des femmes, de façon réversible à l'arrêt du traitement.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     },
+     {
+      "t": "DOLIPRANE 2,4 POUR CENT, suspension buvable contient du sorbitol, du sodium et du benzoate de sodium.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient 500 mg/ml (312,5 mg/graduation-kg) de sorbitol.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient un sucre (le sorbitol). Le sorbitol est une source de fructose. Si votre médecin vous a informé(e) que votre enfant présentait une intolérance à certains sucres, ou si votre enfant a été diagnostiqué avec une intolérance héréditaire au fructose (IHF), un trouble génétique rare caractérisé par l'incapacité à décomposer le fructose, parlez-en à votre médecin avant que votre enfant ne prenne ou ne reçoive ce médicament.",
+      "puce": true
+     },
+     {
+      "t": "Le sorbitol peut causer une gêne gastro-intestinale et un effet laxatif léger",
+      "puce": true
+     },
+     {
+      "t": "Ce médicament contient moins de 1 mmol (23 mg) de sodium par prise, c’est-à-dire qu’il est essentiellement « sans sodium ».",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient 3 mg/ml (1,88 mg/graduation-kg) de benzoate de sodium. Le benzoate de sodium peut augmenter le risque d’ictère (jaunissement de la peau et des yeux) chez les nouveau-nés (jusqu’à 4 semaines).",
+      "puce": true
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "68634000": {
+  "cis": "68634000",
+  "nom": "ADVIL 200 mg, comprimé enrobé",
+  "maj": "13/02/2025",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68634000/extrait#tab-notice",
+  "pour": [
+   "AUTRES ANALGESIQUES ET ANTIPYRETIQUES",
+   "Ce médicament contient un anti-inflammatoire non stéroïdien : l’ibuprofène. Il est indiqué, chez l’adulte et l’enfant de plus de 20 kg (soit environ 6 ans), dans le traitement de courte durée de la fièvre et/ou des douleurs telles que maux de tête, états grippaux, douleurs dentaires, courbatures et règles douloureuses."
+  ],
+  "parties": [
+   {
+    "titre": "",
+    "type": "alerte",
+    "lignes": [
+     {
+      "t": "Ne prenez jamais ADVIL 200 mg, comprimé enrobé si vous êtes enceinte de 24 semaines d’aménorrhée et plus (6 mois et plus de grossesse) (voir ci-dessous « Grossesse, allaitement et fertilité »).",
+      "puce": false
+     },
+     {
+      "t": "Au cours des 5 premiers mois de grossesse, vous ne devez pas prendre ADVIL 200 mg, comprimé enrobé, sauf en cas d’absolue nécessité qui est déterminée par votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Si vous envisagez une grossesse et que vous prenez un AINS, parlez-en à un professionnel de la santé.",
+      "puce": false
+     },
+     {
+      "t": "Si votre médecin vous a informé(e) d'une intolérance à certains sucres, contactez-le avant de prendre ce médicament.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Ne prenez jamais ADVIL 200 mg, comprimé enrobé :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique à la substance active ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents d'allergie ou d'asthme déclenchés par la prise de ce médicament ou d'un médicament apparenté, notamment autres anti-inflammatoires non stéroïdiens, acide acétylsalicylique (aspirine),",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes enceinte, à partir du début du 6ème mois de grossesse (au-delà de 24 semaines d’aménorrhée),",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents de saignements gastro-intestinaux ou d'ulcères liés à des traitements antérieurs par AINS,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez un ulcère ou saignement de l'estomac ou de l'intestin en évolution ou récidivant,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une hémorragie gastro-intestinale, hémorragie cérébrale ou autre hémorragie en cours,",
+      "puce": true
+     },
+     {
+      "t": "antécédents d’ulcère gastro-intestinal ou d’hémorragie gastro-intestinale,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du foie,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave des reins,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du cœur,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez un lupus érythémateux disséminé,",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez du mifamurtide : aux doses élevées d’AINS, risque de moindre efficacité du mifamurtide,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez un enfant de moins de 6 ans car il peut avaler de travers et s'étouffer.",
+      "puce": true
+     },
+     {
+      "t": "EN CAS DE DOUTE, IL EST INDISPENSABLE DE DEMANDER L'AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Prendre des précautions particulières avec ADVIL 200 mg, comprimé enrobé :",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "A forte dose, supérieure à 1200 mg/jour, ce médicament possède des propriétés anti-inflammatoires et peut provoquer des inconvénients parfois graves qui sont ceux observés avec les médicaments anti-inflammatoires non-stéroïdiens.",
+      "puce": false
+     },
+     {
+      "t": "Les médicaments tels qu'ADVIL 200 mg, comprimé enrobé pourraient augmenter le risque de crise cardiaque (\"infarctus du myocarde\") ou d'accident vasculaire cérébral. Le risque est d'autant plus important que les doses utilisées sont élevées.",
+      "puce": false
+     },
+     {
+      "t": "Ne pas dépasser les doses recommandées ni la durée de traitement.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez des problèmes cardiaques incluant une insuffisance cardiaque, de l’angine de poitrine (douleur à la poitrine) ou si vous avez eu une attaque cardiaque, un pontage, une artériopathie des membres inférieurs (mauvaise circulation due à un rétrécissement ou une obstruction des artères), ou tout type d’accident vasculaire cérébral (incluant un AVC mineur ou attaque ischémique transitoire « AIT ») ou si vous avez des facteurs de risque pour ce type de pathologie (par exemple en cas de pression artérielle élevée, de diabète, de taux de cholestérol élevé, d’antécédent familial de maladie cardiaque ou AVC ou si vous fumez), veuillez en parler avec votre médecin ou à votre pharmacien avant de prendre Advil 200 mg.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Mises en garde spéciales",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Si vous êtes une femme, ADVIL 200 mg, comprimé enrobé peut altérer votre fertilité. Son utilisation n'est pas recommandée chez les femmes qui souhaitent concevoir un enfant. Chez les femmes qui présentent des difficultés pour procréer ou chez lesquelles des examens sur la fonction de reproduction sont en cours, veuillez en parler à votre médecin ou votre pharmacien avant de prendre ADVIL 200 mg, comprimé enrobé.",
+      "puce": false
+     },
+     {
+      "t": "Les sujets âgés présentent un risque plus élevé d'effets indésirables, en particulier pour les hémorragies gastro-intestinales, ulcères et perforations. Les fonctions rénales, hépatiques et cardiaques doivent être étroitement surveillées. La posologie doit être la plus faible possible pendant la durée la plus courte nécessaire au soulagement des symptômes.",
+      "puce": false
+     },
+     {
+      "t": "L'utilisation de ce médicament est déconseillée chez les patients présentant une intolérance au fructose, un syndrome de malabsorption du glucose et du galactose ou un déficit en sucrase/isomaltase (maladies héréditaires rares).",
+      "puce": false
+     },
+     {
+      "t": "AVANT D'UTILISER CE MEDICAMENT, CONSULTEZ VOTRE MEDECIN EN CAS :",
+      "puce": false
+     },
+     {
+      "t": "d'antécédent d'asthme associé à une rhinite chronique, une sinusite chronique ou des polypes dans le nez. L'administration de cette spécialité peut entraîner une crise d'asthme, notamment chez certains sujets allergiques à l'acide acétylsalicylique (aspirine) ou à un anti-inflammatoire non stéroïdien (voir rubrique \"Ne prenez jamais ADVIL 200 mg, comprimé enrobé \"),",
+      "puce": true
+     },
+     {
+      "t": "de troubles de la coagulation, de prise d'un traitement anticoagulant. Ce médicament peut entraîner des manifestations gastro-intestinales graves,",
+      "puce": true
+     },
+     {
+      "t": "d'antécédents digestifs (hernie hiatale, hémorragie digestive, ulcère de l'estomac ou du duodénum anciens),",
+      "puce": true
+     },
+     {
+      "t": "de maladie du cœur, du foie (notamment cirrhose du foie) ou du rein,",
+      "puce": true
+     },
+     {
+      "t": "de varicelle. Ce médicament est déconseillé en raison d'exceptionnelles infections graves de la peau,",
+      "puce": true
+     },
+     {
+      "t": "de prise de d’un traitement anti-inflammatoire non stéroïdien (AINS),",
+      "puce": true
+     },
+     {
+      "t": "de traitement concomitant avec d'autres médicaments qui augmentent le risque d'ulcère gastroduodénal ou hémorragie, par exemple des corticoïdes oraux, des antidépresseurs (ceux de type ISRS, c'est-à-dire Inhibiteurs Sélectifs de la Recapture de la Sérotonine), des médicaments prévenant la formation de caillots sanguins tels que l'aspirine ou les anticoagulants tels que la warfarine. Si vous êtes dans un de ces cas, consultez votre médecin avant de prendre ADVIL 200 mg, comprimé enrobé (voir rubrique \" Autres médicaments et ADVIL 200 mg, comprimé enrobé \"),",
+      "puce": true
+     },
+     {
+      "t": "de traitement concomitant avec du méthotrexate à des doses supérieures à 20 mg par semaine ou avec du pemetrexed (voir rubrique \" Autres médicaments et ADVIL 200 mg, comprimé enrobé \").",
+      "puce": true
+     },
+     {
+      "t": "d’infection, adressez-vous à votre médecin ou pharmacien. Veuillez consulter le chapitre «Infections» ci-dessous.",
+      "puce": true
+     },
+     {
+      "t": "Infections",
+      "puce": true
+     },
+     {
+      "t": "ADVIL 200 mg, comprimé enrobé peut masquer des signes d’infections tels que fièvre et douleur. Il est donc possible que ADVIL 200 mg, comprimé enrobé retarde la mise en place d’un traitement adéquat de l’infection, ce qui peut accroître les risques de complications. C’est ce que l’on a observé dans le cas de pneumonies d’origine bactérienne et d’infections cutanées bactériennes liées à la varicelle. Si vous prenez ce médicament alors que vous avez une infection et que les symptômes de cette infection persistent ou qu’ils s’aggravent, consultez immédiatement un médecin.",
+      "puce": true
+     },
+     {
+      "t": "Les enfants et adolescents déshydratés ont un risque d’insuffisance rénale. Demandez l'avis de votre médecin avant d’utiliser ADVIL 200 mg si l’enfant ou l’adolescent n’a pas bu de liquide ou a perdu du liquide suite à des vomissements continus ou à une diarrhée.",
+      "puce": true
+     },
+     {
+      "t": "En cas d’administration chez le sujet âgé, ce médicament est à utiliser avec prudence.",
+      "puce": false
+     },
+     {
+      "t": "AU COURS DU TRAITEMENT, EN CAS :",
+      "puce": false
+     },
+     {
+      "t": "de troubles de la vue, PREVENEZ VOTRE MEDECIN,",
+      "puce": true
+     },
+     {
+      "t": "d'hémorragie gastro-intestinale (rejet de sang par la bouche ou dans les selles, présence de sang dans les vomissements, coloration des selles en noir), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,",
+      "puce": true
+     },
+     {
+      "t": "des signes de réaction allergique à ce médicament, y compris des problèmes respiratoires ( notamment une crise d'asthme), un brusque gonflement du visage et du cou (œdème de Quincke), des douleurs thoraciques ont été rapportés avec l’ibuprofène ( voir rubrique «Quels sont les effets indésirables éventuels?» ). Arrêtez immédiatement d'utiliser ADVIL 200 mg, comprimé enrobé et contactez immédiatement votre médecin ou allez au service des urgences de l’hôpital le plus proche si vous remarquez l’un de ces signes ,",
+      "puce": true
+     },
+     {
+      "t": "de réactions cutanées",
+      "puce": true
+     },
+     {
+      "t": "Des réactions cutanées graves ont été rapportées en association avec un traitement à base de ADVIL 200 mg. Arrêtez de prendre ADVIL 200 mg et consultez immédiatement un médecin si vous développez une éruption cutanée, des lésions des muqueuses, des cloques, des signes cutanés ou muqueux qui ressemblent à une brûlure (rougeurs avec bulles ou cloques, ulcérations), rougeur de la peau, rash ou tout autre signe d’allergie, car il peut s’agir des premiers signes d’une réaction cutanée très grave. Voir rubrique 4.",
+      "puce": false
+     },
+     {
+      "t": "Soyez particulièrement prudent avec ADVIL 200 mg, comprimé enrobé : Des réactions cutanées graves, y compris la dermatite exfoliative, l'érythème polymorphe, le syndrome de Stevens-Johnson, la nécrolyse épidermique toxique, la réaction d'hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques (DRESS ou syndrome d'hypersensibilité), la pustulose exanthématique aigue généralisée (PEAG) ont été rapportées en association avec le traitement par l'ibuprofène. Arrêtez d'utiliser ADVIL 200 mg, comprimé enrobé et consultez immédiatement un médecin si vous notez l'un des symptômes liés à ces réactions cutanées graves décrites dans la rubrique 4.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient un anti-inflammatoire non stéroïdien : l' ibuprofène.",
+      "puce": false
+     },
+     {
+      "t": "Vous ne devez pas prendre en même temps que ce médicament d'autres médicaments contenant des anti-inflammatoires non stéroïdiens (y compris les inhibiteurs sélectifs de la cyclooxygénase 2) et/ou de l'acide acétylsalicylique (aspirine). Lisez attentivement les notices des autres médicaments que vous prenez afin de vous assurer de l'absence d'anti-inflammatoires non stéroïdiens et/ou de l'acide acétylsalicylique (aspirine).",
+      "puce": false
+     },
+     {
+      "t": "Adressez-vous à votre médecin ou pharmacien avant de prendre ADVIL 200 mg, comprimé enrobé .",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Enfants et adolescents",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et ADVIL 200 mg, comprimé enrobé",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.",
+      "puce": false
+     },
+     {
+      "t": "Toujours informer votre médecin, dentiste ou pharmacien, si vous prenez ou avez pris récemment un des médicaments suivants en plus d'ADVIL 200 mg, comprimé enrobé :",
+      "puce": false
+     },
+     {
+      "t": "aspirine (acide acétylsalicylique) ou d'autres anti-inflammatoires non stéroïdiens",
+      "puce": true
+     },
+     {
+      "t": "corticostéroïdes",
+      "puce": true
+     },
+     {
+      "t": "médicaments anticoagulants (tels que anticoagulants/antiagrégants plaquettaires comme l’aspirine (acide acétylsalicylique), la warfarine, la ticlopidine, l’héparine injectable",
+      "puce": true
+     },
+     {
+      "t": "lithium",
+      "puce": true
+     },
+     {
+      "t": "méthotrexate",
+      "puce": true
+     },
+     {
+      "t": "médicaments qui réduisent la pression artérielle (inhibiteurs de l'enzyme de conversion de l'angiotensine tel que le captopril, diurétiques, bêta-bloquants tels que les médicaments contenant de l’aténolol et antagonistes de l'angiotensine II tel que le losartan)",
+      "puce": true
+     },
+     {
+      "t": "certains antidépresseurs (inhibiteurs sélectifs de la recapture de la sérotonine (augmentation du risque d’hémorragie digestive))",
+      "puce": true
+     },
+     {
+      "t": "pemetrexed",
+      "puce": true
+     },
+     {
+      "t": "ciclosporine, tacrolimus",
+      "puce": true
+     },
+     {
+      "t": "tenofovir, disoproxil",
+      "puce": true
+     },
+     {
+      "t": "cobimetinib",
+      "puce": true
+     },
+     {
+      "t": "mifamurtide",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "ADVIL 200 mg, comprimé enrobé avec des aliments et boissons",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre ce médicament.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "A partir du début du 6ème mois (24 ème semaine d’aménorrhée) jusqu’à la fin de la grossesse , ADVIL 200 mg, comprimé enrobé est contre-indiqué. Au cours de cette période, vous ne devez EN AUCUN CAS prendre ce médicament, car ses effets sur votre enfant à naître peuvent avoir des conséquences graves voire fatales. Notamment, il a été observé une toxicité pour le cœur, les poumons et/ou les reins, et cela même avec une seule prise . Cela peut également avoir des répercussions sur vous et votre bébé en favorisant les saignements et entraîner un accouchement plus tardif ou plus long que prévu.",
+      "puce": false
+     },
+     {
+      "t": "Avant le début du 6 ème mois (jusqu’à la 24 ème semaine d’aménorrhée) ou si vous envisagez une grossesse , vous ne devez pas prendre ce médicament, sauf en cas d’absolue nécessité. Celle-ci sera déterminée par votre médecin. Le cas échéant, la dose devra être la plus faible possible et la durée du traitement la plus courte possible.",
+      "puce": false
+     },
+     {
+      "t": "En effet, les AINS, dont fait partie ADVIL 200 mg, comprimé enrobé peuvent causer des fausses couches et pour certains, des malformations après une exposition en début de grossesse.",
+      "puce": false
+     },
+     {
+      "t": "À partir de 2 mois et demi de grossesse (12 semaines d’aménorrhée), ADVIL 200 mg, comprimé enrobé peut provoquer des problèmes rénaux chez votre bébé, s’il est pris pendant plusieurs jours, ce qui peut entraîner un faible niveau du liquide amniotique dans lequel il se trouve (oligoamnios).",
+      "puce": false
+     },
+     {
+      "t": "Dès le début du 5 ème mois de grossesse (20 semaines d’aménorrhée), un rétrécissement des vaisseaux sanguins au niveau du cœur de votre bébé (constriction du canal artériel) peut s’observer. Si un traitement de plusieurs jours est nécessaire pendant le 5 ème mois de grossesse (entre 20 et 24 semaines d’aménorrhée), votre médecin peut recommander une surveillance supplémentaire.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez pris ce médicament alors que vous étiez enceinte, parlez-en immédiatement à votre médecin, afin qu’une surveillance adaptée vous soit proposée si nécessaire.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Allaitement",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Ce médicament passant dans le lait maternel, il est déconseillé de l'utiliser pendant l'allaitement.",
+      "puce": false
+     },
+     {
+      "t": "Fertilité",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament, comme tous les anti-inflammatoires non stéroïdiens (AINS), peut altérer la fertilité des femmes et entraîner des difficultés pour devenir enceinte, de façon réversible à l’arrêt du traitement. Informez votre médecin si vous planifiez une grossesse ou si vous avez des difficultés à concevoir.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Dans de rares cas, la prise de ce médicament peut entrainer des vertiges et des troubles de la vue.",
+      "puce": false
+     },
+     {
+      "t": "ADVIL 200 mg, comprimé enrobé contient du saccharose.",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "61902232": {
+  "cis": "61902232",
+  "nom": "ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon",
+  "maj": "19/06/2025",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/61902232/extrait#tab-notice",
+  "pour": [
+   "AUTRES ANALGESIQUES ET ANTIPYRETIQUES",
+   "Ce médicament contient de l'ibuprofène. Il est indiqué, chez le nourrisson et l'enfant de 3 mois à 12 ans (soit environ 30 kg), dans le traitement de la fièvre et/ou des douleurs telles que maux de tête, états grippaux, douleurs dentaires, courbatures."
+  ],
+  "parties": [
+   {
+    "titre": "",
+    "type": "alerte",
+    "lignes": [
+     {
+      "t": "Ne prenez jamais ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon si vous êtes enceinte de 24 semaines d’aménorrhée et plus (6 mois et plus de grossesse) (voir ci-dessous « Grossesse, allaitement et fertilité »).",
+      "puce": false
+     },
+     {
+      "t": "Au cours des 5 premiers mois de grossesse, vous ne devez pas prendre ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon, sauf en cas d’absolue nécessité qui est déterminée par votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Si vous envisagez une grossesse et que vous prenez un AINS, parlez-en à un professionnel de la santé.",
+      "puce": false
+     },
+     {
+      "t": "Si votre médecin vous a informé(e) d'une intolérance à certains sucres, contactez-le avant de prendre ce médicament",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Ne prenez jamais ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon:",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique à la substance active ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents d'allergie ou d'asthme déclenchés par la prise de ce médicament ou d'un médicament apparenté, notamment autres anti-inflammatoires non stéroïdiens, acide acétylsalicylique (aspirine),",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes enceinte, à partir du début du 6ème mois de grossesse (au-delà de 24 semaines d’aménorrhée),",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents de saignements gastro-intestinaux ou d'ulcères liés à des traitements antérieurs par AINS,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez un ulcère ou saignement de l'estomac ou de l'intestin en évolution ou récidivant,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une hémorragie gastro-intestinale, hémorragie cérébrale ou autre hémorragie en cours,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents d’ulcère gastro-intestinal ou d’hémorragie gastro-intestinale,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du foie,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave des reins,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du cœur,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez un lupus érythémateux disséminé,",
+      "puce": true
+     },
+     {
+      "t": "si vous prenez du mifamurtide : aux doses élevées d’AINS, risque de moindre efficacité du mifamurtide .",
+      "puce": true
+     },
+     {
+      "t": "EN CAS DE DOUTE, IL EST INDISPENSABLE DE DEMANDER L'AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Prendre des précautions particulières avec ADVILMED ENFANTS ET NOURRISSONS :",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "A forte dose, supérieure à 1200 mg/jour, ce médicament possède des propriétés anti-inflammatoires et peut provoquer des inconvénients parfois graves qui sont ceux observés avec les médicaments anti-inflammatoires non-stéroïdiens.",
+      "puce": false
+     },
+     {
+      "t": "Les médicaments tels qu'ADVILMED ENFANTS ET NOURRISSONS pourraient augmenter le risque de crise cardiaque (\"infarctus du myocarde\") ou d'accident vasculaire cérébral. Le risque est d'autant plus important que les doses utilisées sont élevées.",
+      "puce": false
+     },
+     {
+      "t": "Ne pas dépasser les doses recommandées ni la durée de traitement.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez des problèmes cardiaques incluant une insuffisance cardiaque, de l’angine de poitrine (douleur à la poitrine) ou si vous avez eu une attaque cardiaque, un pontage, une artériopathie des membres inférieurs (mauvaise circulation due à un rétrécissement ou une obstruction des artères), ou tout type d’accident vasculaire cérébral (incluant un AVC mineur ou attaque ischémique transitoire « AIT ») ou si vous avez des facteurs de risque pour ce type de pathologie (par exemple en cas de pression artérielle élevée, de diabète, de taux de cholestérol élevé, d’antécédent familial de maladie cardiaque ou AVC ou si vous fumez), veuillez en parler avec votre médecin ou à votre pharmacien avant de prendre Advilmed enfants et nourrissons.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Mises en garde spéciales",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Si vous êtes une femme, ADVILMED ENFANTS ET NOURRISSONS 20mg/1ml, suspension buvable en flacon peut altérer votre fertilité. Son utilisation n'est pas recommandée chez les femmes qui souhaitent concevoir un enfant. Chez les femmes qui présentent des difficultés pour procréer ou chez lesquelles des examens sur la fonction de reproduction sont en cours, veuillez en parler à votre médecin ou votre pharmacien avant de prendre ADVILMED ENFANTS ET NOURRISSONS 20mg/1ml, suspension buvable en flacon.",
+      "puce": false
+     },
+     {
+      "t": "En cas d’administration chez le sujet âgé, ce médicament est à utiliser avec prudence.",
+      "puce": false
+     },
+     {
+      "t": "Les sujets âgés présentent un risque plus élevé d'effets indésirables, en particulier pour les hémorragies gastro-intestinales, ulcères et perforations. Les fonctions rénales, hépatiques et cardiaques doivent être étroitement surveillées. La posologie doit être la plus faible possible pendant la durée la plus courte nécessaire au soulagement des symptômes.",
+      "puce": false
+     },
+     {
+      "t": "L'utilisation de ce médicament est déconseillée chez les patients présentant une intolérance au fructose, un syndrome de malabsorption du glucose et du galactose ou un déficit en sucrase/isomaltase (maladies héréditaires rares).",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient du glycérol et peut provoquer des maux de tête et des troubles digestifs (diarrhée).",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient un agent colorant azoïque (E124) et peut provoquer des réactions allergiques.",
+      "puce": false
+     },
+     {
+      "t": "AVANT D'UTILISER CE MEDICAMENT, CONSULTEZ VOTRE MEDECIN EN CAS :",
+      "puce": false
+     },
+     {
+      "t": "d'antécédent d'asthme associé à une rhinite chronique, une sinusite chronique ou des polypes dans le nez. L'administration de cette spécialité peut entraîner une crise d'asthme, notamment chez certains sujets allergiques à l'acide acétylsalicylique (aspirine) ou à un anti-inflammatoire non stéroïdien (voir rubrique \"Ne prenez jamais ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon \" ),",
+      "puce": true
+     },
+     {
+      "t": "de troubles de la coagulation, de prise d'un traitement anticoagulant. Ce médicament peut entraîner des manifestations gastro-intestinales graves,",
+      "puce": true
+     },
+     {
+      "t": "d'antécédents digestifs (hernie hiatale, hémorragie digestive, ulcère de l'estomac ou du duodénum anciens),",
+      "puce": true
+     },
+     {
+      "t": "de maladie du cœur, du foie (notamment cirrhose du foie) ou du rein,",
+      "puce": true
+     },
+     {
+      "t": "de varicelle. Ce médicament est déconseillé en raison d'exceptionnelles infections graves de la peau,",
+      "puce": true
+     },
+     {
+      "t": "de traitement concomitant avec d'autres médicaments qui augmentent le risque d'ulcère gastroduodénal ou hémorragie, par exemple des corticoïdes oraux, des antidépresseurs (ceux de type ISRS, c'est-à-dire Inhibiteurs Sélectifs de la Recapture de la Sérotonine), des médicaments prévenant la formation de caillots sanguins tels que l'aspirine ou les anticoagulants tels que la warfarine. Si vous êtes dans un de ces cas, consultez votre médecin avant de prendre ADVILMED ENFANTS ET NOURRISSONS (voir rubrique \"Autres médicaments et ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon \" ),",
+      "puce": true
+     },
+     {
+      "t": "de traitement concomitant avec du méthotrexate à des doses supérieures à 20 mg par semaine ou avec du pemetrexed (voir rubrique \"Autres médicaments et ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon \" ),",
+      "puce": true
+     },
+     {
+      "t": "De prise d’un traitement anti-inflammatoire non stéroïdien (AINS),",
+      "puce": true
+     },
+     {
+      "t": "d’infection, adressez-vous à votre médecin ou pharmacien. Veuillez consulter le chapitre «Infections» ci-dessous.",
+      "puce": true
+     },
+     {
+      "t": "Infections",
+      "puce": true
+     },
+     {
+      "t": "ADVILMED ENFANTS ET NOURRISSONS peut masquer des signes d’infections tels que fièvre et douleur. Il est donc possible que ADVILMED ENFANTS ET NOURRISSONS retarde la mise en place d’un traitement adéquat de l’infection, ce qui peut accroître les risques de complications. C’est ce que l’on a observé dans le cas de pneumonies d’origine bactérienne et d’infections cutanées bactériennes liées à la varicelle. Si vous prenez ce médicament alors que vous avez une infection et que les symptômes de cette infection persistent ou qu’ils s’aggravent, consultez immédiatement un médecin.",
+      "puce": true
+     },
+     {
+      "t": "Les enfants et adolescents déshydratés ont un risque d’insuffisance rénale. Demandez l'avis de votre médecin avant d’utiliser ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml si l’enfant ou l’adolescent n’a pas bu de liquide ou a perdu du liquide suite à des vomissements continus ou à une diarrhée.",
+      "puce": true
+     },
+     {
+      "t": "AU COURS DU TRAITEMENT, EN CAS:",
+      "puce": false
+     },
+     {
+      "t": "de troubles de la vue, PREVENEZ VOTRE MEDECIN,",
+      "puce": true
+     },
+     {
+      "t": "d'hémorragie gastro-intestinale (rejet de sang par la bouche ou dans les selles, ou présence de sang dans les vomissements, présence de sang dans les selles ou coloration des selles en noir), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE,",
+      "puce": true
+     },
+     {
+      "t": "des signes de réaction allergique à ce médicament, y compris des problèmes respiratoires (notamment une crise d'asthme), un brusque gonflement du visage et du cou (œdème de Quincke), des douleurs thoraciques ont été rapportés avec l’ibuprofène ( voir rubrique «Quels sont les effets indésirables éventuels ?» ), Arrêtez immédiatement d'utiliser ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon, et contactez immédiatement votre médecin ou allez au service des urgences de l’hôpital le plus proche si vous remarquez l’un de ces signes,",
+      "puce": true
+     },
+     {
+      "t": "de réactions cutanées. Des réactions cutanées graves ont été rapportées en association avec un traitement à base de ADVILMED ENFANTS ET NOURRISSONS. Arrêtez de prendre ADVILMED ENFANTS ET NOURRISSONS et consultez immédiatement un médecin si vous développez une éruption cutanée, des lésions des muqueuses, des cloques, des signes cutanés ou muqueux qui ressemblent à une brûlure (rougeurs avec bulles ou cloques, ulcérations), rougeur de la peau, rash ou tout autre signe d’allergie, car il peut s’agir des premiers signes d’une réaction cutanée très grave. Voir rubrique 4.",
+      "puce": true
+     },
+     {
+      "t": "Soyez particulièrement prudent avec ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon: Des réactions cutanées graves, y compris la dermatite exfoliative, l'érythème polymorphe, le syndrome de Stevens-Johnson, la nécrolyse épidermique toxique, la réaction d'hypersensibilité médicamenteuse avec éosinophilie et symptômes systémiques (DRESS ou syndrome d'hypersensibilité), la pustulose exanthématique aigue généralisée (PEAG) ont été rapportées en association avec le traitement par l'ibuprofène. Arrêtez d'utiliser ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon et consultez immédiatement un médecin si vous notez l'un des symptômes liés à ces réactions cutanées graves décrites dans la rubrique 4.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient un anti-inflammatoire non stéroïdien : l' ibuprofène.",
+      "puce": false
+     },
+     {
+      "t": "Vous ne devez pas prendre en même temps que ce médicament d'autres médicaments contenant des anti-inflammatoires non stéroïdiens (y compris les inhibiteurs sélectifs de la cyclooxygénase 2) et/ou de l'acide acétylsalicylique (aspirine). Lisez attentivement les notices des autres médicaments que vous prenez afin de vous assurer de l'absence d'anti-inflammatoires non stéroïdiens et/ou de l'acide acétylsalicylique (aspirine).",
+      "puce": false
+     },
+     {
+      "t": "Adressez-vous à votre médecin ou pharmacien avant de prendre ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Enfants et adolescents",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.",
+      "puce": false
+     },
+     {
+      "t": "Toujours informer votre médecin, dentiste ou pharmacien, si vous prenez un des médicaments suivants en plus d'ADVILMED ENFANTS ET NOURRISSONS :",
+      "puce": false
+     },
+     {
+      "t": "aspirine (acide acétylsalicylique) (dont l’effet peut être diminué par l’ibuprofène) ou d'autres anti-inflammatoires non stéroïdiens",
+      "puce": true
+     },
+     {
+      "t": "corticostéroïdes",
+      "puce": true
+     },
+     {
+      "t": "médicaments anticoagulants (tels que anticoagulants/antiagrégants plaquettaires comme l’aspirine (acide acétylsalicylique), la warfarine, la ticlopidine, l’héparine injectable",
+      "puce": true
+     },
+     {
+      "t": "lithium",
+      "puce": true
+     },
+     {
+      "t": "méthotrexate",
+      "puce": true
+     },
+     {
+      "t": "médicaments qui réduisent la pression artérielle (inhibiteurs de l'enzyme de conversion de l'angiotensine tel que le captopril, diurétiques, bêta-bloquants tels que les médicaments contenant de l’aténolol et antagonistes de l'angiotensine II tel que le losartan)",
+      "puce": true
+     },
+     {
+      "t": "certains antidépresseurs (inhibiteurs sélectifs de la recapture de la sérotonine (augmentation du risque d’hémorragie digestive))",
+      "puce": true
+     },
+     {
+      "t": "pemetrexed",
+      "puce": true
+     },
+     {
+      "t": "ciclosporine, tacrolimus",
+      "puce": true
+     },
+     {
+      "t": "tenofovir, disoproxil",
+      "puce": true
+     },
+     {
+      "t": "cobimetinib",
+      "puce": true
+     },
+     {
+      "t": "mifamurtide",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon avec des aliments, boissons et de l’alcool",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre ce médicament.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "A partir du début du 6ème mois (24 ème semaine d’aménorrhée) jusqu’à la fin de la grossesse , ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon est contre-indiqué. Au cours de cette période, vous ne devez EN AUCUN CAS prendre ce médicament, car ses effets sur votre enfant à naître peuvent avoir des conséquences graves voire fatales. Notamment, il a été observé une toxicité pour le cœur, les poumons et/ou les reins, et cela même avec une seule prise . Cela peut également avoir des répercussions sur vous et votre bébé en favorisant les saignements et entraîner un accouchement plus tardif ou plus long que prévu.",
+      "puce": false
+     },
+     {
+      "t": "Avant le début du 6 ème mois (jusqu’à la 24 ème semaine d’aménorrhée) ou si vous envisagez une grossesse , vous ne devez pas prendre ce médicament, sauf en cas d’absolue nécessité. Celle-ci sera déterminée par votre médecin. Le cas échéant, la dose devra être la plus faible possible et la durée du traitement la plus courte possible.",
+      "puce": false
+     },
+     {
+      "t": "En effet, les AINS, dont fait partie ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon, peuvent causer des fausses couches et pour certains, des malformations après une exposition en début de grossesse.",
+      "puce": false
+     },
+     {
+      "t": "À partir de 2 mois et demi de grossesse (12 semaines d’aménorrhée), ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon peut provoquer des problèmes rénaux chez votre bébé, s’il est pris pendant plusieurs jours, ce qui peut entraîner un faible niveau du liquide amniotique dans lequel il se trouve (oligoamnios).",
+      "puce": false
+     },
+     {
+      "t": "Dès le début du 5 ème mois de grossesse (20 semaines d’aménorrhée), un rétrécissement des vaisseaux sanguins au niveau du cœur de votre bébé (constriction du canal artériel) peut s’observer. Si un traitement de plusieurs jours est nécessaire pendant le 5 ème mois de grossesse (entre 20 et 24 semaines d’aménorrhée), votre médecin peut recommander une surveillance supplémentaire.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez pris ce médicament alors que vous étiez enceinte, parlez-en immédiatement à votre médecin, afin qu’une surveillance adaptée vous soit proposée si nécessaire.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Allaitement",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Ce médicament passant dans le lait maternel, il est déconseillé de l'utiliser pendant l'allaitement.",
+      "puce": false
+     },
+     {
+      "t": "Fertilité",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament, comme tous les anti-inflammatoires non stéroïdiens (AINS), peut altérer la fertilité des femmes et entraîner des difficultés pour devenir enceinte, de façon réversible à l’arrêt du traitement. Informez votre médecin si vous planifiez une grossesse ou si vous avez des difficultés à concevoir.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Dans de rares cas, la prise de ce médicament peut entrainer des vertiges et des troubles de la vue.",
+      "puce": false
+     },
+     {
+      "t": "ADVILMED ENFANTS ET NOURRISSONS 20 mg/1 ml, suspension buvable en flacon contient du saccharose, glycérol, sorbitol, rouge cochenille A.",
+      "puce": false
+     },
+     {
+      "t": "Le rouge cochenille A peut provoquer des réactions allergiques.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient 30 mg de benzoate de sodium par dose de 15 ml équivalent à 2 mg/ml.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient moins de 1 mmol (23 mg) de sodium par dose de 15 ml, c’est-à-dire qu’il est essentiellement ≪ sans sodium ≫ .",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient 1500 mg de sorbitol par dose de 15 ml équivalent à 100 mg/ml. Le sorbitol est une source de fructose. Si votre médecin vous a informé(e) que vous (ou votre enfant) présentiez une intolérance a certains sucres ou si vous avez été diagnostique(e) avec une intolérance héréditaire au fructose (IHF), un trouble génétique rare caractérisé par l'incapacité à décomposer le fructose, parlez-en a votre médecin avant que vous (ou votre enfant) ne preniez ou ne receviez ce médicament.",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient 70 mg de propylène glycol par dose de 15 ml équivalent à 4,7 mg/ml.",
+      "puce": false
+     },
+     {
+      "t": "Si votre médecin vous a informé (e) que vous avez une intolérance a certains sucres, contactez votre médecin avant de prendre ce médicament. Contient 7,5 g de saccharose par dose. Ceci est à prendre en compte pour les patients atteints de diabète sucre.",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "68799614": {
+  "cis": "68799614",
+  "nom": "ASPIRINE DU RHONE 500 mg, comprimé",
+  "maj": "16/04/2026",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68799614/extrait#tab-notice",
+  "pour": [
+   "Ce médicament contient de l'aspirine.",
+   "Il est indiqué en cas de douleur et/ou fièvre telles que maux de tête, états grippaux, douleurs dentaires, courbatures.",
+   "Pour les enfants ayant un poids inférieur à 30 kg, il existe d’autres présentations d’aspirine : demandez conseil à votre médecin ou à votre pharmacien.",
+   "Pour les enfants âgés de moins de 18 ans, demandez conseil à votre médecin ou à votre pharmacien avant de prendre ce médicament.",
+   "Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 5 jours (en cas de douleurs) ou 3 jours (en cas de fièvre)."
+  ],
+  "parties": [
+   {
+    "titre": "",
+    "type": "alerte",
+    "lignes": [
+     {
+      "t": "Ne prenez jamais ASPIRINE DU RHÔNE 500 mg, comprimé si vous êtes enceinte de 24 semaines d’aménorrhée et plus (6 mois et plus de grossesse) (voir ci-dessous « Grossesse, allaitement et fertilité »).",
+      "puce": false
+     },
+     {
+      "t": "Au cours des 5 premiers mois de grossesse, vous ne devez pas prendre ASPIRINE DU RHÔNE 500 mg, comprimé, sauf en cas d’absolue nécessité qui est déterminée par votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Si vous envisagez une grossesse et que vous prenez un AINS, parlez-en à un professionnel de la santé.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Ne prenez jamais ASPIRINE DU RHONE 500 mg, comprimé",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique à la substance active ou à un médicament apparenté (notamment anti-inflammatoires non stéroïdiens) ou à l’un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6.",
+      "puce": true
+     },
+     {
+      "t": "si vous avez des antécédents d'asthme provoqué par l'administration d'aspirine ou d'un médicament apparenté (notamment anti-inflammatoires non stéroïdiens),",
+      "puce": true
+     },
+     {
+      "t": "enfant de moins de 6 ans, car l'enfant risque d'avaler de travers et de s'étouffer : utiliser une autre présentation,",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes enceinte, à partir du début du 6ème mois de grossesse (au-delà de 24 semaines d’aménorrhée),",
+      "puce": true
+     },
+     {
+      "t": "si vous avez ulcère de l'estomac ou du duodénum en évolution,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie hémorragique ou risque de saignement,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du foie,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave des reins,",
+      "puce": true
+     },
+     {
+      "t": "si vous avez une maladie grave du cœur,",
+      "puce": true
+     },
+     {
+      "t": "si vous suivez un traitement par le méthotrexate utilisé à des doses supérieures à 20 mg/semaine et lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoires (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour) ( voir Prise ou utilisation d'autres médicaments ),",
+      "puce": true
+     },
+     {
+      "t": "si vous suivez un traitement avec des anticoagulants oraux en cas d'antécédent d'ulcère gastro-duodénal et lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoires (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour) ( voir Prise ou utilisation d'autres médicaments ).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez-vous à votre médecin ou pharmacien avant de prendre ASPIRINE DU RHONE 500 mg, comprimé .",
+      "puce": false
+     },
+     {
+      "t": "En cas d'association à d'autres médicaments, pour éviter un risque de surdosage, vérifier l'absence d'aspirine dans la composition des autres médicaments.",
+      "puce": true
+     },
+     {
+      "t": "En cas de maux de tête survenant lors d'une utilisation prolongée et à fortes doses d'aspirine, vous ne devez pas augmenter les doses, mais prendre l'avis de votre médecin ou de votre pharmacien. L'utilisation régulière d'antalgiques, en particulier plusieurs antalgiques en association, peut conduire à des lésions des reins.",
+      "puce": true
+     },
+     {
+      "t": "Des syndromes de Reye (maladie rare mais très grave associant principalement des troubles neurologiques et une atteinte du foie) ont été observés chez des enfants présentant des maladies virales et recevant de l'aspirine.",
+      "puce": true
+     },
+     {
+      "t": "En conséquence:",
+      "puce": true
+     },
+     {
+      "t": "en cas de maladie virale, comme la varicelle ou un épisode d'allure grippale : ne pas administrer d'aspirine à un enfant sans l'avis d'un médecin,",
+      "puce": true
+     },
+     {
+      "t": "en cas d'apparition de trouble de la conscience ou du comportement et de vomissements chez un enfant prenant de l'aspirine, prévenez immédiatement un médecin.",
+      "puce": true
+     },
+     {
+      "t": "L'aspirine ne doit être utilisée qu'après avis de votre médecin :",
+      "puce": true
+     },
+     {
+      "t": "en cas de déficit en G6PD (maladie héréditaire des globules rouges), car des doses élevées d'aspirine ont pu provoquer des hémolyses (destruction des globules rouges),",
+      "puce": true
+     },
+     {
+      "t": "en cas d'antécédents d'ulcère de l'estomac ou du duodénum, d'hémorragie digestive ou de gastrite,",
+      "puce": true
+     },
+     {
+      "t": "en cas de maladie des reins ou du foie,",
+      "puce": true
+     },
+     {
+      "t": "en cas d'asthme : la survenue de crise d'asthme, chez certains sujets, peut être liée à une allergie aux anti-inflammatoires non stéroïdiens ou à l'aspirine. Dans ce cas, ce médicament est contre-indiqué,",
+      "puce": true
+     },
+     {
+      "t": "en cas de règles abondantes,",
+      "puce": true
+     },
+     {
+      "t": "en cas de traitement d'une maladie rhumatismale,",
+      "puce": true
+     },
+     {
+      "t": "en cas de traitement par :",
+      "puce": true
+     },
+     {
+      "t": "des anticoagulants oraux, lorsque l'aspirine est utilisée à fortes doses dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour) et en l'absence d'antécédent d'ulcère gastro-duodénal",
+      "puce": true
+     },
+     {
+      "t": "des anticoagulants oraux, lorsque l'aspirine est utilisée à faibles doses comme antiagrégant plaquettaire (50 à 375 mg par jour) et en cas d'antécédent d'ulcère gastro-duodénal,",
+      "puce": true
+     },
+     {
+      "t": "Les anti-inflammatoires non stéroïdiens, lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoires (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour),",
+      "puce": true
+     },
+     {
+      "t": "les glucocorticoïdes (sauf hydrocortisone en traitement substitutif), lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoire (≥ 1 g par prise et/ou ≥ 3 g par jour),",
+      "puce": true
+     },
+     {
+      "t": "les héparines utilisées à doses curatives et/ou chez le sujet âgé de plus de 65 ans, lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoire (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour,",
+      "puce": true
+     },
+     {
+      "t": "les médicaments utilisés dans le traitement de la goutte,",
+      "puce": true
+     },
+     {
+      "t": "le clopidogrel,",
+      "puce": true
+     },
+     {
+      "t": "le pemetrexed chez les sujets ayant une fonction rénale faible à modérée,",
+      "puce": true
+     },
+     {
+      "t": "la ticlopidine ( voir Prise ou utilisation d'autres médicaments ).",
+      "puce": true
+     },
+     {
+      "t": "Au cours du traitement: en cas d'hémorragie gastro-intestinale (rejet de sang par la bouche, présence de sang dans les selles, coloration des selles en noir), ARRETEZ LE TRAITEMENT ET CONTACTEZ IMMEDIATEMENT UN MEDECIN OU UN SERVICE MEDICAL D'URGENCE.",
+      "puce": true
+     },
+     {
+      "t": "Ce médicament est réservé à l'adulte et à l'enfant à partir de 30 kg (soit environ 9 à 15 ans).",
+      "puce": true
+     },
+     {
+      "t": "Lors de la prise d’acide acétylsalicylique, des réactions allergiques graves pouvant inclure des douleurs dans la poitrine et même une crise cardiaque (syndrome de Kounis) ont été rapportées (voir rubrique 4). Consultez immédiatement un médecin si vous ressentez des douleurs dans la poitrine, accompagnées de réactions allergiques (telles que des éruptions cutanées, un essoufflement).",
+      "puce": true
+     },
+     {
+      "t": "Ce médicament contient de l'aspirine .",
+      "puce": false
+     },
+     {
+      "t": "Vous ou votre enfant ne devez pas prendre en même temps que ce médicament d'autres médicaments contenant de l'aspirine et/ou des anti-inflammatoires non stéroïdiens.",
+      "puce": false
+     },
+     {
+      "t": "Lisez attentivement les notices des autres médicaments que vous ou votre enfant prenez afin de vous assurer de l'absence d'aspirine et/ou d'anti-inflammatoires non stéroïdiens.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Précautions d'emploi",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Douleur ou fièvre :",
+      "puce": false
+     },
+     {
+      "t": "Pour les enfants de moins de 30 kg (soit environ 9 ans), prendre un dosage plus adapté. Demander conseil à votre médecin ou à votre pharmacien.",
+      "puce": true
+     },
+     {
+      "t": "Si la douleur persiste plus de 5 jours ou la fièvre plus de 3 jours , ou en cas d'efficacité insuffisante ou de survenue de tout autre signe, ne pas continuer le traitement sans l'avis de votre médecin.",
+      "puce": true
+     },
+     {
+      "t": "L'aspirine augmente les risques hémorragiques dès les très faibles doses et ce même lorsque la prise date de plusieurs jours. PREVENIR VOTRE MEDECIN TRAITANT, LE CHIRURGIEN, L'ANESTHESISTE OU VOTRE DENTISTE, dans le cas où un geste chirurgical, même mineur, est envisagé.",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Enfants",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et ASPIRINE DU RHONE 500 mg, comprimé",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.",
+      "puce": false
+     },
+     {
+      "t": "Lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoires (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour), ce médicament ne doit pas être utilisé en association :",
+      "puce": false
+     },
+     {
+      "t": "avec le méthotrexate utilisé à des doses supérieures à 20 mg/semaine,",
+      "puce": true
+     },
+     {
+      "t": "avec des anticoagulants oraux et en cas d'antécédent d'ulcère gastro-duodénal.",
+      "puce": true
+     },
+     {
+      "t": "Ce médicament doit être évité en association avec :",
+      "puce": false
+     },
+     {
+      "t": "des anticoagulants oraux, lorsque l'aspirine est utilisée à fortes doses dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour) et en l'absence d'antécédent d'ulcère gastro-duodénal",
+      "puce": true
+     },
+     {
+      "t": "des anticoagulants oraux, lorsque l'aspirine est utilisée à faibles doses comme antiagrégant plaquettaire (50 à 375 mg par jour) et en cas d'antécédent d'ulcère gastro-duodénal,",
+      "puce": true
+     },
+     {
+      "t": "les anti-inflammatoires non stéroïdiens, lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoires (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour),",
+      "puce": true
+     },
+     {
+      "t": "les glucocorticoïdes (sauf hydrocortisone en traitement substitutif), lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoire (≥ 1 g par prise et/ou ≥ 3 g par jour),",
+      "puce": true
+     },
+     {
+      "t": "les héparines utilisées à doses curatives et/ou chez le sujet âgé de plus de 65 ans, lorsque l'aspirine est utilisée à fortes doses comme anti-inflammatoire (≥ 1 g par prise et/ou ≥ 3 g par jour) notamment dans le traitement de la fièvre ou des douleurs (≥ 500 mg par prise et/ou < 3 g par jour)",
+      "puce": true
+     },
+     {
+      "t": "les médicaments utilisés dans le traitement de la goutte,",
+      "puce": true
+     },
+     {
+      "t": "le clopidogrel,",
+      "puce": true
+     },
+     {
+      "t": "le pemetrexed chez les sujets ayant une fonction rénale faible à modérée,",
+      "puce": true
+     },
+     {
+      "t": "la ticlopidine ( voir Mises en garde spéciales ).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "ASPIRINE DU RHONE 500 mg, comprimé avec des aliments, boissons et de l’alcool",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse, allaitement et fertilité",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre tout médicament.",
+      "puce": false
+     },
+     {
+      "t": "Grossesse",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament contient de l'aspirine (acide acétylsalicylique). Ne prendre AUCUN AUTRE médicament contenant de l’aspirine (y compris les médicaments sans ordonnance).",
+      "puce": false
+     },
+     {
+      "t": "jusqu’à 100 mg par jour : Pendant toute la grossesse, si nécessaire, votre médecin spécialiste peut être amené à vous prescrire de l’aspirine à faibles doses (inférieures ou égales à 100 mg par jour), dans des circonstances exceptionnelles nécessitant une surveillance spécialisée. Si tel est le cas, il est très important de respecter scrupuleusement l’ordonnance de votre médecin, sans dépasser les doses prescrites.",
+      "puce": true
+     },
+     {
+      "t": "entre 100 et 500 mg par jour : Par mesure de précaution, les recommandations ci-dessous s’appliquent, sauf prescription contraire de votre médecin spécialiste.",
+      "puce": true
+     },
+     {
+      "t": "à partir de 500 mg par jour :",
+      "puce": true
+     },
+     {
+      "t": "A partir du début du 6ème mois (24 ème semaine d’aménorrhée) jusqu’à la fin de la grossesse , ASPIRINE DU RHÔNE 500 mg, comprimé est contre-indiqué. Au cours de cette période, vous ne devez EN AUCUN CAS prendre ce médicament, car ses effets sur votre enfant à naître peuvent avoir des conséquences graves voire fatales. Notamment, il a été observé une toxicité pour le cœur, les poumons et/ou les reins, et cela même avec une seule prise . Cela peut également avoir des répercussions sur vous et votre bébé en favorisant les saignements et entraîner un accouchement plus tardif ou plus long que prévu.",
+      "puce": false
+     },
+     {
+      "t": "Avant le début du 6 ème mois (jusqu’à la 24 ème semaine d’aménorrhée) ou si vous envisagez une grossesse , vous ne devez pas prendre ce médicament, sauf en cas d’absolue nécessité. Celle-ci sera déterminée par votre médecin. Le cas échéant, la dose devra être la plus faible possible et la durée du traitement la plus courte possible.",
+      "puce": false
+     },
+     {
+      "t": "En effet, les AINS, dont fait partie ASPIRINE DU RHÔNE 500 mg, comprimé, peuvent causer des fausses couches et pour certains, des malformations après une exposition en début de grossesse.",
+      "puce": false
+     },
+     {
+      "t": "À partir de 2 mois et demi de grossesse (12 semaines d’aménorrhée), ASPIRINE DU RHÔNE 500 mg, comprimé peut provoquer des problèmes rénaux chez votre bébé, s’il est pris pendant plusieurs jours, ce qui peut entraîner un faible niveau du liquide amniotique dans lequel il se trouve (oligoamnios).",
+      "puce": false
+     },
+     {
+      "t": "Dès le début du 5 ème mois de grossesse (20 semaines d’aménorrhée), un rétrécissement des vaisseaux sanguins au niveau du cœur de votre bébé (constriction du canal artériel) peut s’observer. Si un traitement de plusieurs jours est nécessaire pendant le 5 ème mois de grossesse (entre 20 et 24 semaines d’aménorrhée), votre médecin peut recommander une surveillance supplémentaire.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez pris ce médicament alors que vous étiez enceinte, parlez-en immédiatement à votre médecin, afin qu’une surveillance adaptée vous soit proposée si nécessaire.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Allaitement",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "L'aspirine passant dans le lait maternel, ce médicament est déconseillé pendant l'allaitement. Demandez conseil à votre médecin ou à votre pharmacien avant de prendre tout médicament.",
+      "puce": false
+     },
+     {
+      "t": "Fertilité",
+      "puce": false
+     },
+     {
+      "t": "L’aspirine, comme tous les anti-inflammatoires non stéroïdiens (AINS), peut altérer la fertilité des femmes et entraîner des difficultés pour devenir enceinte, de façon réversible à l’arrêt du traitement. Informez votre médecin si vous planifiez une grossesse ou si vous avez des difficultés à concevoir.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "ASPIRINE DU RHONE 500 mg, comprimé contient",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "69835020": {
+  "cis": "69835020",
+  "nom": "HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable",
+  "maj": "08/06/2026",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/69835020/extrait#tab-notice",
+  "pour": [
+   "Le dichlorhydrate de cétirizine est la substance active de HUMEX ALLERGIE CETIRIZINE.",
+   "HUMEX ALLERGIE CETIRIZINE est un médicament utilisé dans le traitement de l’allergie.",
+   "Chez l'adulte et l'enfant à partir de 6 ans, HUMEX ALLERGIE CETIRIZINE est indiqué :",
+   "pour le traitement des symptômes nasaux et oculaires de la rhinite allergique saisonnière ou perannuelle,",
+   "pour le traitement des symptômes de l'urticaire chronique (urticaire chronique idiopathique).",
+   "Un avis médical est recommandé pour l'urticaire chronique idiopathique.",
+   "Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 3 jours."
+  ],
+  "parties": [
+   {
+    "titre": "Ne prenez jamais HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous avez une maladie grave des reins (nécessitant une dialyse) ;",
+      "puce": true
+     },
+     {
+      "t": "si vous êtes allergique au dichlorhydrate de cétirizine ou à l'un des autres composants contenus dans ce médicament, mentionnés dans la rubrique 6, à l'hydroxyzine ou aux dérivés de la pipérazine (substances actives apparentées contenues dans d'autres médicaments).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez-vous à votre médecin ou pharmacien avant de prendre HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable .",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez une insuffisance rénale, demandez conseil à votre médecin ; si nécessaire, vous devrez prendre une dose inférieure. La posologie adaptée sera déterminée par votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Si vous avez des problèmes pour uriner (en raison de problèmes au niveau de la moelle épinière ou de problèmes de vessie ou de prostate), demandez conseil à votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Si vous êtes épileptique ou si vous présentez des risques de convulsions, demandez conseil à votre médecin.",
+      "puce": false
+     },
+     {
+      "t": "Il n'a pas été observé d'interaction spécifique entre la cétirizine utilisée aux doses recommandées et l'alcool (jusqu'à la concentration sanguine d’alcool de 0,5 pour mille (g/l) correspondant à un verre de vin). Toutefois, aucune donnée n’est disponible lors de la prise concomitante de doses plus importantes de cétirizine et d’alcool. Par conséquent, c omme avec tout autre antihistaminique, il est recommandé d'éviter la prise d'alcool avec HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable.",
+      "puce": false
+     },
+     {
+      "t": "Si vous devez passer des tests pour le diagnostic de l’allergie, demandez à votre médecin si vous devez arrêter de prendre ce médicament quelques jours avant leur réalisation car il peut en modifier les résultats.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Enfants",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Ne donnez pas ce médicament aux enfants de moins de 6 ans car la forme comprimé ne permet pas l’adaptation nécessaire de la dose.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable avec des aliments",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "L’absorption de HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable n’est pas modifiée par la prise d’aliments.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse et allaitement",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre ce médicament.",
+      "puce": false
+     },
+     {
+      "t": "L'utilisation de HUMEX ALLERGIE CETIRIZINE doit être évitée pendant la grossesse. L'utilisation par inadvertance en cours de grossesse ne devrait pas avoir d’effet délétère sur le fœtus. Cependant, ce médicament ne doit être administré que si nécessaire et après avis médical.",
+      "puce": false
+     },
+     {
+      "t": "La cétirizine passe dans le lait maternel. Un risque d’effets indésirables chez les nouveau-nés allaités ne peut pas être exclu. Par conséquent, vous ne devez pas prendre HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable pendant l’allaitement sans avoir demandé l’avis de votre médecin.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Les études cliniques n'ont pas mis en évidence d'altération de la vigilance, du temps de réaction ou de la capacité à conduire après administration de HUMEX ALLERGIE CETIRIZINE aux doses recommandées.",
+      "puce": false
+     },
+     {
+      "t": "Cependant, si vous êtes susceptible de conduire un véhicule, de faire des activités potentiellement dangereuses ou d’utiliser des machines, vous devez évaluer au préalable votre propre réaction au traitement par HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable. Vous ne devez pas dépasser la dose recommandée.",
+      "puce": false
+     },
+     {
+      "t": "HUMEX ALLERGIE CETIRIZINE 10 mg, comprimé pelliculé sécable contient du lactose.",
+      "puce": false
+     },
+     {
+      "t": "Si votre médecin vous a informé(e) d’une intolérance à certains sucres, contactez-le avant de prendre ce médicament.",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ },
+ "68728738": {
+  "cis": "68728738",
+  "nom": "HUMEX ALLERGIE LORATADINE 10 mg, comprimé",
+  "maj": "08/06/2026",
+  "url": "https://base-donnees-publique.medicaments.gouv.fr/medicament/68728738/extrait#tab-notice",
+  "pour": [
+   "HUMEX ALLERGIE LORATADINE 10 mg, comprimé est un médicament qui appartient à la classe des antihistaminiques. Les antihistaminiques permettent de réduire les symptômes de l'allergie en prévenant les effets d'une substance, l'histamine, qui est produite par votre organisme lorsque vous faites une réaction allergique.",
+   "HUMEX ALLERGIE LORATADINE est indiqué chez l'adulte et l'enfant de plus de 30 kg (environ 12 ans) : il soulage les symptômes associés à la rhinite allergique (par exemple le rhume des foins) tels que les éternuements, l'écoulement nasal clair, le nez et/ou les yeux qui démangent, le larmoiement.",
+   "Vous devez vous adresser à votre médecin si vous ne ressentez aucune amélioration ou si vous vous sentez moins bien après 3 jours."
+  ],
+  "parties": [
+   {
+    "titre": "Ne prenez jamais HUMEX ALLERGIE LORATADINE 10 mg, comprimé :",
+    "type": "contre",
+    "lignes": [
+     {
+      "t": "si vous êtes allergique (hypersensible) à la loratadine ou à l'un des autres composants contenus dans HUMEX ALLERGIE LORATADINE 10 mg, comprimé (voir composition).",
+      "puce": true
+     }
+    ]
+   },
+   {
+    "titre": "Avertissements et précautions",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Adressez-vous à votre médecin ou pharmacien avant de prendre HUMEX ALLERGIE LORATADINE 10 mg, comprimé .",
+      "puce": false
+     },
+     {
+      "t": "Prévenez votre médecin en cas de maladie grave du foie.",
+      "puce": false
+     },
+     {
+      "t": "Signalez à votre médecin que vous prenez ce médicament s'il vous prescrit un test cutané pour le diagnostic d'une allergie. Dans ce cas, le traitement doit être interrompu 48 heures avant le test car ce médicament peut en fausser le résultat.",
+      "puce": false
+     },
+     {
+      "t": "EN CAS DE DOUTE, IL EST INDISPENSABLE DE DEMANDER L'AVIS DE VOTRE MEDECIN OU DE VOTRE PHARMACIEN.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Enfants et adolescents",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "Sans objet.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Autres médicaments et HUMEX ALLERGIE LORATADINE 10 mg, comprimé",
+    "type": "inter",
+    "lignes": [
+     {
+      "t": "Informez votre médecin ou pharmacien si vous prenez, avez récemment pris ou pourriez prendre tout autre médicament.",
+      "puce": false
+     },
+     {
+      "t": "Test de laboratoire :",
+      "puce": false
+     },
+     {
+      "t": "Signalez à votre médecin que vous prenez ce médicament s'il vous prescrit un test cutané pour le diagnostic d'une allergie. Dans ce cas, le traitement doit être interrompu 48 heures avant le test car ce médicament peut en fausser le résultat.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "HUMEX ALLERGIE LORATADINE 10 mg, comprimé avec des aliments et boissons",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "HUMEX ALLERGIE LORATADINE 10 mg, comprimé peut être pris pendant ou en dehors des repas.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Grossesse et allaitement",
+    "type": "grossesse",
+    "lignes": [
+     {
+      "t": "Si vous êtes enceinte ou que vous allaitez, si vous pensez être enceinte ou planifiez une grossesse, demandez conseil à votre médecin ou pharmacien avant de prendre ce médicament.",
+      "puce": false
+     },
+     {
+      "t": "Grossesse",
+      "puce": false
+     },
+     {
+      "t": "L'utilisation de ce médicament est déconseillée, sauf avis contraire de votre médecin, pendant la grossesse. Si vous découvrez que vous êtes enceinte pendant le traitement, consultez rapidement votre médecin : lui seul pourra juger du traitement adapté à votre état.",
+      "puce": false
+     },
+     {
+      "t": "Allaitement",
+      "puce": false
+     },
+     {
+      "t": "Ce médicament passe dans le lait maternel. En conséquence, l'utilisation de ce médicament est déconseillée en cas d'allaitement.",
+      "puce": false
+     }
+    ]
+   },
+   {
+    "titre": "Conduite de véhicules et utilisation de machines",
+    "type": "precau",
+    "lignes": [
+     {
+      "t": "A la dose thérapeutique, HUMEX ALLERGIE LORATADINE 10 mg, comprimé ne rend généralement pas somnolent et ne diminue pas la vigilance. Cependant, très rarement ont été rapportés des cas de somnolence susceptible d'affecter l'aptitude à conduire ou à utiliser des machines.",
+      "puce": false
+     },
+     {
+      "t": "HUMEX ALLERGIE LORATADINE 10 mg, comprimé contient du lactose .",
+      "puce": false
+     },
+     {
+      "t": "Si votre médecin vous a informé(e) d’une intolérance à certains sucres, contactez-le avant de prendre ce médicament.",
+      "puce": false
+     }
+    ]
+   }
+  ],
+  "lu_le": "2026-12-17"
+ }
+}
