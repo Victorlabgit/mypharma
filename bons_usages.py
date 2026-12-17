@@ -116,7 +116,10 @@ def _extraits(notice, termes):
     for p in notice["parties"]:
         for l in p["lignes"]:
             if pat.search(l["t"]) and not _PAS_INTER.match(l["t"]) and not l["t"].endswith(":") and (p["type"] == "inter" or _PRISE.search(l["t"])):
-                out.append({"rubrique": p["titre"] or "Encadré de la rubrique 2", "t": l["t"]})
+                out.append({"rubrique": p["titre"] or "Encadré de la rubrique 2", "t": l["t"], "_i": p["type"] != "inter"})
+    out.sort(key=lambda e: e["_i"])  # la sous-partie « Autres médicaments » d'abord
+    for e in out:
+        del e["_i"]
     return out
 
 
