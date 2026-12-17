@@ -15,6 +15,71 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "pictogramme-voiture-medicament-conduite",
+    "title": "Pictogramme voiture sur un médicament : que signifie-t-il ?",
+    "h1": "Pictogramme voiture sur un médicament : que signifie-t-il, et peut-on conduire ?",
+    "description": "Pictogramme voiture jaune, orange ou rouge sur un médicament : ce que veut dire chaque niveau, les bons réflexes avant de conduire et à qui demander conseil.",
+    "date": "2026-12-17",
+    "category": "Bon usage",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/pictogramme-voiture-medicament-conduite.jpg",
+    "answer": """<p>Le pictogramme voiture sur un médicament signale qu'il peut gêner la conduite : niveau 1 (jaune), soyez prudent et lisez la notice ; niveau 2 (orange), ne conduisez pas sans l'avis d'un professionnel de santé ; niveau 3 (rouge), ne conduisez pas. Dans le doute, demandez à votre pharmacien ou à votre médecin avant de prendre le volant, et en cas d'urgence appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Un rhume avant de partir en famille, un trajet de nuit pour les fêtes, un mal des transports à prévenir : en décembre, on prend souvent la route avec une boîte de médicaments dans le sac. Sur certaines boîtes figure un <strong>pictogramme voiture</strong> dans un triangle coloré. Ce petit dessin n'est pas décoratif : il indique que le <strong>médicament</strong> peut diminuer votre capacité à conduire. Voici comment le lire et quels réflexes adopter, d'après l'Agence nationale de sécurité du médicament (ANSM) et le Vidal.</p>
+
+<h2>D'où vient ce pictogramme voiture ?</h2>
+<p>Selon le Vidal, les médicaments susceptibles d'interférer avec la conduite portent depuis 1999 un pictogramme représentant une voiture dans un triangle. Depuis 2005, il existe en <strong>trois versions</strong>, selon le niveau de risque. Le Vidal indique qu'environ un tiers des médicaments commercialisés en porte un.</p>
+<p>Ces médicaments peuvent provoquer de la somnolence, des vertiges, des troubles de la vision ou ralentir les réflexes. Or, rappelle le Vidal, quelques dixièmes de seconde de retard au volant peuvent avoir des conséquences graves. Le pictogramme concerne aussi bien des médicaments sur ordonnance que <strong>certains médicaments vendus sans ordonnance</strong>.</p>
+
+<h2>Niveau 1, 2 ou 3 : ce que dit chaque couleur</h2>
+<ul>
+  <li><strong>Niveau 1, fond jaune</strong> : « Soyez prudent. Ne pas conduire sans avoir lu la notice. » Le risque est faible et dépend surtout de la sensibilité de chacun. La notice précise dans quels cas s'abstenir de conduire.</li>
+  <li><strong>Niveau 2, fond orange</strong> : « Soyez très prudent. Ne pas conduire sans l'avis d'un professionnel de santé. » La compatibilité avec la conduite s'évalue au cas par cas avec le médecin ou le pharmacien.</li>
+  <li><strong>Niveau 3, fond rouge</strong> : « Attention, danger : ne pas conduire. Pour la reprise de la conduite, demandez l'avis d'un médecin. » L'incapacité est en général temporaire, mais c'est le médecin qui dit quand reprendre le volant.</li>
+</ul>
+<p>Pas de pictogramme ne veut pas dire « aucun effet possible » : la <strong>notice</strong> reste la référence. Gardez-la toujours avec la boîte, comme nous le conseillons pour <a href="/journal/comment-conserver-ses-medicaments.html">bien conserver ses médicaments</a>.</p>
+
+<h2>Quels médicaments sont concernés ?</h2>
+<p>L'ANSM cite, parmi les médicaments de niveau 3, la plupart des somnifères, de nombreux tranquillisants, les anesthésiques généraux et les collyres qui dilatent la pupille. En niveau 2, on trouve par exemple certains antidépresseurs, antidouleurs, tranquillisants, traitements du diabète, de la maladie de Parkinson ou de l'épilepsie, ainsi que <strong>certains médicaments contre l'allergie et le rhume des foins</strong> et <strong>contre le mal des transports</strong>.</p>
+<p>Côté armoire à pharmacie de l'hiver, le Vidal signale que certains médicaments contre le <strong>rhume ou la toux</strong> peuvent gêner la conduite, notamment ceux qui associent un antihistaminique sédatif, et que certains sirops contiennent de l'alcool. Le niveau exact dépend du produit : seule la boîte et la notice font foi.</p>
+
+<h2>Les bons réflexes avant de prendre la route</h2>
+<ul>
+  <li><strong>Regardez la boîte</strong> et lisez la notice avant de conduire, même pour un médicament acheté sans ordonnance.</li>
+  <li><strong>Dites que vous conduisez</strong> à votre médecin ou à votre pharmacien : l'ANSM le recommande, car ils peuvent parfois proposer une alternative ou adapter le moment de la prise.</li>
+  <li>Soyez particulièrement vigilant <strong>en début de traitement</strong>, lors d'un changement de dose, d'un ajout de médicament ou d'un arrêt. L'ANSM conseille d'attendre quelques jours pour connaître les effets avant de conduire.</li>
+  <li>N'arrêtez jamais un traitement quotidien de vous-même pour pouvoir conduire : parlez-en d'abord à votre médecin.</li>
+  <li><strong>Pas d'alcool</strong> avec ces médicaments : selon l'ANSM, même une consommation modérée peut, associée à certains médicaments, altérer la conduite. Un point à garder en tête pendant les repas de fêtes.</li>
+  <li>Méfiez-vous du <strong>lendemain</strong> : les effets sédatifs peuvent durer plusieurs heures, voire jusqu'au jour suivant, surtout avec les somnifères. Le café masque la fatigue mais ne rend pas l'aptitude à conduire, rappelle l'ANSM.</li>
+  <li>Pour un long trajet, le Vidal conseille, avec un médicament de niveau 2 ou 3 autorisé par le médecin, d'éviter les longs parcours monotones et de faire des pauses régulières.</li>
+</ul>
+<p>Si quelqu'un d'autre peut conduire, laissez-lui le volant. Et pour une question rapide sur une boîte que vous avez sous la main, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Demandez l'avis de votre médecin ou de votre pharmacien :</p>
+<ul>
+  <li>avant de conduire avec un médicament de <strong>niveau 2</strong>, ou pour savoir quand reprendre le volant après un médicament de <strong>niveau 3</strong> ;</li>
+  <li>si vous ressentez de la <strong>somnolence</strong>, des vertiges, une vision trouble ou des difficultés de concentration après une prise ;</li>
+  <li>si vous prenez <strong>plusieurs médicaments</strong> en même temps, ou si un traitement vient d'être commencé, modifié ou arrêté ;</li>
+  <li>si votre traitement quotidien vous semble incompatible avec vos trajets : le médecin peut réévaluer la situation.</li>
+</ul>
+<p>Au volant, si vous vous sentez somnolent ou mal, <strong>arrêtez-vous dès que possible</strong> dans un endroit sûr. En cas de malaise, de réaction inhabituelle après une prise ou d'accident, appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>. Un dimanche ou un jour férié, trouvez la <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">pharmacie de garde</a> la plus proche pour un conseil.</p>
+""",
+    "faq": [
+        ("Que veut dire le pictogramme voiture sur une boîte de médicament ?", "<p>Il signale que le médicament peut diminuer la capacité à conduire. Il existe trois niveaux : jaune (niveau 1, prudence et lecture de la notice), orange (niveau 2, avis d'un professionnel de santé avant de conduire) et rouge (niveau 3, ne pas conduire) (ANSM, Vidal).</p>"),
+        ("Peut-on conduire avec un médicament de niveau 1 ?", "<p>En général oui, mais avec prudence et après avoir lu la notice : le risque est faible et dépend de la sensibilité de chacun. La notice précise les situations où il faut s'abstenir de conduire (Vidal).</p>"),
+        ("Un médicament sans ordonnance peut-il empêcher de conduire ?", "<p>Oui. Certains médicaments en vente libre, par exemple contre l'allergie, le rhume ou le mal des transports, portent un pictogramme. Regardez la boîte, lisez la notice et demandez conseil à votre pharmacien en précisant que vous conduisez (ANSM, Vidal).</p>"),
+        ("Combien de temps attendre avant de reprendre le volant ?", "<p>Cela dépend du médicament et de la personne : pour un niveau 3, c'est le médecin qui indique quand reprendre la conduite. L'ANSM rappelle que les effets sédatifs peuvent durer jusqu'au lendemain, surtout avec les somnifères.</p>"),
+        ("Un café suffit-il pour conduire après un médicament qui endort ?", "<p>Non. Selon l'ANSM, la caféine masque la fatigue mais ne rétablit pas les capacités de conduite. Si vous êtes somnolent, ne prenez pas le volant.</p>"),
+    ],
+    "sources": [
+        ("ANSM : médicaments et conduite (06/06/2023)", "https://ansm.sante.fr/dossiers-thematiques/medicaments-et-conduite"),
+        ("Vidal : comment savoir si un médicament peut affecter la conduite automobile ? (mis à jour le 10/01/2022)", "https://www.vidal.fr/medicaments/utilisation/prendre-traitement/medicaments-conduite-voiture/indications-emballages.html"),
+        ("Vidal : médicaments et conduite automobile, les risques (mis à jour le 10/01/2022)", "https://www.vidal.fr/medicaments/utilisation/prendre-traitement/medicaments-conduite-voiture/risques.html"),
+    ],
+},
+{
     "slug": "crampes-nocturnes-que-faire",
     "title": "Crampes la nuit : que faire et quand consulter ?",
     "h1": "Crampes la nuit : que faire, et quand consulter ?",
