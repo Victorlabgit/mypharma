@@ -356,7 +356,7 @@ def newsletter_block(place):
 
 
 def footer(extra_js=""):
-    expl = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV)
+    expl = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV) + f'<a href="{u("/bons-usages/")}">Bons usages des médicaments</a>'
     return f"""
 <footer class="pied">
   <div class="wrap">
