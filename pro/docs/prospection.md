@@ -40,7 +40,7 @@ Pour votre réseau :
 – un catalogue commun qui met en avant vos gammes, ajusté par chaque officine ;
 – un service différenciant pour vos adhérents, déployé une fois, à vos couleurs, avec un tarif réseau et un interlocuteur unique.
 
-Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Essayez-la au nom d'une de vos pharmacies, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=groupement — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
 
 Pourrions-nous en parler 15 minutes avec la personne en charge des services aux adhérents ?
 
@@ -66,7 +66,8 @@ Ce que vous y gagnez :
 
 Offre de lancement : premier mois offert, puis 69 € HT par mois pour le site. Avec un panier de 20 € et 30 % de marge, une douzaine de ventes par mois couvrent l'abonnement.
 
-Démo et simulateur avec vos propres chiffres : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie#simulateur
+Essayez-la au nom de votre pharmacie, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
+Simulateur avec vos propres chiffres : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=pharmacie#simulateur
 
 Seriez-vous disponible 10 minutes cette semaine pour en parler ?
 
@@ -92,7 +93,7 @@ Ce que vous y gagnez :
 – des ventes complémentaires quand le besoin le justifie : une routine complète plutôt qu'un seul produit ;
 – plus de visibilité pour les gammes et les marques de votre rayon.
 
-Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie
+Essayez-la au nom d'un point de vente, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=parapharmacie — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
 
 Pourrions-nous en parler quelques minutes avec la personne en charge de la parapharmacie ?
 
@@ -116,7 +117,7 @@ Pour une marque :
 – une visibilité sur l'écran d'accueil des bornes et dans le rayon conseil ;
 – dans le respect des règles de publicité santé.
 
-Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=labo
+Essayez-la au nom d'une pharmacie, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=labo — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
 
 Pourrions-nous en parler quelques minutes avec la personne en charge du trade marketing officine ?
 
@@ -140,7 +141,7 @@ Pour vous :
 – recommandation, revente ou intégration, selon votre modèle ;
 – une installation légère : une ligne de code sur le site, aucune connexion au logiciel de caisse.
 
-Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire
+Essayez-la au nom d'une pharmacie, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=partenaire — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
 
 Pourrions-nous en parler quelques minutes ?
 
@@ -159,7 +160,7 @@ Je me permets de revenir vers vous avec deux points qui intéressent souvent un 
 – le panier moyen de vos pharmacies : la pharmacienne virtuelle propose des produits complémentaires quand le besoin le justifie ;
 – des opérations trade supplémentaires : vos marques partenaires mises en avant sur le site des officines et sur l'écran d'accueil des bornes.
 
-Démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4 — démo à essayer : https://pro.mypharmaia.com/?utm_source=prospection&utm_medium=email&utm_campaign=groupement
+Essayez-la au nom d'une de vos pharmacies, en 1 minute : https://pro.mypharmaia.com/essayer/?utm_source=prospection&utm_medium=email&utm_campaign=groupement — démo en vidéo (1 min 30) : https://pro.mypharmaia.com/demo/demo-60s.mp4
 
 Un échange de 15 minutes vous conviendrait-il ?
 
@@ -203,5 +204,6 @@ Alternance : démo (capture borne/site), chiffre sourcé du secteur officinal, c
 ## Depuis le 15/12/2026
 - Offre de lancement : premier mois offert (affichée sur pro.mypharmaia.com). La citer dans chaque premier e-mail et chaque relance.
 - Démo vidéo de 1 min 30 (pharmacie fictive, vrais produits, voix off) : https://pro.mypharmaia.com/demo/demo-60s.mp4.
+- Depuis le 17/12 : premier lien de chaque e-mail = la démo à essayer https://pro.mypharmaia.com/essayer/ (le pharmacien tape le nom de sa pharmacie et sa ville, rien n'est enregistré), avec utm_campaign du segment ; la vidéo reste en second lien. Les e-mails déjà dans la file du robot Zoho gardent leur texte.
 - Envoi : les e-mails ne partent plus depuis Gmail mais par le robot Zoho du QG (mon-qg, mail/a-envoyer.json, marque « mypharmaia »), avec DKIM de mypharmaia.com.
 - Relance téléphonique : la Séance PC liste dans son compte rendu les pharmacies qui ont répondu ou cliqué, pour que Victor les appelle.
