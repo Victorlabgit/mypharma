@@ -18,7 +18,7 @@
 <body>
 <header><b id="enseigne">✚ Pharmacie des Tilleuls</b><nav><a href="#">Horaires</a><a href="#">Services</a><a href="#">Contact</a></nav></header>
 <section class="hero"><h1 id="titre">Votre pharmacie de quartier</h1><p id="chapo">Conseil, vaccination, parapharmacie. Ouvert du lundi au samedi.</p></section>
-<div class="bandeau" id="bandeau">Page de démonstration : pharmacie fictive. La pharmacienne virtuelle (en bas à droite) tourne en mode démo, sans réseau ; une ligne de code suffit à l’installer sur le vrai site d’une pharmacie. Photos de produits : Open Beauty Facts (CC BY-SA).</div>
+<div class="bandeau" id="bandeau">Page de démonstration : pharmacie fictive. La pharmacienne virtuelle (en bas à droite) tourne en mode démo, sans réseau ; une ligne de code suffit à l’installer sur le vrai site d’une pharmacie. Photos de produits : Open Beauty Facts et Open Food Facts (CC BY-SA).</div>
 <section class="cartes"><div><b>Vaccination</b><p>Grippe, Covid, rappels.</p></div><div><b>Orthopédie</b><p>Conseil personnalisé.</p></div><div><b>Parapharmacie</b><p>Dermocosmétique, bébé, solaire.</p></div></section>
 
 <!-- Installation de l'assistante : sur un vrai site, c'est une seule ligne :
@@ -38,7 +38,7 @@
     document.title = nom + (ville ? ' · ' + ville : '') + ' (aperçu)';
     document.getElementById('enseigne').textContent = '✚ ' + nom;
     document.getElementById('titre').textContent = ville ? 'Votre pharmacie à ' + ville : 'Votre pharmacie de quartier';
-    document.getElementById('bandeau').textContent = 'Aperçu : votre site avec la pharmacienne virtuelle (en bas à droite). Produits de démonstration ; vos propres produits et vos couleurs sont ajoutés à l’installation. Réponses générées par une intelligence artificielle. Rien de ce que vous tapez n’est enregistré. Photos de produits : Open Beauty Facts (CC BY-SA).';
+    document.getElementById('bandeau').textContent = 'Aperçu : votre site avec la pharmacienne virtuelle (en bas à droite). Produits de démonstration ; vos propres produits et vos couleurs sont ajoutés à l’installation. Réponses générées par une intelligence artificielle. Rien de ce que vous tapez n’est enregistré. Photos de produits : Open Beauty Facts et Open Food Facts (CC BY-SA).';
     sc.setAttribute('data-nom', nom); if (ville) sc.setAttribute('data-ville', ville);
   }
   if (h.has('ouvert')) sc.setAttribute('data-ouvert', '');
