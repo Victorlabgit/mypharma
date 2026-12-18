@@ -18,6 +18,75 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "tensiometre-bras-ou-poignet-lequel-choisir",
+    "title": "Tensiomètre : bras ou poignet, lequel choisir ?",
+    "h1": "Tensiomètre de bras ou de poignet : lequel choisir pour prendre sa tension à la maison ?",
+    "description": "Tensiomètre de bras ou de poignet, modèle à mémoire, taille du brassard : les repères officiels pour choisir un appareil d'automesure et bien s'en servir.",
+    "date": "2026-12-18",
+    "read": 6,
+    "image": "/img/og/tensiometre-bras-ou-poignet-lequel-choisir.jpg",
+    "intro": """<p>Votre médecin vous a demandé de prendre votre tension à la maison, ou vous voulez la suivre entre deux consultations : il vous faut un <strong>tensiomètre</strong>. Au rayon, on trouve des modèles <strong>de bras</strong>, des modèles <strong>de poignet</strong>, des appareils qui gardent les mesures <strong>en mémoire</strong> et des <strong>brassards</strong> de plusieurs tailles.</p>
+<p>Ce comparatif présente ces types d'appareils, sans classement de marques, d'après l'Assurance Maladie (ameli.fr), la Haute Autorité de santé (HAS) et le Vidal. Un tensiomètre est un dispositif médical, pas un gadget : il sert à apporter des mesures fiables à votre médecin, pas à poser un diagnostic seul ni à modifier un traitement. L'Assurance Maladie précise que votre médecin ou votre pharmacien peuvent vous conseiller dans le choix de l'appareil, et qu'il existe une liste d'appareils validés. Ce guide ne remplace pas leur avis.</p>""",
+    "verdict": """<ul>
+  <li><strong>Dans la plupart des cas</strong> : un <strong>tensiomètre électronique de bras</strong>, celui que recommande l'Assurance Maladie et que la HAS préfère (brassard huméral).</li>
+  <li><strong>Bras difficile à équiper, besoin d'un appareil peu encombrant</strong> : un <strong>tensiomètre de poignet</strong>, à condition de bien placer le poignet à hauteur du cœur. Demandez l'avis de votre médecin ou de votre pharmacien.</li>
+  <li><strong>Pour ne pas se tromper en recopiant</strong> : un modèle <strong>à mémoire</strong>, qui garde les valeurs.</li>
+  <li><strong>Dans tous les cas</strong> : un <strong>brassard adapté à la taille de votre bras</strong>.</li>
+</ul>""",
+    "options": [
+        {"id": "bras", "name": "Tensiomètre électronique de bras",
+         "best_for": "La plupart des personnes, usage à domicile",
+         "watch": "Le brassard doit correspondre à la taille du bras",
+         "body": """<p>C'est le modèle de référence. L'Assurance Maladie recommande un tensiomètre électronique de bras, avec un brassard adapté à la taille du bras. La HAS conseille de son côté d'utiliser « un appareil validé et de préférence avec un brassard huméral », c'est-à-dire placé sur le bras. Le Vidal le juge souvent plus facile à positionner et recommande un modèle au bras si l'appareil ne sert qu'à domicile.</p>
+<p>Il se pose sur le bras nu, appuyé sur une table, le brassard à hauteur du cœur : la position est simple à retrouver d'une mesure à l'autre. {{lien:Amazon tensiometre bras|voir des modèles}}</p>""",
+         "pros": ["Recommandé par l'Assurance Maladie", "Préféré par la HAS", "Position facile à reproduire"],
+         "cons": ["Plus encombrant qu'un modèle de poignet", "Brassard à choisir selon le tour de bras"]},
+        {"id": "poignet", "name": "Tensiomètre de poignet",
+         "best_for": "Appareil peu encombrant, bras difficile à équiper d'un brassard",
+         "watch": "Risque d'erreur de positionnement plus élevé : le poignet doit être placé à hauteur du cœur",
+         "body": """<p>Petit et léger, le tensiomètre de poignet se glisse facilement dans un sac. Le Vidal note qu'il est peu encombrant et qu'il convient bien aux personnes obèses, mais qu'il faut bien placer le poignet par rapport au cœur. L'Assurance Maladie prévient que les appareils de poignet présentent un risque d'erreur de positionnement plus élevé.</p>
+<p>Si vous choisissez ce type d'appareil, demandez à votre pharmacien de vous montrer la bonne position et suivez la notice à chaque mesure. {{lien:Amazon tensiometre poignet|voir des modèles}}</p>""",
+         "pros": ["Compact et léger", "Facile à emporter", "Pas de brassard de bras à ajuster"],
+         "cons": ["Position plus délicate", "Risque d'erreur plus élevé selon l'Assurance Maladie"]},
+        {"id": "memoire", "name": "Tensiomètre à mémoire",
+         "best_for": "Suivre une série de mesures sans erreur de recopie",
+         "watch": "La mémoire ne dispense pas d'apporter le relevé à son médecin",
+         "body": """<p>L'Assurance Maladie indique que certains modèles mesurent aussi le rythme cardiaque ou mémorisent les valeurs. C'est utile quand on applique la « règle des 3 » décrite par la HAS et l'Assurance Maladie : trois mesures le matin, trois le soir, trois jours de suite, soit dix-huit valeurs à transmettre au médecin, qui en calcule la moyenne.</p>
+<p>La mémoire évite les oublis, mais le plus important reste le relevé remis au médecin : l'Assurance Maladie propose une fiche à remplir. Si plusieurs personnes utilisent l'appareil à la maison, vérifiez dans la notice comment séparer les mesures de chacun. {{lien:Amazon tensiometre bras memoire|voir des modèles}}</p>""",
+         "pros": ["Garde les valeurs", "Pratique pour la règle des 3", "Affiche souvent aussi le rythme cardiaque"],
+         "cons": ["Fonctions à apprendre dans la notice", "Ne remplace pas le relevé pour le médecin"]},
+        {"id": "brassard", "name": "Brassard de taille adaptée",
+         "best_for": "Bras plus fin ou plus fort que la moyenne",
+         "watch": "Vérifier la compatibilité avec son appareil et le tour de bras indiqué",
+         "body": """<p>Le brassard compte autant que l'appareil. L'Assurance Maladie insiste sur un brassard adapté à la taille du bras, et le Vidal rappelle qu'il doit être adapté à la morphologie. De nombreux appareils sont vendus avec un brassard standard ; certains fabricants proposent d'autres tailles.</p>
+<p>Avant d'acheter, mesurez votre tour de bras et comparez-le à la plage indiquée sur la boîte ou dans la notice. En cas de doute, votre pharmacien peut vérifier avec vous : l'Assurance Maladie précise qu'il peut repérer un dysfonctionnement de l'appareil ou du brassard. {{lien:Amazon brassard tensiometre|voir des modèles}}</p>""",
+         "pros": ["Condition d'une mesure fiable", "Plusieurs tailles selon les fabricants", "Le pharmacien peut aider à vérifier"],
+         "cons": ["Pas toujours compatible d'une marque à l'autre", "Achat parfois séparé"]},
+    ],
+    "how_to_choose": """<h3>1. Demandez d'abord l'avis de votre médecin ou de votre pharmacien</h3>
+<p>C'est le conseil commun de l'Assurance Maladie et du Vidal. La HAS recommande un appareil <strong>validé</strong> ; l'Assurance Maladie met à disposition une liste d'appareils validés. Le Vidal rappelle que les tensiomètres sont des dispositifs médicaux.</p>
+<h3>2. Préférez le bras, sauf raison particulière</h3>
+<p>L'Assurance Maladie recommande le tensiomètre électronique de bras ; les appareils de poignet exposent davantage aux erreurs de position.</p>
+<h3>3. Vérifiez la taille du brassard</h3>
+<p>Un brassard qui ne correspond pas à votre bras fausse l'intérêt de la mesure. Mesurez votre tour de bras avant l'achat.</p>
+<h3>4. Mesurez dans de bonnes conditions</h3>
+<p>D'après l'Assurance Maladie : pas d'effort, de cigarette, de repas ni de caféine dans les 30 minutes qui précèdent ; quelques minutes assis au calme ; dos calé, jambes non croisées, pieds à plat, bras nu posé sur une table, brassard à hauteur du cœur ; sans parler ni bouger pendant la mesure, toujours au même bras. Notez les valeurs sur une fiche de relevé. Le Vidal précise que les valeurs obtenues à domicile sont généralement inférieures à celles mesurées chez le médecin.</p>
+<h3>5. Quand consulter ?</h3>
+<p>Le tensiomètre ne remplace pas la consultation : c'est votre médecin qui interprète la moyenne de vos mesures, et l'Assurance Maladie rappelle que c'est lui qui fixe la fréquence des mesures. Elle indique qu'en automesure la tension est considérée comme normale en dessous de 135/85 mmHg. Montrez votre relevé à votre médecin si vos valeurs dépassent ce repère de façon répétée, et contactez-le rapidement si vous constatez un écart important entre les deux bras. <strong>Ne modifiez et n'arrêtez jamais un traitement</strong> de vous-même à cause d'un chiffre. En cas de malaise, de douleur dans la poitrine, de difficulté à respirer ou à parler, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question pratique, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation. Si votre nez saigne souvent, notre article sur le <a href="/journal/saignement-de-nez-que-faire.html">saignement de nez</a> rappelle aussi quand faire contrôler sa tension.</p>""",
+    "faq": [
+        ("Tensiomètre de bras ou de poignet : lequel est le plus fiable ?", "<p>L'Assurance Maladie recommande un tensiomètre électronique de bras et indique que les appareils de poignet présentent un risque d'erreur de positionnement plus élevé. La HAS conseille un appareil validé, de préférence avec un brassard huméral.</p>"),
+        ("Qu'est-ce que la règle des 3 ?", "<p>Trois mesures le matin avant le petit-déjeuner et avant les médicaments, trois mesures le soir avant le coucher, espacées d'une à deux minutes, pendant trois jours de suite. Les dix-huit valeurs sont transmises au médecin, qui en calcule la moyenne (Assurance Maladie, HAS).</p>"),
+        ("Comment savoir si un tensiomètre est validé ?", "<p>L'Assurance Maladie propose une liste d'appareils validés pour l'automesure, et votre médecin ou votre pharmacien peuvent vous orienter. Le Vidal rappelle que les tensiomètres sont des dispositifs médicaux.</p>"),
+        ("À quel moment prendre sa tension ?", "<p>Le matin avant le petit-déjeuner et la prise des médicaments, et le soir avant le coucher, après quelques minutes de repos assis, sans effort, cigarette, repas ni caféine dans les 30 minutes précédentes (Assurance Maladie). Votre médecin précise la fréquence.</p>"),
+        ("Pourquoi ma tension est-elle différente à la maison et chez le médecin ?", "<p>Les valeurs mesurées à domicile sont généralement inférieures à celles du cabinet (Vidal). L'Assurance Maladie cite l'effet « blouse blanche » et l'hypertension masquée : votre pharmacien ou votre médecin peuvent vous l'expliquer à partir de votre relevé.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : comment prendre sa tension artérielle à domicile ? (11/05/2026)", "https://www.ameli.fr/assure/sante/bons-gestes/soins/prendre-tension-arterielle-domicile"),
+        ("HAS : fiche mémo, prise en charge de l'hypertension artérielle de l'adulte (septembre 2016)", "https://www.has-sante.fr/upload/docs/application/pdf/2016-10/fiche_memo_hta__mel.pdf"),
+        ("Vidal : le dépistage de l'hypertension artérielle (mis à jour le 11/03/2022)", "https://www.vidal.fr/maladies/coeur-circulation-veines/hypertension-arterielle/complications-depistage.html"),
+    ],
+},
+{
     "slug": "creme-mains-fluide-riche-baume-stick",
     "title": "Crème mains : fluide, riche, baume ou stick ?",
     "h1": "Crème pour les mains : fluide, réparatrice, baume ou stick, que choisir ?",

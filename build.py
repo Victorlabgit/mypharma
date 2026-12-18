@@ -145,6 +145,10 @@ _SEARCH = {
     "Amazon creme mains texture legere": "creme mains texture legere non grasse",
     "Amazon baume mains tres seches": "baume mains tres seches",
     "Amazon stick crevasses mains": "stick reparateur crevasses mains",
+    "Amazon tensiometre bras": "tensiometre bras electronique",
+    "Amazon tensiometre poignet": "tensiometre poignet electronique",
+    "Amazon tensiometre bras memoire": "tensiometre bras memoire",
+    "Amazon brassard tensiometre": "brassard tensiometre bras",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
