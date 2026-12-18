@@ -15,6 +15,89 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "fesses-rouges-bebe-que-faire",
+    "title": "Fesses rouges de bébé : que faire et quand consulter ?",
+    "h1": "Fesses rouges de bébé : que faire, et quand consulter ?",
+    "description": "Fesses rouges de bébé (érythème fessier) : les bons gestes au change et à la toilette, ce qu'il vaut mieux éviter et les signes qui doivent faire consulter.",
+    "date": "2026-12-18",
+    "category": "Bébé & enfant",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/fesses-rouges-bebe-que-faire.jpg",
+    "answer": """<p>Les fesses rouges de bébé (érythème fessier) sont le plus souvent bénignes : changez la couche plus souvent, nettoyez à l'eau avec un nettoyant sans savon, séchez en tamponnant, laissez les fesses à l'air dès que possible et appliquez une crème protectrice pour le change. Consultez si les rougeurs persistent ou s'étendent après trois jours de soins, si bébé a de la fièvre, moins de six semaines, ou si la peau suinte ou se couvre de boutons. En cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Au moment du change, vous découvrez que votre <strong>bébé</strong> a les <strong>fesses rouges</strong>, et il pleure dès qu'on y touche. Cette irritation, que les médecins appellent érythème fessier ou dermite du siège, est très fréquente chez le nourrisson et guérit en général vite avec de bons gestes. Voici ce qu'il faut faire, ce qu'il vaut mieux éviter et quand consulter, d'après l'Assurance Maladie (ameli.fr), Santé.fr, le service public d'information en santé, et le Vidal.</p>
+
+<h2>Pourquoi bébé a-t-il les fesses rouges ?</h2>
+<p>L'Assurance Maladie définit l'érythème fessier comme une irritation de la peau des fesses due au <strong>contact prolongé avec les urines et les selles</strong>. Il peut apparaître dès la troisième semaine de vie et il est le plus fréquent entre 6 et 12 mois, notamment quand le bébé commence à s'asseoir et que la couche frotte davantage.</p>
+<p>Plusieurs facteurs s'additionnent, selon l'Assurance Maladie :</p>
+<ul>
+  <li>l'ammoniaque des urines et l'<strong>acidité des selles</strong>, surtout en cas de diarrhée (voir nos conseils en cas de <a href="/journal/gastro-enfant-que-faire.html">gastro chez l'enfant</a>) ;</li>
+  <li>les <strong>frottements</strong> de la couche ;</li>
+  <li>des couches peu absorbantes ou des changes trop espacés, qui entretiennent chaleur, humidité et macération ;</li>
+  <li>des produits de toilette irritants, comme les lingettes imprégnées de lotion ;</li>
+  <li>un nettoyage insuffisant ou incomplet du siège.</li>
+</ul>
+<p>Santé.fr le rappelle : la peau du nourrisson s'irrite vite, mais elle guérit vite aussi, et les fesses rouges surviennent même avec des couches très absorbantes. Ce n'est pas un signe de négligence.</p>
+
+<h2>Comment reconnaître un érythème fessier ?</h2>
+<p>D'après l'Assurance Maladie, la rougeur est vive et dessine souvent une sorte de <strong>« W »</strong> sur l'intérieur des cuisses, les fesses et le pubis, c'est-à-dire les zones frottées par la couche. Le fond des plis et le pourtour de l'anus sont épargnés. La peau est d'abord sèche, puis peut devenir suintante, avec ou sans petits boutons.</p>
+<p>Sans soins, la peau peut se retrouver à vif et douloureuse, et la rougeur s'étendre vers le bas du ventre et les plis. Une <strong>mycose</strong> peut aussi s'installer : les plis deviennent rouge vif, fissurés, couverts d'un enduit blanchâtre. Elle s'accompagne parfois d'un muguet, des plaques blanches dans la bouche. Dans ces situations, un avis médical est nécessaire.</p>
+
+<h2>Au change : les bons gestes</h2>
+<p>Pris dès les premières rougeurs, l'érythème fessier disparaît le plus souvent en trois ou quatre jours, indique l'Assurance Maladie. L'objectif est de limiter la macération et l'irritation :</p>
+<ul>
+  <li><strong>lavez-vous les mains</strong> avant et après chaque change ;</li>
+  <li><strong>changez bébé souvent</strong> : au moins six fois par jour, et après chaque selle ;</li>
+  <li>ne serrez pas trop la couche ;</li>
+  <li><strong>laissez les fesses à l'air</strong> autant que possible, par exemple pendant les siestes ;</li>
+  <li>si les rougeurs persistent, essayez des couches en coton jetables, une autre marque ou des couches très absorbantes ;</li>
+  <li>avec des couches lavables, utilisez une lessive non allergisante et rincez bien ;</li>
+  <li>évitez le body, qui frotte, et les pantalons serrés, qui retiennent l'humidité.</li>
+</ul>
+
+<h2>À la toilette : douceur et peau bien sèche</h2>
+<p>L'Assurance Maladie conseille un bain chaque jour et, à chaque change, un nettoyage <strong>à l'eau avec un nettoyant sans savon</strong>, avec un gant de toilette propre à chaque fois. On rince, puis on <strong>sèche en tamponnant</strong>, sans frotter. Chez la petite fille, on nettoie d'avant en arrière ; chez le petit garçon, on prend soin de bien dégager les plis.</p>
+<p>Elle recommande ensuite d'appliquer, au moins une fois par jour avant la nuit, une crème réparatrice au cuivre ou au zinc. Santé.fr parle de produits qui isolent la peau de l'humidité, disponibles sans ordonnance. Certains de ces produits sont des médicaments, d'autres de simples soins d'hygiène comme une {{lien:Amazon creme change bebe|crème pour le change}} : demandez à votre pharmacien lequel convient à votre bébé et lisez la notice. Santé.fr signale que la lanoline, présente dans certaines pommades, peut provoquer des réactions allergiques.</p>
+<p>Ce qu'il vaut mieux éviter tant que les fesses sont rouges, selon l'Assurance Maladie :</p>
+<ul>
+  <li>les <strong>lingettes</strong> ;</li>
+  <li>les produits parfumés ou contenant de l'alcool ;</li>
+  <li>le <strong>talc</strong>, à ne jamais utiliser.</li>
+</ul>
+<p>Votre bébé a aussi des plaques sur le cuir chevelu ? Lisez notre article sur les <a href="/journal/croutes-de-lait-bebe-que-faire.html">croûtes de lait</a>. Et pour une question sur les soins du change, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien ou votre médecin, sans les remplacer.</p>
+
+<h2>Quand consulter ?</h2>
+<p>L'Assurance Maladie recommande de consulter votre médecin traitant ou le pédiatre si :</p>
+<ul>
+  <li>l'érythème est apparu dans les <strong>six premières semaines de vie</strong> ;</li>
+  <li>votre bébé a de la <strong>fièvre</strong> ;</li>
+  <li>il perd du poids ou mange moins bien ;</li>
+  <li>les rougeurs <strong>persistent ou s'étendent après trois jours de soins</strong>, par exemple vers le ventre ou le dos ;</li>
+  <li>des croûtes, des cloques, des boutons, des pustules ou un suintement apparaissent : ils peuvent évoquer une mycose ou un impétigo ;</li>
+  <li>vous voyez des <strong>dépôts blancs dans sa bouche</strong>, signe possible de muguet.</li>
+</ul>
+<p>Santé.fr et le Vidal ajoutent : consultez dans les jours qui viennent si l'érythème est pénible pour le bébé, si des lésions blanchâtres ou jaunâtres apparaissent, ou si des rougeurs touchent aussi les plis du cou, les aisselles ou l'arrière des oreilles. Le médecin vérifie qu'il ne s'agit pas d'un autre problème de peau et prescrit, si besoin, un traitement adapté.</p>
+<p>Si l'état de votre bébé vous inquiète (bébé très abattu, difficile à réveiller, qui respire mal ou refuse de boire), appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong>.</p>
+
+<h2>Comment éviter que ça revienne ?</h2>
+<p>Les mêmes gestes servent de prévention : des changes fréquents, le plus tôt possible après les selles, une peau bien séchée et des vêtements qui laissent respirer. Santé.fr conseille de préférer le coton aux pyjamas en matière synthétique et d'éviter les lingettes chez un bébé qui a tendance à avoir les fesses rouges. Si les rougeurs reviennent souvent, une réaction à une matière ou à un parfum est possible : changer de marque de couches peut aider. Parlez-en à votre médecin si les épisodes se répètent, il recherchera une cause.</p>
+""",
+    "faq": [
+        ("Combien de temps durent les fesses rouges de bébé ?", "<p>Avec des soins commencés dès les premières rougeurs, l'érythème fessier disparaît le plus souvent en trois ou quatre jours (Assurance Maladie). S'il persiste ou s'étend après trois jours de soins, consultez.</p>"),
+        ("Peut-on utiliser des lingettes quand bébé a les fesses rouges ?", "<p>Mieux vaut les éviter : l'Assurance Maladie conseille de nettoyer à l'eau avec un nettoyant sans savon, puis de rincer et de sécher en tamponnant. Santé.fr déconseille aussi les lingettes aux bébés qui ont tendance à avoir les fesses rouges.</p>"),
+        ("Faut-il mettre du talc sur les fesses rouges ?", "<p>Non. L'Assurance Maladie indique de ne jamais utiliser de talc. Elle conseille plutôt une crème réparatrice au cuivre ou au zinc ; votre pharmacien peut vous aider à choisir.</p>"),
+        ("Quelle crème mettre sur les fesses rouges de bébé ?", "<p>L'Assurance Maladie cite les crèmes réparatrices au cuivre ou au zinc, et Santé.fr les produits qui isolent la peau de l'humidité. Certains sont des médicaments : demandez conseil à votre pharmacien et lisez la notice.</p>"),
+        ("Comment savoir si c'est une mycose ?", "<p>Des plis rouge vif, fissurés, avec un enduit blanchâtre ou de petites pustules en bordure peuvent évoquer une mycose du siège, parfois associée à des plaques blanches dans la bouche (Assurance Maladie). Seul un médecin peut le confirmer : consultez.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : que faire si votre nourrisson a les fesses rouges ? (19/06/2023)", "https://www.ameli.fr/assure/sante/themes/erytheme-fessier-du-nourisson-fesses-rouges/bons-reflexes-que-faire"),
+        ("Assurance Maladie : érythème fessier du nourrisson, symptômes, causes et évolution (29/04/2026)", "https://www.ameli.fr/assure/sante/themes/erytheme-fessier-du-nourisson-fesses-rouges/reconnaitre-erytheme-fessier-nourrisson"),
+        ("Santé.fr : fesses rouges du nourrisson (mis à jour le 12/08/2026)", "https://www.sante.fr/fesses-rouges-du-nourrisson"),
+        ("Vidal : comment réagir en cas de fesses rouges ? (mis à jour le 28/03/2023)", "https://www.vidal.fr/maladies/chez-les-enfants/fesses-rouges-nourrisson/que-faire.html"),
+    ],
+},
+{
     "slug": "pictogramme-voiture-medicament-conduite",
     "title": "Pictogramme voiture sur un médicament : que signifie-t-il ?",
     "h1": "Pictogramme voiture sur un médicament : que signifie-t-il, et peut-on conduire ?",
