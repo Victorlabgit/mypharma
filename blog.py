@@ -15,6 +15,89 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "medicaments-et-soleil-quelles-precautions",
+    "title": "Médicaments et soleil : quelles précautions prendre ?",
+    "h1": "Médicaments et soleil : quelles précautions, et quand consulter ?",
+    "description": "Médicaments et soleil : comment savoir si un traitement est photosensibilisant, les précautions à prendre, les signes d'une réaction et quand consulter.",
+    "date": "2026-12-20",
+    "category": "Soleil & été",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/medicaments-et-soleil-quelles-precautions.jpg",
+    "answer": """<p>Certains médicaments rendent la peau plus sensible au soleil : on les dit photosensibilisants. Avant une exposition, lisez la notice et demandez à votre pharmacien ou à votre médecin si votre traitement est concerné ; si c'est le cas, évitez le soleil ou protégez-vous avec des vêtements couvrants, un chapeau et une crème solaire d'indice 50. En cas de rougeur ou de démangeaisons, demandez rapidement un avis médical ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Vacances au ski, voyage au soleil ou simple après-midi en terrasse : <strong>médicaments et soleil</strong> ne font pas toujours bon ménage. Certains traitements, pris par la bouche ou appliqués sur la peau, peuvent provoquer une réaction cutanée dès que l'on s'expose. Voici comment savoir si vous êtes concerné, quelles précautions prendre et quand consulter, d'après l'Agence nationale de sécurité du médicament (ANSM), l'Assurance Maladie (ameli.fr) et le Vidal.</p>
+
+<h2>Qu'est-ce qu'un médicament photosensibilisant ?</h2>
+<p>Le Vidal définit la photosensibilisation comme une réaction anormale de la peau, due à l'association d'un médicament et des rayons ultraviolets (UV), « parfois simplement la lumière du jour ». Il en distingue deux formes :</p>
+<ul>
+  <li>la <strong>phototoxicité</strong>, la plus fréquente : elle ressemble à un coup de soleil (rougeurs, brûlures, parfois cloques), survient quelques minutes à quelques heures après l'exposition et reste limitée aux zones exposées ;</li>
+  <li>la <strong>photoallergie</strong>, beaucoup plus rare : elle ressemble à un eczéma ou à une urticaire, apparaît 5 à 21 jours après le début du traitement et peut s'étendre aux zones couvertes par les vêtements. En cas de nouvelle exposition, elle revient en 24 à 48 heures.</li>
+</ul>
+<p>Selon le Vidal, les médicaments pris par voie orale ou injectés provoquent surtout des réactions phototoxiques, et les produits appliqués sur la peau plutôt des photoallergies.</p>
+
+<h2>Quels médicaments sont concernés ?</h2>
+<p>La liste est longue. L'ANSM publie un document sur les principales familles de médicaments qui sensibilisent la peau au soleil, en précisant qu'il n'est pas exhaustif. On y trouve notamment :</p>
+<ul>
+  <li>par voie orale ou injectable : des anti-inflammatoires, des traitements de l'acné, de l'allergie, des infections et des mycoses, des médicaments pour le cœur ou l'hypertension, pour le diabète, et des traitements utilisés en neurologie ou en psychiatrie ;</li>
+  <li>en application sur la peau : des gels anti-inflammatoires, des traitements de l'acné, des pommades contre l'allergie et des antiseptiques cutanés.</li>
+</ul>
+<p>Toutes les spécialités de ces familles ne sont pas concernées, et la sensibilité varie d'une personne à l'autre. D'autres produits du quotidien peuvent aussi jouer : l'Assurance Maladie invite à se méfier des parfums et des déodorants, qui peuvent provoquer une photoallergie, et le Vidal cite certaines plantes comme le millepertuis.</p>
+
+<h2>Comment savoir si votre traitement est concerné ?</h2>
+<ul>
+  <li><strong>Regardez la boîte</strong> : d'après le Vidal, les médicaments photosensibilisants portent un pictogramme représentant un soleil partiellement voilé dans un triangle rouge. Sur les autres dessins de l'emballage, voyez notre article sur le <a href="/journal/pictogramme-voiture-medicament-conduite.html">pictogramme voiture</a>.</li>
+  <li><strong>Lisez la notice</strong> : l'ANSM précise que l'information figure dans sa partie 2, celle des précautions à connaître avant de prendre le médicament.</li>
+  <li><strong>Demandez à votre pharmacien ou à votre médecin</strong>, surtout avant un séjour à la montagne ou au soleil. Pensez à citer tous vos traitements, y compris ceux achetés sans ordonnance et ceux appliqués sur la peau.</li>
+</ul>
+<p>Une question sur une notice ? Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Médicaments et soleil : les précautions à prendre</h2>
+<p>Si votre traitement est photosensibilisant, l'ANSM recommande :</p>
+<ul>
+  <li>d'<strong>éviter de s'exposer au soleil</strong>, même voilé, ainsi qu'aux UVA des cabines de bronzage ;</li>
+  <li>si l'exposition est inévitable, de porter des <strong>vêtements couvrants</strong> et un <strong>chapeau</strong>, et d'appliquer une {{lien:Amazon creme solaire spf 50|crème solaire de haute protection (indice 50)}} sur les zones découvertes ;</li>
+  <li>de garder ces précautions <strong>pendant le traitement et plusieurs jours après son arrêt</strong> : la durée dépend du temps que met le médicament à s'éliminer, votre pharmacien peut vous renseigner.</li>
+</ul>
+<p>Le Vidal ajoute un chapeau à large bord et des lunettes de soleil qui filtrent les UVA et les UVB. Ces conseils valent aussi en hiver : en altitude, la neige renvoie les UV, comme nous l'expliquons dans notre article sur <a href="/journal/soleil-au-ski-proteger-peau-yeux.html">le soleil au ski</a>.</p>
+<p>Cas particulier signalé par l'ANSM : les <strong>gels anti-inflammatoires au kétoprofène</strong>. La zone traitée doit être protégée du soleil par un vêtement pendant toute la durée du traitement et pendant les deux semaines qui suivent son arrêt, et il faut bien se laver les mains après chaque application.</p>
+<p>Enfin, ne modifiez pas un traitement prescrit de votre propre initiative avant un départ au soleil : parlez-en d'abord à votre médecin ou à votre pharmacien.</p>
+
+<h2>Que faire en cas de réaction ?</h2>
+<p>Les signes décrits par l'ANSM sont des rougeurs, des démangeaisons ou un coup de soleil avec cloques ; plus rarement, une réaction allergique peut toucher tout le corps. Si cela vous arrive :</p>
+<ul>
+  <li><strong>mettez-vous à l'abri du soleil</strong> et couvrez la zone touchée ;</li>
+  <li><strong>contactez sans attendre votre médecin ou votre pharmacien</strong> : l'ANSM demande de les consulter immédiatement pour décider avec eux d'arrêter ou non le traitement, et le Vidal de ne pas le poursuivre sans avis médical ;</li>
+  <li>avec un gel au kétoprofène, <strong>arrêtez immédiatement les applications</strong> si une réaction apparaît sur la zone traitée (ANSM) ;</li>
+  <li>pour les gestes qui soulagent la peau, voyez notre article sur le <a href="/journal/coup-de-soleil-que-faire.html">coup de soleil</a>, sans appliquer de nouveau produit sans conseil.</li>
+</ul>
+<p>D'après le Vidal, la réaction disparaît généralement à l'arrêt du médicament et de l'exposition.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Demandez un avis médical <strong>rapidement</strong> :</p>
+<ul>
+  <li>dès qu'une rougeur, des démangeaisons ou une éruption apparaissent après une exposition alors que vous prenez un médicament (ANSM, Assurance Maladie) ;</li>
+  <li>si des cloques se forment ou si la réaction s'étend au-delà des zones exposées ;</li>
+  <li>si la réaction ne s'améliore pas malgré l'arrêt de l'exposition ;</li>
+  <li>pour un enfant, une femme enceinte ou une personne âgée, sans attendre.</li>
+</ul>
+<p>En cas de malaise, de gêne pour respirer, de gonflement du visage ou de réaction qui s'étend à tout le corps, appelez le <strong>15</strong> (Samu) ou le <strong>112</strong>. Vous pouvez aussi signaler un effet indésirable sur le portail officiel signalement-sante.gouv.fr.</p>
+""",
+    "faq": [
+        ("Comment reconnaître un médicament photosensibilisant ?", "<p>D'après le Vidal, sa boîte porte un pictogramme représentant un soleil partiellement voilé dans un triangle rouge. La notice le mentionne aussi, dans sa partie 2 selon l'ANSM. En cas de doute, demandez à votre pharmacien.</p>"),
+        ("Faut-il arrêter son traitement avant de partir au soleil ?", "<p>Ne le décidez pas seul. Parlez-en à votre médecin ou à votre pharmacien : ils vous diront si votre traitement est concerné et quelles précautions prendre. L'ANSM recommande surtout d'éviter l'exposition ou de bien se protéger.</p>"),
+        ("Combien de temps après l'arrêt d'un médicament faut-il éviter le soleil ?", "<p>Cela dépend du médicament et du temps qu'il met à s'éliminer : l'ANSM et le Vidal parlent de plusieurs jours après l'arrêt. Pour les gels au kétoprofène, l'ANSM indique deux semaines. Votre pharmacien vous donnera le délai adapté.</p>"),
+        ("Le risque existe-t-il aussi en hiver ou par temps couvert ?", "<p>Oui. Le Vidal précise que la simple lumière du jour suffit parfois, et l'ANSM recommande d'éviter le soleil même voilé. À la montagne, la neige renvoie les UV : la protection reste nécessaire.</p>"),
+        ("La crème solaire suffit-elle si mon médicament est photosensibilisant ?", "<p>Non, pas à elle seule. L'ANSM conseille d'abord d'éviter l'exposition ; si elle est inévitable, la crème de haute protection (indice 50) complète les vêtements couvrants et le chapeau.</p>"),
+    ],
+    "sources": [
+        ("ANSM : fortes chaleurs et médicaments, les bons réflexes (publié le 09/07/2024, mis à jour le 03/06/2026)", "https://ansm.sante.fr/dossiers-thematiques/produits-de-sante-en-ete/le-point-sur-vos-traitements"),
+        ("ANSM : principales familles de médicaments qui sensibilisent la peau au soleil (PDF, 03/07/2025)", "https://ansm.sante.fr/uploads/2025/07/03/20250703-photosensibilisants-principales-familles-medicaments-4-2.pdf"),
+        ("Vidal : médicaments et soleil (mis à jour le 16/06/2023)", "https://www.vidal.fr/medicaments/utilisation/prendre-traitement/medicaments-soleil.html"),
+        ("Assurance Maladie : dangers du soleil, comment s'en protéger ? (10/03/2026)", "https://www.ameli.fr/assure/sante/themes/coup-soleil/prevention"),
+    ],
+},
+{
     "slug": "fesses-rouges-bebe-que-faire",
     "title": "Fesses rouges de bébé : que faire et quand consulter ?",
     "h1": "Fesses rouges de bébé : que faire, et quand consulter ?",
