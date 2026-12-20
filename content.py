@@ -18,6 +18,92 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "creme-solaire-creme-lait-spray-stick",
+    "title": "Crème solaire : crème, lait, spray ou stick ?",
+    "h1": "Crème solaire : crème, lait, spray ou stick, quelle protection choisir ?",
+    "description": "Crème solaire en crème, lait, spray ou stick, indice 30 ou 50, vêtements anti-UV : les repères officiels pour choisir sa protection solaire, été comme hiver.",
+    "date": "2026-12-20",
+    "read": 6,
+    "image": "/img/og/creme-solaire-creme-lait-spray-stick.jpg",
+    "intro": """<p>Départ au ski, voyage au soleil ou préparation de l'été : au rayon, la <strong>crème solaire</strong> existe en <strong>crème</strong>, en <strong>lait</strong>, en <strong>spray</strong>, en <strong>stick</strong>, avec des indices qui vont de 6 à 50+. Et la protection la plus sûre ne sort pas d'un tube : ce sont les <strong>vêtements</strong>.</p>
+<p>Ce comparatif présente ces types de produits, sans classement de marques, d'après l'Assurance Maladie (ameli.fr), le Vidal et Santé.fr, le service public d'information en santé. Un rappel avant de choisir : selon le Vidal, « la meilleure protection contre les effets néfastes du rayonnement ultraviolet reste les vêtements », et les produits solaires en sont le complément indispensable. Aucun produit n'arrête tous les UV : la mention « écran total » ne devrait plus être utilisée, précise le Vidal. Ce guide ne remplace pas l'avis de votre médecin ou de votre pharmacien, notamment si vous avez une maladie de peau ou si vous prenez un traitement : voyez notre article <a href="/journal/medicaments-et-soleil-quelles-precautions.html">médicaments et soleil</a>.</p>""",
+    "verdict": """<ul>
+  <li><strong>Visage et cou</strong> : une <strong>crème</strong>, la forme que citent l'Assurance Maladie et le Vidal pour cette zone.</li>
+  <li><strong>Corps, grandes surfaces</strong> : un <strong>lait</strong> ou un gel, plus fluide et plus facile à étaler.</li>
+  <li><strong>Corps, application rapide</strong> : un <strong>spray</strong>, à condition d'en mettre assez et de bien l'étaler.</li>
+  <li><strong>Lèvres, nez, contour des yeux</strong> : un <strong>stick</strong>, pratique dans une poche, au ski comme à la plage.</li>
+  <li><strong>Dans tous les cas</strong> : indice <strong>30 au minimum</strong>, <strong>50 de préférence</strong> et pour les enfants (Assurance Maladie), en complément des <strong>vêtements</strong>, du chapeau et des lunettes.</li>
+</ul>""",
+    "options": [
+        {"id": "creme", "name": "Crème solaire (visage et cou)",
+         "best_for": "Visage, cou, petites surfaces",
+         "watch": "Moins pratique à étaler sur tout le corps",
+         "body": """<p>C'est la forme de référence pour le visage : l'Assurance Maladie conseille « une crème pour le visage », et le Vidal réserve les crèmes au visage et au cou. Sa texture plus épaisse permet de voir où l'on en a mis et de ne pas oublier une zone : front, nez, oreilles, nuque.</p>
+<p>L'Assurance Maladie demande d'appliquer le produit en couche épaisse, 30 minutes avant de s'exposer, et de vérifier l'indice : 30 au minimum, 50 de préférence. {{lien:Flaconi crème solaire visage|voir des modèles}}</p>""",
+         "pros": ["Forme citée par les sources pour le visage", "On voit bien où le produit est appliqué", "Petit format facile à emporter"],
+         "cons": ["Longue à étaler sur de grandes surfaces", "Certaines textures laissent un film"]},
+        {"id": "lait", "name": "Lait ou gel solaire (corps)",
+         "best_for": "Corps, grandes surfaces, toute la famille",
+         "watch": "En mettre généreusement : on en applique souvent trop peu",
+         "body": """<p>Pour le corps, l'Assurance Maladie cite le lait, le spray ou le gel ; le Vidal y ajoute les huiles solaires. Le principe, résumé par le Vidal : plus la surface à protéger est grande, plus le produit doit être fluide. Un lait s'étale vite sur les bras, les jambes et le dos.</p>
+<p>Le Vidal rappelle que l'on applique souvent moins de produit que la quantité utilisée pour mesurer l'indice, si bien que la protection réelle peut être bien inférieure à celle affichée. Mieux vaut donc avoir la main généreuse et renouveler. {{lien:Amazon lait solaire spf 50|voir des modèles}}</p>""",
+         "pros": ["S'étale facilement sur le corps", "Grands formats adaptés à la famille", "Permet une couche généreuse"],
+         "cons": ["Flacon plus encombrant", "Moins précis pour les petites zones du visage"]},
+        {"id": "spray", "name": "Spray solaire",
+         "best_for": "Corps, application rapide, renouvellements dans la journée",
+         "watch": "Bien étaler et ne pas se contenter d'un voile léger",
+         "body": """<p>Le spray fait partie des formes que l'Assurance Maladie cite pour le corps. Son intérêt est pratique : il se dégaine vite, ce qui aide à respecter le renouvellement toutes les deux heures, et après chaque baignade ou forte transpiration.</p>
+<p>Comme pour les autres formes, la protection dépend de la quantité déposée : pulvérisez généreusement, étalez à la main pour couvrir toute la zone, et suivez le mode d'emploi indiqué sur le flacon. {{lien:Amazon spray solaire spf 50|voir des modèles}}</p>""",
+         "pros": ["Rapide à appliquer", "Facilite les renouvellements", "Pratique pour le dos et les jambes"],
+         "cons": ["Difficile de juger la quantité déposée", "À étaler quand même à la main"]},
+        {"id": "stick", "name": "Stick solaire",
+         "best_for": "Lèvres, nez, contour des yeux, sports d'hiver",
+         "watch": "Ne couvre que de petites zones : il complète la crème, il ne la remplace pas",
+         "body": """<p>L'Assurance Maladie et le Vidal indiquent le stick pour les lèvres, le nez et le contour des yeux. Ce sont des zones très exposées, notamment en altitude, où la neige renvoie les UV : notre article sur <a href="/journal/soleil-au-ski-proteger-peau-yeux.html">le soleil au ski</a> détaille les précautions.</p>
+<p>Solide et compact, le stick tient dans une poche de blouson et se réapplique sans se salir les mains. {{lien:Amazon stick solaire spf 50|voir des modèles}}</p>""",
+         "pros": ["Application précise", "Format de poche", "Mains propres"],
+         "cons": ["Petites zones seulement", "À réappliquer souvent sur les lèvres"]},
+        {"id": "vetements", "name": "Vêtements anti-UV, chapeau et lunettes",
+         "best_for": "Enfants, plage, expositions longues, peaux très sensibles",
+         "watch": "La crème reste nécessaire sur les zones découvertes",
+         "body": """<p>Ce n'est pas une crème, mais c'est la première des protections. L'Assurance Maladie indique que les vêtements amples, longs et de couleur sombre protègent le mieux, et qu'un chapeau à larges bords arrête 70 % des UV. Pour les enfants à la plage, Santé.fr recommande des vêtements anti-UV adaptés et un chapeau à bords larges plutôt qu'une casquette.</p>
+<p>Pour les yeux, l'Assurance Maladie conseille des lunettes portant le marquage CE, de catégorie 3 ou 4 en cas de forte luminosité (mer, montagne) ; la catégorie 4 n'est pas adaptée à la conduite. {{lien:Amazon vetement anti uv enfant|voir des modèles}}</p>""",
+         "pros": ["Protection qui ne s'efface pas au fil des heures", "Réutilisables", "Moins de surface à crémer"],
+         "cons": ["Ne couvrent pas tout : visage, mains, pieds", "À compléter par un chapeau et des lunettes"]},
+    ],
+    "how_to_choose": """<h3>1. Choisissez d'abord l'indice</h3>
+<p>Le Vidal rappelle les quatre catégories affichées sur les emballages : protection <strong>faible</strong> (indices 6 et 10), <strong>moyenne</strong> (15, 20, 25), <strong>haute</strong> (30, 50) et <strong>très haute</strong> (50+). L'Assurance Maladie recommande un indice de <strong>30 au minimum</strong>, l'indice <strong>50</strong> étant préférable et indispensable pour les enfants. Plus la peau est claire et plus l'exposition est intense (neige, tropiques), plus l'indice doit être élevé.</p>
+<h3>2. Vérifiez la protection UVA</h3>
+<p>L'indice mesure la protection contre les UVB, responsables des coups de soleil. D'après le Vidal, le logo « UVA » dans un cercle signale que le produit protège aussi des UVA, à hauteur d'au moins un tiers de l'indice affiché.</p>
+<h3>3. Adaptez la forme à la zone</h3>
+<ul>
+  <li><strong>Visage et cou</strong> : crème.</li>
+  <li><strong>Corps</strong> : lait, gel ou spray.</li>
+  <li><strong>Lèvres, nez, contour des yeux</strong> : stick.</li>
+</ul>
+<p>Si vous vous baignez ou transpirez, le Vidal conseille de préférer un produit annoncé comme résistant à l'eau, sans se dispenser de le renouveler.</p>
+<h3>4. Appliquez assez, et souvent</h3>
+<p>L'Assurance Maladie recommande une couche épaisse, 30 minutes avant l'exposition, renouvelée <strong>toutes les deux heures</strong> et après chaque baignade ou forte transpiration. Un indice élevé ne permet pas de rester plus longtemps au soleil : évitez les heures les plus chaudes, entre 12 h et 16 h en métropole l'été.</p>
+<h3>5. Pour les enfants</h3>
+<p>Les nourrissons ne doivent jamais rester au soleil (Assurance Maladie). Pour les enfants, Santé.fr conseille un produit résistant à l'eau, d'indice 50 ou 50+, en notant que les filtres minéraux semblent préférables, avec une application renouvelée au minimum toutes les deux heures, en plus des vêtements, du chapeau et des lunettes.</p>
+<h3>6. Vérifiez le flacon de l'an dernier</h3>
+<p>Le Vidal recommande de respecter la date de péremption et la durée d'utilisation après ouverture, de garder le produit fermé, à l'abri de la chaleur et de la lumière, et de ne pas l'utiliser si son aspect ou son odeur a changé.</p>
+<h3>7. Quand consulter ?</h3>
+<p>Arrêtez un produit qui provoque rougeurs, gonflement ou démangeaisons et demandez conseil à votre pharmacien ou à votre médecin. Consultez aussi en cas de <a href="/journal/coup-de-soleil-que-faire.html">coup de soleil</a> étendu, avec cloques, ou touchant un jeune enfant, et si vous prenez un médicament susceptible de rendre la peau sensible au soleil. En cas de malaise, de confusion, de forte fièvre ou de doute sur la gravité, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Quel indice de crème solaire choisir ?", "<p>L'Assurance Maladie recommande un indice de 30 au minimum ; l'indice 50 est préférable, et indispensable pour les enfants. Plus la peau est claire et l'ensoleillement intense (neige, tropiques), plus l'indice doit être élevé.</p>"),
+        ("Crème, lait ou spray : la protection est-elle la même ?", "<p>La protection dépend de l'indice affiché et surtout de la quantité appliquée, pas de la forme. Les sources officielles associent la crème au visage, le lait, le gel ou le spray au corps, et le stick aux lèvres et aux petites zones.</p>"),
+        ("Tous les combien faut-il remettre de la crème solaire ?", "<p>Toutes les deux heures, et après chaque baignade ou forte transpiration, selon l'Assurance Maladie. La première application se fait en couche épaisse, 30 minutes avant de s'exposer.</p>"),
+        ("Peut-on utiliser la crème solaire de l'année dernière ?", "<p>Vérifiez la date de péremption et la durée d'utilisation après ouverture indiquées sur l'emballage. Le Vidal conseille de ne pas utiliser un produit dont l'aspect ou l'odeur a changé. Dans le doute, demandez à votre pharmacien.</p>"),
+        ("Faut-il une crème solaire au ski ?", "<p>Oui. L'Assurance Maladie rappelle que la réverbération sur la neige augmente l'intensité du rayonnement. Prévoyez une protection d'indice élevé sur le visage, un stick pour les lèvres et des lunettes de catégorie 3 ou 4.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : dangers du soleil, comment s'en protéger ? (10/03/2026)", "https://www.ameli.fr/assure/sante/themes/coup-soleil/prevention"),
+        ("Vidal : comment choisir un écran solaire ? (mis à jour le 09/07/2026)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/coup-soleil-erytheme-solaire/ecran-solaire.html"),
+        ("Santé.fr : comment protéger son enfant du soleil ? (publié le 06/07/2023)", "https://www.sante.fr/comment-proteger-son-enfant-du-soleil"),
+    ],
+},
+{
     "slug": "tensiometre-bras-ou-poignet-lequel-choisir",
     "title": "Tensiomètre : bras ou poignet, lequel choisir ?",
     "h1": "Tensiomètre de bras ou de poignet : lequel choisir pour prendre sa tension à la maison ?",

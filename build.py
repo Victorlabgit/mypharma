@@ -149,6 +149,10 @@ _SEARCH = {
     "Amazon tensiometre poignet": "tensiometre poignet electronique",
     "Amazon tensiometre bras memoire": "tensiometre bras memoire",
     "Amazon brassard tensiometre": "brassard tensiometre bras",
+    "Amazon lait solaire spf 50": "lait solaire spf 50",
+    "Amazon spray solaire spf 50": "spray solaire spf 50",
+    "Amazon stick solaire spf 50": "stick solaire spf 50",
+    "Amazon vetement anti uv enfant": "t-shirt anti uv enfant upf 50",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
