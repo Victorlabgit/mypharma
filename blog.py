@@ -15,6 +15,97 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "bouton-de-fievre-que-faire",
+    "title": "Bouton de fièvre : que faire et quand consulter ?",
+    "h1": "Bouton de fièvre : que faire, et quand consulter ?",
+    "description": "Bouton de fièvre (herpès labial) : les bons gestes dès les premiers picotements, ce qu'il faut éviter, comment protéger ses proches et quand consulter.",
+    "date": "2026-12-21",
+    "category": "Peau",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/bouton-de-fievre-que-faire.jpg",
+    "answer": """<p>Un bouton de fièvre (herpès labial) est une infection virale contagieuse, le plus souvent bénigne. Dès les premiers picotements, demandez conseil à votre pharmacien, ne touchez pas la lésion, lavez-vous les mains et évitez les baisers, surtout avec les jeunes enfants. Consultez dans la journée en cas de forte fièvre, de douleur intense, d'œil rouge ou douloureux ou si vos défenses immunitaires sont affaiblies ; au moindre doute sur une urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Un picotement au coin de la lèvre, puis de petites cloques en bouquet : le <strong>bouton de fièvre</strong> revient souvent en hiver, avec le froid, la fatigue ou un rhume. Il est banal, mais contagieux. Voici ce qu'il faut faire, ce qu'il vaut mieux éviter et quand consulter, d'après l'Assurance Maladie (ameli.fr) et le Vidal.</p>
+
+<h2>Bouton de fièvre : de quoi s'agit-il ?</h2>
+<p>L'Assurance Maladie décrit l'herpès labial, ou bouton de fièvre, comme une maladie virale de la peau qui évolue par poussées, à la limite entre la peau et la lèvre. Il est dû à un virus de l'herpès (HSV-1), qui ne touche que l'être humain et se transmet par contact direct avec les lésions ou par la salive, par exemple lors d'un baiser.</p>
+<p>Le premier contact avec le virus a lieu le plus souvent dans la petite enfance et passe en général inaperçu. Le virus reste ensuite « endormi » dans l'organisme et peut se réveiller, au même endroit. Selon l'Assurance Maladie, environ 90 % des adultes sont porteurs du virus, mais 20 % seulement ont des poussées.</p>
+<p>Une poussée suit en général le même déroulé :</p>
+<ul>
+  <li>des <strong>signes annonciateurs</strong> (chaleur, brûlure, picotements, démangeaisons), de quelques heures à deux jours avant l'éruption ;</li>
+  <li>de <strong>petites vésicules groupées</strong>, remplies de liquide ;</li>
+  <li>les vésicules se rompent, puis une <strong>croûte</strong> se forme et tombe en quelques jours.</li>
+</ul>
+<p>Les facteurs déclenchants cités par l'Assurance Maladie sont la fièvre ou une infection, l'exposition au soleil ou au froid, les règles, la fatigue, le stress, un traumatisme local et une baisse des défenses immunitaires.</p>
+
+<h2>Que faire dès les premiers signes ?</h2>
+<ul>
+  <li><strong>Demandez conseil à votre pharmacien.</strong> L'Assurance Maladie indique qu'il peut proposer une crème antivirale, à commencer dès les premiers signes. Lisez la notice, qui précise notamment à partir de quel âge le produit peut être utilisé. Selon le Vidal, l'automédication se conçoit si l'herpès labial a déjà été diagnostiqué par un médecin et que vous en reconnaissez les signes.</li>
+  <li><strong>Lavez-vous les mains</strong> avant et après chaque application, et chaque fois que vous avez touché la lésion.</li>
+  <li><strong>N'appliquez pas la crème</strong> dans la bouche, dans les yeux ni sur les parties génitales.</li>
+  <li><strong>Hydratez vos lèvres et protégez-les du soleil</strong>, surtout s'il déclenche vos poussées.</li>
+</ul>
+<p>À savoir : d'après l'Assurance Maladie, le traitement local ne supprime pas le virus « endormi » et n'empêche pas les récidives. Les antibiotiques, eux, sont inefficaces contre un virus. Une question sur une notice ou sur les bons réflexes ? Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair, sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Ce qu'il vaut mieux éviter</h2>
+<p>L'Assurance Maladie et le Vidal déconseillent :</p>
+<ul>
+  <li>de <strong>toucher, gratter le bouton ou arracher la croûte</strong> : cela favorise la surinfection et le passage du virus vers d'autres zones, en particulier les yeux ;</li>
+  <li>de <strong>désinfecter avec un produit à base d'alcool</strong> ;</li>
+  <li>d'appliquer une <strong>crème à la cortisone</strong> ou une crème antibiotique ;</li>
+  <li>de <strong>maquiller</strong> la lésion avec un produit couvrant ;</li>
+  <li>si vous portez des lentilles de contact, de les <strong>humidifier avec votre salive</strong> : lavez-vous soigneusement les mains avant de les manipuler.</li>
+</ul>
+
+<h2>Comment éviter de le transmettre ?</h2>
+<p>Selon l'Assurance Maladie, on est contagieux dès les signes annonciateurs et jusqu'à la formation des croûtes. Pendant cette période :</p>
+<ul>
+  <li><strong>pas de baisers</strong>, en particulier aux jeunes enfants et aux personnes dont les défenses immunitaires sont affaiblies, et pas de rapports bucco-génitaux ;</li>
+  <li><strong>linge de toilette personnel</strong> : ne partagez ni serviette, ni gant, ni baume ou rouge à lèvres ;</li>
+  <li>évitez les <strong>sports de contact</strong> jusqu'à la guérison ;</li>
+  <li>reportez les <strong>soins du visage</strong> (dentaires, esthétiques, dermatologiques) après la guérison.</li>
+</ul>
+
+<h2>Peut-on prévenir les récidives ?</h2>
+<p>Le virus ne s'élimine pas, mais l'Assurance Maladie conseille de repérer ce qui déclenche vos poussées pour mieux les éviter :</p>
+<ul>
+  <li><strong>le soleil</strong> : appliquez un écran solaire de haute protection sur les lèvres, par exemple un {{lien:Amazon stick levres spf 50|stick à lèvres d'indice 50}}, à la plage comme à la montagne (voir notre article sur <a href="/journal/soleil-au-ski-proteger-peau-yeux.html">le soleil au ski</a>) ;</li>
+  <li><strong>le froid</strong> : couvrez-vous et protégez vos lèvres. Voir aussi notre article sur les <a href="/journal/engelures-que-faire.html">engelures</a>.</li>
+</ul>
+
+<h2>Quand consulter ?</h2>
+<p>Consultez votre médecin <strong>dans la journée</strong>, d'après l'Assurance Maladie et le Vidal :</p>
+<ul>
+  <li>en cas de forte fièvre ou de douleur intense ;</li>
+  <li>si un œil est douloureux, rouge ou gêné par la lumière, si la vue est troublée ou si des vésicules apparaissent près des yeux : le virus peut atteindre la cornée ;</li>
+  <li>si vos défenses immunitaires sont affaiblies (maladie ou traitement) ;</li>
+  <li>si les vésicules s'étendent.</li>
+</ul>
+<p>Consultez <strong>dans les jours qui viennent</strong> :</p>
+<ul>
+  <li>si vous n'êtes pas sûr qu'il s'agisse d'un bouton de fièvre ;</li>
+  <li>si la poussée est plus sévère que d'habitude ;</li>
+  <li>si le bouton n'a pas cicatrisé après dix jours ;</li>
+  <li>si vous avez plus de six poussées par an.</li>
+</ul>
+<p>En cas de doute, contactez votre médecin traitant, à plus forte raison pour un nourrisson. D'après l'Assurance Maladie, un bouton de fièvre ne relève pas d'un appel d'urgence ; pour toute autre situation qui vous paraît urgente, appelez le <strong>15</strong> (Samu) ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Un bouton de fièvre est-il contagieux ?", "<p>Oui. Selon l'Assurance Maladie, la contagion dure des premiers signes annonciateurs (picotements, brûlure) jusqu'à la formation des croûtes. Le virus se transmet par contact direct avec la lésion ou par la salive.</p>"),
+        ("Peut-on embrasser un bébé quand on a un bouton de fièvre ?", "<p>Non. L'Assurance Maladie recommande d'éviter les baisers pendant une poussée, en particulier avec les jeunes enfants et les personnes dont les défenses immunitaires sont affaiblies. Lavez-vous aussi les mains avant de vous occuper d'un enfant.</p>"),
+        ("Faut-il percer un bouton de fièvre ?", "<p>Non. Il ne faut ni toucher, ni gratter les vésicules, ni arracher la croûte : cela expose à une surinfection et peut transporter le virus vers d'autres zones, notamment les yeux.</p>"),
+        ("Pourquoi le bouton de fièvre revient-il toujours au même endroit ?", "<p>Après la première infection, le virus reste à l'état latent dans un ganglion nerveux, explique l'Assurance Maladie. Lorsqu'il se réactive, il regagne la même zone de peau. Fièvre, soleil, froid, fatigue ou stress peuvent déclencher une poussée.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : que faire et quand consulter en cas d'herpès labial ou bouton de fièvre ? (20/06/2025)", "https://www.ameli.fr/assure/sante/themes/herpes-labial/que-faire-cas-faut-consulter"),
+        ("Assurance Maladie : reconnaître un herpès labial ou bouton de fièvre (20/06/2025)", "https://www.ameli.fr/assure/sante/themes/herpes-labial/reconnaitre-herpes-labial"),
+        ("Assurance Maladie : prévenir la survenue de l'herpès labial (20/06/2025)", "https://www.ameli.fr/assure/sante/themes/herpes-labial/prevention"),
+        ("Assurance Maladie : herpès de la lèvre, la consultation, le traitement et l'évolution (20/06/2025)", "https://www.ameli.fr/assure/sante/themes/herpes-labial/consultation-traitement-evolution"),
+        ("Vidal : comment réagir en cas de bouton de fièvre ? (mis à jour le 14/09/2023)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/bouton-fievre-herpes-labial/que-faire.html"),
+    ],
+},
+{
     "slug": "medicaments-et-soleil-quelles-precautions",
     "title": "Médicaments et soleil : quelles précautions prendre ?",
     "h1": "Médicaments et soleil : quelles précautions, et quand consulter ?",
