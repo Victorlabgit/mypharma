@@ -272,7 +272,8 @@
       para.forEach((x, i) => { const tp = trouverProduit(x); ajoute(estPartenaire(tp) ? tp : (partenairePour(x) || tp || generique(x.trim(), i))); });
       trouves.slice(0, 2).forEach(rx => rx.produits.forEach(ajoute));
       const duRayon = p => parQuestion.some(rx => rx.produits.some(q => q.nom === p.nom));
-      const tri = partenairesDabord(liste.filter(duRayon)).concat(partenairesDabord(liste.filter(p => !duRayon(p))));  // le rayon de la question d'abord liste.length = 0; tri.forEach(p => liste.push(p));
+      const tri = partenairesDabord(liste.filter(duRayon)).concat(partenairesDabord(liste.filter(p => !duRayon(p))));
+      liste.length = 0; tri.forEach(p => liste.push(p));
       if (!liste.length && RAYON_BASE) RAYON_BASE.produits.forEach(ajoute);
       const principal = trouves[0] || (para.length ? null : RAYON_BASE);
       if (liste.length) rr = { id: principal ? principal.id : 'ia', titre: principal ? principal.titre : 'conseillé pour vous', produits: liste };
