@@ -41,9 +41,11 @@ js = remplace(js, "function generique(nom, i) {", "function generique(nom, i) {\
 js = remplace(js, "async function vraisProduits(termes) {", "async function vraisProduits(termes) {\n    if (CFG.pro) return []; // Pro : pas de produits externes", "vraisProduits")
 js = remplace(js,
     "const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14) }) });\n      if (!res.ok) throw new Error(res.status);\n      const d = await res.json();",
-    "const d = CFG.demo ? await CFG.demo(x, HIST) : await (async () => {\n        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14), pharmacie: CFG.id || '' }) });\n        if (!res.ok) throw new Error(res.status); return res.json(); })();",
+    "const d = CFG.demo ? await CFG.demo(x, HIST) : await (async () => {\n        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: window.__proMessages(HIST.slice(-14)), pharmacie: CFG.id || '' }) });\n        if (!res.ok) throw new Error(res.status); return res.json(); })();",
     "appel API")
 js = remplace(js, "const direBonjour = () => { if (bonjourDit", "const direBonjour = () => { if (CFG.pro) return; // Pro : bonjour géré par pro.js (borne : après « Commencer » ; site : par le widget)\n    if (bonjourDit", "bonjour oral")
+js = remplace(js, "HIST.push({ role: 'assistant', content: r.message || '' }); rendu(r, x);",
+    "if (window.__proFiltre) r = window.__proFiltre(r, CFG);\n      HIST.push({ role: 'assistant', content: r.message || '' }); rendu(r, x);", "filtre marques et médicaments")
 i = js.find("  // ---------- pharmacies proches")
 if i < 0:
     sys.exit("[build_pro] repère « pharmacies proches » introuvable")

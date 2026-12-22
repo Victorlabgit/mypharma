@@ -31,6 +31,9 @@ Adaptations Pro (dans `pro/src/`) : produits du catalogue de la pharmacie au lie
 - `demo/site-pharmacie.html` : faux site de pharmacie avec le widget (pour les rendez-vous commerciaux).
 - `demo/borne.html` : la borne plein écran (redirige vers `officine/?mode=borne`).
 - `essayer/index.html` : la démo à essayer seul (pro.mypharmaia.com/essayer/, depuis le 17/12/2026). Le pharmacien tape le nom de sa pharmacie et sa ville ; l'aperçu charge `demo/site-pharmacie.html#nom=…&ville=…` qui transmet le nom à l'officine (`?p=demo`, toujours après le `#`, donc jamais envoyé à un serveur ni enregistré). Seule la pharmacie `demo` accepte ce nom. Produits : `pharmacies/demo.json`. Lien en tête des e-mails de prospection (`docs/prospection.md`).
+- `style.css` : styles communs à l'accueil et à /essayer (refonte du 22/12/2026, « l'heure bleue » : devanture au nom de la pharmacie). `partage.jpg` : image LinkedIn. `merci.html` : retour de Zoho Forms.
+- Formulaire de contact (`index.html`, objet `ZOHO`) : tant que `url` est vide, il ouvre la messagerie ; une fois l'adresse et les noms de champs Zoho Forms remplis, il envoie sans quitter la page.
+- `src/pro.js` commence par le garde-fou marques et médicaments : consigne ajoutée à la question + filtre des réponses (les alertes et phrases de prudence ne sont jamais coupées).
 - `index.html` : la page vitrine (pro.mypharmaia.com), avec la démo du site et la borne totem 22" verticale.
 
 `data-api="demo"` = réponses de démonstration hors ligne (aucun appel réseau) : pratique pour une démo

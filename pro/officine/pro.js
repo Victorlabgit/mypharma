@@ -1,3 +1,29 @@
+/* Garde-fou Pro : l'IA partagée avec le site grand public cite parfois des marques absentes du rayon ou un médicament.
+   1. __proMessages ajoute la consigne à la dernière question envoyée ; 2. __proFiltre retire ce qui passe quand même.
+   Les alertes (niveaux urgence et rouge) et les phrases de prudence (« évitez… ») ne sont jamais coupées. */
+(function () {
+  var CONSIGNE = " [Consigne de la pharmacie : ne cite aucune marque, aucun nom de produit et aucun médicament, même sans ordonnance. Parle seulement de types de soins ou de produits de parapharmacie. « produits » doit être une liste vide. Pour un médicament, renvoie vers l'équipe de la pharmacie. Garde les alertes habituelles.]";
+  window.__proMessages = function (ms) { return ms.map(function (m, i) { return i === ms.length - 1 && m.role === 'user' ? { role: 'user', content: m.content + CONSIGNE } : m; }); };
+  var plat = function (t) { return String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, ''); };
+  var MEDIC = /paracetamol|ibuprofene|aspirine|acetylsalicyl|doliprane|dafalgan|efferalgan|advil|nurofen|spedifen|codeine|cetirizine|loratadine|antihistaminique|pseudoephedrine|actifed|humex|dolirhume|rhinadvil|biafine|trolamine|cortisone|corticoide|hydrocortisone|diclofenac|voltaren|loperamide|imodium|smecta|diosmectite|racecadotril|gaviscon|omeprazole|spasfon|phloroglucinol|antibiotique|bepanthen|strepsils|flurbiprofene|homeopath|vasoconstricteur|aciclovir|chlorhexidine|dexpanthenol|cicatryl|daktarin|econazole|clotrimazole|donormyl|doxylamine|anti-?inflammatoire|antidouleur|antitussif/;
+  var PRUDENCE = /\b(evite|eviter|evitez|jamais|contre-indique|deconseille|sans avis|ne (prenez|donnez|melangez|depassez|utilisez|prends|donne)|n'(utilisez|appliquez|associez))/;
+  window.__proFiltre = function (r, cfg) {
+    if (!r || typeof r !== 'object') return r;
+    r.produits = [];
+    r.parapharmacie = (r.parapharmacie || []).filter(function (x) { return typeof x === 'string' && !MEDIC.test(plat(x)); });
+    if (r.niveau === 'urgence' || r.niveau === 'rouge') return r;
+    var permis = plat([cfg && cfg.nom, 'IA SAMU Covid France'].concat(((cfg && cfg.catalogue) || []).map(function (p) { return p.nom + ' ' + p.marque; })).join(' '));
+    // Mot à majuscule au milieu d'une phrase = nom propre, donc une marque, sauf s'il est dans le rayon de la pharmacie.
+    function etranger(ph) { var un = (ph.trim().match(/^[^A-Za-zÀ-ÿ]*([A-Za-zÀ-ÿ]+)/) || [])[1] || ''; if (/[a-zà-ÿ][A-Z]/.test(un) && permis.indexOf(plat(un)) < 0) return true; return ph.trim().replace(/^[^A-Za-zÀ-ÿ]*[A-Za-zÀ-ÿ'’-]+/, '').split(/[^A-Za-zÀ-ÿ0-9'’+-]+/).some(function (m) { m = m.replace(/^[a-zà-ÿ]{1,2}['’]/i, ''); return /^[A-ZÀ-Þ]/.test(m) && m.length > 1 && permis.indexOf(plat(m).replace(/\+$/, '')) < 0; }); }
+    function net(t) {
+      return (String(t || '').match(/[^.!?]+[.!?]*\s*/g) || []).filter(function (ph) { var q = plat(ph).replace(/’/g, "'"); return PRUDENCE.test(q) || !(MEDIC.test(q) || etranger(ph)); }).join('').trim();
+    }
+    var avant = r.message; r.message = net(r.message); r.conseil = net(r.conseil);
+    if (!r.message) r.message = avant ? "Pour cette question, demandez conseil à l'équipe de la pharmacie : elle vous orientera vers la solution adaptée." : '';
+    return r;
+  };
+})();
+
 /* Pro : chargé AVANT officine.js. Demande de réservation (site) ou liste (borne), veille de la borne,
    réponses de démonstration hors ligne. Copié tel quel dans pro/officine/ par build_pro.py. */
 (function () {

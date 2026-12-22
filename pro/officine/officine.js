@@ -277,9 +277,10 @@
     track('lea-question');
     try {
       const d = CFG.demo ? await CFG.demo(x, HIST) : await (async () => {
-        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: HIST.slice(-14), pharmacie: CFG.id || '' }) });
+        const res = await fetch(CFG.api, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ messages: window.__proMessages(HIST.slice(-14)), pharmacie: CFG.id || '' }) });
         if (!res.ok) throw new Error(res.status); return res.json(); })(); let r;
       try { r = lire(d.text); } catch (_) { r = { niveau: 'question', message: String(d.text || '').slice(0, 600) }; }
+      if (window.__proFiltre) r = window.__proFiltre(r, CFG);
       HIST.push({ role: 'assistant', content: r.message || '' }); rendu(r, x);
     } catch (_) {
       HIST.pop();
