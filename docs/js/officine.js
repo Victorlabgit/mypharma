@@ -266,7 +266,7 @@
     if (n !== 'rouge' && n !== 'urgence') {
       const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim()).slice(0, 4);
       const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
-      const parQuestion = rayonsPour(question), trouves = parQuestion.concat(rayonsPour(contexte).filter(x => !parQuestion.includes(x)));
+      const parQuestion = rayonsPour(question), trouves = parQuestion.length ? parQuestion : rayonsPour(contexte);  // la question du visiteur prime sur les mots de la réponse
       const liste = [], ajoute = p => { if (p && !liste.some(q => q.nom === p.nom)) liste.push(p); };
       ajoute(partenairePour(question));
       para.forEach((x, i) => { const tp = trouverProduit(x); ajoute(estPartenaire(tp) ? tp : (partenairePour(x) || tp || generique(x.trim(), i))); });
