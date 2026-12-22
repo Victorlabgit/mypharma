@@ -168,6 +168,7 @@
 .miel{position:absolute!important;left:-9999px;width:1px;height:1px;min-height:0}
 #envoi[aria-busy=true]{background:#ffe6a6;cursor:progress}
 .echec{padding:14px 16px;border-radius:10px;background:#fdeae6;color:#7c2415;font-weight:500}.echec a{color:inherit}
+.ouvert{padding:14px 16px;border-radius:10px;background:#dcf5e8;color:#0a4a35;font-weight:500}
 .recu:focus{outline:none}
 .recu__vitrine{position:relative;height:250px;background:linear-gradient(180deg,#fff0c4,#ffdc8a 62%,#e9b65b);overflow:hidden;box-shadow:inset 0 0 0 10px var(--boiserie)}
 .recu__vitrine img{position:absolute;left:50%;bottom:-34px;width:150px;height:auto;margin-left:-75px}
@@ -520,7 +521,8 @@
       <input class="miel" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true">
       <button class="btn btn--action plein" id="envoi">Réserver une démonstration</button>
       <p class="echec plein" id="echec" role="alert" hidden>L’envoi n’a pas abouti. Réessayez, ou <a id="secours" href="mailto:contact@mypharmaia.com">envoyez la demande par e-mail</a> : elle est déjà rédigée.</p>
-      <p class="petit plein">Vos coordonnées servent uniquement à vous répondre. Elles sont transmises à My Pharma IA par Zoho Forms. <a href="https://mypharmaia.com/confidentialite.html">Confidentialité</a></p>
+      <p class="ouvert plein" id="ouvert" role="status" hidden>La demande est prête dans votre messagerie : il reste à l’envoyer. Rien ne s’est ouvert ? Écrivez à contact@mypharmaia.com.</p>
+      <p class="petit plein"><span id="voie">Votre messagerie s’ouvre avec la demande déjà rédigée.</span> Vos coordonnées servent uniquement à vous répondre. <a href="https://mypharmaia.com/confidentialite.html">Confidentialité</a></p>
     </form>
     <div class="recu" id="recu" tabindex="-1" hidden>
       <div class="recu__vitrine" aria-hidden="true"><b id="recu-enseigne"></b><img src="officine/avatar.svg" alt=""></div>
@@ -624,7 +626,8 @@ if ('IntersectionObserver' in window) (function () {
   groupe('scen', function (d) { sc = S[d.s]; }); groupe('abo', function (d) { abo = +d.p; });
   $('sim').addEventListener('input', calc); calc();
 })();
-/* Formulaire : envoyé à Zoho Forms dans un cadre invisible. Zoho renvoie vers /merci.html, sur notre domaine :
+/* Tant que ZOHO.url est vide, le formulaire ouvre la messagerie (mailto).
+   Formulaire : envoyé à Zoho Forms dans un cadre invisible. Zoho renvoie vers /merci.html, sur notre domaine :
    c'est ce retour, et lui seul, qui affiche « Demande envoyée ». Sans retour en 15 s : message d'échec et e-mail de secours. */
 (function () {
   var ZOHO = { url: '', profil: '', nom: '', structure: '', email: '', tel: '', taille: '' };
@@ -661,7 +664,7 @@ if ('IntersectionObserver' in window) (function () {
     var faux = oblig.filter(function (c) { return !bon(c); }); if (faux.length) { faux[0].focus(); return; }
     if (f.site_web.value) return; // piège à robots
     var d = donnees(); $('echec').hidden = true;
-    if (!ZOHO.url) { echec(d); return; }
+    if (!ZOHO.url) { location.href = mail(d); $('ouvert').hidden = false; if (window.gaEvent) gaEvent('demande_demo'); return; }
     btn.setAttribute('aria-busy', 'true'); btn.textContent = 'Envoi en cours…';
     var cadre = document.createElement('iframe'), z = document.createElement('form');
     cadre.name = 'zoho' + Date.now(); cadre.hidden = true; cadre.title = 'Envoi du formulaire';
@@ -672,6 +675,7 @@ if ('IntersectionObserver' in window) (function () {
     document.body.appendChild(cadre); document.body.appendChild(z); z.submit(); z.remove();
     minuteur = setTimeout(function () { cadre.remove(); echec(d); }, 15000);
   });
+  if (ZOHO.url) $('voie').textContent = 'Votre demande est transmise à My Pharma IA par Zoho Forms.';
   maj();
 })();
 </script>
