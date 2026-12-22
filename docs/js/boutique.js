@@ -33,6 +33,29 @@
     lance();
   });
 
+  // ---------- Journal : filtre par thème
+  document.querySelectorAll('[data-filtre-cartes]').forEach(function (barre) {
+    var cartes = barre.parentNode.querySelectorAll('.cartes .carte');
+    barre.addEventListener('click', function (e) {
+      var b = e.target.closest('.filtre'); if (!b) return;
+      barre.querySelectorAll('.filtre').forEach(function (x) { x.classList.toggle('actif', x === b); });
+      cartes.forEach(function (c) { c.hidden = !!b.dataset.cat && c.dataset.cat !== b.dataset.cat; });
+    });
+  });
+
+  // ---------- sommaire : partie en cours de lecture
+  var liens = document.querySelectorAll('.cote ol a');
+  if (liens.length && window.IntersectionObserver) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) liens.forEach(function (a) { a.classList.toggle('ici', a.hash === '#' + e.target.id); }); });
+    }, { rootMargin: '-15% 0px -70% 0px' });
+    liens.forEach(function (a) { var h = document.getElementById(a.hash.slice(1)); if (h) io.observe(h); });
+  }
+
+  // ---------- menu mobile : se ferme après un choix ou un appui à côté
+  var menu = document.querySelector('.menu');
+  if (menu) document.addEventListener('click', function (e) { if (menu.open && (!menu.contains(e.target) || e.target.closest('.menu__pan a'))) menu.open = false; });
+
   // ---------- boutique : univers + recherche
   var grille = document.querySelector('.boutique .grille-prod');
   if (!grille) return;
@@ -41,16 +64,21 @@
   var nb = document.getElementById('nb');
   var vide = document.querySelector('.boutique__vide');
   var filtres = document.querySelectorAll('.filtre');
-  var univ = '';
+  var univ = '', PAS = 25, limite = PAS;
+  var plus = document.createElement('button');
+  plus.type = 'button'; plus.className = 'btn plus'; grille.after(plus);
+  plus.addEventListener('click', function () { limite += PAS; applique(true); });
   function sansAccents(s) { return s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, ''); }
-  function applique() {
+  function applique(garde) {
+    if (garde !== true) limite = PAS;
     var mots = sansAccents(champ.value.trim()).split(/\s+/).filter(Boolean);
     var n = 0;
     cartes.forEach(function (c) {
       var ok = (!univ || c.dataset.u === univ) && mots.every(function (m) { return c.dataset.s.indexOf(m) !== -1; });
-      c.hidden = !ok; if (ok) n++;
+      if (ok) n++; c.hidden = !ok || n > limite;
     });
     nb.textContent = n; vide.hidden = n > 0;
+    plus.hidden = n <= limite; plus.textContent = 'Afficher ' + Math.min(PAS, n - limite) + ' produits de plus';
   }
   filtres.forEach(function (b) {
     b.addEventListener('click', function () {
@@ -61,6 +89,7 @@
     });
   });
   champ.addEventListener('input', applique);
+  applique();
   var h = location.hash.slice(1);
   if (h) filtres.forEach(function (b) { if (b.dataset.u === h) b.click(); });
 })();

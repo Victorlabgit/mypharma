@@ -36,6 +36,37 @@
     }
   });
 
+  // ---------- croix à LED, comme l'enseigne d'une pharmacie : ondes, battement de cœur, « 24h »
+  (function () {
+    const c = $('enseigne'); if (!c || !c.getContext) return;
+    const g = c.getContext('2d'), N = 19, P = c.width / N;
+    const dedans = (x, y) => (x > 5 && x < 13) || (y > 5 && y < 13);
+    const CHIFFRES = { 2: '111001111100111', 4: '101101111001001', h: '100100111101101' };
+    const texte = new Set();
+    ['2', '4', 'h'].forEach((k, n) => { for (let i = 0; i < 15; i++) if (CHIFFRES[k][i] === '1') texte.add((4 + n * 4 + i % 3) + ',' + (7 + Math.floor(i / 3))); });
+    const POULS = [9, 9, 9, 9, 9, 8, 9, 9, 6, 3, 12, 15, 9, 9, 8, 9, 9, 9, 9];
+    const lum = (x, y, t) => {
+      const cycle = t % 9;
+      if (cycle < 4) { const d = Math.max(Math.abs(x - 9), Math.abs(y - 9)); return .25 + .75 * Math.max(0, Math.cos((d - t * 5) * .75)); }
+      if (cycle < 6.5) { const tete = (cycle - 4) / 2.5 * 24, y0 = POULS[x], y1 = POULS[Math.min(18, x + 1)];
+        return x < tete && y >= Math.min(y0, y1) && y <= Math.max(y0, y1) ? 1 : .14; }
+      return texte.has(x + ',' + y) ? 1 : .14;
+    };
+    const dessine = t => {
+      g.clearRect(0, 0, c.width, c.height);
+      for (let y = 0; y < N; y++) for (let x = 0; x < N; x++) if (dedans(x, y)) {
+        const l = lum(x, y, t);
+        g.fillStyle = '#0b3b2a'; g.fillRect(x * P, y * P, P + .5, P + .5);
+        g.fillStyle = `rgba(${Math.round(31 + 120 * Math.max(0, l - .8))},${Math.round(150 + 90 * l)},122,${l})`;
+        g.beginPath(); g.arc((x + .5) * P, (y + .5) * P, P * .38, 0, 7); g.fill();
+      }
+    };
+    if (matchMedia('(prefers-reduced-motion: reduce)').matches) { dessine(8); return; }
+    let visible = true;
+    if (window.IntersectionObserver) new IntersectionObserver(e => { visible = e[0].isIntersecting; }).observe(c);
+    dessine(0); setInterval(() => { if (visible && !document.hidden) dessine(performance.now() / 1000); }, 70);
+  })();
+
   // ---------- pharmacienne : clignement, bouche
   const yeux = $('yeux'), bouche = $('bouche');
   setInterval(() => { yeux.classList.add('cligne'); setTimeout(() => yeux.classList.remove('cligne'), 130); }, 4300);
@@ -118,10 +149,12 @@
     return `<div class="scene3d"><div><div class="objet3d" style="width:${w}px;height:${h}px">${html}</div><div class="ombre"></div></div></div>`;
   }
   // Rayons classés par pertinence (mots-clés trouvés dans la question, la réponse et l'historique récent)
+  // Un mot-clé doit commencer un mot : « uv » ne doit pas être trouvé dans « souvent ».
+  const contient = (t, m) => new RegExp('(^|[^a-z])' + m.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).test(t);
   function rayonsPour(texte) {
     const t = ' ' + norm(texte) + ' ';
     return (CFG.rayons || []).filter(r => !r.fallback)
-      .map(r => ({ r, s: r.mots.reduce((a, m) => a + (t.includes(m) ? 1 : 0), 0) }))
+      .map(r => ({ r, s: r.mots.reduce((a, m) => a + (contient(t, m) ? 1 : 0), 0) }))
       .filter(x => x.s > 0).sort((a, b) => b.s - a.s).map(x => x.r);
   }
   const choisirRayon = texte => rayonsPour(texte)[0] || null;
@@ -151,7 +184,7 @@
   const PARTENAIRES = TOUS.filter(p => estPartenaire(p) && (p.mots || []).length);
   function partenairePour(texte) {
     const t = ' ' + norm(texte) + ' '; let best = null, lg = 0;
-    PARTENAIRES.forEach(p => p.mots.forEach(m => { if (t.includes(m) && m.length > lg) { best = p; lg = m.length; } }));
+    PARTENAIRES.forEach(p => p.mots.forEach(m => { if (contient(t, m) && m.length > lg) { best = p; lg = m.length; } }));
     return best;
   }
   const partenairesDabord = l => l.filter(estPartenaire).concat(l.filter(p => !estPartenaire(p)));
@@ -233,7 +266,7 @@
     if (n !== 'rouge' && n !== 'urgence') {
       const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim()).slice(0, 4);
       const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
-      const trouves = rayonsPour(contexte);
+      const parQuestion = rayonsPour(question), trouves = parQuestion.concat(rayonsPour(contexte).filter(x => !parQuestion.includes(x)));
       const liste = [], ajoute = p => { if (p && !liste.some(q => q.nom === p.nom)) liste.push(p); };
       ajoute(partenairePour(question));
       para.forEach((x, i) => { const tp = trouverProduit(x); ajoute(estPartenaire(tp) ? tp : (partenairePour(x) || tp || generique(x.trim(), i))); });
@@ -269,7 +302,7 @@
   async function repondre(x) {
     x = String(x || '').trim(); if (!x || occupe) return;
     occupe = true; aParle = true; taire(); if (window.__pauseEcoute) window.__pauseEcoute(); fermerRayon();
-    $('vous').textContent = '« ' + x + ' »'; HIST.push({ role: 'user', content: x });
+    scene.classList.add('en-conversation'); $('vous').textContent = '« ' + x + ' »'; HIST.push({ role: 'user', content: x });
     montrer('<span class="points"><span></span><span></span><span></span></span> <span style="font-size:14px;color:#6d7a72">Je réfléchis…</span>');
     track('lea-question');
     try {
@@ -354,7 +387,7 @@
 
   // ---------- nouvelle visite
   const accueil = () => montrer(esc(ACCUEIL) + "<div class='disc'>Je suis une intelligence artificielle : je ne pose pas de diagnostic et ne remplace pas un professionnel de santé.</div>");
-  $('reset').addEventListener('click', () => { taire(); HIST = []; $('vous').textContent = ''; fermerRayon(); accueil(); });
+  $('reset').addEventListener('click', () => { taire(); HIST = []; scene.classList.remove('en-conversation'); $('vous').textContent = ''; fermerRayon(); accueil(); });
   // Bonjour à l'oral : tout de suite si le navigateur l'autorise, sinon au premier geste du visiteur
   let bonjourDit = false;
   const direBonjour = () => { if (bonjourDit || HIST.length || !son) return; bonjourDit = true; dire(ACCUEIL); };

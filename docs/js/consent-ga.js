@@ -66,7 +66,7 @@
     if (bar) return;
     bar = document.createElement("div");
     bar.setAttribute("role", "region"); bar.setAttribute("aria-label", "Cookies");
-    bar.style.cssText = "position:fixed;" + "left:16px;" + (document.body.classList.contains("accueil") && innerWidth > 900 ? "bottom:180px;width:300px;" : "bottom:16px;") + "z-index:2147483000;max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;" +
+    bar.style.cssText = "position:fixed;" + "left:16px;" + (document.body.classList.contains("accueil") && innerWidth > 900 ? "bottom:16px;width:300px;" : "bottom:16px;") + "z-index:2147483000;max-width:min(360px,calc(100vw - 32px));box-sizing:border-box;" +
       "background:" + K.bg + ";color:" + K.fg + ";font-family:" + K.font + ";font-size:" + K.size + ";line-height:1.45;font-weight:400;" +
       "border:1px solid " + K.border + ";border-radius:" + K.radius + ";box-shadow:" + K.shadow + ";padding:12px 14px;text-align:left";
     var p = document.createElement("div"); p.textContent = T.msg + " ";
@@ -103,5 +103,13 @@
 
   var c = read();
   if (c === "granted") load();
-  else if (c !== "denied") { if (document.body) show(); else document.addEventListener("DOMContentLoaded", show); }
+  else if (c !== "denied") {
+    // Accueil sur petit écran : la barre couvrirait le champ de question, elle attend donc le défilement (rien n'est mesuré d'ici là).
+    var ouvre = function () {
+      if (!document.body.classList.contains("accueil") || innerWidth >= 1270) return show();
+      var f = function () { if (scrollY > innerHeight * .6) { removeEventListener("scroll", f); if (read() === null) show(); } };
+      addEventListener("scroll", f, { passive: true });
+    };
+    if (document.body) ouvre(); else document.addEventListener("DOMContentLoaded", ouvre);
+  }
 })();

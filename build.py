@@ -29,6 +29,7 @@ from blog import POSTS
 from catalogue import RAYONS
 from rayons_pages import PAGES_RAYON
 import bons_usages as BU
+import photos as PH
 from boutique import UNIVERS, UNIV_OF, UNIV_T, promos_actives, produits, rayon_pour_texte, norm
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -50,6 +51,7 @@ UMAMI_SRC = "https://cloud.umami.is/script.js"
 # (https://xxxx.sibforms.com/serve/...). Vide = bloc newsletter masqué.
 NEWSLETTER_BREVO_URL = "https://52070db1.sibforms.com/serve/MUIFAPD0TFGW_zB1qDGP_Q4uM0TPQgP7km8R3u5B2upmAPak1chwDxDhrxClxSxhwjWIcJE7Xi_kPJpHh8KD72cjjtGlzb24vaamado6vwpcKh7PL0fKS0g4bEtRMOf0BV41LB44lPFZWH62sLukqeLfUUQ1PAac84f0wMXRrmH7dAthJ4zV9-vEVmfk76AiXx3ho9EOxPKrcOf7Eg=="
 NEWSLETTER_NAME = "La Lettre de My Pharma IA"
+NEWSLETTER_ACTIVE = False                    # la Lettre n'est pas envoyée (0 abonné) : bloc d'inscription masqué ; True = le réafficher
 
 SOCIAL = {"instagram": "https://www.instagram.com/mypharmaia/", "facebook": "https://www.facebook.com/profile.php?id=61597195102167", "linkedin": "https://www.linkedin.com/company/mypharmaia/"}
 
@@ -297,7 +299,7 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 <link rel="icon" href="{u('/favicon.ico')}" sizes="48x48">
 <link rel="icon" type="image/svg+xml" href="{u('/favicon.svg')}">
 <link rel="apple-touch-icon" href="{u('/apple-touch-icon.png')}">
-<meta name="theme-color" content="#f6f1e8">
+<meta name="theme-color" content="#083d2c">
 <meta property="og:site_name" content="{esc(BRAND)}">
 <meta property="og:title" content="{esc(title)}">
 <meta property="og:description" content="{esc(description)}">
@@ -308,22 +310,26 @@ def head(title, description, path, jsonld=(), og_type="website", image="/img/og/
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Gabarito:wght@500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="{u('/css/style.css')}?v={file_version('css/style.css')}">{extra}{lds}{umami}
-<script defer src="{u('/js/consent-ga.js')}" data-ga="G-02GC0KRJZ6" data-lang="fr" data-bg="#f6f1e8" data-fg="#22332c" data-border="#e2d9c8" data-shadow="0 10px 30px rgba(22,72,47,.12)" data-radius="18px" data-font="Inter,system-ui,sans-serif" data-btn-radius="40px" data-yes-bg="#1f5c44" data-yes-fg="#ffffff" data-no-fg="#1f5c44" data-no-border="#1f5c44" data-link="#1f5c44" data-privacy="{u('/confidentialite.html')}"></script>
+<script defer src="{u('/js/consent-ga.js')}" data-ga="G-02GC0KRJZ6" data-lang="fr" data-bg="#ffffff" data-fg="#0d2a1f" data-border="#d5e3db" data-shadow="0 10px 30px rgba(8,61,44,.16)" data-radius="12px" data-font="Figtree,system-ui,sans-serif" data-btn-radius="8px" data-yes-bg="#0e5a41" data-yes-fg="#ffffff" data-no-fg="#0e5a41" data-no-border="#0e5a41" data-link="#0e5a41" data-privacy="{u('/confidentialite.html')}"></script>
 </head>
 <body class="{body_cls}">
 """
 
 
 def header(over=False, promo=True):
-    links = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV)
+    links = "".join(f'<a href="{u(p)}">{t}</a>' for p, t in NAV[1:])
+    cta = (f'<a class="btn btn--parler" href="{u("/#lea")}" data-umami-event="lea-click" data-umami-event-place="entete" '
+           f'aria-label="Parler à la pharmacienne">Parler<span> à la pharmacienne</span></a>') if not over else ""
     return (promo_barre() if promo else "") + f"""<div class="bandeau-ok" role="status" hidden>C'est confirmé : vous êtes inscrit(e) à {NEWSLETTER_NAME}. À très vite !</div>
 <header class="entete{' entete--over' if over else ''}">
   <div class="wrap entete__in">
     <a class="logo" href="{u('/')}">{CROSS}<span>{esc(BRAND)}</span></a>
     <nav class="nav-haut" aria-label="Navigation principale">{links}</nav>
-    {social_icons("reseaux")}
+    {cta}
+    <details class="menu"><summary aria-label="Ouvrir le menu"><i></i><i></i></summary>
+      <nav class="menu__pan" aria-label="Menu"><a href="{u('/#lea')}">{NAV[0][1]}</a>{links}<p>Urgence : <a href="tel:15">15</a> ou <a href="tel:112">112</a></p></nav></details>
   </div>
 </header>
 """
@@ -337,7 +343,7 @@ def newsletter_block(place):
     Champ « email_address_check » = piège à robots exigé par Brevo (doit rester vide).
     Après le clic dans l'e-mail de confirmation, Brevo redirige vers /?subscribed=1 (bandeau).
     """
-    if not NEWSLETTER_BREVO_URL:
+    if not NEWSLETTER_BREVO_URL or not NEWSLETTER_ACTIVE:
         return ""
     return f"""
 <section class="newsletter" aria-labelledby="nl-{place}">
@@ -431,27 +437,64 @@ def cta_lea(place):
 </aside>"""
 
 
-def bandeau(h1, crumbs, kicker="", meta=""):
+def bandeau(h1, crumbs, kicker="", meta="", photo=""):
     fil = " › ".join(f'<a href="{u(p)}">{esc(t)}</a>' if p else esc(t) for t, p in crumbs)
     k = f'<p class="kicker">{esc(kicker)}</p>' if kicker else ""
+    img = (f'<img class="bandeau-page__img" src="{PH.url(photo, 1000, 700)}" srcset="{PH.url(photo, 600, 420)} 600w, {PH.url(photo, 1000, 700)} 1000w" '
+           f'sizes="(max-width:860px) 92vw, 440px" alt="" width="500" height="350" fetchpriority="high">') if photo else ""
     m = f'<p class="bandeau-page__meta">{meta}</p>' if meta else ""
     return f"""
-<section class="bandeau-page">
+<section class="bandeau-page{' bandeau-page--photo' if photo else ''}">
   <div class="wrap">
-    <nav class="fil" aria-label="Fil d'Ariane">{fil}</nav>
-    {k}<h1>{h1}</h1>{m}
+    <div class="bandeau-page__txt"><nav class="fil" aria-label="Fil d'Ariane">{fil}</nav>
+    {k}<h1>{typo(h1)}</h1>{m}</div>{img}
   </div>
 </section>"""
 
 
-def carte_post(p, tag="h3"):
-    return (f'<a class="carte" href="{u("/journal/" + p["slug"] + ".html")}"><span class="carte__cat">{esc(p["category"])}</span>'
-            f'<{tag}>{esc(p["h1"])}</{tag}><p>{esc(p["description"])}</p><span class="carte__date">{fr_date(p["date"])}</span></a>')
+def typo(s):
+    """Espaces insécables avant ? ! : ; (évite un « ? » seul en début de ligne)."""
+    return re.sub(r" ([?!:;])", "\u00a0\\1", s)
+
+
+def vignette(d, w=640, h=420):
+    return f'<img class="carte__img" src="{PH.url(PH.article(d), w, h)}" alt="" loading="lazy" width="{w // 2}" height="{h // 2}">'
+
+
+def carte_post(p, tag="h3", grande=False):
+    return (f'<a class="carte{" carte--une" if grande else ""}" data-cat="{esc(p["category"])}" href="{u("/journal/" + p["slug"] + ".html")}">{vignette(p, *((1100, 760) if grande else (640, 420)))}'
+            f'<span class="carte__txt"><span class="carte__cat">{esc(p["category"])}</span><{tag}>{typo(esc(p["h1"]))}</{tag}><span class="carte__desc">{esc(p["description"])}</span>'
+            f'<span class="carte__date">{fr_date(p["date"])}, {p["read"]} min de lecture</span></span></a>')
 
 
 def carte_guide(g, tag="h3"):
-    return (f'<a class="carte carte--guide" href="{u("/guides/" + g["slug"] + ".html")}"><span class="carte__cat">Guide comparatif</span>'
-            f'<{tag}>{esc(g["h1"])}</{tag}><p>{esc(g["description"])}</p></a>')
+    return (f'<a class="carte carte--guide" href="{u("/guides/" + g["slug"] + ".html")}">{vignette(g)}'
+            f'<span class="carte__txt"><{tag}>{typo(esc(g["h1"]))}</{tag}><span class="carte__desc">{esc(g["description"])}</span>'
+            f'<span class="carte__date">{len(g["options"])} options comparées, {g["read"]} min de lecture</span></span></a>')
+
+
+def sommaire(contenu):
+    """Pose un id sur chaque <h2> du texte et renvoie (contenu, liens du sommaire)."""
+    liens, vus = [], set()
+
+    def pose(m):
+        titre = re.sub(r"<[^>]+>", "", m.group(2)).strip()
+        ident = re.sub(r"[^a-z0-9]+", "-", norm(html.unescape(titre))).strip("-")[:60] or "partie"
+        while ident in vus:
+            ident += "-2"
+        vus.add(ident)
+        liens.append((ident, titre))
+        return f'<h2 id="{ident}"{m.group(1)}>{m.group(2)}</h2>'
+    contenu = re.sub(r"<h2()>(.*?)</h2>", pose, contenu, flags=re.S)
+    return contenu, liens
+
+
+def cote(liens, place):
+    """Colonne de droite des articles et guides : sommaire + question à la pharmacienne."""
+    som = "".join(f'<li><a href="#{i}">{t}</a></li>' for i, t in liens)
+    return f"""<aside class="cote"><nav aria-label="Dans cette page"><p class="cote__titre">Dans cette page</p><ol>{som}</ol></nav>
+  <div class="cote__lea">{CROSS}<p><strong>Votre cas est différent ?</strong> Décrivez-le à la pharmacienne virtuelle (IA), gratuitement.</p>
+  <a class="btn" href="{u('/#lea')}" data-umami-event="lea-click" data-umami-event-place="{place}">Parler à la pharmacienne</a></div></aside>"""
 
 
 # ---------------------------------------------------------------- bannières et boutique (boutique.py)
@@ -499,7 +542,7 @@ def carrousel(place, compact=False):
         return ""
     slides = "".join(f"""
 <a class="banniere__slide{' actif' if i == 0 else ''}" {promo_attrs(p, place)} style="--c1:{p['c1']};--c2:{p['c2']}">
-  <span class="banniere__txt"><span class="banniere__kicker">La sélection du moment</span><strong>{esc(p['titre'])}</strong><span>{esc(p['texte'])}</span><span class="banniere__cta">{esc(p['cta'])}{' sur Amazon' if LINKS[promo_key(p)].get('marchand') == 'Amazon' else ''} ›</span></span>
+  <span class="banniere__txt"><strong>{esc(p['titre'])}</strong><span>{esc(p['texte'])}</span><span class="banniere__cta">{esc(p['cta'])}{' sur Amazon' if LINKS[promo_key(p)].get('marchand') == 'Amazon' else ''} ›</span></span>
   <span class="banniere__img">{promo_visuel(p, 640, 480)}</span>
 </a>""" for i, p in enumerate(ps))
     dots = "".join(f'<button type="button" class="banniere__dot{" actif" if i == 0 else ""}" aria-label="Bannière {i + 1}"></button>' for i in range(len(ps))) if len(ps) > 1 else ""
@@ -509,6 +552,8 @@ def carrousel(place, compact=False):
 
 
 def visuel(p, w=360):
+    if not p.get("photo"):
+        p = {**p, "photo": PH.produit(p["nom"])}
     if p.get("photo"):
         return f'<img src="{esc(p["photo"])}?w={w}&h={w}&fit=crop&crop=entropy&q=70&auto=format" alt="{esc(p["nom"])} (photo d\'illustration)" loading="lazy" width="{w // 2}" height="{w // 2}">'
     return (f'<span class="pack pack--{esc(p["forme"] or "boite")}" style="--c1:{p["c1"] or "#1f5c44"};--c2:{p["c2"] or "#e9f4f0"}">'
@@ -520,9 +565,9 @@ def carte_produit(p, place):
     m = l.get("marchand", "le site marchand")
     cherche = norm(" ".join([p["nom"], p["pour"], UNIV_T.get(p["univ"], "")] + [RAY_T.get(r, "") for r in p["rayons"]]))
     return (f'<a class="fiche" data-u="{p["univ"]}" data-s="{esc(cherche)}" href="{esc(link_url(l))}" {rel_attrs(p["lien"])} data-umami-event-place="{esc(place)}">'
-            f'<span class="fiche__img">{visuel(p)}</span><span class="fiche__cat">{esc(UNIV_T.get(p["univ"], ""))}</span>'
-            f'<strong class="fiche__nom">{esc(p["nom"])}</strong><span class="fiche__pour">{esc(p["pour"])}</span>'
-            f'<span class="fiche__btn">Voir les prix sur {esc(m)}</span></a>')
+            f'<span class="fiche__img">{visuel(p)}</span><span class="fiche__txt"><strong class="fiche__nom">{esc(p["nom"])}</strong>'
+            f'<span class="fiche__pour">{esc(p["pour"])}</span></span>'
+            f'<span class="fiche__btn">Voir les prix<small>sur {esc(m)}</small></span></a>')
 
 
 def grille(prods, place):
@@ -540,12 +585,12 @@ def selection(rid, n=4, place="selection"):
     return a[:n]
 
 
-def vitrine_article(texte, place):
-    rid = rayon_pour_texte(texte)
+def vitrine_article(titre, texte, place):
+    rid = rayon_pour_texte(texte, titre)
     prods = selection(rid, 4)
     return f"""
 <section class="vitrine">
-  <div class="vitrine__tete"><h2>La sélection du rayon : {esc(RAY_T.get(rid, ''))}</h2>{PUB}</div>
+  <div class="vitrine__tete"><h2 class="sans-sommaire">Au rayon : {esc(RAY_T.get(rid, ''))}</h2>{PUB}</div>
   {grille(prods, place)}
   <p class="petit">Parapharmacie uniquement, jamais de médicament. Photos d'illustration. <a href="{u('/rayon/')}">Tout le rayon →</a></p>
 </section>"""
@@ -563,15 +608,19 @@ def affiche_scene():
 
 
 def vitrine_accueil():
-    tous = produits()
-    choix = [p for p in tous if p["univ"] == "hiver"][:4] + [p for p in tous if p["univ"] == "soins"][:2] + [p for p in tous if p["univ"] == "bebe"][:2]
+    tous = [p for p in produits() if p["photo"] or PH.produit(p["nom"])]
+    choix = [p for p in tous if p["univ"] == "hiver"][:4] + [p for p in tous if p["univ"] == "soins"][:2] + [p for p in tous if p["univ"] == "corps"][:2] + [p for p in tous if p["univ"] == "bebe"][:2]
+    besoins = "".join(f'<a class="besoin" href="{u("/rayon/")}#{uid}"><img src="{PH.url(PH.UNIVERS[uid], 480, 480)}" alt="" loading="lazy" width="240" height="240"><strong>{esc(t)}</strong></a>'
+                      for uid, t, _ in UNIVERS)
     return f"""
 <section class="section vitrine-accueil" id="vitrine">
   <div class="wrap">
-    {carrousel("accueil")}
-    <div class="vitrine__tete"><h2>Le rayon de saison</h2><a class="lien-fleche" href="{u('/rayon/')}">Tout le rayon ({len(tous)} produits) →</a></div>
+    <div class="vitrine__tete"><h2>Le rayon de saison</h2><a class="lien-fleche" href="{u('/rayon/')}">Voir les {len(produits())} produits</a></div>
     {grille(choix, "accueil")}
-    <p class="petit">Parapharmacie uniquement, jamais de médicament. Contient des liens affiliés (<a href="{u('/liens-affilies.html')}">disclosure</a>). Photos d'illustration.</p>
+    <p class="petit">Parapharmacie uniquement, jamais de médicament. Contient des liens affiliés (<a href="{u('/liens-affilies.html')}">en savoir plus</a>). Photos d'illustration.</p>
+    {carrousel("accueil")}
+    <h2>Chercher par besoin</h2>
+    <div class="besoins">{besoins}</div>
   </div>
 </section>"""
 
@@ -583,7 +632,7 @@ def rayon_json():
         prods = []
         for p in r["produits"]:
             l = LINKS.get(p["lien"]) or {"amazon": p["lien"].removeprefix("Amazon "), "marchand": "Amazon"}
-            prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")}, "photo": p.get("photo", ""),
+            prods.append({**{k: p[k] for k in ("nom", "pour", "forme", "c1", "c2")}, "photo": p.get("photo") or PH.produit(p["nom"]),
                           "url": link_url(l), "aff": is_aff(l), "key": p["lien"],
                           "marchand": l.get("marchand", "le site marchand"), "mots": p.get("mots", [])})
         data.append({"id": r["id"], "titre": r["titre"], "mots": r["mots"], "fallback": bool(r.get("fallback")), "produits": prods})
@@ -634,16 +683,16 @@ def build_home():
     chips = ["J'ai le nez bouché", "Mal de gorge depuis hier", "Peau très sèche", "Coup de soleil", "Bébé a les fesses rouges", "Je dors mal"]
     chips_html = "".join(f'<button type="button" class="puce" data-q="{esc(c)}">{esc(c)}</button>' for c in chips)
     guides = "".join(carte_guide(g) for g in GUIDES[:3])
-    posts = "".join(carte_post(p) for p in POSTS[:6])
+    posts = "".join(carte_post(p, grande=i == 0) for i, p in enumerate(POSTS[:5]))
     contenu = ""
     if guides or posts:
         contenu = f"""
-<section class="section" id="conseils">
+<section class="section conseils" id="conseils">
   <div class="wrap">
-    <p class="kicker">Lire avant de passer à la pharmacie</p>
-    <h2>Guides et Journal</h2>
-    <div class="cartes">{guides}{posts}</div>
-    <p class="centre"><a class="lien-fleche" href="{u('/rayon/')}">Les 30 rayons conseil →</a> <a class="lien-fleche" href="{u('/journal/')}">Tout le Journal →</a> <a class="lien-fleche" href="{u('/guides/')}">Tous les guides →</a></p>
+    <div class="vitrine__tete"><h2>Le Journal</h2><a class="lien-fleche" href="{u('/journal/')}">Tous les articles</a></div>
+    <div class="cartes cartes--journal">{posts}</div>
+    <div class="vitrine__tete"><h2>Bien choisir : les guides</h2><a class="lien-fleche" href="{u('/guides/')}">Tous les guides</a></div>
+    <div class="cartes">{guides}</div>
   </div>
 </section>"""
     faq = [
@@ -658,10 +707,12 @@ def build_home():
 <section id="lea" class="officine" aria-label="L'officine virtuelle">
   <div class="officine__mur">
     <div class="etageres" aria-hidden="true"><div class="meuble" id="m1"></div><div class="meuble" id="m2"></div></div>
-    <div class="neon" aria-hidden="true">{CROSS}</div>
+    <canvas class="enseigne" id="enseigne" width="260" height="260" aria-hidden="true"></canvas>
     <div class="faisceau" aria-hidden="true"></div>
   </div>
   <div class="lea-wrap">{LEA_SVG}</div>
+  <div class="accroche"><h1>Une question santé&nbsp;? Demandez à la pharmacienne.</h1>
+    <p>Une IA vous répond tout de suite, à l'écrit ou à la voix. Gratuit, sans inscription.</p></div>
   {affiche_scene()}
   <button type="button" class="son" id="son" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z" fill="currentColor"/><path class="ondes" d="M16 8.5a5 5 0 010 7M18.5 6a8.5 8.5 0 010 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="barre" d="M16 9l5 6M21 9l-5 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><span>Voix activée</span></button>
   <div class="comptoir" aria-hidden="true"><div class="comptoir__plateau"></div></div>
@@ -671,8 +722,8 @@ def build_home():
 
   <section id="rayon" class="rayon" aria-label="Le rayon conseil" hidden>
     <div class="rayon__tete">
-      <p class="rayon__titre">Le rayon conseil · <span id="rayon-nom"></span></p>
-      <p class="rayon__aff">Contient des liens affiliés · <a href="{u('/liens-affilies.html')}">Disclosure</a></p>
+      <p class="rayon__titre">Le rayon conseil : <span id="rayon-nom"></span></p>
+      <p class="rayon__aff">Liens affiliés · <a href="{u('/liens-affilies.html')}">En savoir plus</a></p>
       <button type="button" class="rayon__fermer" aria-label="Fermer le rayon">✕</button>
     </div>
     <div class="rayon__planche"><div class="rayon__produits" id="rayon-produits"></div><div class="rayon__verre"></div></div>
@@ -713,23 +764,40 @@ def build_home():
   <p class="petit">Contient des liens affiliés (<a href="{u('/liens-affilies.html')}">disclosure</a>). Les médicaments ne sont jamais proposés en ligne ici.</p>
 </aside>
 
+<section class="preuves" aria-label="Nos engagements"><div class="wrap">
+  <p><strong>Gratuite</strong>Sans compte, 24 h/24</p>
+  <p><strong>Sources officielles</strong>ameli, ANSM, HAS, Vidal</p>
+  <p><strong>Zéro médicament vendu</strong>Seulement de la parapharmacie</p>
+  <p><strong>Prudente</strong>Elle dit quand consulter</p>
+</div></section>
 {vitrine_accueil()}
 <section class="section comment" id="comment">
-  <div class="wrap">
-    <p class="kicker">Comment ça marche</p>
-    <h1 class="h1-accueil">{esc(BRAND)} : posez vos questions santé du quotidien à une pharmacienne virtuelle (IA)</h1>
-    <div class="etapes3">
-      <div><span>1</span><h3>Décrivez</h3><p>À l'écrit ou à la voix, comme au comptoir : depuis quand, où, ce qui vous gêne.</p></div>
-      <div><span>2</span><h3>La pharmacienne vous oriente</h3><p>Un niveau clair (situation courante, demandez conseil, consultez) et des gestes simples.</p></div>
-      <div><span>3</span><h3>Le rayon conseil</h3><p>Quelques produits de parapharmacie adaptés, et les pharmacies proches de chez vous.</p></div>
+  <div class="wrap comment__grille">
+    <div>
+      <h2>Comme au comptoir, depuis votre canapé</h2>
+      <ol class="etapes">
+        <li><strong>Vous décrivez</strong>Depuis quand, où, ce qui vous gêne. À l'écrit ou à la voix.</li>
+        <li><strong>Elle vous oriente</strong>Situation courante, conseil à demander ou médecin à consulter, avec des gestes simples.</li>
+        <li><strong>Vous repartez équipé</strong>Quelques produits de parapharmacie adaptés et les pharmacies proches de chez vous.</li>
+      </ol>
+      <a class="btn btn--jaune" href="#lea" data-umami-event="lea-click" data-umami-event-place="comment">Poser ma question</a>
+    </div>
+    <div class="echange" role="img" aria-label="Exemple d'échange avec la pharmacienne virtuelle">
+      <p class="echange__vous">J'ai le nez bouché depuis hier, que faire ?</p>
+      <div class="echange__elle"><span class="niv niv--vert">Situation courante</span>
+        <p>C'est souvent un simple rhume. Lavez-vous le nez à l'eau de mer ou au sérum physiologique, buvez régulièrement et aérez la chambre.</p>
+        <p>Fièvre élevée, forte douleur ou gêne pour respirer : consultez rapidement.</p></div>
+      <p class="echange__note">Exemple de réponse. Conseil général, pas un avis médical.</p>
     </div>
   </div>
 </section>
 {contenu}
 {newsletter_block("accueil")}
 <section class="section faq-accueil">
-  <div class="wrap texte"><h2>Questions fréquentes</h2><div class="faq">{faq_items}</div></div>
-</section>"""
+  <div class="wrap faq-accueil__grille"><div><h2>Questions fréquentes</h2><p>Une autre question ? <a href="mailto:{EMAIL}">Écrivez-nous</a>.</p></div><div class="faq">{faq_items}</div></div>
+</section>
+<section class="pro-bande"><div class="wrap"><div><h2>Vous êtes pharmacien ?</h2><p>Installez la pharmacienne virtuelle au nom de votre officine. Essayez-la avec votre propre enseigne, en quelques secondes.</p></div>
+  <a class="btn btn--jaune" href="https://pro.mypharmaia.com/essayer/?utm_source=mypharmaia&amp;utm_medium=site&amp;utm_campaign=accueil" data-umami-event="pro-click">Essayer avec ma pharmacie</a></div></section>"""
     extra = (f'\n<link rel="stylesheet" href="{u("/css/officine.css")}?v={file_version("css/officine.css")}">'
              '\n<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" crossorigin>')
     js = (f'\n<script>window.OFFICINE={{api:{json.dumps(API_URL)},amazonTag:{json.dumps(AMAZON_TAG)},rayons:{rayon_json()},disclosure:{json.dumps(u("/liens-affilies.html"))}}};</script>'
@@ -748,6 +816,15 @@ def lien_q(q):
     return u("/?q=" + quote_plus(q) + "#lea")
 
 
+def photo_rayon(rid):
+    """Photo d'un rayon conseil : celle de son premier produit qui en a une."""
+    for p in next(r for r in RAYONS if r["id"] == rid)["produits"]:
+        ph = p.get("photo") or PH.produit(p["nom"])
+        if ph:
+            return ph.removeprefix(PH.BASE)
+    return PH.UNIVERS.get(UNIV_OF.get(rid, "soins"))
+
+
 def build_rayons():
     by_id = {r["id"]: r for r in RAYONS}
     cartes = []
@@ -760,10 +837,9 @@ def build_rayons():
         voisins = [autres[(i + k) % len(autres)] for k in range(0, 6)]
         lies = "".join(f'<li><a href="{u("/rayon/" + v["slug"] + "/")}">{esc(by_id[k]["titre"])}</a></li>' for k, v in voisins)
         body = f"""
-{bandeau(esc(d['h1']), [("Accueil", "/"), ("Le rayon", "/rayon/"), (by_id[rid]["titre"], "")], "Le rayon conseil", f"Mis à jour le {fr_date(TODAY)}")}
+{bandeau(esc(d['h1']), [("Accueil", "/"), ("Le rayon", "/rayon/"), (by_id[rid]["titre"], "")], "", f"Mis à jour le {fr_date(TODAY)}", photo_rayon(rid))}
 <main class="section page-texte"><article class="wrap texte">
   {aff_notice([f"{{{{lien:{p['lien']}|x}}}}" for p in r["produits"]])}{DISCLAIMER}
-  {carrousel("rayon-" + rid, compact=True)}
   <p class="chapeau">{esc(d['intro'])}</p>
   <aside class="demande"><p><strong>Posez directement votre question à la pharmacienne virtuelle (IA) :</strong></p><div class="puces-q">{qs}</div></aside>
   <h2>Les bons gestes</h2><ul>{''.join(f'<li>{esc(g)}</li>' for g in d['gestes'])}</ul>
@@ -771,6 +847,7 @@ def build_rayons():
   <section><h2>Produits utiles en parapharmacie</h2>
   <p class="petit">Parapharmacie et petit matériel uniquement, jamais de médicament. Lisez l'étiquette ; en cas de doute, demandez à votre pharmacien.</p>
   {grille(selection(rid, 8), "page-rayon-" + rid)}</section>
+  {carrousel("rayon-" + rid, compact=True)}
   {faq_html(d['faq'])}{cta_lea("rayon-" + rid)}
   <section class='lies'><h2>Autres rayons</h2><ul>{lies}</ul></section>
   {sources_html(d.get('sources'))}
@@ -779,8 +856,8 @@ def build_rayons():
               {"@context": "https://schema.org", "@type": "ItemList", "name": f"Produits utiles : {by_id[rid]['titre']}",
                "itemListElement": [{"@type": "ListItem", "position": n + 1, "name": p["nom"]} for n, p in enumerate(r["produits"])]}]
         page(path, f"{d['title']} | {BRAND}", d["description"], body, ld, priority="0.8")
-        cartes.append(f'<a class="carte" href="{u(path)}"><span class="carte__cat">{esc(by_id[rid]["titre"])}</span><h2>{esc(d["h1"])}</h2><p>{esc(d["description"])}</p></a>')
-    tous = produits()
+        cartes.append(f'<a class="rc" href="{u(path)}"><img src="{PH.url(photo_rayon(rid), 200, 200)}" alt="" loading="lazy" width="72" height="72"><span><strong>{esc(by_id[rid]["titre"])}</strong><span>Bons gestes, quand consulter</span></span></a>')
+    tous = sorted(produits(), key=lambda p: not (p["photo"] or PH.produit(p["nom"])))  # avec photo d'abord
     chips = '<button type="button" class="filtre actif" data-u="">Tout <small>' + str(len(tous)) + '</small></button>' + "".join(
         f'<button type="button" class="filtre" data-u="{uid}">{esc(t)} <small>{sum(1 for p in tous if p["univ"] == uid)}</small></button>'
         for uid, t, _ in UNIVERS)
@@ -795,20 +872,19 @@ def build_rayons():
 </section>
 <main class="section boutique" id="boutique">
   <div class="wrap">
-    <div class="boutique__outils">
+    <div class="boutique__barre"><div class="boutique__outils">
       <label class="sr" for="cherche">Rechercher un produit</label>
       <input id="cherche" class="boutique__cherche" type="search" placeholder="Rechercher : crème mains, thermomètre, bébé…" autocomplete="off">
       <p class="boutique__compte" aria-live="polite"><span id="nb">{len(tous)}</span> produits</p>
     </div>
-    <div class="filtres" role="toolbar" aria-label="Univers">{chips}</div>
+    <div class="filtres" role="toolbar" aria-label="Univers">{chips}</div></div>
     <p class="mention-aff">Contient des liens affiliés : si vous achetez, le site peut toucher une commission, sans surcoût pour vous. {AMAZON_MENTION} <a href="{u('/liens-affilies.html')}">Disclosure</a> · Photos d'illustration · Prix affichés sur le site du marchand.</p>
     {grille(tous, "boutique")}
     <p class="boutique__vide" hidden>Aucun produit ne correspond. Essayez un autre mot, ou <a href="{u('/#lea')}">décrivez votre besoin à la pharmacienne virtuelle</a>.</p>
     {cta_lea("boutique")}
     <section class="rayons-conseil">
-      <p class="kicker">Avant d'acheter</p>
-      <h2>Les 30 rayons conseil : bons gestes et quand consulter</h2>
-      <div class="cartes">{''.join(cartes)}</div>
+      <h2>Avant d'acheter : les 30 fiches conseil</h2>
+      <div class="rc-liste">{''.join(cartes)}</div>
     </section>
   </div>
 </main>"""
@@ -947,33 +1023,34 @@ def build_guides():
   <div><h3>Points de vigilance</h3><ul>{''.join(f'<li>{esc(x)}</li>' for x in o['cons'])}</ul></div></div>
 </section>""" for o in g["options"])
         related = [p for p in POSTS if p.get("guide") == g["slug"]]
-        rel = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
-            f'<li><a href="{u("/journal/" + p["slug"] + ".html")}">{esc(p["h1"])}</a></li>' for p in related) + "</ul></section>") if related else ""
+        rel = (f'<section class="lies"><h2 class="sans-sommaire">À lire aussi</h2><div class="cartes">{"".join(carte_post(p) for p in related[:2])}</div></section>') if related else ""
         path = f"/guides/{g['slug']}.html"
         body = f"""
-{bandeau(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], "Guide comparatif", f"Mis à jour le {fr_date(g.get('updated', g['date']))} · {g['read']} min de lecture")}
-<main class="section page-texte"><article class="wrap texte">
+{bandeau(esc(g['h1']), [("Accueil", "/"), ("Guides", "/guides/")], "", f"Mis à jour le {fr_date(g.get('updated', g['date']))}, {g['read']} min de lecture", PH.article(g))}
+<main class="section page-texte"><div class="wrap lecture"><article class="texte">
   {aff_notice(texts)}{DISCLAIMER}
-  {carrousel("guide-" + g["slug"], compact=True)}
   {expand(g['intro'])}
   <div class="verdict"><h2>En bref</h2>{expand(g['verdict'])}</div>
   <div class="tableau"><table><thead><tr><th>Option</th><th>Idéal pour</th><th>À surveiller</th></tr></thead><tbody>{tableau}</tbody></table></div>
   {opts}
   <section><h2>Comment choisir</h2>{expand(g['how_to_choose'])}</section>
-  {vitrine_article(" ".join(texts) + " " + g["h1"], "vitrine-guide")}
+  {vitrine_article(g["h1"], " ".join(texts), "vitrine-guide")}
+  {carrousel("guide-" + g["slug"], compact=True)}
   {faq_html(g['faq'])}{cta_lea("guide-" + g['slug'])}{rel}{sources_html(g.get('sources'))}
-</article></main>
+</article>@@COTE@@</div></main>
 {newsletter_block("guide")}"""
+        body, liens = sommaire(body)
+        body = body.replace("@@COTE@@", cote(liens, "cote-guide"))
         ld = [article_ld("Article", g, path), breadcrumb([("Accueil", "/"), ("Guides", "/guides/"), (g["h1"], path)]), faq_jsonld(g["faq"])]
         page(path, g["title"], g["description"], body, ld, lastmod=g.get("updated", g["date"]), priority="0.8",
              og_type="article", image=g.get("image", "/img/og/default.jpg"))
     cartes = "".join(carte_guide(g, "h2") for g in GUIDES) or '<p class="petit">Les premiers guides arrivent très bientôt. En attendant, <a href="' + u("/#lea") + '">posez votre question à la pharmacienne</a>.</p>'
     body = f"""
-{bandeau("Guides comparatifs", [("Accueil", "/"), ("Guides", "")], "Bien choisir en parapharmacie")}
+{bandeau("Guides comparatifs", [("Accueil", "/"), ("Guides", "")])}
 <main class="section page-texte"><div class="wrap">
-  {carrousel("guides-index")}
   <p class="chapeau">Crèmes, sprays, thermomètres, trousse de secours : nos comparatifs pour choisir selon l'usage, avec des sources officielles. Pour les questions pratiques, voir aussi <a href="{u('/journal/')}">le Journal</a>.</p>
   <div class="cartes">{cartes}</div>
+  {carrousel("guides-index")}{cta_lea("guides-index")}
 </div></main>
 {newsletter_block("guides")}"""
     page("/guides/", f"Guides comparatifs parapharmacie | {BRAND}",
@@ -987,31 +1064,35 @@ def build_blog():
         texts = [p["answer"], p["body"]] + [a for _, a in p["faq"]]
         g = gs.get(p.get("guide"))
         guide_box = f'<aside class="encart-guide"><span>Guide lié</span><a href="{u("/guides/" + g["slug"] + ".html")}">{esc(g["h1"])} →</a></aside>' if g else ""
-        autres = [q for q in POSTS if q["slug"] != p["slug"]][:3]
-        lies = ("<section class='lies'><h2>À lire aussi</h2><ul>" + "".join(
-            f'<li><a href="{u("/journal/" + q["slug"] + ".html")}">{esc(q["h1"])}</a></li>' for q in autres) + "</ul></section>") if autres else ""
+        autres = sorted((q for q in POSTS if q["slug"] != p["slug"]), key=lambda q: q["category"] != p["category"])[:2]
+        lies = f'<section class="lies"><h2 class="sans-sommaire">À lire aussi</h2><div class="cartes">{"".join(carte_post(q) for q in autres)}</div></section>' if autres else ""
         path = f"/journal/{p['slug']}.html"
         body = f"""
-{bandeau(esc(p['h1']), [("Accueil", "/"), ("Journal", "/journal/"), (p['category'], "")], "Le Journal", f"{fr_date(p['date'])} · {esc(p['category'])} · {p['read']} min de lecture")}
-<main class="section page-texte"><article class="wrap texte">
+{bandeau(esc(p['h1']), [("Accueil", "/"), ("Journal", "/journal/"), (p['category'], "")], "", f"{fr_date(p['date'])}, {p['read']} min de lecture", PH.article(p))}
+<main class="section page-texte"><div class="wrap lecture"><article class="texte">
   {aff_notice(texts)}{DISCLAIMER}
   <div class="reponse"><span class="reponse__titre">La réponse courte</span>{expand(p['answer'])}</div>
-  {carrousel("journal-" + p["slug"], compact=True)}
   {expand(p['body'])}
-  {vitrine_article(" ".join(texts) + " " + p["h1"], "vitrine-journal")}
-  {guide_box}{faq_html(p['faq'])}{cta_lea("journal-" + p['slug'])}{lies}{sources_html(p.get('sources'))}
-</article></main>
+  {vitrine_article(p["h1"], " ".join(texts), "vitrine-journal")}
+  {guide_box}{carrousel("journal-" + p["slug"], compact=True)}{faq_html(p['faq'])}{cta_lea("journal-" + p['slug'])}{lies}{sources_html(p.get('sources'))}
+</article>@@COTE@@</div></main>
 {newsletter_block("journal")}"""
+        body, liens = sommaire(body)
+        body = body.replace("@@COTE@@", cote(liens, "cote-journal"))
         ld = [article_ld("BlogPosting", p, path), breadcrumb([("Accueil", "/"), ("Journal", "/journal/"), (p["h1"], path)]), faq_jsonld(p["faq"])]
         page(path, p["title"], p["description"], body, ld, lastmod=p.get("updated", p["date"]), priority="0.7",
              og_type="article", image=p.get("image", "/img/og/default.jpg"))
-    cartes = "".join(carte_post(p, "h2") for p in POSTS) or '<p class="petit">Les premiers articles arrivent très bientôt.</p>'
+    cats = list(dict.fromkeys(p["category"] for p in POSTS))
+    filtres = '<div class="filtres" data-filtre-cartes role="toolbar" aria-label="Thèmes"><button type="button" class="filtre actif" data-cat="">Tout</button>' + "".join(
+        f'<button type="button" class="filtre" data-cat="{esc(c)}">{esc(c)}</button>' for c in cats) + "</div>"
+    cartes = "".join(carte_post(p, "h2", i == 0) for i, p in enumerate(POSTS)) or '<p class="petit">Les premiers articles arrivent très bientôt.</p>'
     body = f"""
-{bandeau("Le Journal", [("Accueil", "/"), ("Journal", "")], "Santé du quotidien, sources officielles")}
+{bandeau("Le Journal", [("Accueil", "/"), ("Journal", "")])}
 <main class="section page-texte"><div class="wrap">
-  {carrousel("journal-index")}
   <p class="chapeau">Rhume, peau, bébé, soleil, trousse de secours, sommeil : des réponses claires et sourcées aux questions que l'on se pose avant de passer à la pharmacie. Pour comparer des produits, voir <a href="{u('/guides/')}">nos guides</a>.</p>
-  <div class="cartes">{cartes}</div>
+  {filtres}
+  <div class="cartes cartes--journal">{cartes}</div>
+  {carrousel("journal-index")}{cta_lea("journal-index")}
 </div></main>
 {newsletter_block("journal-index")}"""
     page("/journal/", f"Journal : santé du quotidien | {BRAND}",

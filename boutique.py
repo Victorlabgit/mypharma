@@ -19,6 +19,7 @@ sa bannière officielle (créations fournies par Awin) via « lien ».
 
 EXTRA : produits de la boutique en plus de ceux du rayon conseil (catalogue.py). Même règles que catalogue.py.
 """
+import re
 import unicodedata
 from datetime import date
 
@@ -50,7 +51,7 @@ PROMOS = [
      "cta": "Voir chez Optical Center", "lien": "Optical Center lunettes de vue", "photo": UNS + "photo-1614715838608-dd527c46231d",
      "c1": "#1f3a5c", "c2": "#3c7fb1", "debut": "2026-11-30", "fin": None, "barre": "Lunettes et lentilles : voir chez Optical Center"},
     {"id": "flaconi", "titre": "Soins visage, corps et cheveux", "texte": "Sérums, crèmes, soins solaires et soins capillaires de grandes marques : voir le choix de Flaconi.",
-     "cta": "Voir chez Flaconi", "lien": "Flaconi soin anti-âge", "photo": UNS + "photo-1599336299664-a8c1eed19ca9",
+     "cta": "Voir chez Flaconi", "lien": "Flaconi soin anti-âge", "photo": UNS + "photo-1748543668687-624e058c367c",
      "c1": "#2b2b3a", "c2": "#a3889e", "debut": "2026-12-02", "fin": None, "barre": "Soins visage, corps et cheveux : voir chez Flaconi"},
     {"id": "froid", "titre": "Spécial froid : lèvres et mains", "texte": "Baumes, crèmes réparatrices et soins nourrissants pour traverser l'hiver.",
      "cta": "Voir la sélection", "q": "creme mains reparatrice baume levres", "photo": UNS + "photo-1759526997116-c8f4f2431869",
@@ -143,12 +144,22 @@ def produits():
     return out
 
 
-def rayon_pour_texte(texte):
-    """Rayon dont les mots-clés reviennent le plus dans un texte (articles, guides) ; défaut : essentiels."""
-    t = norm(texte)
-    best, score = "essentiels", 0
+RAYON_FORCE = [("bouton de fievre", "levres"), ("bouchons d'oreilles", "sommeil"), ("bouchon de cerumen", "essentiels")]
+
+
+def rayon_pour_texte(texte, titre=""):
+    """Rayon dont les mots-clés reviennent le plus dans un article ou un guide. Le titre pèse très lourd, et un mot
+    croisé une seule fois en passant ne suffit pas ; défaut : les essentiels de l'armoire à pharmacie."""
+    t, h = norm(texte), norm(titre)
+    for expression, rayon in RAYON_FORCE:  # titres où un mot-clé trompe
+        if expression in h:
+            return rayon
+    best, score = "essentiels", 9
     for r in RAYONS:
-        s = sum(t.count(m) for m in r["mots"])
+        s = 0
+        for m in r["mots"]:
+            pat = re.compile(r"(?<![a-z])" + re.escape(m))  # début de mot : « uv » ne doit pas trouver « couvrir »
+            s += len(pat.findall(t)) + 25 * len(pat.findall(h))
         if s > score:
             best, score = r["id"], s
     return best
