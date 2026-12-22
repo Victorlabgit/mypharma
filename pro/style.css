@@ -1,0 +1,90 @@
+/* My Pharma IA Pro : styles communs à l'accueil et à /essayer.
+   Parti pris : l'heure bleue. Le ciel du soir, la devanture verte, la vitrine allumée.
+   Le jaune « vitrine » est réservé à l'action principale. */
+:root{
+  --encre:#14213d; --nuit:#1b2a52; --bleu:#3f5c9c; --brume:#eaf0f9; --boiserie:#0a5a41; --vert:#0b6b4b; --led:#2fe08a;
+  --vitrine:#ffd873; --gris:#51607d; --trait:#d3dcea;
+  --titre:"Red Hat Display",system-ui,sans-serif; --texte:"Red Hat Text",system-ui,sans-serif;
+  --l:min(1200px,calc(100vw - 48px)); --r:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+section[id]{scroll-margin-top:64px}
+body{margin:0;background:#fff;color:var(--encre);font:400 17px/1.6 var(--texte);-webkit-font-smoothing:antialiased}
+a{color:var(--vert)}
+p,ul,ol,dl,dd,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+[hidden]{display:none!important}
+:focus-visible{outline:3px solid #1f7bff;outline-offset:3px;border-radius:6px}
+.l{width:var(--l);margin:0 auto}
+h1,h2,h3{font-family:var(--titre);margin:0;text-wrap:balance}
+h2{font-weight:800;font-size:clamp(32px,4.4vw,56px);line-height:1.04;letter-spacing:-.03em}
+h3{font-weight:700;font-size:22px;line-height:1.25;letter-spacing:-.01em}
+.lead{font-size:20px;line-height:1.5;color:var(--gris);max-width:36em;margin-top:20px;text-wrap:pretty}
+.bande{padding:120px 0}
+.brume{background:var(--brume)}
+.petit{font-size:14.5px;color:var(--gris)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:12px;font:700 17px var(--texte);text-decoration:none;cursor:pointer;transition:background-color .15s}
+.btn--action{background:var(--vitrine);color:var(--encre)}.btn--action:hover{background:#ffc93f}
+.btn--second{background:var(--encre);color:#fff}.btn--second:hover{background:#25375f}
+.lien{font-weight:600;color:inherit;text-underline-offset:4px;text-decoration-thickness:1.5px}
+
+/* en-tête */
+.tete{position:sticky;top:0;z-index:30;background:var(--nuit);color:#fff}
+.tete .l{display:flex;align-items:center;justify-content:space-between;gap:24px;height:68px}
+.marque{display:flex;align-items:center;gap:10px;font:800 19px var(--titre);color:#fff;text-decoration:none;white-space:nowrap;letter-spacing:-.01em}
+.marque svg{width:22px;height:22px;color:var(--led)}.marque span{font-weight:500;opacity:.75}
+.tete nav{display:flex;align-items:center;gap:28px}
+.tete nav a:not(.btn){color:#dbe4f7;text-decoration:none;font-size:16px;font-weight:500}
+.tete nav a:not(.btn):hover{color:#fff;text-decoration:underline;text-underline-offset:6px}
+.tete .btn{min-height:42px;padding:0 18px;font-size:15.5px}
+.menu-btn{display:none;border:0;background:rgba(255,255,255,.14);color:#fff;border-radius:10px;min-height:44px;padding:0 16px;font:600 16px var(--texte);cursor:pointer}
+
+/* champs */
+label{display:grid;gap:7px;font-size:15.5px;font-weight:600}
+input,select{font:500 17px var(--texte);color:var(--encre);background:#fff;border:1.5px solid #b9c6da;border-radius:10px;min-height:52px;padding:0 14px;width:100%}
+input::placeholder{color:#7d8aa3}
+input:focus,select:focus{outline:3px solid rgba(31,123,255,.35);outline-offset:0;border-color:#1f7bff}
+
+/* navigateur (aperçu d'un site) */
+.navigateur{border-radius:var(--r);overflow:hidden;background:#fff;box-shadow:0 0 0 1px rgba(20,33,61,.12),0 40px 70px -40px rgba(20,33,61,.5)}
+.navigateur .barre{display:flex;align-items:center;gap:7px;height:42px;padding:0 14px;background:#f2f5fa;border-bottom:1px solid var(--trait)}
+.navigateur .barre b{width:11px;height:11px;border-radius:50%;background:#c9d3e3}
+.navigateur .barre span{margin-left:12px;flex:1;max-width:420px;height:26px;border-radius:7px;background:#fff;font:14px/26px var(--texte);color:var(--gris);padding:0 12px;box-shadow:inset 0 0 0 1px var(--trait);overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+.navigateur iframe{display:block;width:100%;height:640px;border:0}
+
+/* tarifs */
+.tarifs{margin-top:52px;border-top:2px solid var(--encre)}
+.tarif{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr) 150px;gap:12px 40px;align-items:center;padding:30px 0;border-bottom:1px solid var(--trait)}
+.tarif h3{font-size:28px;font-weight:800;letter-spacing:-.02em}
+.tarif p{color:var(--gris);max-width:38em}
+.tarif .prix{font:800 46px/1 var(--titre);letter-spacing:-.03em;color:var(--encre);text-align:right;white-space:nowrap}
+.tarif .prix small{display:block;font:500 15px var(--texte);letter-spacing:0;color:var(--gris);margin-top:8px}
+.tarif--phare{background:var(--brume);margin:0 -28px;padding:34px 28px;border-radius:var(--r);border-bottom-color:transparent}
+.offert{display:inline-block;background:var(--vitrine);border-radius:8px;padding:8px 14px;font-weight:700;font-size:17px;margin-top:24px}
+
+footer{padding:34px 0;background:var(--encre);color:#aebbd4;font-size:15px}
+footer .l{display:flex;justify-content:space-between;gap:16px 28px;flex-wrap:wrap}
+footer ul{display:flex;flex-wrap:wrap;gap:8px 22px}
+footer a{color:#dbe4f7}
+div[role=region][aria-label="Cookies"]{left:auto!important;right:16px!important}
+
+@media (max-width:960px){
+  .bande{padding:80px 0}
+  .menu-btn{display:inline-flex;align-items:center}
+  .tete nav{position:absolute;top:68px;left:0;right:0;display:none;flex-direction:column;align-items:stretch;gap:0;background:var(--nuit);padding:4px 24px 24px;box-shadow:0 30px 40px -20px rgba(0,0,0,.4)}
+  .tete.ouvert nav{display:flex}
+  .tete nav a:not(.btn){padding:15px 0;font-size:18px;border-bottom:1px solid rgba(255,255,255,.14)}
+  .tete nav .btn{margin-top:18px;min-height:52px}
+  .tarif{grid-template-columns:1fr auto}
+  .tarif p{grid-column:1/-1;grid-row:2}
+  .tarif--phare{margin:0 -12px;padding:26px 12px}
+}
+@media (max-width:560px){
+  :root{--l:calc(100vw - 36px)}
+  .lead{font-size:18px}
+  .tarif h3{font-size:24px}.tarif .prix{font-size:38px}
+  .navigateur iframe{height:600px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
