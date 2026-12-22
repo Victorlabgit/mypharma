@@ -215,6 +215,7 @@
 
 
   // ---------- vrais produits : Open Beauty Facts (base ouverte, ~80 000 cosmétiques ; données ODbL, photos CC BY-SA)
+  const EXCLUS = /\btalc/;  // jamais proposé : risque d'inhalation chez le tout-petit
   const OBF_VIDES = new Set(['creme', 'soin', 'pour', 'avec', 'sans', 'gel', 'huile', 'serum', 'les', 'des', 'aux', 'peau', 'visage', 'spf']);
   const NON_COSMETIQUE = /thermom|bouillotte|tisane|infusion|miel|magnesium|vitamine|probiot|gelee royale|complement|mouchoir|humidificat|purificat|housse|coussin|culotte|chaussette|contention|trousse|pansement|compresse|moustiquaire|tire-tique|peigne|preservatif|bouchon|masque chirurg|brosse|rape|lime|gant|semelle|lunette/;
   async function vraisProduits(termes) {
@@ -234,7 +235,7 @@
         } catch (_) { prods = []; }
       }
       const cles = mots(terme).filter(w => !OBF_VIDES.has(w)).map(w => w.slice(0, 5));
-      prods.filter(p => p.image_front_url && (p.product_name_fr || p.product_name) && p.brands)
+      prods.filter(p => p.image_front_url && (p.product_name_fr || p.product_name) && p.brands && !EXCLUS.test(norm(p.product_name_fr || p.product_name)))
         .filter(p => !cles.length || cles.some(k => norm(p.product_name_fr || p.product_name).includes(k)))
         .sort((a, b) => ((b.countries_tags || []).includes('en:france') ? 1 : 0) - ((a.countries_tags || []).includes('en:france') ? 1 : 0))
         
@@ -264,7 +265,7 @@
     if (r.conseil) h += `<div class="conseil">💡 ${esc(r.conseil)}</div>`;
     let rr = null;
     if (n !== 'rouge' && n !== 'urgence') {
-      const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim()).slice(0, 4);
+      const para = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim() && !EXCLUS.test(norm(x))).slice(0, 4);
       const contexte = HIST.filter(m => m.role === 'user').slice(-3).map(m => m.content).join(' ') + ' ' + question + ' ' + (r.message || '') + ' ' + (r.conseil || '') + ' ' + para.join(' ');
       const parQuestion = rayonsPour(question), trouves = parQuestion.length ? parQuestion : rayonsPour(contexte);  // la question du visiteur prime sur les mots de la réponse
       const liste = [], ajoute = p => { if (p && !liste.some(q => q.nom === p.nom)) liste.push(p); };
@@ -282,7 +283,7 @@
     if (n !== 'question') h += `<div class="disc">${DISC}</div>`;
     montrer(h);
     if (rr) {
-      const termes = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim());
+      const termes = (r.parapharmacie || []).filter(x => typeof x === 'string' && x.trim() && !EXCLUS.test(norm(x)));
       const base = rr, monSeq = ++seqRayon;
       const t = setTimeout(() => { if (monSeq === seqRayon) ouvrirRayon(base); }, 700);
       vraisProduits(termes.length ? termes : [base.titre]).then(vrais => {
