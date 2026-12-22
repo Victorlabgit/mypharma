@@ -15,6 +15,87 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "sinusite-que-faire",
+    "title": "Sinusite : que faire et quand consulter ?",
+    "h1": "Sinusite : que faire, et quand consulter ?",
+    "description": "Sinusite après un rhume : les bons gestes pour soulager le nez bouché et la douleur du visage, ce qu'il faut éviter et quand consulter ou appeler le 15.",
+    "date": "2026-12-22",
+    "category": "Rhume & ORL",
+    "read": 5,
+    "guide": "eau-de-mer-serum-physiologique-lavage-nasal",
+    "image": "/img/og/sinusite-que-faire.jpg",
+    "answer": """<p>Une sinusite aiguë suit le plus souvent un rhume : elle est en général virale et guérit seule en quelques jours, sans antibiotique. En cas de sinusite, lavez-vous le nez au sérum physiologique ou à l'eau de mer, buvez régulièrement, dormez la tête surélevée, évitez le tabac et l'air sec, et demandez conseil à votre pharmacien contre la douleur. Consultez si la douleur dure plus de trois jours ou s'aggrave, et appelez le 15 ou le 112 en cas de fièvre avec gonflement du visage ou d'un œil, de troubles de la vue ou de maux de tête intenses.</p>""",
+    "body": """
+<p>Le rhume traîne et une douleur s'installe sous les yeux : c'est peut-être une <strong>sinusite</strong>, le plus souvent bénigne. Voici que faire en cas de sinusite, ce qu'il vaut mieux éviter et quand consulter, d'après l'Assurance Maladie (ameli.fr), Santé.fr et le Vidal.</p>
+
+<h2>Sinusite : de quoi s'agit-il ?</h2>
+<p>Les sinus sont des cavités osseuses de la face qui communiquent avec les fosses nasales. La sinusite est une <strong>inflammation de ces sinus</strong>. Selon Santé.fr, elle est généralement <strong>virale</strong> et fait suite à un rhume ou à une rhinopharyngite ; les sinusites bactériennes qui compliquent ces infections sont rares. Une allergie respiratoire ou un abcès dentaire peuvent aussi en être à l'origine.</p>
+<p>L'Assurance Maladie décrit les signes habituels :</p>
+<ul>
+  <li>des <strong>douleurs sous les yeux</strong> ou au niveau des sinus ;</li>
+  <li>un <strong>nez bouché</strong> et un écoulement nasal, clair au début, parfois épais ensuite ;</li>
+  <li>parfois une <strong>fièvre modérée</strong> et une toux.</li>
+</ul>
+<p>La forme la plus courante, la sinusite maxillaire (sous les yeux), est le plus souvent virale et guérit en quelques jours avec des soins simples et des lavages de nez, indique l'Assurance Maladie.</p>
+
+<h2>Que faire pour se soulager ?</h2>
+<p>L'Assurance Maladie et Santé.fr conseillent :</p>
+<ul>
+  <li><strong>Se laver le nez</strong> au sérum physiologique ou à l'eau de mer, par exemple avec un {{lien:Amazon spray eau de mer|spray d'eau de mer}}, sans partager l'embout. Pour choisir entre les solutions, voir notre guide <a href="/guides/eau-de-mer-serum-physiologique-lavage-nasal.html">eau de mer, sérum physiologique ou lavage nasal</a>.</li>
+  <li><strong>Boire régulièrement</strong> et se reposer.</li>
+  <li><strong>Dormir la tête surélevée.</strong></li>
+  <li><strong>Garder un air ni trop chaud ni trop sec</strong> : une pièce autour de 18 à 20 °C, sans climatisation, que l'on aère. Ne vous couvrez pas trop.</li>
+  <li><strong>Éviter le tabac</strong> et la fumée des autres.</li>
+  <li><strong>Contre la douleur</strong>, demandez conseil à votre pharmacien : l'Assurance Maladie recommande le paracétamol, pris tôt, en respectant la notice, les contre-indications et la dose maximale par jour.</li>
+  <li><strong>Protéger son entourage</strong> : lavage des mains, mouchoirs jetables, masque tant que vous êtes malade.</li>
+</ul>
+<p>Une question sur un produit ou sur les bons réflexes ? Vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair sans remplacer votre pharmacien ni votre médecin. D'autres soins du nez sont présentés dans le rayon <a href="/rayon/nez-bouche-rhume/">nez bouché et rhume</a>.</p>
+
+<h2>Les médicaments à éviter</h2>
+<p>L'Assurance Maladie met en garde contre plusieurs réflexes :</p>
+<ul>
+  <li><strong>pas d'anti-inflammatoires</strong> (ibuprofène, kétoprofène) <strong>ni d'aspirine</strong> en cas de sinusite : ils exposent à des complications infectieuses ;</li>
+  <li><strong>pas de vasoconstricteurs par la bouche</strong> à base de pseudoéphédrine : ils ne sont plus délivrés que sur ordonnance depuis le 11 décembre 2024. Santé.fr rappelle que les vasoconstricteurs ne sont pas recommandés chez l'adulte et sont interdits avant 15 ans ;</li>
+  <li>ne pas associer ni alterner plusieurs antidouleurs sans avis médical ;</li>
+  <li>ne pas donner ses médicaments à un proche.</li>
+</ul>
+<p>Le Vidal conseille aussi d'éviter, pendant une sinusite aiguë, les <strong>baignades</strong> et les <strong>voyages en avion</strong> : à la descente, des sinus bouchés n'arrivent pas à équilibrer la pression, ce qui peut être très douloureux.</p>
+
+<h2>Faut-il des antibiotiques ?</h2>
+<p>Pas le plus souvent. Selon Santé.fr, la plupart des sinusites sont virales et guérissent seules ; seules les sinusites bactériennes justifient un antibiotique, et c'est le médecin qui décide de le prescrire. L'Assurance Maladie précise que le médecin suspecte une origine bactérienne devant certains signes : douleur qui persiste malgré 48 heures de traitement, douleur d'un seul côté ou pulsatile, écoulement plus abondant et purulent, surtout d'une seule narine.</p>
+
+<h2>Chez l'enfant</h2>
+<p>Chez l'enfant, l'Assurance Maladie recommande les lavages de nez au sérum physiologique en dosettes et l'apprentissage du mouchage. Les vasoconstricteurs nasaux sont contre-indiqués avant 15 ans, et l'ibuprofène, le kétoprofène ou l'aspirine ne se donnent pas sans avis médical. Voir aussi notre article <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé</a>.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Consultez votre médecin <strong>dans les jours qui viennent</strong>, d'après l'Assurance Maladie et le Vidal :</p>
+<ul>
+  <li>si le rhume dure depuis plus d'une semaine et que des douleurs des sinus apparaissent ;</li>
+  <li>si la fièvre reste sous 38,5 °C mais que les douleurs persistent plus de trois jours.</li>
+</ul>
+<p>Consultez <strong>dans la journée</strong> :</p>
+<ul>
+  <li>si la douleur s'intensifie malgré 48 à 72 heures de traitement ;</li>
+  <li>si la douleur est d'un seul côté, irradie vers les dents ou bat comme un pouls ;</li>
+  <li>si l'écoulement est purulent et ne vient que d'une narine.</li>
+</ul>
+<p><strong>Appelez le 15 ou le 112</strong> (ou rendez-vous aux urgences) en cas de fièvre au-dessus de 38,5 °C avec gonflement du visage ou autour d'un œil, de douleur de l'œil, de troubles de la vue, ou de maux de tête intenses et inhabituels avec nausées ou gêne à la lumière. Chez l'enfant, une grande fatigue avec écoulement purulent et gonflement autour d'un œil est aussi une urgence. En cas de doute, appelez le 15.</p>
+<p>Pour revoir les bons gestes du début, lisez notre article <a href="/journal/rhume-que-faire.html">rhume : que faire</a>.</p>
+""",
+    "faq": [
+        ("Comment savoir si c'est une sinusite ou un simple rhume ?", "<p>Une sinusite se manifeste surtout par des douleurs du visage, sous les yeux ou au niveau des sinus, avec un nez bouché, souvent après un rhume. Seul un médecin peut confirmer le diagnostic, en général par l'examen clinique (Assurance Maladie, Vidal).</p>"),
+        ("Une sinusite guérit-elle toute seule ?", "<p>Le plus souvent, oui. Selon Santé.fr, la plupart des sinusites sont virales et guérissent seules ; l'Assurance Maladie indique qu'une sinusite maxillaire virale guérit en quelques jours avec des soins simples et des lavages de nez.</p>"),
+        ("Peut-on prendre de l'ibuprofène pour une sinusite ?", "<p>L'Assurance Maladie déconseille les anti-inflammatoires (ibuprofène, kétoprofène) et l'aspirine en cas de sinusite, car ils exposent à des complications infectieuses. Demandez conseil à votre pharmacien.</p>"),
+        ("Peut-on prendre l'avion avec une sinusite ?", "<p>Le Vidal conseille d'éviter l'avion pendant une sinusite aiguë : à la descente, les sinus bouchés n'équilibrent pas la pression, ce qui peut provoquer des douleurs intenses. Si le voyage est indispensable, parlez-en à votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : sinusite aiguë, que faire et quand consulter ? (04/02/2026)", "https://www.ameli.fr/assure/sante/themes/sinusite/que-faire-quand-consulter"),
+        ("Assurance Maladie : consultation et traitement de la sinusite aiguë (04/02/2026)", "https://www.ameli.fr/assure/sante/themes/sinusite/consultation-traitement"),
+        ("Santé.fr (Antibio'Malin) : sinusite, comment la soigner avec ou sans antibiotiques (publié le 05/04/2022)", "https://www.sante.fr/antibiomalin-pour-savoir-comment-bien-utiliser-les-antibiotiques/sinusite"),
+        ("Vidal : comment réagir en cas de sinusite ? (mis à jour le 06/11/2020)", "https://www.vidal.fr/maladies/nez-gorge-oreilles/sinusite/que-faire.html"),
+    ],
+},
+{
     "slug": "bouton-de-fievre-que-faire",
     "title": "Bouton de fièvre : que faire et quand consulter ?",
     "h1": "Bouton de fièvre : que faire, et quand consulter ?",
