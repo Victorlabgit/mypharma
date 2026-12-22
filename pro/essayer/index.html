@@ -74,8 +74,7 @@ window.__essai = location.hash.slice(1); if (/^nom=/.test(window.__essai)) histo
   <div class="l">
     <h2 id="h-offre">Elle vous plaît ? Le premier mois est offert.</h2>
     <p class="lead">Pour les premières pharmacies équipées, quelle que soit la formule. Nous la préparons avec vos produits et vous la présentons en 15 minutes.</p>
-    <div class="actions"><a class="btn btn--action" id="ecrire" href="mailto:contact@mypharmaia.com?subject=Premier%20mois%20offert">Être recontacté</a><a class="btn btn--second" href="/#simulateur">Calculer ma rentabilité</a></div>
-    <p class="petit" style="margin-top:16px">« Être recontacté » ouvre votre messagerie avec un message pré-rempli : rien n’est envoyé sans vous.</p>
+    <div class="actions"><a class="btn btn--action" id="ecrire" href="/#contact">Être recontacté</a><a class="btn btn--second" href="/#simulateur">Calculer ma rentabilité</a></div>
     <div class="tarifs">
       <div class="tarif"><h3>Site</h3><p>Sur votre site, 24h/24.</p><div class="prix">69 €<small>HT par mois</small></div></div>
       <div class="tarif"><h3>Borne</h3><p>Dans votre espace de vente, avec la voix. Matériel en plus : borne 22 pouces à 3&nbsp;000&nbsp;€ HT, livrée et installée, ou votre écran tactile compatible.</p><div class="prix">99 €<small>HT par mois</small></div></div>
@@ -103,8 +102,7 @@ window.__essai = location.hash.slice(1); if (/^nom=/.test(window.__essai)) histo
     neuf.src = '../demo/site-pharmacie.html#nom=' + encodeURIComponent(nom) + (ville ? '&ville=' + encodeURIComponent(ville) : '');
     vue.replaceWith(neuf);
     $('apercu').hidden = false;
-    $('ecrire').href = 'mailto:contact@mypharmaia.com?subject=' + encodeURIComponent('Premier mois offert : ' + affiche + (ville ? ' (' + ville + ')' : '')) +
-      '&body=' + encodeURIComponent('Bonjour,\n\nJ’ai essayé la pharmacienne virtuelle et j’aimerais en savoir plus.\n\nPharmacie : ' + affiche + (ville ? '\nVille : ' + ville : '') + '\nTéléphone : \n\nMerci.');
+    $('ecrire').href = '/#contact&nom=' + encodeURIComponent(affiche);
     if (defile) $('apercu').scrollIntoView({ block: 'start' });
   }
   f.addEventListener('submit', function (e) { e.preventDefault(); if (window.gaEvent) gaEvent('essai_apercu'); lancer(true); });

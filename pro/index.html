@@ -160,7 +160,20 @@
 .contact{color:#fff;background:linear-gradient(180deg,#1b2a52,#3a559a 70%,#7f8fc0)}
 .contact .l{display:grid;grid-template-columns:1fr 1.05fr;gap:48px 80px;align-items:start}
 .contact .lead,.contact .lead a{color:#e3ebfb}
-.contact form{background:#fff;color:var(--encre);border-radius:var(--r);padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:20px 18px}
+.fiche{background:#fff;color:var(--encre);border-radius:var(--r);overflow:hidden}
+.contact form{padding:36px;display:grid;grid-template-columns:1fr 1fr;gap:20px 18px;align-items:start}
+.ch{display:grid;gap:7px;min-width:0}
+.ch [aria-invalid=true]{border-color:#a8321f;background:#fff6f4}
+.err{color:#a8321f;font-size:14.5px;font-weight:500}
+.miel{position:absolute!important;left:-9999px;width:1px;height:1px;min-height:0}
+#envoi[aria-busy=true]{background:#ffe6a6;cursor:progress}
+.echec{padding:14px 16px;border-radius:10px;background:#fdeae6;color:#7c2415;font-weight:500}.echec a{color:inherit}
+.recu:focus{outline:none}
+.recu__vitrine{position:relative;height:250px;background:linear-gradient(180deg,#fff0c4,#ffdc8a 62%,#e9b65b);overflow:hidden;box-shadow:inset 0 0 0 10px var(--boiserie)}
+.recu__vitrine img{position:absolute;left:50%;bottom:-34px;width:150px;height:auto;margin-left:-75px}
+.recu__texte{padding:30px 36px 36px;display:grid;gap:12px}
+.recu__texte h3{font-size:32px;font-weight:800;letter-spacing:-.025em}
+#recu-enseigne{position:absolute;z-index:1;left:0;right:0;top:0;height:62px;padding:0 20px;background:var(--boiserie);color:#fffdf2;font:800 26px/62px var(--titre);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;text-shadow:0 0 12px rgba(255,216,115,.75)}
 .contact fieldset{grid-column:1/-1;border:0;margin:0;padding:0}
 .contact legend{font-size:15.5px;font-weight:600;margin-bottom:9px;padding:0}
 .choix{display:flex;flex-wrap:wrap;gap:8px}
@@ -171,7 +184,6 @@
 .choix input:focus-visible+span{outline:3px solid #1f7bff;outline-offset:2px}
 .contact .plein{grid-column:1/-1}
 .contact form .btn{width:100%}
-.merci{grid-column:1/-1;padding:16px 18px;border-radius:10px;background:#dcf5e8;color:#0a4a35;font-weight:500}
 
 /* ---- barre d'action mobile ---- */
 .barre-action{display:none}
@@ -200,7 +212,7 @@
   .fait{grid-template-columns:1fr;padding:24px 0}.fait p{font-size:18px}
   .reglages{padding:26px 20px}.bilan{padding:32px 22px}.bilan .phrase{font-size:23px}
   .regles{gap:48px}
-  .contact form{grid-template-columns:1fr;padding:24px 18px}
+  .contact form{grid-template-columns:1fr;padding:24px 18px}.recu__texte{padding:24px 18px 28px}
   .borne-vue{padding:34px 0 0}
   .totem{transform:scale(.8);transform-origin:top center;margin-bottom:-140px!important}
   .calcul{overflow-x:auto}
@@ -238,6 +250,11 @@
 .totem{position:relative;filter:drop-shadow(0 30px 30px rgba(40,30,20,.25))}
 .totem__ombre{position:absolute;left:50%;bottom:-16px;width:480px;height:44px;margin-left:-240px;border-radius:50%;background:radial-gradient(rgba(40,30,20,.38),transparent 68%);z-index:-1}
 </style>
+<script>
+/* « #contact&nom=… » vient de /essayer : on lit le nom, puis on nettoie l'adresse. */
+(function () { var m = /^#contact&nom=(.*)$/.exec(location.hash); if (!m) return; try { window.__nom = decodeURIComponent(m[1]).replace(/[<>{}]/g, '').slice(0, 60); } catch (_) {} history.replaceState(null, '', location.pathname + location.search + '#contact');
+  addEventListener('load', function () { document.getElementById('contact').scrollIntoView(); }); })();
+</script>
 <script defer src="/consent-ga.js" data-ga="G-MGR4RYZDSX" data-lang="fr" data-bg="#ffffff" data-fg="#14213d" data-border="#d3dcea" data-shadow="0 10px 30px rgba(20,33,61,.18)" data-radius="14px" data-font="'Red Hat Text',system-ui,sans-serif" data-btn-radius="10px" data-yes-bg="#0b6b4b" data-yes-fg="#ffffff" data-no-fg="#0b6b4b" data-no-border="#0b6b4b" data-link="#0b6b4b" data-privacy="https://mypharmaia.com/confidentialite.html"></script>
 </head>
 <body>
@@ -489,19 +506,28 @@
       <p class="lead">Nous préparons une démonstration avec le nom, les couleurs et quelques produits de votre officine. Comptez 15 minutes.</p>
       <p class="lead">Ou écrivez à <a href="mailto:contact@mypharmaia.com">contact@mypharmaia.com</a></p>
     </div>
-    <form id="f">
+    <div class="fiche" id="fiche">
+    <form id="f" novalidate>
       <fieldset><legend>Vous êtes</legend><div class="choix">
         <label><input type="radio" name="profil" value="Titulaire d'officine" checked><span>Titulaire</span></label>
         <label><input type="radio" name="profil" value="Groupement ou enseigne"><span>Groupement ou enseigne</span></label>
         <label><input type="radio" name="profil" value="Laboratoire"><span>Laboratoire</span></label></div></fieldset>
-      <label>Votre nom<input name="nom" required autocomplete="name"></label>
-      <label>Officine ou structure<input name="structure" id="structure" required autocomplete="organization"></label>
-      <label>E-mail<input name="email" type="email" required autocomplete="email"></label>
-      <label>Téléphone (facultatif)<input name="tel" type="tel" autocomplete="tel"></label>
-      <label class="plein groupe-seul" hidden>Nombre d’officines du réseau<select name="taille"><option>2 à 10</option><option>11 à 100</option><option>101 à 500</option><option>Plus de 500</option></select></label>
-      <button class="btn btn--action plein">Réserver une démonstration</button>
-      <p class="petit plein">Votre messagerie s’ouvre avec la demande déjà rédigée. Vos coordonnées servent uniquement à vous répondre.</p>
+      <div class="ch"><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" required maxlength="80" autocomplete="name" aria-describedby="e-nom"><p class="err" id="e-nom" hidden>Indiquez votre nom.</p></div>
+      <div class="ch"><label for="f-str" id="l-str">Nom de la pharmacie</label><input id="f-str" name="structure" required maxlength="100" autocomplete="organization" aria-describedby="e-str"><p class="err" id="e-str" hidden>Indiquez le nom de votre structure.</p></div>
+      <div class="ch"><label for="f-mail">E-mail</label><input id="f-mail" name="email" type="email" required maxlength="120" autocomplete="email" aria-describedby="e-mail"><p class="err" id="e-mail" hidden>Vérifiez l’adresse, par exemple nom@pharmacie.fr.</p></div>
+      <div class="ch"><label for="f-tel">Téléphone (facultatif)</label><input id="f-tel" name="tel" type="tel" maxlength="20" autocomplete="tel"></div>
+      <div class="ch plein groupe-seul" hidden><label for="f-taille">Nombre d’officines du réseau</label><select id="f-taille" name="taille"><option>2 à 10</option><option>11 à 100</option><option>101 à 500</option><option>Plus de 500</option></select></div>
+      <input class="miel" name="site_web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn--action plein" id="envoi">Réserver une démonstration</button>
+      <p class="echec plein" id="echec" role="alert" hidden>L’envoi n’a pas abouti. Réessayez, ou <a id="secours" href="mailto:contact@mypharmaia.com">envoyez la demande par e-mail</a> : elle est déjà rédigée.</p>
+      <p class="petit plein">Vos coordonnées servent uniquement à vous répondre. Elles sont transmises à My Pharma IA par Zoho Forms. <a href="https://mypharmaia.com/confidentialite.html">Confidentialité</a></p>
     </form>
+    <div class="recu" id="recu" tabindex="-1" hidden>
+      <div class="recu__vitrine" aria-hidden="true"><b id="recu-enseigne"></b><img src="officine/avatar.svg" alt=""></div>
+      <div class="recu__texte"><h3>Demande envoyée</h3><p id="recu-txt"></p>
+      <p><a class="lien" id="recu-lien" href="/essayer/">Essayer la démo en attendant</a></p></div>
+    </div>
+    </div>
   </div>
 </section>
 </main>
@@ -598,20 +624,55 @@ if ('IntersectionObserver' in window) (function () {
   groupe('scen', function (d) { sc = S[d.s]; }); groupe('abo', function (d) { abo = +d.p; });
   $('sim').addEventListener('input', calc); calc();
 })();
-/* Formulaire */
+/* Formulaire : envoyé à Zoho Forms dans un cadre invisible. Zoho renvoie vers /merci.html, sur notre domaine :
+   c'est ce retour, et lui seul, qui affiche « Demande envoyée ». Sans retour en 15 s : message d'échec et e-mail de secours. */
 (function () {
-  var f = $('f'), g = f.querySelector('.groupe-seul');
-  function maj() { g.hidden = f.querySelector('[name=profil]:checked').value !== 'Groupement ou enseigne'; }
-  f.addEventListener('change', maj);
+  var ZOHO = { url: '', profil: '', nom: '', structure: '', email: '', tel: '', taille: '' };
+  var f = $('f'), g = f.querySelector('.groupe-seul'), btn = $('envoi'), minuteur;
+  var RESEAU = 'Groupement ou enseigne';
+  function profil() { return f.querySelector('[name=profil]:checked').value; }
+  function maj() { var p = profil(); g.hidden = p !== RESEAU; $('l-str').textContent = p === RESEAU ? 'Nom du groupement' : p === 'Laboratoire' ? 'Nom du laboratoire' : 'Nom de la pharmacie'; }
   document.querySelectorAll('[data-profil]').forEach(function (a) { a.addEventListener('click', function () { f.querySelector('[name=profil][value="' + a.dataset.profil + '"]').checked = true; maj(); }); });
+  function bon(c) { var ok = c.value.trim() !== '' && c.checkValidity() && (c.type !== 'email' || /^\S+@\S+\.\S{2,}$/.test(c.value.trim())); c.setAttribute('aria-invalid', !ok); $(c.getAttribute('aria-describedby')).hidden = ok; return ok; }
+  var oblig = [].slice.call(f.querySelectorAll('[required]'));
+  f.addEventListener('change', maj);
+  oblig.forEach(function (c) { c.addEventListener('blur', function () { if (c.value) bon(c); }); c.addEventListener('input', function () { if (c.getAttribute('aria-invalid') === 'true') bon(c); }); });
+  // Arrivée depuis /essayer avec le nom déjà saisi
+  if (window.__nom) f.structure.value = window.__nom;
+  function donnees() { return { profil: profil(), nom: f.nom.value.trim(), structure: f.structure.value.trim(), email: f.email.value.trim(), tel: f.tel.value.trim(), taille: profil() === RESEAU ? f.taille.value : '' }; }
+  function mail(d) {
+    return 'mailto:contact@mypharmaia.com?subject=' + encodeURIComponent('Demande de démonstration : ' + d.structure) + '&body=' + encodeURIComponent(['Profil : ' + d.profil, 'Nom : ' + d.nom, 'Structure : ' + d.structure, 'E-mail : ' + d.email, 'Téléphone : ' + (d.tel || 'non renseigné')].concat(d.taille ? ['Officines : ' + d.taille] : []).join('\n'));
+  }
+  function repos() { clearTimeout(minuteur); btn.removeAttribute('aria-busy'); btn.textContent = 'Réserver une démonstration'; }
+  function echec(d) { repos(); $('secours').href = mail(d); $('echec').hidden = false; }
+  function recu() {
+    if (btn.getAttribute('aria-busy') !== 'true') return;
+    var d = donnees(); repos();
+    $('recu-enseigne').textContent = d.structure;
+    $('recu-txt').textContent = 'Merci ' + d.nom + '. Nous vous répondons à ' + d.email + (d.tel ? ' ou au ' + d.tel : '') + ' pour fixer le moment de la démonstration.';
+    if (d.profil === "Titulaire d'officine") $('recu-lien').href = '/essayer/#nom=' + encodeURIComponent(d.structure);
+    f.hidden = true; $('recu').hidden = false; $('recu').focus({ preventScroll: true }); $('fiche').scrollIntoView({ block: 'center' });
+    if (window.gaEvent) gaEvent('demande_demo');
+  }
+  addEventListener('message', function (e) { if (e.origin === location.origin && e.data === 'demande-recue') recu(); });
   f.addEventListener('submit', function (e) {
     e.preventDefault();
-    var d = new FormData(f), reseau = d.get('profil') === 'Groupement ou enseigne';
-    var corps = ['Profil : ' + d.get('profil'), 'Nom : ' + d.get('nom'), 'Structure : ' + d.get('structure'), 'E-mail : ' + d.get('email'), 'Téléphone : ' + (d.get('tel') || 'non renseigné')].concat(reseau ? ['Officines : ' + d.get('taille')] : []).join('\n');
-    if (window.gaEvent) gaEvent('demande_demo');
-    location.href = 'mailto:contact@mypharmaia.com?subject=' + encodeURIComponent('Demande de démonstration : ' + d.get('structure')) + '&body=' + encodeURIComponent(corps);
-    if (!f.querySelector('.merci')) { var m = document.createElement('p'); m.className = 'merci'; m.setAttribute('role', 'status'); m.textContent = 'La demande est prête dans votre messagerie : il reste à l’envoyer. Rien ne s’est ouvert ? Écrivez à contact@mypharmaia.com.'; f.appendChild(m); }
+    if (btn.getAttribute('aria-busy') === 'true') return;
+    var faux = oblig.filter(function (c) { return !bon(c); }); if (faux.length) { faux[0].focus(); return; }
+    if (f.site_web.value) return; // piège à robots
+    var d = donnees(); $('echec').hidden = true;
+    if (!ZOHO.url) { echec(d); return; }
+    btn.setAttribute('aria-busy', 'true'); btn.textContent = 'Envoi en cours…';
+    var cadre = document.createElement('iframe'), z = document.createElement('form');
+    cadre.name = 'zoho' + Date.now(); cadre.hidden = true; cadre.title = 'Envoi du formulaire';
+    z.method = 'POST'; z.action = ZOHO.url; z.target = cadre.name; z.acceptCharset = 'UTF-8'; z.enctype = 'multipart/form-data'; z.hidden = true;
+    function champ(n, v) { var i = document.createElement('input'); i.type = 'hidden'; i.name = n; i.value = v; z.appendChild(i); }
+    champ('zf_referrer_name', ''); champ('zf_redirect_url', location.origin + '/merci.html'); champ('zc_gad', '');
+    Object.keys(d).forEach(function (k) { if (ZOHO[k]) champ(ZOHO[k], d[k]); });
+    document.body.appendChild(cadre); document.body.appendChild(z); z.submit(); z.remove();
+    minuteur = setTimeout(function () { cadre.remove(); echec(d); }, 15000);
   });
+  maj();
 })();
 </script>
 </body>
