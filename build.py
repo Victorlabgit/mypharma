@@ -155,6 +155,10 @@ _SEARCH = {
     "Amazon spray solaire spf 50": "spray solaire spf 50",
     "Amazon stick solaire spf 50": "stick solaire spf 50",
     "Amazon vetement anti uv enfant": "t-shirt anti uv enfant upf 50",
+    "Amazon savon liquide mains doux": "savon liquide mains doux",
+    "Amazon savon solide doux": "savon solide doux sans parfum",
+    "Amazon pain surgras peau seche": "pain surgras peau seche",
+    "Amazon gel hydroalcoolique poche": "gel hydroalcoolique format poche",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

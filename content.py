@@ -18,6 +18,82 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "savon-ou-gel-hydroalcoolique",
+    "title": "Savon ou gel hydroalcoolique : que choisir ?",
+    "h1": "Savon liquide, pain, surgras ou gel hydroalcoolique : que choisir pour les mains ?",
+    "description": "Savon liquide, savon en pain, savon surgras ou gel hydroalcoolique : lequel choisir pour se laver les mains en hiver, avec des enfants ou la peau sèche.",
+    "date": "2026-12-23",
+    "read": 5,
+    "image": "/img/og/savon-ou-gel-hydroalcoolique.jpg",
+    "intro": """<p>Rhumes, grippe, gastro, repas de fêtes : l'hiver, on se lave les mains plus souvent. Au rayon hygiène, le choix va du <strong>savon liquide</strong> au <strong>savon en pain</strong>, en passant par les <strong>savons surgras</strong> pour les peaux sèches et le <strong>gel hydroalcoolique</strong> de poche. Ils ne servent pas tout à fait à la même chose.</p>
+<p>Ce comparatif présente ces types de produits, sans classement de marques, d'après Santé.fr, le service public d'information en santé, le ministère de la Santé (sante.gouv.fr) et le Vidal. Le principe à retenir : le lavage à l'<strong>eau et au savon</strong> reste la référence, et le gel hydroalcoolique sert <strong>à défaut</strong>, sur des mains qui ne sont pas visiblement sales. Si vos mains sont très sèches ou abîmées, voyez aussi notre article sur les <a href="/journal/mains-seches-crevassees.html">mains sèches et crevassées</a>.</p>""",
+    "verdict": """<ul>
+  <li><strong>À la maison, au quotidien</strong> : de l'<strong>eau et du savon</strong>, de préférence <strong>liquide</strong> comme le conseille Santé.fr, en frottant 30 secondes.</li>
+  <li><strong>Si vous préférez le solide</strong> : un <strong>savon en pain</strong> fait aussi le travail ; ce qui compte, c'est le savon, la durée et le rinçage.</li>
+  <li><strong>Mains sèches, lavages fréquents</strong> : un <strong>savon ou un pain surgras</strong>, à l'eau tiède, puis une crème pour les mains.</li>
+  <li><strong>Hors de chez soi, sans point d'eau</strong> : le <strong>gel hydroalcoolique</strong>, sur des mains non souillées, en frictionnant 30 secondes.</li>
+  <li><strong>Avec de jeunes enfants</strong> : l'eau et le savon d'abord ; si vous utilisez du gel, mettez-le dans vos mains avant de frotter les leurs.</li>
+</ul>""",
+    "options": [
+        {"id": "liquide", "name": "Savon liquide",
+         "best_for": "Le lavage des mains de tous les jours, à la maison et au travail",
+         "watch": "Frotter 30 secondes et bien rincer : l'eau seule ne suffit pas",
+         "body": """<p>C'est la forme que cite Santé.fr : se laver les mains à l'eau et au savon, « de préférence liquide », en frottant pendant 30 secondes les ongles, le bout des doigts, les paumes, le dos des mains, les jointures et les poignets, puis rincer et sécher avec une serviette propre ou à l'air libre.</p>
+<p>Santé.fr explique aussi pourquoi l'eau seule ne suffit pas : elle n'enlève pas bien les graisses et les saletés qui retiennent les germes, alors que le savon les capture et les entraîne au rinçage. Un flacon à pompe près de chaque évier aide à y penser. {{lien:Amazon savon liquide mains doux|voir des modèles}}</p>""",
+         "pros": ["Forme conseillée par Santé.fr", "Pratique à doser avec une pompe", "Facile à partager en famille"],
+         "cons": ["Flacons à racheter ou recharger", "Certains produits parfumés peuvent irriter une peau sensible"]},
+        {"id": "pain", "name": "Savon en pain (solide)",
+         "best_for": "Ceux qui préfèrent le solide, à la maison",
+         "watch": "Les sources officielles consultées citent de préférence le savon liquide",
+         "body": """<p>Le savon solide lave aussi : ce qui fait l'efficacité du lavage, selon Santé.fr, c'est l'action du savon, les 30 secondes de frottement et le rinçage. Les pages officielles consultées pour ce guide recommandent toutefois le savon « de préférence liquide » et ne détaillent pas l'usage du pain.</p>
+<p>Si vous choisissez un pain, prenez-le doux et sans parfum si votre peau est sensible, et suivez les indications de l'emballage. {{lien:Amazon savon solide doux|voir des modèles}}</p>""",
+         "pros": ["Sans flacon à jeter", "Se garde longtemps", "Compact en voyage dans une boîte"],
+         "cons": ["Moins cité par les sources officielles que le savon liquide", "Partagé par toute la maison"]},
+        {"id": "surgras", "name": "Savon ou pain surgras",
+         "best_for": "Peaux sèches, mains qui tiraillent ou se crevassent, lavages répétés",
+         "watch": "Il ne remplace pas la crème pour les mains après le lavage",
+         "body": """<p>Les lavages répétés, l'air froid et l'eau chaude dessèchent la peau. Pour les peaux sèches, Santé.fr conseille des savons ou gels « surgras », qui contiennent des substances graissantes, et de préférer l'eau tiède, « moins agressive », à l'eau chaude. Santé.fr cite aussi les cosmétiques contenant de l'alcool parmi les causes de sécheresse de la peau.</p>
+<p>Après le lavage, une crème pour les mains s'applique plus facilement sur une peau encore légèrement humide : notre guide <a href="/guides/creme-mains-fluide-riche-baume-stick.html">crème mains fluide, riche, baume ou stick</a> aide à choisir. {{lien:Amazon pain surgras peau seche|voir des modèles}}</p>""",
+         "pros": ["Conseillé par Santé.fr pour les peaux sèches", "Lave sans décaper", "Existe en liquide et en pain"],
+         "cons": ["Texture parfois moins moussante", "Demande quand même une crème après"]},
+        {"id": "gel", "name": "Gel hydroalcoolique",
+         "best_for": "Transports, courses, sorties : quand il n'y a pas de point d'eau",
+         "watch": "Seulement sur des mains non visiblement sales ; tenir hors de portée des jeunes enfants",
+         "body": """<p>Le ministère de la Santé et Santé.fr présentent la friction hydroalcoolique comme une solution <strong>à défaut</strong> de lavage, sur des mains non souillées : on frictionne pendant 30 secondes, jusqu'à ce que les mains soient sèches. Sur des mains sales, après le jardinage ou avant de cuisiner, l'eau et le savon restent indispensables.</p>
+<p>Avec de jeunes enfants, le Vidal relaie des cas de projections de solution hydroalcoolique dans les yeux, souvent avec un distributeur à pédale dont la sortie arrive à hauteur de leur visage. Il conseille de privilégier l'eau et le savon, de ne pas laisser les jeunes enfants se servir seuls et, si besoin, de verser le produit dans les mains de l'adulte avant de frotter celles de l'enfant. En cas de projection dans l'œil, rincez immédiatement à l'eau, et consultez en urgence si la douleur est vive ou persiste. Un petit flacon de poche se glisse dans un sac. {{lien:Amazon gel hydroalcoolique poche|voir des modèles}}</p>""",
+         "pros": ["Utilisable partout, sans eau", "Rapide", "Format de poche"],
+         "cons": ["Ne lave pas des mains sales", "Peut assécher les peaux fragiles", "Risque de projection dans les yeux des enfants"]},
+    ],
+    "how_to_choose": """<h3>1. Le savon d'abord, le gel en dépannage</h3>
+<p>À la maison, au travail, avant de cuisiner ou de s'occuper d'un bébé : eau et savon. Gardez le gel hydroalcoolique pour les moments sans point d'eau, sur des mains qui ne sont pas visiblement sales.</p>
+<h3>2. Choisissez selon votre peau</h3>
+<ul>
+  <li>Peau normale : savon liquide ou pain doux.</li>
+  <li>Peau sèche ou mains qui tiraillent : savon surgras, eau tiède, puis crème pour les mains.</li>
+  <li>Peau qui réagit aux parfums : produit sans parfum, à choisir avec votre pharmacien.</li>
+</ul>
+<h3>3. Le bon geste compte plus que le produit</h3>
+<p>Santé.fr et le ministère de la Santé recommandent de frotter <strong>30 secondes</strong>, ongles, bout des doigts, paumes, dos des mains, jointures et poignets compris, puis de rincer et de sécher avec une serviette propre ou à l'air libre. Lavez-vous les mains en particulier après vous être mouché, avoir toussé ou éternué, après les transports et les toilettes, avant de cuisiner, de manger ou de vous occuper d'un bébé, et avant et après une visite à une personne malade.</p>
+<h3>4. Les autres gestes barrières de l'hiver</h3>
+<p>Le ministère de la Santé conseille aussi d'aérer chaque jour, plusieurs fois par jour, fenêtres ouvertes 5 à 10 minutes, et de porter un masque en cas de fièvre, de toux ou d'éternuements, surtout près de personnes fragiles. Ces gestes s'ajoutent à la vaccination. Pour le nez qui coule, voyez notre article <a href="/journal/rhume-que-faire.html">rhume : que faire</a>.</p>
+<h3>5. Quand consulter ?</h3>
+<p>Demandez conseil à votre pharmacien ou à votre médecin si vos mains restent rouges, crevassées ou démangent malgré les soins, ou si un produit provoque une réaction : il peut s'agir d'un eczéma. En cas de projection de gel hydroalcoolique dans l'œil, rincez aussitôt à l'eau et consultez en urgence si la douleur est vive ou persiste. En cas d'urgence ou de doute sur la gravité, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas une consultation.</p>""",
+    "faq": [
+        ("Savon ou gel hydroalcoolique : lequel est le plus efficace ?", "<p>Le lavage à l'eau et au savon est la référence. Santé.fr et le ministère de la Santé présentent le gel hydroalcoolique comme une solution à défaut, quand il n'y a pas de point d'eau, et seulement sur des mains non visiblement sales.</p>"),
+        ("Combien de temps faut-il se laver les mains ?", "<p>30 secondes, selon Santé.fr et le ministère de la Santé, en frottant les ongles, le bout des doigts, les paumes, le dos des mains, les jointures et les poignets, puis en rinçant et en séchant.</p>"),
+        ("Se rincer les mains à l'eau suffit-il ?", "<p>Non. Santé.fr classe cette idée parmi les idées reçues : l'eau seule n'enlève pas bien les graisses et les saletés qui retiennent les germes. Il faut du savon.</p>"),
+        ("Peut-on mettre du gel hydroalcoolique à un enfant ?", "<p>Le Vidal conseille de privilégier l'eau et le savon chez les jeunes enfants, de ne pas les laisser utiliser seuls les distributeurs et, si besoin, de verser le produit dans les mains de l'adulte avant de frotter les leurs. En cas de projection dans l'œil, rincez aussitôt à l'eau.</p>"),
+        ("Quel savon choisir quand on a les mains sèches ?", "<p>Un savon ou un gel surgras, à l'eau tiède plutôt que chaude, comme le conseille Santé.fr, puis une crème pour les mains après le lavage. Votre pharmacien peut vous orienter si votre peau est très réactive.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : pourquoi, quand et comment bien se laver les mains ? (publié le 02/10/2025)", "https://www.sante.fr/node/8423371"),
+        ("Santé.fr : « Se passer les mains sous l'eau, cela suffit à se protéger » (publié le 15/10/2026)", "https://www.sante.fr/node/8425761"),
+        ("Ministère de la Santé : les gestes barrières face aux virus de l'hiver (mis à jour le 13/11/2025)", "https://sante.gouv.fr/les-gestes-barrieres-des-reflexes-simples-pour-se-proteger-et-proteger-ses-proches-face-aux-virus-de-lhiver"),
+        ("Santé.fr : sécheresse de la peau et des ongles (mis à jour le 06/07/2026)", "https://www.sante.fr/secheresse-de-la-peau-et-des-ongles-0"),
+        ("Vidal : solutions hydroalcooliques, attention aux projections dans les yeux des enfants (16/02/2021)", "https://www.vidal.fr/actualites/26655-solutions-hydro-alcooliques-attention-aux-projections-dans-les-yeux-des-enfants.html"),
+    ],
+},
+{
     "slug": "creme-solaire-creme-lait-spray-stick",
     "title": "Crème solaire : crème, lait, spray ou stick ?",
     "h1": "Crème solaire : crème, lait, spray ou stick, quelle protection choisir ?",

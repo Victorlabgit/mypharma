@@ -15,6 +15,69 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "petite-coupure-que-faire",
+    "title": "Petite coupure : que faire et quand consulter ?",
+    "h1": "Petite coupure : que faire, et quand consulter ?",
+    "description": "Petite coupure au doigt ou à la main : arrêter le saignement, nettoyer, protéger, poser des sutures adhésives, et savoir quand consulter ou appeler le 15.",
+    "date": "2026-12-23",
+    "category": "Trousse & premiers soins",
+    "read": 5,
+    "guide": "quel-pansement-choisir",
+    "image": "/img/og/petite-coupure-que-faire.jpg",
+    "answer": """<p>En cas de petite coupure, lavez-vous les mains, comprimez si ça saigne, puis nettoyez la plaie à l'eau tiède et au savon, rincez bien et désinfectez seulement après, avec un antiseptique incolore conseillé par votre pharmacien. Laissez la plaie à l'air si possible, ou protégez-la d'un pansement propre. Consultez en urgence si le saignement est abondant, si la plaie est profonde, béante, touche la main ou l'œil, ou vient d'une morsure ; au moindre doute, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Un couteau qui dérape en préparant le repas de fête, une feuille de papier, un éclat de verre : la <strong>petite coupure</strong> est l'un des accidents les plus fréquents à la maison. La plupart guérissent seules avec quelques gestes simples. Voici que faire en cas de petite coupure, ce qu'il vaut mieux éviter et quand consulter, d'après Santé.fr, le service public d'information en santé, et le Vidal.</p>
+
+<h2>Petite coupure ou plaie à faire voir ?</h2>
+<p>Une plaie est une atteinte plus ou moins profonde de la peau. Selon Santé.fr, une simple égratignure n'atteint que les couches superficielles, saigne peu et brièvement, et des soins locaux suffisent en général. Une coupure nette et peu profonde, qui s'arrête de saigner rapidement, peut aussi se soigner à la maison.</p>
+<p>D'autres plaies doivent être montrées à un médecin, même si elles paraissent petites : celles causées par un <strong>objet pointu</strong>, les <strong>morsures</strong>, les plaies de la <strong>main</strong> ou de l'<strong>œil</strong> quelle que soit leur profondeur, et les plaies dont les bords sont écartés. Elles sont détaillées plus bas.</p>
+
+<h2>Arrêter le saignement</h2>
+<p>Lavez-vous d'abord les mains. Si la coupure saigne, appuyez dessus avec une {{lien:Amazon compresses steriles|compresse stérile}} ou, à défaut, un linge propre. Santé.fr et le Vidal conseillent de maintenir la compression <strong>pendant dix minutes</strong>, puis de relâcher doucement.</p>
+<p>Si le saignement reprend, comprimez à nouveau et <strong>appelez le 15</strong>. Si la compression ne suffit pas à arrêter un saignement abondant, un garrot peut être nécessaire : il doit de préférence être posé par une personne formée aux premiers secours.</p>
+
+<h2>Nettoyer et désinfecter la plaie</h2>
+<p>Une fois le saignement arrêté, le nettoyage est le geste le plus important :</p>
+<ul>
+  <li><strong>Lavez</strong> la plaie à l'eau courante tiède avec du savon ;</li>
+  <li><strong>retirez les saletés</strong> visibles avec une pince à épiler propre ;</li>
+  <li><strong>rincez</strong> soigneusement ;</li>
+  <li><strong>désinfectez ensuite seulement</strong> : Santé.fr explique que le savon peut rendre certains antiseptiques inactifs, d'où l'intérêt de bien rincer avant.</li>
+</ul>
+<p>Pour l'antiseptique, le Vidal parle d'un antiseptique <strong>incolore</strong>. Santé.fr conseille de ne pas en associer plusieurs, de préférer les unidoses ou les petits flacons et de respecter le mode d'emploi indiqué sur la notice. Votre pharmacien peut vous aider à choisir.</p>
+
+<h2>Protéger la coupure : pansement ou air libre ?</h2>
+<p>Selon Santé.fr et le Vidal, l'idéal est de <strong>laisser la plaie à l'air libre</strong>, sans sparadrap ni pansement, quand c'est possible. Si elle risque de se salir ou de frotter, par exemple sur un doigt quand on cuisine, posez un pansement protecteur : Santé.fr conseille de le changer chaque jour pendant deux à trois jours, puis tous les deux jours, en nettoyant doucement la plaie à l'eau ou au sérum physiologique à chaque changement. Notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a> présente les différents types.</p>
+<p>Pour une <strong>coupure nette et peu profonde</strong> dont les bords s'écartent un peu, des {{lien:Amazon sutures cutanees adhesives|bandelettes adhésives (sutures cutanées adhésives)}} peuvent rapprocher les bords. Santé.fr et le Vidal précisent qu'elles se posent <strong>dans les six heures</strong> qui suivent la blessure, sur une plaie nettoyée, désinfectée et bien séchée, et se retirent au bout d'une semaine en les humidifiant. Si les bords restent écartés, ne mettez rien d'autre que de l'eau ou un antiseptique incolore et consultez : la plaie a peut-être besoin de points ou d'une colle chirurgicale.</p>
+
+<h2>Et le tétanos ?</h2>
+<p>Toute plaie, même petite, peut se compliquer d'un <strong>tétanos</strong> chez une personne qui n'est pas à jour de ses vaccins, rappelle Santé.fr. Chez l'adulte, les rappels sont espacés de vingt ans selon Santé.fr et le Vidal. Si votre dernier rappel date de plus de vingt ans, ou si vous ne savez plus, consultez un médecin dans la journée : il vérifiera votre vaccination. Votre carnet de santé ou votre pharmacien peuvent vous aider à retrouver la date.</p>
+
+<h2>Quand consulter ?</h2>
+<p><strong>Appelez le 15 ou le 112, ou consultez en urgence</strong>, selon Santé.fr et le Vidal, en cas de :</p>
+<ul>
+  <li>saignement <strong>abondant</strong> ou qui coule par saccades ;</li>
+  <li>plaie <strong>profonde et béante</strong>, ou petite plaie causée par un <strong>objet pointu</strong> ;</li>
+  <li>plaie de l'<strong>œil</strong> ou de la <strong>main</strong>, quelle que soit sa profondeur ;</li>
+  <li><strong>morsure</strong> ;</li>
+  <li>pâleur, sueurs, vertiges, soif importante ou malaise chez la personne blessée.</li>
+</ul>
+<p><strong>Consultez un médecin dans la journée</strong> si la plaie est très sale, si elle se situe sur le visage, le cou ou la tête, si elle gêne le mouvement d'une articulation, si un petit saignement ne s'arrête pas, si votre rappel antitétanique date de plus de vingt ans ou en cas de doute, si vous êtes diabétique ou avez des défenses immunitaires affaiblies, si des signes d'infection apparaissent (rougeur, chaleur, douleur) ou si la plaie n'a pas cicatrisé au bout de deux semaines.</p>
+<p>Pour une question rapide sur votre trousse de secours, vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni un médecin, ni votre pharmacien.</p>
+""",
+    "faq": [
+        ("Faut-il mettre un pansement sur une petite coupure ?", "<p>Pas forcément. Santé.fr et le Vidal conseillent de laisser la plaie à l'air libre quand c'est possible. Si elle risque de se salir ou de frotter, protégez-la avec un pansement propre, changé chaque jour les premiers jours.</p>"),
+        ("Avec quoi nettoyer une coupure ?", "<p>À l'eau courante tiède et au savon, puis en rinçant bien. Désinfectez ensuite seulement, avec un antiseptique incolore, sans en associer plusieurs, en suivant la notice. Demandez conseil à votre pharmacien pour le choisir.</p>"),
+        ("Combien de temps faut-il appuyer sur une coupure qui saigne ?", "<p>Dix minutes, avec une compresse stérile ou un linge propre, selon Santé.fr et le Vidal. Si le saignement reprend quand vous relâchez, comprimez à nouveau et appelez le 15.</p>"),
+        ("Quand une coupure nécessite-t-elle des points de suture ?", "<p>Quand elle est profonde, béante ou que ses bords restent écartés. Dans ce cas, ne mettez rien d'autre que de l'eau ou un antiseptique incolore et consultez rapidement : le médecin choisira entre colle chirurgicale, agrafes ou fils.</p>"),
+        ("Faut-il un rappel de vaccin contre le tétanos après une coupure ?", "<p>Si votre dernier rappel date de plus de vingt ans, ou si vous avez un doute, consultez un médecin dans la journée : il vérifiera votre vaccination. Toute plaie peut se compliquer de tétanos chez une personne qui n'est pas à jour, rappelle Santé.fr.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : plaies, les bons gestes et quand consulter (publié le 12/08/2026)", "https://www.sante.fr/plaies"),
+        ("Vidal : que faire en cas de plaie ? (mis à jour le 05/09/2023)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/plaies/que-faire.html"),
+    ],
+},
+{
     "slug": "sinusite-que-faire",
     "title": "Sinusite : que faire et quand consulter ?",
     "h1": "Sinusite : que faire, et quand consulter ?",
