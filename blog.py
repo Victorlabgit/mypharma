@@ -15,6 +15,86 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "jambes-sans-repos-que-faire",
+    "title": "Jambes sans repos : que faire et quand consulter ?",
+    "h1": "Jambes sans repos : que faire, et quand consulter ?",
+    "description": "Jambes sans repos le soir ou la nuit : les gestes qui calment les impatiences, ce qui les favorise, l'hygiène de vie utile et quand consulter. Conseils ameli.",
+    "date": "2026-12-24",
+    "category": "Sommeil & bien-être",
+    "read": 5,
+    "guide": "bouillotte-coussin-chauffant-poche-chaud-froid",
+    "image": "/img/og/jambes-sans-repos-que-faire.jpg",
+    "answer": """<p>Quand les impatiences arrivent, levez-vous et marchez quelques minutes, étirez et massez vos jambes, ou appliquez du chaud ou du froid : le mouvement les calme. Le soir, limitez café, thé, alcool et repas copieux, et couchez-vous à heures régulières. Consultez votre médecin traitant si elles reviennent de plus en plus souvent ou gênent votre sommeil, votre concentration ou votre humeur ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Le soir, dans le canapé ou au lit, vos jambes fourmillent, tiraillent et vous obligent à les bouger encore et encore : vous avez peut-être des <strong>jambes sans repos</strong>, aussi appelées impatiences. Ce trouble gâche surtout l'endormissement et les nuits. Voici que faire en cas de jambes sans repos, ce qui peut les favoriser (les repas de fête copieux et arrosés en font partie) et quand consulter, d'après l'Assurance Maladie (ameli.fr) et le Vidal.</p>
+
+<h2>Jambes sans repos : comment les reconnaître ?</h2>
+<p>Le syndrome des jambes sans repos, aussi appelé maladie de Willis-Ekbom, est un <strong>trouble chronique du sommeil</strong>, explique l'Assurance Maladie. Il associe un besoin impérieux de bouger les jambes à des sensations désagréables : picotements, fourmillements, tiraillements, impression de décharge électrique ou de brûlure, parfois de vraies douleurs. Elles touchent souvent les deux jambes, parfois davantage un côté, et aussi les bras dans 20 % des cas.</p>
+<p>Trois signes le caractérisent, selon l'Assurance Maladie :</p>
+<ul>
+  <li>un <strong>besoin de bouger</strong> les jambes, accompagné ou causé par ces sensations ;</li>
+  <li>des signes qui apparaissent ou s'accentuent <strong>au repos</strong>, le soir ou la nuit, le plus souvent allongé, mais aussi assis après une longue immobilité (réunion, spectacle, long trajet) ;</li>
+  <li>un <strong>soulagement par le mouvement</strong>, total ou partiel, qui pousse à se lever et à marcher.</li>
+</ul>
+<p>À ne pas confondre avec les <strong>jambes lourdes</strong> de la maladie veineuse chronique, qui, elles, sont calmées par le repos allongé. Et si le mollet se contracte d'un coup, dur et douloureux, il s'agit plutôt d'une crampe : voyez nos conseils contre les <a href="/journal/crampes-nocturnes-que-faire.html">crampes la nuit</a>.</p>
+<p>Selon l'Assurance Maladie, 6 à 7 % des Français auraient des symptômes de temps en temps et 2 % un syndrome chronique, plus souvent des femmes. Chez 80 % des personnes atteintes, des secousses involontaires des jambes surviennent aussi pendant le sommeil : ces mouvements périodiques peuvent provoquer des microréveils et gêner le conjoint.</p>
+
+<h2>Pourquoi les jambes s'impatientent-elles ?</h2>
+<p>L'Assurance Maladie évoque deux mécanismes : un <strong>manque de fer</strong>, avec ou sans anémie, et un manque de dopamine dans certaines zones du cerveau et de la moelle épinière. Il existe des formes familiales, d'origine génétique, qui commencent souvent tôt, et des formes sans cause identifiée. Les impatiences peuvent aussi être favorisées par :</p>
+<ul>
+  <li>la <strong>grossesse</strong> : 20 à 30 % des femmes enceintes sont concernées, et les impatiences disparaissent après l'accouchement ;</li>
+  <li>certaines maladies : anémie par carence en fer, insuffisance rénale chronique, diabète, hypothyroïdie, maladie de Parkinson, entre autres ;</li>
+  <li>certains <strong>médicaments</strong>, comme des neuroleptiques, des antidépresseurs, des antihistaminiques ou le lithium. <strong>N'arrêtez jamais un traitement</strong> de vous-même : parlez-en à votre médecin ou à votre pharmacien ;</li>
+  <li>l'<strong>alcool, le tabac, le café, le thé ou le chocolat</strong>, le surpoids, le stress et la fatigue.</li>
+</ul>
+
+<h2>Pendant la crise : les gestes qui soulagent</h2>
+<p>Dès que les impatiences arrivent, le réflexe est de <strong>bouger</strong> :</p>
+<ul>
+  <li>levez-vous et <strong>marchez quelques minutes</strong> ; pliez les genoux ou, si vous êtes assis, faites de petits mouvements de piétinement, conseille le Vidal ;</li>
+  <li><strong>étirez et massez</strong> vos jambes ;</li>
+  <li>appliquez du <strong>chaud ou du froid</strong> : compresses, bain chaud, ou douche chaude des jambes alternée avec du froid, selon l'Assurance Maladie et le Vidal. Une {{lien:Amazon poche chaud froid|poche chaud-froid réutilisable}} fait les deux ; vérifiez sa température avant de la poser sur la peau ;</li>
+  <li><strong>occupez votre esprit</strong> avec une activité qui demande de l'attention : manuelle, intellectuelle ou un jeu.</li>
+</ul>
+<p>Le Vidal prévient que ce soulagement est immédiat mais de courte durée. Notre guide <a href="/guides/bouillotte-coussin-chauffant-poche-chaud-froid.html">bouillotte, coussin chauffant ou poche chaud-froid</a> vous aide à choisir l'accessoire adapté.</p>
+
+<h2>Le soir et au quotidien : l'hygiène de vie qui aide</h2>
+<p>Dans les formes légères, des gestes simples et une bonne hygiène de vie suffisent en général, indique l'Assurance Maladie ; ils restent indispensables même quand un traitement est nécessaire.</p>
+<ul>
+  <li><strong>Sommeil</strong> : couchez-vous à heures régulières, dans une chambre sombre et calme, sans écran juste avant de dormir, et évitez la sieste (voir aussi nos conseils pour <a href="/journal/comment-mieux-dormir.html">mieux dormir</a>).</li>
+  <li><strong>Activité physique</strong> : bougez régulièrement, étirez-vous le soir, essayez une activité relaxante comme le yoga, mais évitez l'effort intense en fin de journée.</li>
+  <li><strong>Alimentation</strong> : mangez équilibré, réduisez thé, café, boissons énergisantes et alcool, et évitez les repas copieux le soir.</li>
+  <li><strong>Tabac</strong> : l'Assurance Maladie conseille d'arrêter de fumer.</li>
+</ul>
+<p>Lors d'un long trajet en voiture, en train ou en avion, prévoyez de vous lever et de marcher quelques minutes dès que possible.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Des sensations désagréables dans les jambes, de temps en temps, sont courantes et ne nécessitent pas de consultation, précise l'Assurance Maladie. <strong>Parlez-en à votre médecin traitant</strong> si les impatiences :</p>
+<ul>
+  <li><strong>reviennent de plus en plus souvent</strong> ;</li>
+  <li><strong>perturbent votre sommeil</strong> ou votre concentration dans la journée ;</li>
+  <li><strong>retentissent sur votre humeur</strong>.</li>
+</ul>
+<p>N'attendez pas trop : selon l'Assurance Maladie, le diagnostic est posé en moyenne dix ans après les premiers symptômes. Le médecin fait le point sur vos impatiences, vos antécédents familiaux, vos maladies et tous vos médicaments, y compris sans ordonnance, et peut demander une prise de sang pour contrôler le fer. Il traite une cause éventuelle et, dans les formes sévères, peut prescrire un médicament qui soulage les symptômes sans guérir la maladie. Ne vous traitez pas seul, signalez vos impatiences à tout professionnel qui vous prescrit un médicament et, sous traitement, consultez rapidement en cas d'effet inhabituel, y compris un changement de comportement (jeu, achats, boulimie). Enceinte, demandez l'avis de la sage-femme ou du médecin qui vous suit avant de prendre quoi que ce soit.</p>
+<p><strong>Ce ne sont pas des impatiences</strong> si un seul mollet devient douloureux, gonflé, dur, chaud ou bleuté : cela peut être une phlébite, à faire examiner rapidement par un médecin. Si s'y ajoutent un essoufflement, une douleur brutale dans la poitrine, un cœur qui s'accélère, un malaise ou des crachats de sang, appelez immédiatement le <strong>15</strong> ou le <strong>112</strong>.</p>
+<p>Pour une question rapide sur vos nuits, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre médecin, ni votre pharmacien.</p>
+""",
+    "faq": [
+        ("Comment calmer des jambes sans repos la nuit ?", "<p>Levez-vous et marchez quelques minutes, étirez et massez vos jambes, appliquez du chaud ou du froid (bain chaud, compresses) ou occupez votre esprit avec une activité prenante. Le soulagement est immédiat mais de courte durée (Assurance Maladie, Vidal).</p>"),
+        ("Quelle différence entre jambes sans repos et jambes lourdes ?", "<p>Les jambes sans repos donnent un besoin impérieux de bouger, au repos, le soir ou la nuit, et le mouvement les soulage. Les jambes lourdes de la maladie veineuse chronique sont au contraire calmées par le repos allongé, selon l'Assurance Maladie.</p>"),
+        ("Le café ou l'alcool aggravent-ils les impatiences ?", "<p>Ils font partie des facteurs favorisants cités par l'Assurance Maladie, avec le tabac, le thé et le chocolat. Elle conseille de réduire thé, café, boissons énergisantes et alcool, et d'éviter les repas copieux le soir.</p>"),
+        ("Les jambes sans repos sont-elles fréquentes pendant la grossesse ?", "<p>Oui : selon l'Assurance Maladie, 20 à 30 % des femmes enceintes en ont, et elles disparaissent après l'accouchement. Parlez-en à la sage-femme ou au médecin qui vous suit avant de prendre quoi que ce soit.</p>"),
+        ("Faut-il prendre du fer contre les jambes sans repos ?", "<p>Pas de vous-même. Un manque de fer peut favoriser les impatiences, mais seul le médecin peut le vérifier, par une prise de sang, et décider d'un traitement. L'Assurance Maladie déconseille l'automédication.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : impatiences, que faire et quand consulter ? (17/04/2026)", "https://www.ameli.fr/assure/sante/themes/syndrome-jambes-sans-repos-impatiences/bons-reflexes-cas-faut-consulter"),
+        ("Assurance Maladie : jambes sans repos et mouvements périodiques nocturnes, définition et causes (17/04/2026)", "https://www.ameli.fr/assure/sante/themes/syndrome-jambes-sans-repos-impatiences/definition-causes"),
+        ("Assurance Maladie : diagnostic et traitement du syndrome des jambes sans repos (17/04/2026)", "https://www.ameli.fr/assure/sante/themes/syndrome-jambes-sans-repos-impatiences/diagnostic-traitement"),
+        ("Assurance Maladie : phlébite, symptômes et diagnostic (18/03/2026)", "https://www.ameli.fr/assure/sante/themes/phlebite/symptomes-diagnostic-evolution"),
+        ("Vidal : comment réagir en cas de jambes sans repos ? (mis à jour le 15/10/2021)", "https://www.vidal.fr/maladies/psychisme/syndrome-jambes-sans-repos-impatiences/que-faire.html"),
+    ],
+},
+{
     "slug": "petite-coupure-que-faire",
     "title": "Petite coupure : que faire et quand consulter ?",
     "h1": "Petite coupure : que faire, et quand consulter ?",
