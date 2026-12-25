@@ -159,6 +159,9 @@ _SEARCH = {
     "Amazon savon solide doux": "savon solide doux sans parfum",
     "Amazon pain surgras peau seche": "pain surgras peau seche",
     "Amazon gel hydroalcoolique poche": "gel hydroalcoolique format poche",
+    "Amazon pilulier semainier": "pilulier semainier",
+    "Amazon pilulier journalier": "pilulier journalier",
+    "Amazon pilulier electronique alarme": "pilulier electronique alarme",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

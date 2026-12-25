@@ -18,6 +18,83 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "pilulier-journalier-semainier-electronique",
+    "title": "Pilulier : journalier, semainier ou électronique ?",
+    "h1": "Pilulier journalier, semainier ou électronique : lequel choisir ?",
+    "description": "Pilulier journalier, semainier ou avec alarme : lequel choisir pour éviter les oublis de médicaments, comment le préparer avec le pharmacien et les précautions.",
+    "date": "2026-12-25",
+    "read": 5,
+    "image": "/img/og/pilulier-journalier-semainier-electronique.jpg",
+    "intro": """<p>Plusieurs boîtes sur la table de la cuisine, des prises le matin, le midi et le soir, la crainte d'oublier ou de prendre deux fois le même comprimé : quand les traitements s'accumulent, le <strong>pilulier</strong> devient un allié. L'Assurance Maladie et le site officiel Pour les personnes âgées expliquent qu'il aide à éviter les oublis et les erreurs de dosage, surtout quand on prend plusieurs médicaments par jour.</p>
+<p>Ce comparatif présente les principaux types de piluliers et de rappels, sans classement de marques, d'après l'Assurance Maladie, l'ANSM, le Vidal et le site Pour les personnes âgées du Service public de l'autonomie. Un pilulier sert à préparer quelques jours de traitement, pas à stocker des médicaments : gardez les boîtes d'origine et leurs notices, comme nous l'expliquons dans notre article <a href="/journal/comment-conserver-ses-medicaments.html">comment conserver ses médicaments</a>.</p>""",
+    "verdict": """<ul>
+  <li><strong>Traitement quotidien, plusieurs prises par jour</strong> : un <strong>pilulier semainier</strong>, préparé une fois par semaine, celui que citent l'Assurance Maladie et le Vidal.</li>
+  <li><strong>Traitement court ou journée hors de chez soi</strong> : un <strong>pilulier journalier</strong>, à glisser dans un sac.</li>
+  <li><strong>Oublis fréquents de l'heure de prise</strong> : un <strong>pilulier avec alarme</strong>, ou un semainier associé à une alarme.</li>
+  <li><strong>Un seul médicament par jour</strong> : un <strong>calendrier de prises</strong> et une alarme peuvent suffire, sans rien acheter.</li>
+  <li><strong>Difficultés à manipuler les comprimés ou à s'y retrouver</strong> : demandez à un proche ou à votre pharmacien de préparer le pilulier, comme le suggère l'ANSM.</li>
+</ul>""",
+    "options": [
+        {"id": "semainier", "name": "Pilulier semainier (7 jours)",
+         "best_for": "Un traitement quotidien avec plusieurs prises par jour",
+         "watch": "Se prépare pour toute la semaine : prenez votre temps, ordonnance sous les yeux",
+         "body": """<p>C'est le modèle que décrit le Vidal : <strong>sept compartiments</strong>, un par jour de la semaine, chacun divisé en <strong>quatre ou cinq cases</strong> selon le moment de la journée. Il se prépare pour une semaine entière, s'emporte facilement et permet de vérifier d'un coup d'œil qu'une prise n'a pas été oubliée. L'Assurance Maladie le cite aussi pour préparer ses médicaments sur une semaine et limiter les oublis et les erreurs de dosage.</p>
+<p>On en trouve en pharmacie, en parapharmacie ou dans les magasins de matériel médical, selon le Vidal. Certains modèles ont des boîtes journalières détachables, pratiques pour n'emporter qu'une journée. {{lien:Amazon pilulier semainier|voir des modèles}}</p>""",
+         "pros": ["Toute la semaine d'un coup d'œil", "Repère facilement une prise oubliée", "Modèle cité par l'Assurance Maladie et le Vidal"],
+         "cons": ["Préparation hebdomadaire à faire avec soin", "Petites cases parfois difficiles à ouvrir", "Encombrant pour une seule journée"]},
+        {"id": "journalier", "name": "Pilulier journalier",
+         "best_for": "Un traitement court, ou une journée hors de chez soi",
+         "watch": "À remplir chaque jour : plus de manipulations qu'avec un semainier",
+         "body": """<p>Une seule journée, découpée en cases pour les différents moments de prise : le pilulier journalier se glisse dans une poche ou un sac, pour le travail, une sortie ou un repas de famille. Les pages officielles consultées pour ce guide décrivent surtout le pilulier de la semaine ; le journalier reprend le même principe sur un jour.</p>
+<p>Il convient bien à un traitement court ou à peu de prises. Pour un traitement long, le remplir tous les jours multiplie les manipulations : un semainier, éventuellement à boîtes détachables, peut être plus simple. {{lien:Amazon pilulier journalier|voir des modèles}}</p>""",
+         "pros": ["Compact, tient dans une poche", "Simple à comprendre", "Pratique pour une sortie"],
+         "cons": ["À remplir tous les jours", "Pas de vue d'ensemble de la semaine", "Facile à égarer"]},
+        {"id": "alarme", "name": "Pilulier électronique avec alarme",
+         "best_for": "Ceux qui oublient l'heure de la prise",
+         "watch": "Vérifier l'heure programmée et les piles ; l'alarme ne contrôle pas le contenu des cases",
+         "body": """<p>Pour ne pas oublier, le Vidal relève que certains patients utilisent l'alarme d'une montre ou d'un petit réveil électronique. Le pilulier électronique réunit les deux : des cases à remplir et un rappel, sonore ou lumineux selon les modèles, à l'heure choisie.</p>
+<p>Il ne dispense pas de bien préparer les cases ni de garder les boîtes d'origine. Choisissez un modèle dont l'écran et les boutons sont lisibles pour la personne qui l'utilise, et faites-vous aider pour le réglage si besoin. {{lien:Amazon pilulier electronique alarme|voir des modèles}}</p>""",
+         "pros": ["Rappel à l'heure de la prise", "Utile pour les prises à horaire fixe", "Réunit pilulier et réveil"],
+         "cons": ["Réglage à faire au départ", "Piles ou batterie à surveiller", "Plus encombrant qu'un pilulier simple"]},
+        {"id": "calendrier", "name": "Calendrier de prises et alarme",
+         "best_for": "Un seul médicament par jour, ou en complément d'un pilulier",
+         "watch": "Pensez à cocher chaque prise pour en garder la trace",
+         "body": """<p>Sans rien acheter, le Vidal cite plusieurs astuces de patients : un <strong>calendrier de prises</strong> affiché sur le réfrigérateur, l'alarme d'une montre ou d'un réveil, ou un proche qui rappelle l'heure. Selon le Vidal, le meilleur moyen de prévenir les oublis reste d'associer la prise à un geste quotidien : un repas, la toilette, le brossage des dents ou le coucher.</p>
+<p>Cette solution peut suffire pour un médicament unique pris chaque jour. Avec plusieurs médicaments, elle complète utilement un pilulier.</p>""",
+         "pros": ["Gratuit", "Facile à mettre en place", "Peut être partagé avec un proche"],
+         "cons": ["Ne prépare pas les prises", "Demande de la régularité", "Moins pratique avec plusieurs médicaments"]},
+    ],
+    "how_to_choose": """<h3>1. Comptez vos prises</h3>
+<p>Un seul médicament le matin ? Un calendrier ou un pilulier simple peut suffire. Plusieurs médicaments à différents moments de la journée ? Un semainier à quatre cases par jour (matin, midi, soir, coucher) permet de tout préparer à l'avance. Si les horaires comptent, ajoutez une alarme.</p>
+<h3>2. Pensez à la personne qui l'utilise</h3>
+<p>Chez les personnes âgées, l'ANSM cite parmi les facteurs de risque une diminution de l'agilité pour manipuler les médicaments, l'isolement et une possible perte d'autonomie. Préférez alors de grandes cases, faciles à ouvrir et bien lisibles. Si besoin, demandez à un proche ou à votre pharmacien de préparer le pilulier, comme le suggère l'ANSM.</p>
+<h3>3. Remplissez-le sans prendre de risques</h3>
+<ul>
+  <li>Préparez-le au calme, ordonnance et boîtes sous les yeux.</li>
+  <li>Ne coupez pas et n'écrasez pas un comprimé sans l'avis de votre pharmacien, rappelle le site Pour les personnes âgées. L'ANSM précise par exemple qu'il ne faut pas piler les comprimés pelliculés ni ouvrir les gélules.</li>
+  <li>Gardez les médicaments dans leur <strong>boîte d'origine</strong>, avec la notice, pour bien les identifier (ANSM).</li>
+  <li>Respectez les doses, les horaires, la durée et les conditions de prise (avant, pendant ou après le repas) indiquées par l'ordonnance et la notice.</li>
+  <li>Rangez le pilulier hors de portée des enfants, surtout quand des petits-enfants viennent pour les fêtes.</li>
+</ul>
+<h3>4. Faites le point sur vos traitements</h3>
+<p>Le site Pour les personnes âgées recommande de revoir ses traitements avec son médecin au moins une fois par an, ou en cas de changement de santé. L'Assurance Maladie indique qu'un bilan des traitements peut aussi se faire sur rendez-vous avec le pharmacien. Signalez à chaque professionnel tous vos médicaments, y compris ceux pris sans ordonnance, les plantes et les compléments alimentaires. Pendant les fêtes, pensez aussi aux <a href="/journal/alcool-et-medicaments-quels-risques.html">risques de l'alcool avec les médicaments</a>.</p>
+<h3>5. Quand consulter ?</h3>
+<p>Ne modifiez jamais un traitement sans avis médical : parlez-en à votre médecin ou à votre pharmacien avant d'arrêter, de diminuer ou d'ajouter un médicament. Signalez rapidement une chute, une fatigue, une confusion, des troubles digestifs ou des vertiges, recommande le site Pour les personnes âgées. En cas d'oubli ou de prise en double, ne rattrapez pas au hasard : lisez la notice et demandez conseil à votre pharmacien. En cas de malaise, ou si un enfant a avalé des médicaments, appelez le <strong>15</strong> ou le <strong>112</strong>, ou un centre antipoison. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas votre pharmacien.</p>""",
+    "faq": [
+        ("À quoi sert un pilulier ?", "<p>À préparer ses médicaments à l'avance pour éviter les oublis et les erreurs de dosage, surtout quand on en prend plusieurs par jour, selon l'Assurance Maladie et le site officiel Pour les personnes âgées.</p>"),
+        ("Pilulier journalier ou semainier : lequel choisir ?", "<p>Pour un traitement quotidien avec plusieurs prises par jour, le semainier, préparé une fois par semaine, donne la vue de toute la semaine (Vidal, Assurance Maladie). Le journalier dépanne pour un traitement court ou une journée hors de chez soi.</p>"),
+        ("Le pharmacien peut-il préparer mon pilulier ?", "<p>Oui : l'ANSM indique que vous pouvez demander à vos proches ou à votre pharmacien de préparer vos médicaments dans un pilulier si besoin. Selon l'Assurance Maladie, un bilan de vos traitements peut aussi se faire sur rendez-vous avec le pharmacien.</p>"),
+        ("Peut-on couper ou écraser un comprimé pour le mettre dans le pilulier ?", "<p>Pas sans l'avis de votre pharmacien. L'ANSM précise qu'il ne faut pas piler les comprimés pelliculés ni ouvrir les gélules, même en cas de difficulté à avaler : parlez-en à votre médecin ou à votre pharmacien.</p>"),
+        ("Faut-il garder les boîtes une fois le pilulier rempli ?", "<p>Oui. L'ANSM conseille de conserver les médicaments dans leur boîte d'origine pour mieux les identifier, et de garder les ordonnances les plus récentes pour les montrer au médecin ou au pharmacien.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : médicaments après 65 ans, effets indésirables fréquents (21/10/2025)", "https://www.ameli.fr/assure/sante/medicaments/medicaments-et-situation-de-vie/iatrogenie-medicamenteuse"),
+        ("ANSM : bon usage des médicaments chez les personnes âgées (publié le 06/06/2023)", "https://ansm.sante.fr/dossiers-thematiques/bon-usage-du-medicament/bon-usage-des-medicaments-chez-les-personnes-agees"),
+        ("Vidal : vivre au quotidien avec son traitement (mis à jour le 08/11/2020)", "https://www.vidal.fr/medicaments/utilisation/prendre-traitement/bien-prendre-son-traitement/au-quotidien.html"),
+        ("Pour les personnes âgées (Service public de l'autonomie) : bien prendre ses médicaments, c'est important (mis à jour le 12/05/2026)", "https://www.pour-les-personnes-agees.gouv.fr/preserver-son-autonomie/preserver-son-autonomie-et-sa-sante/bien-prendre-ses-medicaments-c-est-important"),
+    ],
+},
+{
     "slug": "savon-ou-gel-hydroalcoolique",
     "title": "Savon ou gel hydroalcoolique : que choisir ?",
     "h1": "Savon liquide, pain, surgras ou gel hydroalcoolique : que choisir pour les mains ?",

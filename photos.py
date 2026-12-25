@@ -119,6 +119,7 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "pilulier-journalier-semainier-electronique": "1666887360688-4f16bbe23947",
     "sinusite-que-faire": "1520604049744-5501828d30bb",
     "bouton-de-fievre-que-faire": "1752245818739-890854ca3b81",
     "medicaments-et-soleil-quelles-precautions": "1669646009386-fdf5ae312e6b",

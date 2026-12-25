@@ -15,6 +15,85 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "alcool-et-medicaments-quels-risques",
+    "title": "Alcool et médicaments : quels sont les risques ?",
+    "h1": "Alcool et médicaments : quels risques, et quand demander conseil ?",
+    "description": "Alcool et médicaments : somnolence, estomac, foie, effet antabuse. Les mélanges à éviter, les bons réflexes pendant les fêtes et quand demander conseil.",
+    "date": "2026-12-25",
+    "category": "Bon usage",
+    "read": 5,
+    "guide": None,
+    "image": "/img/og/alcool-et-medicaments-quels-risques.jpg",
+    "answer": """<p>L'alcool peut renforcer les effets indésirables de nombreux médicaments : la somnolence avec les somnifères, certains antidouleurs, les antidépresseurs ou les antiallergiques, les brûlures d'estomac avec l'aspirine et les anti-inflammatoires, et parfois une réaction brutale, l'effet antabuse. Avant de boire un verre pendant un traitement, lisez la notice et demandez conseil à votre pharmacien ; dans le doute, abstenez-vous. En cas de malaise, de somnolence inquiétante ou de surdosage, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Apéritif, vin au repas de Noël, coupe de champagne au Nouvel An : pendant les fêtes, l'alcool s'invite souvent à table, parfois en même temps qu'un traitement contre le rhume, une douleur ou l'insomnie. Or <strong>alcool et médicaments</strong> font rarement bon ménage. Voici les mélanges à éviter, les bons réflexes et quand demander conseil, d'après l'Assurance Maladie (ameli.fr), Santé.fr et le Vidal.</p>
+
+<h2>Pourquoi l'alcool et les médicaments ne font pas bon ménage</h2>
+<p>Selon le Vidal, l'alcool peut interagir avec un médicament de plusieurs façons :</p>
+<ul>
+  <li>il peut modifier son <strong>absorption ou son élimination</strong>, ce qui expose à un surdosage ou, au contraire, à une perte partielle d'efficacité ;</li>
+  <li>il peut <strong>ajouter ses effets indésirables</strong> à ceux du médicament, comme la somnolence ;</li>
+  <li>à l'inverse, certains médicaments modifient les effets de l'alcool, en accélérant son passage dans le sang ou en retardant ses effets.</li>
+</ul>
+<p>Ces interactions peuvent concerner des médicaments courants de l'armoire à pharmacie, comme l'aspirine ou l'ibuprofène. Santé.fr range d'ailleurs la prise de certains médicaments parmi les situations où l'option la plus sûre est de <strong>ne pas boire d'alcool du tout</strong>, comme avant de conduire ou pendant la grossesse.</p>
+
+<h2>Somnolence : les médicaments qui endorment</h2>
+<p>L'alcool seul peut déjà provoquer de la somnolence, rappelle l'Assurance Maladie. Associé à un médicament qui réduit la vigilance, l'effet s'ajoute. L'Assurance Maladie conseille donc d'éviter l'alcool avec :</p>
+<ul>
+  <li>les <strong>somnifères</strong> ;</li>
+  <li>certains <strong>antidouleurs</strong>, notamment les médicaments à base de <strong>codéine</strong> ;</li>
+  <li>les <strong>antidépresseurs</strong> ;</li>
+  <li>les <strong>antiallergiques</strong>.</li>
+</ul>
+<p>Le Vidal cite aussi les autres sédatifs, les antidouleurs opioïdes comme le tramadol ou la morphine, les antihistaminiques dits « de première génération », les neuroleptiques et les antiépileptiques. Avec eux, la somnolence et la baisse de vigilance se cumulent. Si vous devez prendre la route, ne buvez pas : Santé.fr le recommande avant de conduire, et un médicament qui endort peut porter un <a href="/journal/pictogramme-voiture-medicament-conduite.html">pictogramme voiture</a> sur sa boîte.</p>
+
+<h2>Estomac, foie, sucre : d'autres mélanges à risque</h2>
+<ul>
+  <li><strong>Aspirine et anti-inflammatoires</strong> (AINS, comme l'ibuprofène ou le diclofénac) : l'Assurance Maladie conseille d'éviter l'alcool, car l'association peut provoquer des brûlures d'estomac et des remontées acides. Le Vidal évoque aussi un risque d'ulcère et d'hémorragie digestive.</li>
+  <li><strong>Paracétamol</strong> : sa transformation par le foie produit des molécules toxiques, explique Santé.fr, qui demande de consulter un professionnel de santé avant d'en prendre en cas d'alcoolisme chronique. Selon le Vidal, chez les personnes dépendantes à l'alcool, le paracétamol devient plus vite toxique pour le foie.</li>
+  <li><strong>Traitements du diabète</strong> : avec certains antidiabétiques (sulfamides hypoglycémiants, répaglinide, insuline), l'alcool expose à l'hypoglycémie, selon le Vidal.</li>
+  <li><strong>Anticoagulants</strong> de type antivitamine K : une forte consommation ponctuelle d'alcool peut renforcer leur effet et augmenter le risque de saignement, indique le Vidal.</li>
+</ul>
+<p>Cette liste n'est pas complète : seule la notice de votre médicament, et votre pharmacien, peuvent vous dire ce qu'il en est pour votre traitement.</p>
+
+<h2>L'effet antabuse : une réaction brutale</h2>
+<p>Avec certains médicaments, l'alcool déclenche une réaction intense, l'<strong>effet antabuse</strong>, due à l'accumulation dans l'organisme d'un dérivé de l'alcool, l'acétaldéhyde. Le Vidal décrit des maux de tête, des rougeurs, des nausées et des vomissements, des palpitations et un malaise, avec une perte de connaissance possible.</p>
+<p>Elle peut survenir notamment avec certains médicaments contre les infections et les parasites, comme le <strong>métronidazole</strong> ou le tinidazole, et avec quelques autres traitements, dont certains antidiabétiques. Si l'on vous prescrit l'un d'eux, lisez la notice et demandez à votre pharmacien combien de temps éviter l'alcool.</p>
+
+<h2>Pendant les fêtes : les bons réflexes</h2>
+<ul>
+  <li><strong>Lisez la notice</strong> de chaque médicament, même pris sans ordonnance : elle indique les interactions connues, rappelle l'Assurance Maladie. Le Vidal conseille de regarder en particulier les rubriques sur les interactions, les mises en garde et les contre-indications.</li>
+  <li><strong>Demandez conseil au pharmacien</strong> en achetant un médicament contre le rhume, la douleur ou les troubles du sommeil, et dites-lui si vous comptez boire de l'alcool pendant les fêtes.</li>
+  <li><strong>Dans le doute, abstenez-vous</strong> : c'est la règle de prudence que donne le Vidal.</li>
+  <li><strong>N'arrêtez pas un traitement</strong> pour pouvoir boire : parlez-en d'abord à votre médecin.</li>
+  <li><strong>Ne prenez pas le volant</strong> après avoir bu, a fortiori avec un médicament qui endort.</li>
+  <li>En dehors de tout traitement, Santé.fr rappelle les repères d'une consommation à moindre risque : pas plus de 10 verres standard par semaine, pas plus de 2 verres par jour, et pas tous les jours.</li>
+</ul>
+<p>Si vous prenez plusieurs médicaments chaque jour, un pilulier aide à s'y retrouver : voyez notre guide <a href="/guides/pilulier-journalier-semainier-electronique.html">pilulier journalier, semainier ou électronique</a>. Et pour une question sur une boîte que vous avez sous la main, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à y voir plus clair sans remplacer votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Demandez l'avis de votre pharmacien ou de votre médecin :</p>
+<ul>
+  <li>avant de boire de l'alcool si vous suivez un traitement au long cours (diabète, anticoagulant, épilepsie, dépression, douleurs, troubles du sommeil…) ou si vous prenez plusieurs médicaments ;</li>
+  <li>si vous ressentez, après avoir bu, une somnolence inhabituelle, des palpitations, des rougeurs avec maux de tête, des nausées ou des brûlures d'estomac ;</li>
+  <li>avant de prendre du paracétamol en cas de consommation importante et régulière d'alcool, comme le demande Santé.fr.</li>
+</ul>
+<p>Appelez le <strong>15</strong> (SAMU) ou le <strong>112</strong> en cas de malaise, de perte de connaissance ou si une personne est très difficile à réveiller. En cas de surdosage de paracétamol, Santé.fr demande d'appeler immédiatement un centre antipoison ou les urgences (15, 18 ou 112), sans attendre l'apparition de symptômes. Un jour férié, trouvez la <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">pharmacie de garde</a> la plus proche.</p>
+""",
+    "faq": [
+        ("Peut-on boire de l'alcool avec du paracétamol ?", "<p>Santé.fr et le Vidal alertent surtout en cas de consommation importante et régulière d'alcool : le paracétamol devient alors plus vite toxique pour le foie, et il faut demander l'avis d'un professionnel de santé avant d'en prendre. Pour un verre occasionnel, lisez la notice et demandez conseil à votre pharmacien ; dans le doute, abstenez-vous.</p>"),
+        ("Peut-on boire de l'alcool avec des antibiotiques ?", "<p>Cela dépend du médicament. Avec certains anti-infectieux, comme le métronidazole, l'alcool peut provoquer un effet antabuse : maux de tête, rougeurs, nausées, palpitations, malaise (Vidal). Pour tout traitement, lisez la notice et posez la question à votre pharmacien.</p>"),
+        ("Un seul verre, est-ce vraiment risqué ?", "<p>L'alcool seul peut déjà provoquer de la somnolence, et cet effet s'ajoute à celui des médicaments qui réduisent la vigilance (Assurance Maladie). Le risque dépend du médicament et de la personne : dans le doute, le Vidal conseille de s'abstenir et de demander conseil au pharmacien ou au médecin.</p>"),
+        ("Que faire si j'ai bu alors que je prends un médicament ?", "<p>Ne conduisez pas et restez attentif à votre état. En cas de somnolence inhabituelle, de palpitations, de nausées ou de rougeurs avec maux de tête, demandez conseil à un pharmacien ou à un médecin ; en cas de malaise grave ou de perte de connaissance, appelez le 15 ou le 112. Si vous craignez un surdosage de paracétamol, appelez tout de suite un centre antipoison ou les urgences.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : aliments, boissons, tabac, santé et médicaments (21/10/2025)", "https://www.ameli.fr/assure/sante/medicaments/effets-indesirables-et-interactions-lies-aux-medicaments/interactions-aliments-boissons-tabac-avec-medicaments"),
+        ("Vidal : médicaments et alcool (mis à jour le 01/12/2022)", "https://www.vidal.fr/sante/nutrition/alimentation-problemes-sante/medicaments-alimentation/alcool.html"),
+        ("Santé.fr : oui, le paracétamol présente de vrais risques en cas de surdosage (publié le 04/06/2025)", "https://www.sante.fr/enbref-oui-le-paracetamol-presente-de-vrais-risques-en-cas-de-surdosage"),
+        ("Santé.fr : pour une consommation d'alcool à moindre risque (publié le 29/01/2018)", "https://www.sante.fr/pour-une-consommation-dalcool-moindre-risque"),
+    ],
+},
+{
     "slug": "jambes-sans-repos-que-faire",
     "title": "Jambes sans repos : que faire et quand consulter ?",
     "h1": "Jambes sans repos : que faire, et quand consulter ?",
