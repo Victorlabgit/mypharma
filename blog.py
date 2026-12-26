@@ -15,6 +15,82 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "fievre-enfant-que-faire",
+    "title": "Fièvre de l'enfant : que faire et quand consulter ?",
+    "h1": "Fièvre de l'enfant : que faire, et quand consulter ?",
+    "description": "Fièvre de l'enfant : bien la mesurer, les bons gestes, les précautions avant un médicament et les signes qui doivent faire consulter ou appeler le 15 ou le 112.",
+    "date": "2026-12-26",
+    "category": "Bébé & enfant",
+    "read": 5,
+    "guide": "quel-thermometre-choisir",
+    "image": "/img/og/fievre-enfant-que-faire.jpg",
+    "answer": """<p>Chez l'enfant, on parle de fièvre au-delà de 38 °C : souvent due à une infection banale, elle se surveille, et le but est de soulager son inconfort. Faites-le boire souvent, ne le couvrez pas trop et, avant tout médicament, lisez la notice et demandez conseil à votre pharmacien. Un bébé de moins de 3 mois qui a de la fièvre doit être vu en urgence ; si votre enfant respire mal, paraît abattu ou a des taches qui ne s'effacent pas à la pression, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Votre enfant est chaud, grognon, et le thermomètre dépasse 38 °C ? La <strong>fièvre de l'enfant</strong> est une réaction de défense de l'organisme, le plus souvent face à une infection sans gravité. Voici les bons gestes et quand consulter, d'après l'Assurance Maladie, la Haute Autorité de santé (HAS) et l'agence du médicament (ANSM).</p>
+
+<h2>Fièvre de l'enfant : à partir de quand, et pourquoi ?</h2>
+<p>Selon la HAS, on parle de fièvre au-delà de <strong>38 °C</strong>, chez un enfant au repos, pas trop couvert, dans une pièce à température modérée.</p>
+<p>La fièvre accompagne le plus souvent une <strong>infection banale</strong> : rhume, otite, angine, varicelle, roséole, syndrome pieds-mains-bouche. Elle peut aussi suivre un vaccin ou une poussée dentaire. Très rarement, elle révèle une maladie grave, comme une méningite ou une pneumonie (Assurance Maladie).</p>
+
+<h2>Bien prendre sa température</h2>
+<p>Mesurez-la à distance des repas, après 20 minutes de repos, avec un <strong>thermomètre électronique</strong> propre (ceux à mercure sont interdits). Selon l'Assurance Maladie, la mesure <strong>rectale</strong> est la plus précise ; dans l'oreille, elle est déconseillée avant 2 ans ; dans la bouche, elle se fait après 5 ans ; sous le bras, elle est peu précise. Pour choisir un modèle adapté à l'âge, voyez notre guide <a href="/guides/quel-thermometre-choisir.html">quel thermomètre choisir</a>.</p>
+
+<h2>Les bons gestes à la maison</h2>
+<p>Le but est de <strong>soulager l'inconfort</strong> de l'enfant, pas de ramener sa température à la normale, rappellent la HAS et l'Assurance Maladie : si la fièvre est modérée et qu'il sourit, mange et boit, il suffit de le surveiller. Les gestes simples, d'après l'Assurance Maladie :</p>
+<ul>
+  <li><strong>proposez-lui souvent à boire</strong>, même s'il ne le demande pas ;</li>
+  <li><strong>ne le couvrez pas trop</strong> : retirez une couche de vêtements, sans le déshabiller complètement, car il pourrait grelotter ;</li>
+  <li>gardez la pièce <strong>fraîche et aérée</strong>, entre 18 et 20 °C ;</li>
+  <li>observez son comportement, qui compte autant que le thermomètre.</li>
+</ul>
+<p>La HAS ne recommande ni le bain frais ni les enveloppements frais : leur effet est faible et bref, et ils peuvent augmenter l'inconfort.</p>
+
+<h2>Médicament contre la fièvre : les précautions</h2>
+<p>Avant de donner un médicament contre la fièvre, <strong>lisez la notice</strong> et, en cas de doute, demandez conseil à votre pharmacien ou à votre médecin : la dose dépend du poids de l'enfant. Retenez aussi :</p>
+<ul>
+  <li>le <strong>paracétamol</strong> est le médicament à privilégier (Assurance Maladie, HAS) ;</li>
+  <li><strong>un seul médicament à la fois</strong> : alterner ou associer deux médicaments contre la fièvre n'est pas plus efficace et peut additionner leurs effets indésirables ; à éviter sauf avis médical (Assurance Maladie) ;</li>
+  <li><strong>pas d'aspirine</strong> sans avis médical, en raison d'un risque très rare mais grave, le syndrome de Reye (Assurance Maladie, HAS) ;</li>
+  <li><strong>pas d'ibuprofène</strong> en cas de varicelle, même soupçonnée, ni si l'enfant est déshydraté (Assurance Maladie). En cas d'infection, l'ANSM rappelle que les anti-inflammatoires peuvent en masquer les signes et retarder un traitement adapté ;</li>
+  <li><strong>vérifiez qu'il n'a pas déjà reçu</strong> un médicament contre la fièvre sous une autre forme : plus de 200 médicaments contiennent du paracétamol (ANSM).</li>
+</ul>
+<p>Depuis le 15 janvier 2020, les médicaments à base de paracétamol, d'ibuprofène ou d'aspirine ne sont plus en libre accès : toujours disponibles sans ordonnance, ils sont délivrés uniquement sur demande au pharmacien (ANSM). Rangez-les hors de portée des enfants. Si la fièvre persiste malgré le médicament, consultez votre médecin. Pour une question sur une boîte de votre armoire à pharmacie, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace pas votre pharmacien.</p>
+
+<h2>Convulsions fébriles : les bons réflexes</h2>
+<p>Entre 6 mois et 5 ans, la fièvre provoque parfois des <strong>convulsions</strong> : secousses de tout le corps, perte de conscience ou courte absence, le plus souvent pendant 1 à 5 minutes. Impressionnantes, elles s'arrêtent seules et ne sont pas une épilepsie, explique l'Assurance Maladie. Pendant la crise, <strong>notez l'heure</strong> de début, éloignez les objets dangereux, placez l'enfant <strong>sur le côté</strong> (position latérale de sécurité), desserrez ses vêtements et restez près de lui. Ne bloquez pas ses mouvements, <strong>ne mettez rien dans sa bouche</strong> et ne lui donnez rien à boire ni à manger tant qu'il est somnolent.</p>
+<p>Appelez immédiatement le <strong>15</strong> ou le <strong>112</strong> s'il a moins de 1 an ou plus de 5 ans, si la crise dure 15 minutes ou plus, s'il en fait plusieurs en 24 heures, si les secousses ne touchent qu'un côté du corps, s'il a une maladie neurologique connue, si ses lèvres ou ses mains bleuissent et qu'il respire mal, ou s'il reste paralysé après la crise. Ensuite, faites-le examiner par son médecin ou son pédiatre.</p>
+
+<h2>Quand consulter ?</h2>
+<p>La HAS le souligne : votre ressenti de parent compte. Selon l'Assurance Maladie, <strong>consultez en urgence</strong> :</p>
+<ul>
+  <li>pour un <strong>bébé de moins de 3 mois</strong> qui a de la fièvre ;</li>
+  <li>si la température dépasse <strong>40 °C</strong> ;</li>
+  <li>si son état général se dégrade : il refuse de manger ou de boire, il est somnolent, réagit peu, pousse des cris faibles ou a la peau marbrée ;</li>
+  <li>en cas de maux de tête importants, de raideur de la nuque, de vomissements, de déshydratation, de douleurs au ventre avec une diarrhée abondante ou de difficultés à respirer.</li>
+</ul>
+<p><strong>Consultez dans la journée</strong> si votre enfant est suivi pour une maladie chronique ou fait souvent de la fièvre, si la fièvre dure plus de 2 jours avant l'âge de 2 ans ou plus de 3 jours après 2 ans, si elle revient après plus de 24 heures sans fièvre, après des convulsions fébriles, ou pour tout autre symptôme qui vous inquiète.</p>
+<p>Appelez le <strong>15</strong> ou le <strong>112</strong> sans attendre si des <strong>taches rouges ou violacées</strong> apparaissent sur la peau et ne s'effacent pas quand on appuie dessus (purpura), ou si un nourrisson a un comportement inhabituel, le teint gris ou marbré, ou paraît abattu et « mou » : l'Assurance Maladie y voit des signes possibles de méningite. En cas de doute sur la gravité, appelez le 15. La nuit ou un jour férié, la <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">pharmacie de garde</a> peut aussi vous conseiller.</p>
+""",
+    "faq": [
+        ("Mon bébé de moins de 3 mois a de la fièvre : que faire ?", "<p>Faites-le voir en urgence par un médecin : l'Assurance Maladie demande de consulter sans attendre pour tout nourrisson de moins de 3 mois qui a de la fièvre, et la HAS range cet âge parmi les signes d'alerte. Si vous ne pouvez pas joindre de médecin, ou s'il respire mal ou paraît abattu, appelez le 15 ou le 112.</p>"),
+        ("Faut-il donner un bain frais à un enfant qui a de la fièvre ?", "<p>Non. La HAS ne recommande ni le bain frais ni les enveloppements frais : leur effet est faible et de courte durée, et ils peuvent rendre l'enfant plus inconfortable. Proposez-lui plutôt souvent à boire, ne le couvrez pas trop et gardez la pièce entre 18 et 20 °C (Assurance Maladie).</p>"),
+        ("Peut-on alterner paracétamol et ibuprofène chez l'enfant ?", "<p>L'Assurance Maladie conseille de n'utiliser qu'un seul médicament contre la fièvre : alterner ou associer deux médicaments n'est pas plus efficace et risque d'additionner leurs effets indésirables. Ne le faites que sur avis médical et, en cas de doute, demandez conseil à votre pharmacien.</p>"),
+        ("Peut-on donner de l'ibuprofène à un enfant qui a la varicelle ?", "<p>Non. En cas de varicelle, ou si vous la soupçonnez, l'Assurance Maladie demande de ne pas donner d'ibuprofène, et l'ANSM rappelle d'éviter les anti-inflammatoires. Demandez conseil à votre pharmacien ou à votre médecin avant tout médicament.</p>"),
+        ("Mon enfant a de la fièvre depuis deux jours : faut-il consulter ?", "<p>Avant 2 ans, l'Assurance Maladie conseille de consulter dans la journée si la fièvre dure plus de 2 jours ; après 2 ans, si elle dure plus de 3 jours. Quelle que soit la durée, consultez en urgence en cas de signe inquiétant, et appelez le 15 ou le 112 s'il respire difficilement ou si des taches qui ne s'effacent pas à la pression apparaissent sur sa peau.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : votre enfant a de la fièvre, que faire et quand consulter ? (03/09/2024)", "https://www.ameli.fr/assure/sante/themes/fievre-enfant/bons-reflexes-cas-faut-consulter"),
+        ("Assurance Maladie : comprendre et gérer la fièvre chez l'enfant (03/09/2024)", "https://www.ameli.fr/assure/sante/themes/fievre-enfant/comprendre-gerer-fievre-enfant"),
+        ("Assurance Maladie : les médicaments en cas de fièvre chez l'enfant (03/09/2024)", "https://www.ameli.fr/assure/sante/themes/fievre-enfant/medicaments"),
+        ("Assurance Maladie : convulsions fébriles de l'enfant (20/03/2025)", "https://www.ameli.fr/assure/sante/urgence/bebe-enfant/convulsions-febriles-enfant"),
+        ("Assurance Maladie : méningite, symptômes, diagnostic et évolution (08/04/2024)", "https://www.ameli.fr/assure/sante/themes/meningite-aigue/symptomes-diagnostic-evolution"),
+        ("HAS : prise en charge de la fièvre chez l'enfant, fiche mémo (octobre 2016)", "https://www.has-sante.fr/upload/docs/application/pdf/2016-10/fiche_memo_-_prise_en_charge_de_la_fievre_chez_lenfant.pdf"),
+        ("ANSM : paracétamol, AINS et alpha-amylase accessibles uniquement sur demande aux pharmaciens (15/01/2020, mis à jour le 30/03/2021)", "https://ansm.sante.fr/actualites/paracetamol-anti-inflammatoires-non-steroidiens-ains-et-alpha-amylase-accessibles-uniquement-sur-demande-aux-pharmaciens-a-compter-du-15-janvier-2020"),
+        ("ANSM : le paracétamol (dossier mis à jour le 25/06/2024)", "https://ansm.sante.fr/dossiers-thematiques/medicaments-de-la-douleur/le-paracetamol"),
+        ("ANSM : les anti-inflammatoires non stéroïdiens (AINS) (dossier publié le 08/02/2024)", "https://ansm.sante.fr/dossiers-thematiques/les-anti-inflammatoires-non-steroidiens-ains-ibuprofene-ketoprofene-acide-acetylsalicylique"),
+    ],
+},
+{
     "slug": "alcool-et-medicaments-quels-risques",
     "title": "Alcool et médicaments : quels sont les risques ?",
     "h1": "Alcool et médicaments : quels risques, et quand demander conseil ?",

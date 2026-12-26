@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mypharmaia.com/</loc><lastmod>2026-12-25</lastmod><priority>1.0</priority></url>
+<url><loc>https://mypharmaia.com/</loc><lastmod>2026-12-26</lastmod><priority>1.0</priority></url>
 <url><loc>https://mypharmaia.com/notre-methode.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://mypharmaia.com/avertissement-sante.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
 <url><loc>https://mypharmaia.com/mentions-legales.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
@@ -51,6 +51,7 @@
 <url><loc>https://mypharmaia.com/guides/quel-pansement-choisir.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/guides/quel-thermometre-choisir.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/guides/</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
+<url><loc>https://mypharmaia.com/journal/fievre-enfant-que-faire.html</loc><lastmod>2026-12-26</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/alcool-et-medicaments-quels-risques.html</loc><lastmod>2026-12-25</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/jambes-sans-repos-que-faire.html</loc><lastmod>2026-12-24</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/petite-coupure-que-faire.html</loc><lastmod>2026-12-23</lastmod><priority>0.7</priority></url>
@@ -78,6 +79,6 @@
 <url><loc>https://mypharmaia.com/journal/mal-de-gorge-que-faire.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/mains-seches-crevassees.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/laver-le-nez-de-bebe.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-<url><loc>https://mypharmaia.com/journal/</loc><lastmod>2026-12-25</lastmod><priority>0.8</priority></url>
+<url><loc>https://mypharmaia.com/journal/</loc><lastmod>2026-12-26</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/bons-usages/</loc><lastmod>2026-12-25</lastmod><priority>0.5</priority></url>
 </urlset>
