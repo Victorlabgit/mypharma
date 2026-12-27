@@ -18,6 +18,87 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "anneau-de-dentition-lequel-choisir",
+    "title": "Anneau de dentition : lequel choisir pour bébé ?",
+    "h1": "Anneau de dentition : lequel choisir pour soulager bébé ?",
+    "description": "Anneau de dentition plein ou rempli d'eau, massage, biscuit, collier d'ambre : que choisir pour soulager la poussée dentaire de bébé, et quand consulter.",
+    "date": "2026-12-27",
+    "read": 5,
+    "image": "/img/og/anneau-de-dentition-lequel-choisir.jpg",
+    "intro": """<p>Gencives gonflées, salive abondante, joues rouges, envie de tout mordiller, sommeil perturbé : ce sont, selon l'Assurance Maladie, les signes habituels d'une <strong>poussée dentaire</strong>. La première dent de lait perce en général entre 4 et 7 mois, parfois dès 3 mois ou plus tard, et les 20 dents de lait sont le plus souvent en place avant 3 ans. Pour soulager les gencives, le rayon puériculture propose des <strong>anneaux de dentition</strong> de toutes sortes, et l'on croise encore des colliers d'ambre ou des biscuits de dentition.</p>
+<p>Ce comparatif passe ces solutions en revue, sans classement de marques, d'après l'Assurance Maladie, le Vidal et Santé.fr, le service public d'information en santé. À retenir : un <strong>anneau plein</strong>, propre et rafraîchi au <strong>réfrigérateur</strong> (jamais au congélateur), et <strong>aucun collier</strong> autour du cou de bébé. La poussée dentaire ne provoque pas de fièvre au-delà de 38 °C, précise l'Assurance Maladie : si votre enfant a de la fièvre, lisez notre article <a href="/journal/fievre-enfant-que-faire.html">fièvre de l'enfant : que faire et quand consulter</a>.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour mordiller</strong> : un <strong>anneau de dentition plein</strong>, sans liquide, homologué conforme aux normes, propre et rafraîchi au réfrigérateur (Assurance Maladie).</li>
+  <li><strong>Sans rien acheter</strong> : un <strong>massage des gencives</strong> avec un doigt parfaitement lavé ou un linge propre et humide (Assurance Maladie, Vidal).</li>
+  <li><strong>Si votre enfant mange déjà ce type d'aliments</strong>, selon l'avis du médecin qui le suit : des plats froids adaptés à son âge, comme une compote ou un yaourt (Assurance Maladie).</li>
+  <li><strong>À éviter</strong> : l'anneau rempli d'eau ou de gel, les biscuits de dentition, les fruits et légumes crus à mordre.</li>
+  <li><strong>À proscrire</strong> : tout <strong>collier</strong>, d'ambre ou non, à cause du risque d'étranglement ou d'étouffement (Santé.fr).</li>
+</ul>""",
+    "options": [
+        {"id": "anneau-plein", "name": "Anneau de dentition plein",
+         "best_for": "Mordiller au frais : le choix conseillé par l'Assurance Maladie",
+         "watch": "Au réfrigérateur, jamais au congélateur ; toujours propre",
+         "body": """<p>C'est la solution que proposent l'Assurance Maladie, le Vidal et Santé.fr : un anneau en <strong>matière élastique</strong> que bébé peut mordre. L'Assurance Maladie le veut <strong>homologué conforme aux normes en vigueur</strong>, <strong>propre</strong> et <strong>préalablement réfrigéré</strong>. Pas de congélateur en revanche : l'anneau serait trop froid, et Santé.fr évoque un risque de brûlure par le froid.</p>
+<p>L'Assurance Maladie conseille aussi de le choisir <strong>sans liquide</strong>, car la partie contenant de l'eau pourrait se rompre : un anneau plein évite ce risque. Gardez-en un au réfrigérateur et lavez-le souvent. {{lien:Amazon anneau de dentition|voir des modèles}}</p>""",
+         "pros": ["Conseillé par l'Assurance Maladie et le Vidal", "Aucun liquide qui pourrait fuir", "Se rafraîchit simplement au réfrigérateur"],
+         "cons": ["Jamais au congélateur", "À laver souvent", "À choisir homologué, conforme aux normes"]},
+        {"id": "anneau-liquide", "name": "Anneau rempli d'eau ou de gel",
+         "best_for": "À éviter : l'Assurance Maladie conseille un anneau sans liquide",
+         "watch": "La partie contenant le liquide pourrait se rompre",
+         "body": """<p>Ces anneaux renferment de l'eau ou un gel, censés garder le froid. L'Assurance Maladie conseille pourtant de choisir un anneau de dentition <strong>sans liquide</strong>, car la partie contenant de l'eau <strong>pourrait se rompre</strong>.</p>
+<p>Si vous en avez déjà un, le plus prudent est de le remplacer par un anneau plein. Et comme tout anneau, il ne va jamais au congélateur (Assurance Maladie, Vidal).</p>""",
+         "pros": ["Se rafraîchit au réfrigérateur, comme un anneau plein"],
+         "cons": ["Déconseillé par l'Assurance Maladie", "La partie liquide pourrait se rompre", "Jamais au congélateur"]},
+        {"id": "massage", "name": "Massage des gencives",
+         "best_for": "Soulager sans rien acheter, à la maison comme en sortie",
+         "watch": "Mains parfaitement lavées ; ni alcool ni gel sur la gencive",
+         "body": """<p>L'Assurance Maladie et le Vidal proposent un geste simple : <strong>frotter doucement les gencives</strong> de bébé avec un doigt parfaitement lavé, ou avec un linge propre et humide. Pensez aussi à essuyer délicatement et régulièrement son visage avec un linge propre, pour prévenir les irritations dues à la salive (Assurance Maladie).</p>
+<p>Ne frottez jamais ses gencives avec de l'alcool, n'y placez pas d'aspirine et n'appliquez pas de gels « anesthésiants » : l'Assurance Maladie les juge dangereux, car bébé peut les avaler. Ne percez jamais la gencive pour aider la dent à sortir.</p>""",
+         "pros": ["Gratuit et immédiat", "Proposé par l'Assurance Maladie et le Vidal", "Possible partout"],
+         "cons": ["Mains ou linge parfaitement propres indispensables", "Jamais avec de l'alcool ou un gel anesthésiant", "Ne remplace pas un avis médical si la douleur est forte"]},
+        {"id": "biscuit", "name": "Biscuits de dentition",
+         "best_for": "À éviter : ils ne soulagent pas, selon l'Assurance Maladie",
+         "watch": "Contiennent du sucre, qui peut provoquer des caries",
+         "body": """<p>Vendus pour être mâchouillés, les biscuits de dentition sont <strong>déconseillés</strong> par l'Assurance Maladie : ils ne soulagent pas et contiennent du sucre, qui peut provoquer des caries. Ne donnez pas non plus de légumes ou de fruits crus à mordre : ils risqueraient de rester coincés dans sa gorge (Assurance Maladie, Vidal).</p>
+<p>Si votre enfant est en âge de manger ce type d'aliments, selon l'avis du médecin qui le suit, l'Assurance Maladie indique que vous pouvez lui donner des plats froids adaptés à son âge, par exemple une compote ou un yaourt.</p>""",
+         "pros": ["Aucun bénéfice pour soulager selon l'Assurance Maladie"],
+         "cons": ["Contiennent du sucre", "Risque de caries", "Ne soulagent pas"]},
+        {"id": "collier", "name": "Collier d'ambre et colliers de dentition",
+         "best_for": "À proscrire : risque d'étranglement ou d'étouffement",
+         "watch": "Aucun collier ni chaîne autour du cou d'un nourrisson",
+         "body": """<p>Les colliers d'ambre restent populaires, mais <strong>aucune preuve d'efficacité n'existe</strong>, rappelle Santé.fr, et le Vidal ne les recommande pas. Surtout, le risque d'accident par <strong>étranglement ou étouffement</strong> est réel, et il concerne tout type de collier, sans exception (Santé.fr). L'Assurance Maladie demande d'éviter tout collier de dentition, car bébé pourrait inhaler une pièce.</p>
+<p>Santé.fr rappelle aussi que la DGCCRF (répression des fraudes) a identifié, lors d'une enquête en 2015, 28 bracelets et colliers dangereux en raison d'un risque d'étranglement ou de suffocation, la plupart en perles d'ambre, et qu'en 2011 l'ANSM a interdit 8 publicités pour ces colliers, qui mettaient en avant des bienfaits pour la santé non prouvés.</p>""",
+         "pros": ["Aucune efficacité démontrée selon Santé.fr et le Vidal"],
+         "cons": ["Risque d'étranglement ou d'étouffement", "Bébé pourrait inhaler une perle", "Le risque vaut pour tout collier, pas seulement l'ambre"]},
+    ],
+    "how_to_choose": """<h3>1. Un anneau plein et homologué</h3>
+<p>Choisissez un anneau de dentition <strong>sans liquide</strong>, en matière élastique, <strong>homologué conforme aux normes en vigueur</strong>, comme le conseillent l'Assurance Maladie et le Vidal. Gardez-le propre et lavez-le souvent.</p>
+<h3>2. Au frais, jamais au congélateur</h3>
+<p>Placez-le au réfrigérateur avant de le donner à bébé, jamais au congélateur : il serait trop froid (Assurance Maladie, Vidal), avec un risque de brûlure par le froid selon Santé.fr.</p>
+<h3>3. Rien autour du cou</h3>
+<p>Ni collier d'ambre, ni collier de dentition, ni chaîne : Santé.fr rappelle que le risque d'étranglement ou d'étouffement concerne tout type de collier. Évitez aussi les biscuits de dentition et les fruits ou légumes crus à mordre (Assurance Maladie).</p>
+<h3>4. Dès la première dent, le brossage</h3>
+<p>L'Assurance Maladie conseille de nettoyer les dents de lait dès leur éruption, vers 6 mois, avec une compresse humide ou une brosse à dents et une trace de dentifrice fluoré adapté à l'âge ; jusqu'à 3 ans, c'est un adulte qui brosse. Elle déconseille le biberon de lait, de jus de fruits ou de soda au coucher, et recommande une première visite chez le chirurgien-dentiste entre 6 et 12 mois.</p>
+<h3>5. Quand consulter ?</h3>
+<p>Selon l'Assurance Maladie, la poussée dentaire ne provoque ni fièvre au-delà de 38 °C, ni diarrhée, ni dégradation de l'état général : si bébé pleure beaucoup ou semble mal en point, la cause peut être une maladie ou une autre douleur. Consultez votre médecin si la douleur est trop importante et que sa température dépasse 38,5 °C, s'il a d'autres symptômes ou s'il ne vous semble pas dans son état habituel. Le Vidal conseille aussi de consulter dans les jours qui viennent si la fièvre dure sans raison apparente ou si la diarrhée persiste.</p>
+<p>Avant tout médicament contre la douleur, lisez la notice et demandez conseil à votre médecin ou à votre pharmacien : l'Assurance Maladie conseille de n'utiliser qu'un seul médicament pour traiter la fièvre et la douleur de l'enfant. Si votre enfant s'étouffe, respire mal ou paraît très abattu, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre médecin ni votre pharmacien.</p>""",
+    "faq": [
+        ("Faut-il mettre l'anneau de dentition au congélateur ?", "<p>Non. L'Assurance Maladie et le Vidal conseillent de le rafraîchir au réfrigérateur, jamais au congélateur : il serait trop froid. Santé.fr évoque un risque de brûlure par le froid.</p>"),
+        ("Anneau rempli d'eau ou anneau plein : lequel choisir ?", "<p>Un anneau plein. L'Assurance Maladie conseille de choisir un anneau de dentition sans liquide, car la partie contenant de l'eau pourrait se rompre. Il doit aussi être homologué conforme aux normes en vigueur, et propre.</p>"),
+        ("Le collier d'ambre soulage-t-il les poussées dentaires ?", "<p>Aucune preuve d'efficacité n'existe, rappelle Santé.fr, et le risque d'étranglement ou d'étouffement est réel, quel que soit le collier. L'Assurance Maladie demande d'éviter tout collier de dentition, car bébé pourrait inhaler une pièce.</p>"),
+        ("La poussée dentaire donne-t-elle de la fièvre ?", "<p>Pas au-delà de 38 °C, selon l'Assurance Maladie, qui précise qu'elle ne provoque pas non plus de diarrhée ni de dégradation de l'état général. Si votre enfant a de la fièvre, parlez-en à votre médecin ; appelez le 15 ou le 112 s'il respire mal ou paraît très abattu.</p>"),
+        ("À quel âge sortent les premières dents ?", "<p>La première dent de lait perce en général entre 4 et 7 mois, parfois dès 3 mois ou plus tard, selon l'Assurance Maladie. Ce sont le plus souvent les incisives centrales du bas, et les 20 dents de lait sont en général en place avant 3 ans. Les dates varient d'un enfant à l'autre.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : poussée dentaire, comment soulager son enfant et quand consulter ? (27/11/2026)", "https://www.ameli.fr/assure/sante/themes/poussee-dentaire/que-faire-quand-consulter"),
+        ("Assurance Maladie : les symptômes de la poussée dentaire (27/11/2026)", "https://www.ameli.fr/assure/sante/themes/poussee-dentaire/symptomes-poussee-dentaire"),
+        ("Assurance Maladie : comprendre les poussées dentaires (27/11/2026)", "https://www.ameli.fr/assure/sante/themes/poussee-dentaire/comprendre-poussee-dents-de-lait"),
+        ("Assurance Maladie : dents de lait, importance et risque lié aux caries (27/11/2026)", "https://www.ameli.fr/assure/sante/themes/poussee-dentaire/dents-lait-importance-risque-lie-caries"),
+        ("Vidal : comment réagir en cas de poussée dentaire ? (mis à jour le 12/06/2020)", "https://www.vidal.fr/maladies/chez-les-enfants/poussee-dentaire/que-faire.html"),
+        ("Santé.fr : les colliers d'ambre soulagent-ils les poussées dentaires des bébés ? (20/03/2023)", "https://www.sante.fr/decryptage/nos-reponses/les-colliers-dambre-soulagent-ils-les-poussees-dentaires-des-bebes"),
+    ],
+},
+{
     "slug": "pilulier-journalier-semainier-electronique",
     "title": "Pilulier : journalier, semainier ou électronique ?",
     "h1": "Pilulier journalier, semainier ou électronique : lequel choisir ?",

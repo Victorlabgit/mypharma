@@ -119,6 +119,7 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "anneau-de-dentition-lequel-choisir": "1768657890500-ed3a8f808d9d",
     "pilulier-journalier-semainier-electronique": "1666887360688-4f16bbe23947",
     "sinusite-que-faire": "1520604049744-5501828d30bb",
     "bouton-de-fievre-que-faire": "1752245818739-890854ca3b81",

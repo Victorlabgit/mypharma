@@ -144,7 +144,7 @@ def produits():
     return out
 
 
-RAYON_FORCE = [("bouton de fievre", "levres"), ("bouchons d'oreilles", "sommeil"), ("bouchon de cerumen", "essentiels")]
+RAYON_FORCE = [("bouton de fievre", "levres"), ("bouchons d'oreilles", "sommeil"), ("bouchon de cerumen", "essentiels"), ("anneau de dentition", "bebe")]
 
 
 def rayon_pour_texte(texte, titre=""):
