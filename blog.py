@@ -15,6 +15,89 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "cabine-de-bronzage-quels-risques",
+    "title": "Cabine de bronzage : quels risques pour la santé ?",
+    "h1": "Cabine de bronzage : un risque pour la peau et les yeux ?",
+    "description": "Cabine de bronzage : UV classés cancérogènes, mélanome, yeux, idées reçues sur la vitamine D, règles pour les mineurs et quand consulter un médecin.",
+    "date": "2026-12-27",
+    "category": "Soleil & été",
+    "read": 5,
+    "guide": "creme-solaire-creme-lait-spray-stick",
+    "image": "/img/og/cabine-de-bronzage-quels-risques.jpg",
+    "answer": """<p>La cabine de bronzage n'a aucun effet bénéfique pour la santé : ses UV artificiels sont classés cancérogènes certains pour l'homme depuis 2009, et le risque de mélanome est accru de 75 % chez ceux qui ont commencé avant 30 ans, selon l'Assurance Maladie. Les séances ne préparent pas la peau au soleil, n'apportent pas ou très peu de vitamine D, et elles sont interdites aux moins de 18 ans. Montrez à un médecin tout grain de beauté qui change ; en cas de malaise, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Teint pâle en plein hiver, vacances au soleil qui approchent : la <strong>cabine de bronzage</strong> peut sembler un moyen rapide de prendre des couleurs ou de « préparer » sa peau. Voici ses risques, d'après le ministère de la Santé, l'Assurance Maladie et l'Agence nationale de sécurité sanitaire (Anses).</p>
+
+<h2>Cabine de bronzage : des UV classés cancérogènes</h2>
+<p>Les cabines émettent des ultraviolets (UV) artificiels. En juillet 2009, le Centre international de recherche sur le cancer (CIRC) a classé l'ensemble des UV, ainsi que les appareils de bronzage, comme <strong>cancérogènes certains pour l'homme</strong>, rappelle l'Anses.</p>
+<p>Pour le ministère de la Santé, les UV artificiels <strong>n'entraînent aucun effet bénéfique pour la santé</strong>, et leur usage induit un risque de cancer de la peau <strong>quel que soit l'âge</strong> d'exposition. L'Assurance Maladie chiffre ce risque pour le mélanome : il est <strong>accru de 75 %</strong> chez les personnes qui ont commencé à s'exposer aux UV artificiels avant 30 ans. Et les effets des UV artificiels et naturels <strong>se cumulent</strong> (ministère de la Santé).</p>
+
+<h2>Peau et yeux : les autres effets</h2>
+<ul>
+  <li><strong>Une peau qui vieillit plus vite</strong> : le ministère de la Santé cite un vieillissement cutané prématuré (rides, taches), et l'Anses un amincissement de la peau.</li>
+  <li><strong>Les yeux</strong> : l'Anses évoque des risques de cataracte précoce et de dégénérescence maculaire. C'est pourquoi le centre doit obligatoirement mettre à disposition des <strong>lunettes de protection</strong> spécifiques (ministère de la Santé).</li>
+  <li><strong>Brûlures et allergies</strong> : avec certains médicaments dits photosensibilisants, les UV peuvent provoquer des allergies cutanées ou des brûlures plus rapides, prévient le ministère de la Santé.</li>
+</ul>
+
+<h2>Vitamine D, peau « préparée » : deux idées reçues</h2>
+<ul>
+  <li><strong>« Quelques séances avant les vacances préparent la peau »</strong> : c'est faux. Les séances d'UV ne préparent pas la peau au soleil, rappellent l'Assurance Maladie et le ministère de la Santé. Et un hâle ne protège pas : l'Assurance Maladie conseille de continuer à se protéger même bronzé, car le bronzage n'a pas d'effet protecteur.</li>
+  <li><strong>« La cabine aide à faire le plein de vitamine D en hiver »</strong> : faux aussi. Selon le ministère de la Santé, le bronzage artificiel ne permet pas, ou très peu, la synthèse de vitamine D. Si vous vous interrogez sur la vitamine D, parlez-en à votre médecin.</li>
+</ul>
+<p>Pour un séjour au soleil cet hiver, la vraie protection reste l'ombre, les vêtements et une crème solaire anti-UVA et anti-UVB, appliquée en couche épaisse 30 minutes avant de s'exposer, même s'il y a des nuages (Assurance Maladie). Notre guide <a href="/guides/creme-solaire-creme-lait-spray-stick.html">crème, lait, spray ou stick</a> aide à choisir le format, et vous pouvez {{lien:Flaconi crème solaire|voir des crèmes solaires}}.</p>
+
+<h2>Ce que dit la réglementation</h2>
+<p>En France, la vente et la mise à disposition du public des appareils de bronzage sont encadrées par le décret n° 2013-1261 du 27 décembre 2013. D'après le ministère de la Santé, il prévoit notamment :</p>
+<ul>
+  <li>l'<strong>interdiction aux moins de 18 ans</strong> d'accéder aux appareils de bronzage ;</li>
+  <li>l'interdiction de l'accès en <strong>libre-service</strong>, quel que soit l'âge ;</li>
+  <li>la présence d'un <strong>personnel qualifié</strong> dans les établissements ;</li>
+  <li>des <strong>avertissements</strong> sur les risques, affichés près des appareils et sur toute publicité ;</li>
+  <li>un <strong>contrôle technique</strong> des appareils, initial puis tous les 2 ans, par un organisme accrédité.</li>
+</ul>
+<p>La loi du 26 janvier 2016 prévoit aussi d'interdire la vente de cabines de bronzage aux particuliers. Dans un avis du 16 juillet 2026 sur un projet de décret d'application, l'Anses soutient sans réserve cette mesure, qu'elle juge partielle : elle recommande de faire cesser l'exposition de la population aux UV artificiels à des fins esthétiques.</p>
+
+<h2>Si vous y allez malgré tout : les précautions</h2>
+<p>À ceux qui pratiquent malgré tout le bronzage en cabine, le ministère de la Santé recommande de :</p>
+<ul>
+  <li><strong>ne pas cumuler</strong> les UV de la cabine et ceux du soleil ;</li>
+  <li>vérifier que la durée d'exposition est adaptée à votre <strong>type de peau</strong> (phototype), sans dépasser la durée et la fréquence des séances affichées par le centre ;</li>
+  <li>vous assurer de ne pas avoir de <strong>facteur de risque</strong> de cancer de la peau : fortes expositions pendant l'enfance, nombreux grains de beauté, maladie de la peau, antécédents familiaux de mélanome ;</li>
+  <li>porter les <strong>lunettes de protection</strong> mises à disposition par le centre ;</li>
+  <li>vérifier que vous ne prenez pas un <strong>médicament qui renforce l'effet des UV</strong> : lisez la notice et demandez conseil à votre pharmacien ou à votre médecin (voir notre article <a href="/journal/medicaments-et-soleil-quelles-precautions.html">médicaments et soleil</a>) ;</li>
+  <li>ne pas appliquer de produits cosmétiques, même bien avant la séance, et protéger les organes génitaux par un tissu ;</li>
+  <li>consulter régulièrement votre médecin traitant ou votre dermatologue, en lui signalant cette pratique.</li>
+</ul>
+<p>Un doute sur un médicament que vous prenez ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien.</p>
+
+<h2>Quand consulter ?</h2>
+<p>L'Assurance Maladie recommande un <strong>auto-examen de la peau tous les trois mois</strong>, dans une pièce bien éclairée, avec un miroir pour les zones peu visibles. Montrez rapidement à votre médecin traitant ou à un dermatologue :</p>
+<ul>
+  <li>un grain de beauté qui répond à la règle <strong>ABCDE</strong> : asymétrique, aux bords irréguliers, de plusieurs couleurs, de plus de 6 mm de diamètre, ou qui <strong>évolue</strong> (taille, forme, couleur, épaisseur) ;</li>
+  <li>un grain de beauté différent des autres ;</li>
+  <li>une plaie qui ne cicatrise pas, une tache ou un bouton qui persiste, une lésion ancienne qui saigne, grossit ou se modifie.</li>
+</ul>
+<p>Si vous avez des facteurs de risque, l'Assurance Maladie indique qu'un suivi par un dermatologue est généralement conseillé au moins une fois par an.</p>
+<p>Une brûlure après une séance se prend en charge comme un <a href="/journal/coup-de-soleil-que-faire.html">coup de soleil</a>. Selon l'Assurance Maladie, consultez si elle est étendue ou forme de grandes cloques, si elle touche le visage, les mains ou les organes génitaux, en cas de signes d'infection, de maux de tête ou de confusion, ou si vos yeux deviennent rouges et douloureux. En cas de malaise ou de doute sur la gravité, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Une cabine UV avant les vacances prépare-t-elle la peau au soleil ?", "<p>Non. L'Assurance Maladie et le ministère de la Santé sont clairs : les séances d'UV ne préparent pas la peau au soleil. Le bronzage n'a pas d'effet protecteur : même bronzé, continuez à vous protéger avec l'ombre, des vêtements et une crème solaire.</p>"),
+        ("Les UV en cabine aident-ils à fabriquer de la vitamine D en hiver ?", "<p>Non. Selon le ministère de la Santé, le bronzage artificiel ne permet pas, ou très peu, la synthèse de vitamine D. Pour toute question sur vos besoins en vitamine D, parlez-en à votre médecin.</p>"),
+        ("À partir de quel âge peut-on faire des UV en cabine ?", "<p>Jamais avant 18 ans : le décret n° 2013-1261 du 27 décembre 2013 interdit l'accès des moins de 18 ans aux appareils de bronzage, et le libre-service est interdit quel que soit l'âge (ministère de la Santé). L'Assurance Maladie rappelle que le risque de mélanome est accru de 75 % quand on commence avant 30 ans.</p>"),
+        ("Les cabines de bronzage vont-elles être interdites en France ?", "<p>La loi du 26 janvier 2016 prévoit d'interdire leur vente aux particuliers. Dans un avis du 16 juillet 2026 sur le projet de décret correspondant, l'Anses soutient sans réserve cette interdiction et recommande d'aller plus loin : faire cesser l'exposition de la population aux UV artificiels à des fins esthétiques.</p>"),
+        ("Peut-on faire une séance d'UV en prenant un médicament ?", "<p>Prudence : certains médicaments renforcent l'effet des UV et peuvent provoquer des allergies cutanées ou des brûlures plus rapides, selon le ministère de la Santé. Lisez la notice et demandez conseil à votre pharmacien ou à votre médecin avant toute séance.</p>"),
+    ],
+    "sources": [
+        ("Ministère de la Santé : la pratique du bronzage en cabine par UV artificiels (mis à jour le 08/08/2024)", "https://sante.gouv.fr/prevention-en-sante/preserver-sa-sante/article/la-pratique-du-bronzage-en-cabine-par-uv-artificiels"),
+        ("Ministère de la Santé : la réglementation des appareils de bronzage par UV artificiels (mis à jour le 09/08/2024)", "https://sante.gouv.fr/la-reglementation-des-appareils-de-bronzage-par-uv-artificiels"),
+        ("Assurance Maladie : prévenir la survenue du mélanome cutané (10/02/2026)", "https://www.ameli.fr/assure/sante/themes/melanome/prevention"),
+        ("Assurance Maladie : détection précoce du mélanome (10/02/2026)", "https://www.ameli.fr/assure/sante/themes/melanome/detection"),
+        ("Assurance Maladie : coup de soleil, que faire et quand consulter ? (10/03/2026)", "https://www.ameli.fr/assure/sante/themes/coup-soleil/bons-reflexes-consultation-medicale"),
+        ("Anses : les dangers du bronzage artificiel (08/10/2018)", "https://www.anses.fr/fr/content/les-dangers-du-bronzage-artificiel"),
+        ("Anses : avis relatif à un projet de décret sur les appareils de bronzage, saisine 2026-SA-0074 (16/07/2026)", "https://www.anses.fr/system/files/AP-2026-SA-0074.pdf"),
+    ],
+},
+{
     "slug": "fievre-enfant-que-faire",
     "title": "Fièvre de l'enfant : que faire et quand consulter ?",
     "h1": "Fièvre de l'enfant : que faire, et quand consulter ?",
