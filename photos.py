@@ -119,6 +119,7 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "demangeaisons-peau-que-faire": "1788014085353-23ecfcc1b670",
     "anneau-de-dentition-lequel-choisir": "1768657890500-ed3a8f808d9d",
     "pilulier-journalier-semainier-electronique": "1666887360688-4f16bbe23947",
     "sinusite-que-faire": "1520604049744-5501828d30bb",

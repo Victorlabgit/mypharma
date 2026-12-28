@@ -15,6 +15,90 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "demangeaisons-peau-que-faire",
+    "title": "Démangeaisons de la peau : que faire et quand consulter ?",
+    "h1": "Peau qui gratte : que faire contre les démangeaisons ?",
+    "description": "Démangeaisons de la peau : causes fréquentes, gestes pour ne plus se gratter, soins de la peau sèche, et quand consulter un médecin ou appeler le 15 ou le 112.",
+    "date": "2026-12-28",
+    "category": "Peau",
+    "read": 5,
+    "guide": "humidificateur-deshumidificateur-purificateur-air",
+    "image": "/img/og/demangeaisons-peau-que-faire.jpg",
+    "answer": """<p>Les démangeaisons de la peau ont souvent une cause bénigne, comme une peau sèche, une piqûre ou un produit irritant. Évitez de vous gratter, gardez les ongles courts, préférez une toilette tiède avec un produit lavant doux et hydratez votre peau chaque jour. Consultez si elles durent, s'étendent, vous empêchent de dormir ou s'accompagnent de lésions, de fièvre ou de fatigue ; si elles surviennent avec une gêne pour respirer, un gonflement du visage ou de la langue, ou un malaise, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Ça gratte sur les jambes, les bras, le dos ou un peu partout ? Les <strong>démangeaisons de la peau</strong>, que les médecins appellent prurit, peuvent avoir de nombreuses causes. Voici d'où elles viennent, comment les calmer et quand consulter, d'après l'Assurance Maladie, Santé.fr (le service public d'information en santé) et le Vidal.</p>
+
+<h2>Démangeaisons : d'où viennent-elles ?</h2>
+<p>Le prurit est une sensation non douloureuse mais gênante, qui pousse à se gratter. Légères et brèves, les démangeaisons sont courantes et ne posent généralement pas de problème. Elles deviennent anormales quand elles laissent des lésions de grattage, qu'elles gênent au point de consulter ou qu'elles durent : on parle de prurit chronique au-delà de <strong>6 semaines</strong> (Assurance Maladie).</p>
+<p>Elles peuvent toucher tout le corps ou une seule zone. Leurs causes possibles, d'après l'Assurance Maladie et Santé.fr :</p>
+<ul>
+  <li><strong>une maladie de peau</strong>, la cause la plus fréquente : peau sèche (surtout chez les personnes âgées), eczéma, urticaire, psoriasis… ;</li>
+  <li><strong>un produit allergisant ou irritant</strong> : parfums, conservateurs, produits capillaires, nickel des bijoux, latex ;</li>
+  <li><strong>des piqûres ou des parasites</strong> : moustiques, puces, punaises de lit, orties, <a href="/journal/poux-comment-s-en-debarrasser.html">poux</a>, gale ;</li>
+  <li><strong>une infection</strong> de la peau, comme une mycose ou la varicelle ;</li>
+  <li><strong>certains médicaments</strong> ;</li>
+  <li>la <strong>grossesse</strong> ou la <strong>ménopause</strong>, ou encore une maladie générale : foie, reins, thyroïde, sang, carence en fer.</li>
+</ul>
+<p>Dans certains cas, aucune cause précise n'est trouvée. Et la chaleur aggrave en général les démangeaisons, quand le froid les apaise (Assurance Maladie).</p>
+
+<h2>Faites le point avant d'agir</h2>
+<p>Pour aider à trouver la cause, et pour en parler à votre pharmacien ou à votre médecin, l'Assurance Maladie invite à noter :</p>
+<ul>
+  <li>où ça gratte (tout le corps ou une zone précise), depuis quand, et à quels moments c'est plus fort ;</li>
+  <li>ce qui déclenche les démangeaisons : un repas, la transpiration, une douche ou un bain chaud ;</li>
+  <li>les médicaments pris récemment, en comprimé comme en crème ou en pommade ;</li>
+  <li>un contact avec un produit allergisant ou irritant, au travail comme à la maison (une teinture, par exemple), un voyage récent, des piqûres ou des morsures de punaises de lit ;</li>
+  <li>une fièvre ou une fatigue, et des proches qui se grattent aussi.</li>
+</ul>
+
+<h2>Comment calmer les démangeaisons ?</h2>
+<ul>
+  <li><strong>Ne vous grattez pas</strong> : le grattage prolonge et aggrave la réaction, et peut laisser des cicatrices (Santé.fr, Vidal). Si l'envie est irrésistible, frottez la zone avec la paume de la main, qui n'abîme pas la peau, ou tapotez-la. Sur une petite zone, une compresse froide ou un pansement aide à casser le cercle démangeaison-grattage (Assurance Maladie).</li>
+  <li><strong>Coupez vos ongles court et limez-les</strong>, pour limiter les lésions de grattage.</li>
+  <li><strong>Écartez ce qui semble en cause</strong> : un aliment, un cosmétique, un produit d'entretien. Si un médicament pris récemment pourrait être en cause, vérifiez-le avec votre pharmacien ou votre médecin traitant (Assurance Maladie).</li>
+  <li><strong>Évitez ce qui irrite la peau</strong> : antiseptiques alcooliques, savons et crèmes parfumés, chaleur, bains et douches chauds, air sec, vêtements serrés, synthétiques ou en laine. Préférez des vêtements amples et légers.</li>
+  <li><strong>Faites l'essai sans excitants</strong> : l'alcool, le café, le thé et les épices pourraient aggraver les démangeaisons ; l'Assurance Maladie conseille de les supprimer pour voir si elles diminuent.</li>
+</ul>
+
+<h2>Peau sèche : une toilette douce et une crème chaque jour</h2>
+<p>La peau sèche fait partie des causes fréquentes. Les bons gestes, d'après l'Assurance Maladie et Santé.fr :</p>
+<ul>
+  <li><strong>une toilette courte et tiède</strong> : évitez les bains prolongés et les douches trop fréquentes, et limitez le savon ;</li>
+  <li><strong>un produit lavant doux</strong> : une huile lavante, un syndet (nettoyant sans savon) ou un savon surgras, plutôt qu'un savon parfumé ou acide ; évitez aussi les produits de bain et de douche parfumés ou très détergents ;</li>
+  <li><strong>une crème hydratante ou émolliente chaque jour</strong>, sur tout le corps, en insistant sur les zones qui démangent : visage, jambes, mains, pieds, coudes, genoux, bas du dos. Les pharmacies proposent de nombreux laits, crèmes et pommades pour les peaux sèches ;</li>
+  <li><strong>un air pas trop sec à la maison</strong> : l'Assurance Maladie conseille de maintenir une bonne hygrométrie.</li>
+</ul>
+<p>Vous pouvez {{lien:Amazon creme emolliente peau seche|voir des crèmes émollientes}} et {{lien:Amazon huile lavante surgras|des huiles lavantes surgras}}. Pour savoir si l'air de la maison est trop sec, voyez notre guide <a href="/guides/humidificateur-deshumidificateur-purificateur-air.html">humidificateur, déshumidificateur ou purificateur</a> ; si ce sont surtout vos mains qui souffrent, lisez notre article <a href="/journal/mains-seches-crevassees.html">mains sèches et crevassées</a>.</p>
+<p>Avant d'utiliser une crème ou un comprimé contre les démangeaisons, demandez conseil à votre pharmacien et lisez la notice : le traitement dépend de la cause (Vidal), et les crèmes contenant un antihistaminique ont une efficacité variable et peuvent elles-mêmes provoquer une allergie (Santé.fr). Une question sur un produit ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien.</p>
+
+<h2>Quand consulter ?</h2>
+<p><strong>Appelez le 15 ou le 112</strong> si les démangeaisons s'accompagnent d'une difficulté à respirer, d'un gonflement de la langue ou du visage, ou d'un malaise, ou si elles surviennent juste après avoir mangé un aliment ou pris un médicament. En cas de doute, appelez sans attendre (Santé.fr, Vidal).</p>
+<p><strong>Consultez un médecin dans les jours qui viennent</strong> :</p>
+<ul>
+  <li>si vous avez de la fièvre, de la fatigue ou perdez l'appétit ;</li>
+  <li>si rien ne s'améliore après quelques jours d'automédication ;</li>
+  <li>dès qu'apparaissent des lésions, dues ou non au grattage ;</li>
+  <li>si les démangeaisons gênent fortement votre sommeil ou vos activités ;</li>
+  <li>si elles sont sévères, durables ou reviennent souvent ;</li>
+  <li>si elles touchent tout le corps sans cause évidente.</li>
+</ul>
+<p>Enceinte, parlez de vos démangeaisons à votre sage-femme ou à votre médecin (Assurance Maladie). Le médecin recherche la cause par un entretien et un examen, parfois avec une prise de sang, un prélèvement de peau ou un test d'allergie, puis adapte le traitement à cette cause (Vidal).</p>
+""",
+    "faq": [
+        ("Pourquoi ma peau gratte-t-elle sans bouton ni rougeur ?", "<p>Plusieurs causes sont possibles, selon l'Assurance Maladie : une peau sèche, fréquente surtout chez les personnes âgées, un médicament, ou une maladie générale (foie, reins, thyroïde, sang, carence en fer). Des démangeaisons qui touchent tout le corps sans cause évidente doivent faire consulter votre médecin.</p>"),
+        ("Démangeaisons la nuit : est-ce la gale ?", "<p>Pas forcément, mais pensez-y si les démangeaisons sont intenses, surtout la nuit, et si plusieurs personnes de votre entourage se grattent aussi. La gale épargne en général le visage et le dos ; elle touche notamment l'espace entre les doigts, l'avant des poignets, les plis des coudes, le nombril ou les fesses. Elle se transmet facilement lors de contacts rapprochés : consultez votre médecin, et ne traitez jamais vous-même, ni votre enfant, sans diagnostic médical (Assurance Maladie).</p>"),
+        ("Un antihistaminique suffit-il à calmer les démangeaisons ?", "<p>Pas toujours. L'histamine n'intervient pas dans toutes les démangeaisons, ce qui explique que les antihistaminiques ne soient pas toujours efficaces (Assurance Maladie). Leur efficacité est surtout établie en cas d'urticaire chronique (Santé.fr). Ne prenez pas de médicament sans l'avis de votre pharmacien ou de votre médecin, et lisez toujours la notice.</p>"),
+        ("Les démangeaisons pendant la grossesse sont-elles normales ?", "<p>Elles sont possibles et disparaissent en général après l'accouchement. Mais elles peuvent aussi signaler une cholestase gravidique, un trouble du foie qui survient souvent en fin de grossesse : parlez toujours de vos démangeaisons à votre sage-femme ou à votre médecin (Assurance Maladie).</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : que faire quand la peau gratte ? (16/04/2026)", "https://www.ameli.fr/assure/sante/themes/demangeaisons-peau/que-faire"),
+        ("Assurance Maladie : démangeaisons de la peau ou prurit cutané, définition et causes (16/04/2026)", "https://www.ameli.fr/assure/sante/themes/demangeaisons-peau/definition-causes"),
+        ("Santé.fr (ministère chargé de la santé) : démangeaisons de la peau (12/08/2026)", "https://www.sante.fr/demangeaisons-de-la-peau"),
+        ("Vidal : que faire en cas de démangeaisons ? (mis à jour le 12/06/2023)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/demangeaisons-prurit/que-faire.html"),
+        ("Assurance Maladie : gale, symptômes, diagnostic et évolution (10/11/2025)", "https://www.ameli.fr/assure/sante/themes/gale/symptomes-diagnostic-evolution-gale"),
+    ],
+},
+{
     "slug": "cabine-de-bronzage-quels-risques",
     "title": "Cabine de bronzage : quels risques pour la santé ?",
     "h1": "Cabine de bronzage : un risque pour la peau et les yeux ?",
