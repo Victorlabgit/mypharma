@@ -15,6 +15,86 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "toux-que-faire",
+    "title": "Toux : que faire et quand consulter ?",
+    "h1": "Toux sèche ou grasse : comment la calmer, et quand consulter ?",
+    "description": "Toux sèche ou grasse : les bons gestes pour la calmer, la prudence avec les sirops, les précautions chez l'enfant, et quand consulter ou appeler le 15.",
+    "date": "2026-12-29",
+    "category": "Rhume & ORL",
+    "read": 5,
+    "guide": "humidificateur-deshumidificateur-purificateur-air",
+    "image": "/img/og/toux-que-faire.jpg",
+    "answer": """<p>La toux est un réflexe de défense, le plus souvent dû à un virus : une toux récente passe en général en 10 à 15 jours, sans antibiotique. Pour la calmer, évitez le tabac, aérez, buvez davantage, humidifiez l'air, surélevez la tête la nuit et prenez si besoin un peu de miel avant le coucher (jamais avant 1 an) ; demandez conseil à votre pharmacien avant tout sirop. Consultez si elle dure plus de trois semaines ou s'aggrave, et appelez le 15 ou le 112 en cas de difficulté à respirer, de douleur dans la poitrine ou de crachats sanglants.</p>""",
+    "body": """
+<p>Elle arrive avec le rhume et réveille la nuit : la <strong>toux</strong> est l'un des petits maux les plus courants de l'hiver. Toux sèche ou toux grasse, voici que faire pour la calmer, les précautions à prendre avec les sirops et quand consulter, d'après l'Assurance Maladie, Santé.fr (le service public d'information en santé) et le Vidal.</p>
+
+<h2>Toux sèche ou toux grasse : de quoi parle-t-on ?</h2>
+<p>La toux est un réflexe naturel de défense : elle dégage la gorge, la trachée et les bronches des mucosités et de ce qui les irrite (Assurance Maladie). On distingue :</p>
+<ul>
+  <li>la <strong>toux sèche</strong>, irritative, sans crachat ;</li>
+  <li>la <strong>toux grasse</strong>, avec des crachats (glaires). C'est une toux utile, rappelle Santé.fr : elle dégage les voies respiratoires et aide à guérir.</li>
+</ul>
+<p>L'Assurance Maladie parle de toux <strong>aiguë</strong> quand elle dure moins de trois semaines, et de toux <strong>chronique</strong> à partir de huit semaines. Une toux aiguë vient le plus souvent d'une infection virale : rhume, laryngite, bronchite aiguë, grippe, Covid-19… Elle disparaît en général en 10 à 15 jours, sans médicament contre la toux ni antibiotique. Le froid, la fumée, la poussière ou un reflux peuvent aussi faire tousser (Santé.fr).</p>
+
+<h2>Comment calmer la toux ?</h2>
+<p>Les conseils de l'Assurance Maladie, de Santé.fr et du Vidal :</p>
+<ul>
+  <li><strong>Évitez le tabac</strong> et les pièces enfumées, et n'exposez pas les enfants à la fumée : arrêter de fumer est bénéfique pour toute toux.</li>
+  <li><strong>Aérez souvent</strong> et écartez les irritants, comme les parfums et les aérosols.</li>
+  <li><strong>Buvez davantage d'eau</strong> et humidifiez l'air de la chambre, avec un humidificateur ou un linge mouillé posé sur un radiateur. Pour choisir un appareil, voyez notre guide <a href="/guides/humidificateur-deshumidificateur-purificateur-air.html">humidificateur, déshumidificateur ou purificateur</a>.</li>
+  <li><strong>La nuit, surélevez la tête</strong> avec des oreillers, et reposez-vous dans la journée si besoin.</li>
+  <li><strong>Le miel</strong>, pris avant le coucher, peut apaiser la toux (Assurance Maladie). Pour une toux légère d'irritation, Santé.fr et le Vidal proposent une boisson faite à parts égales de jus de citron et d'eau chaude, sucrée au miel. Vous pouvez {{lien:Amazon miel de thym|voir des miels de thym}}. Attention : <strong>jamais de miel avant 1 an</strong>, même sur la tétine, à cause du risque de botulisme infantile (Anses).</li>
+</ul>
+<p>Voir aussi le rayon <a href="/rayon/mal-de-gorge-toux/">mal de gorge et toux</a>.</p>
+
+<h2>Sirops contre la toux : la prudence d'abord</h2>
+<ul>
+  <li><strong>Toux grasse : pas de sirop antitussif</strong>, qui empêcherait d'évacuer les glaires (Assurance Maladie, Santé.fr). Expectorants et fluidifiants : aucune recommandation scientifique ne les préconise (Assurance Maladie).</li>
+  <li><strong>Toux sèche</strong> : l'Assurance Maladie juge les antitussifs souvent peu efficaces, voire nocifs. Si elle vous gêne, demandez conseil à votre pharmacien et lisez la notice : certains sont contre-indiqués chez l'enfant, l'adolescent ou la femme enceinte. Aucun médicament contre la toux ne doit être pris plus de quelques jours sans avis médical (Santé.fr).</li>
+  <li><strong>Pas de médicament si la cause de la toux est inconnue</strong>, et jamais pendant la grossesse sans l'avis de votre médecin (Santé.fr, Vidal).</li>
+  <li><strong>Prudence au volant</strong> : les antitussifs peuvent provoquer une somnolence dangereuse (Assurance Maladie). Vérifiez si la boîte porte le <a href="/journal/pictogramme-voiture-medicament-conduite.html">pictogramme voiture</a>.</li>
+  <li><strong>Un vieux sirop dans l'armoire ?</strong> Les sirops à base de pholcodine ne sont plus disponibles depuis le 8 septembre 2022 : l'ANSM a demandé d'arrêter de les prendre et de les rapporter en pharmacie. Voir aussi <a href="/journal/comment-conserver-ses-medicaments.html">comment conserver ses médicaments</a>.</li>
+</ul>
+<p>Une question sur un produit ? <a href="/#lea">Posez votre question à notre pharmacienne virtuelle</a>, une IA qui vous aide à préparer l'échange avec votre pharmacien.</p>
+
+<h2>Chez l'enfant</h2>
+<p>Chez le bébé et le jeune enfant, l'Assurance Maladie et Santé.fr conseillent de <strong>laver le nez</strong> au sérum physiologique plusieurs fois par jour (voir <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé</a>), de le faire <strong>boire souvent</strong>, de l'installer en position assise ou semi-assise, de garder sa chambre entre 19 et 20 °C avec un air humidifié, et de ne jamais fumer à la maison.</p>
+<p><strong>Pas de sirop contre la toux, sèche ou grasse, avant 2 ans</strong> : antitussifs et fluidifiants sont contre-indiqués à cet âge (Assurance Maladie, Santé.fr). Chez l'enfant plus grand, un avis médical est toujours préférable (Santé.fr), et les antitussifs contenant de la codéine sont contre-indiqués avant 12 ans (Assurance Maladie, Santé.fr). En cas de fièvre, voir notre article <a href="/journal/fievre-enfant-que-faire.html">fièvre de l'enfant</a>.</p>
+
+<h2>Protéger son entourage</h2>
+<p>Toussez et éternuez dans un mouchoir jetable ou dans le pli du coude, lavez-vous les mains au savon pendant 30 secondes après vous être mouché ou avoir toussé, aérez au moins une fois par jour et limitez les contacts avec les personnes fragiles. Un masque jetable se change toutes les 4 heures ou dès qu'il est mouillé (Assurance Maladie).</p>
+
+<h2>Quand consulter ?</h2>
+<p><strong>Appelez le 15 ou le 112</strong> (Assurance Maladie, Santé.fr) :</p>
+<ul>
+  <li>si la toux s'accompagne d'une difficulté à respirer ou à avaler ;</li>
+  <li>en cas de douleur dans la poitrine, ou de crachats sanglants ou mousseux (Assurance Maladie) ;</li>
+  <li>si une toux en quintes est apparue brutalement après un étouffement ou une fausse route : un aliment ou un petit objet a pu être inhalé ;</li>
+  <li>chez l'enfant : efforts pour respirer, visibles au cou et aux ailes du nez, toux rauque comme un aboiement, voix éteinte, forte fièvre avec difficulté à avaler, ou état général qui se dégrade ;</li>
+  <li>chez l'adulte : plus de 38 °C avec sensation d'étouffement, peau bleutée, difficulté à bouger, raideur de la nuque ou troubles du comportement.</li>
+</ul>
+<p><strong>Consultez dans la journée</strong> pour un bébé de moins de 3 mois qui tousse ; un enfant de 3 mois à 2 ans qui tousse avec d'autres signes (difficultés à manger ou à respirer, fièvre, diarrhée, éruption) ; un enfant de plus de 2 ans qui a un comportement inhabituel, une fièvre modérée depuis plus de 3 jours, une forte fièvre ou des sifflements ; un adulte qui a plus de 38 °C avec essoufflement, douleurs ou vomissements répétés ; une femme enceinte qui a plus de 38 °C ; une personne âgée ou atteinte d'une maladie chronique qui tousse avec plus de 38 °C et d'autres signes (Assurance Maladie, Santé.fr).</p>
+<p><strong>Consultez dans les jours qui viennent</strong> si la toux est pénible ou vous empêche de dormir, si elle persiste après quelques jours d'automédication, s'aggrave ou dure encore au bout de trois semaines, si un enfant sans fièvre tousse depuis plus de 8 jours, ou si une personne âgée a une petite toux sèche qui se répète. Une toux sèche nocturne après un rhume justifie aussi une consultation, pour écarter un asthme. Certains traitements contre l'hypertension font aussi tousser : parlez-en à votre médecin, sans arrêter le vôtre de vous-même (Assurance Maladie, Santé.fr).</p>
+<p>Voir aussi nos articles <a href="/journal/rhume-que-faire.html">rhume</a> et <a href="/journal/mal-de-gorge-que-faire.html">mal de gorge</a>.</p>
+""",
+    "faq": [
+        ("Comment savoir si une toux est sèche ou grasse ?", """<p>Une toux sèche est irritative et ne fait pas cracher. Une toux grasse s'accompagne de crachats, translucides ou épais, jaunâtres ou verdâtres (Assurance Maladie). La toux grasse est utile : elle aide à dégager les bronches, c'est pourquoi on ne la calme pas avec un antitussif (Santé.fr).</p>"""),
+        ("Combien de temps dure une toux ?", """<p>Une toux aiguë, le plus souvent d'origine virale, disparaît en général en 10 à 15 jours. Chez l'adulte, une toux sèche devient souvent grasse, puis régresse en deux à trois semaines. Si elle est toujours là au bout de trois semaines, consultez votre médecin traitant (Assurance Maladie).</p>"""),
+        ("Faut-il des antibiotiques contre la toux ?", """<p>Le plus souvent, non : une toux récente est généralement due à un virus et passe sans antibiotique (Assurance Maladie). C'est le médecin qui décide d'un traitement s'il trouve une cause précise, comme une pneumonie, une coqueluche ou un asthme.</p>"""),
+        ("Peut-on donner du miel à un enfant qui tousse ?", """<p>Jamais avant 1 an : l'Anses le déconseille absolument, même sur le doigt ou la tétine, car le miel peut contenir des spores de la bactérie responsable du botulisme infantile, une maladie rare qui touche le système nerveux. Au-delà, l'Assurance Maladie indique que le miel pris avant le coucher peut apaiser la toux ; en cas de doute, demandez conseil à votre pharmacien.</p>"""),
+    ],
+    "sources": [
+        ("Assurance Maladie : quand consulter et comment calmer la toux ? (12/08/2024)", "https://www.ameli.fr/assure/sante/themes/toux/calmer-toux-cas-faut-consulter"),
+        ("Assurance Maladie : toux, mécanisme de survenue et causes (28/01/2025)", "https://www.ameli.fr/assure/sante/themes/toux/comprendre-mecanisme-toux"),
+        ("Assurance Maladie : le diagnostic et le traitement en cas de toux (12/08/2024)", "https://www.ameli.fr/assure/sante/themes/toux/diagnostic-traitement"),
+        ("Santé.fr (ministère chargé de la santé) : toux de l'adulte (12/08/2026)", "https://www.sante.fr/toux-de-ladulte"),
+        ("Santé.fr (ministère chargé de la santé) : toux de l'enfant (12/08/2026)", "https://www.sante.fr/toux-de-lenfant"),
+        ("Vidal : comment réagir en cas de toux ? (mis à jour le 14/03/2023)", "https://www.vidal.fr/maladies/voies-respiratoires/toux-adulte/que-faire.html"),
+        ("Anses : pas de miel pour les enfants de moins d'un an (31/10/2023)", "https://www.anses.fr/fr/article/pas-de-miel-les-enfants-de-moins-dun-an"),
+        ("Santé.fr (information de l'ANSM) : suspension des AMM et retrait des sirops contenant de la pholcodine (13/09/2022)", "https://www.sante.fr/actualites/suspension-des-autorisations-de-mise-sur-le-marche-et-retrait-des-sirops-contenant-de-la-pholcodine"),
+    ],
+},
+{
     "slug": "demangeaisons-peau-que-faire",
     "title": "Démangeaisons de la peau : que faire et quand consulter ?",
     "h1": "Peau qui gratte : que faire contre les démangeaisons ?",
