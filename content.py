@@ -18,6 +18,101 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "trousse-pharmacie-voyage-laquelle-choisir",
+    "title": "Trousse à pharmacie de voyage : laquelle choisir ?",
+    "h1": "Trousse à pharmacie de voyage : toute prête, à composer ou isotherme ?",
+    "description": "Trousse à pharmacie de voyage toute prête, à composer, isotherme ou de cabine : que choisir, que mettre dedans et comment transporter ses médicaments en voyage.",
+    "date": "2026-12-30",
+    "read": 6,
+    "image": "/img/og/trousse-pharmacie-voyage-laquelle-choisir.jpg",
+    "intro": """<p>Vacances au ski, week-end à l'étranger ou long voyage ? Avant de partir, une question revient : <strong>quelle trousse à pharmacie de voyage</strong> emporter ? Au rayon, on trouve des trousses de secours toutes prêtes, des trousses vides à garnir et des pochettes isothermes. Mais, rappellent Santé.fr et le Vidal, <strong>il n'existe pas de trousse de voyage type</strong> : son contenu dépend de votre état de santé, de vos antécédents, de la destination, de la durée du séjour et des conditions d'hébergement.</p>
+<p>Ce comparatif présente ces solutions, sans classement de marques, d'après le Vidal, Santé.fr (le service public d'information en santé) et l'ANSM (Agence nationale de sécurité du médicament et des produits de santé). Pour les médicaments eux-mêmes, demandez conseil à votre médecin et à votre pharmacien : ce guide ne propose aucun lien vers un médicament.</p>""",
+    "verdict": """<ul>
+  <li><strong>Pour partir vite avec l'essentiel des petits soins</strong> : une <strong>trousse de secours toute prête</strong>, à compléter selon le voyage (Vidal).</li>
+  <li><strong>Pour un traitement habituel, des enfants ou une destination lointaine</strong> : une <strong>trousse vide à composer</strong> avec votre médecin et votre pharmacien.</li>
+  <li><strong>Par forte chaleur</strong> : une <strong>pochette isotherme</strong>, non réfrigérée pour la plupart des médicaments, réfrigérée sans congélation pour ceux qui se gardent au réfrigérateur (ANSM).</li>
+  <li><strong>En avion</strong> : votre traitement au long cours reste <strong>avec vous, en cabine</strong> (ANSM), dans sa boîte, avec la notice et l'ordonnance.</li>
+</ul>""",
+    "options": [
+        {"id": "toute-prete", "name": "Trousse de secours toute prête",
+         "best_for": "Partir vite avec l'essentiel des petits soins",
+         "watch": "Contenu standard, à compléter selon votre santé et votre destination",
+         "body": """<p>Le Vidal le rappelle : des <strong>trousses de voyage contenant les produits de base</strong> sont vendues en pharmacie. Elles peuvent être complétées avec quelques produits propres à votre voyage, sur les conseils de votre médecin et de votre pharmacien.</p>
+<p>Avant d'en choisir une, regardez ce qu'elle contient et comparez avec la liste des petits soins plus bas : pansements, compresses, pince, thermomètre… Ajoutez ensuite ce qui manque pour votre séjour. {{lien:Amazon trousse premiers secours|voir des modèles}}</p>""",
+         "pros": ["Prête à partir", "Rassemble les produits de base des petits soins", "Format pensé pour le transport"],
+         "cons": ["Contenu identique pour tous", "À compléter selon le voyage", "Ne contient pas votre traitement habituel"]},
+        {"id": "a-composer", "name": "Trousse vide à composer soi-même",
+         "best_for": "Traitement au long cours, enfants, voyage lointain ou séjour long",
+         "watch": "Demande un peu de préparation avec votre médecin et votre pharmacien",
+         "body": """<p>Puisqu'il n'existe pas de trousse type, composer la sienne permet de l'adapter. Santé.fr conseille de prévoir de quoi <strong>poursuivre ses traitements habituels</strong>, <strong>soigner les blessures et les affections bénignes</strong> et, selon la destination, <strong>prévenir certaines maladies infectieuses ou parasitaires</strong>, en particulier celles transmises par les moustiques comme le paludisme.</p>
+<p>Le Vidal précise qu'avec des enfants, mieux vaut emporter les médicaments conseillés dans leur forme pédiatrique, et qu'il vaut mieux éviter les formes liquides (sirops, solutions buvables) et les suppositoires. Une trousse à compartiments aide à tout ranger et à tout retrouver. {{lien:Amazon trousse pharmacie vide voyage|voir des modèles}}</p>""",
+         "pros": ["Adaptée à votre santé et à votre destination", "Se compose avec votre médecin et votre pharmacien", "Réutilisable d'un voyage à l'autre"],
+         "cons": ["Demande de la préparation", "Contenu à vérifier avant chaque départ", "Vite encombrante si l'on emporte trop"]},
+        {"id": "isotherme", "name": "Pochette ou trousse isotherme",
+         "best_for": "Protéger les médicaments de la chaleur pendant le trajet",
+         "watch": "Réfrigérée seulement pour les médicaments qui se gardent au réfrigérateur, sans les congeler",
+         "body": """<p>La chaleur peut altérer certains médicaments. Pour le transport par forte chaleur, l'ANSM recommande :</p>
+<ul>
+  <li>pour <strong>tous les médicaments, sauf ceux qui se conservent au réfrigérateur</strong>, un emballage <strong>isotherme mais non réfrigéré</strong> ;</li>
+  <li>pour les médicaments <strong>habituellement conservés au réfrigérateur</strong>, un emballage isotherme <strong>réfrigéré</strong>, par exemple avec des blocs de glace, en veillant à ce qu'ils ne congèlent pas.</li>
+</ul>
+<p>Même dans une pochette isotherme, ne les laissez pas trop longtemps au chaud : l'ANSM met en garde contre le coffre ou l'habitacle d'une voiture en plein soleil, même en roulant. Respectez toujours les conditions de conservation indiquées dans la notice. {{lien:Amazon trousse isotherme medicaments|voir des modèles}}</p>""",
+         "pros": ["Recommandée par l'ANSM pour le transport par forte chaleur", "S'utilise avec ou sans blocs de glace", "Utile en voiture, en train ou en randonnée"],
+         "cons": ["Ne protège pas indéfiniment de la chaleur", "Les blocs de glace ne doivent pas congeler les médicaments", "Un peu plus encombrante"]},
+        {"id": "cabine", "name": "Petite trousse de bagage à main",
+         "best_for": "Garder sur soi son traitement habituel pendant le trajet, surtout en avion",
+         "watch": "Se renseigner auprès de la compagnie aérienne sur les règles en cabine",
+         "body": """<p>En avion, l'ANSM demande de garder <strong>avec vous, en cabine</strong>, votre traitement au long cours. Le Vidal ajoute que les médicaments indispensables ou la trousse d'urgence doivent toujours rester dans le bagage à main, et conseille de <strong>répartir son traitement en deux lots</strong>, l'un en cabine, l'autre dans la valise, pour ne pas en manquer en cas de perte ou de vol d'un bagage.</p>
+<p>Renseignez-vous auprès de votre compagnie aérienne sur les contrôles de sécurité : le Vidal signale que les médicaments doivent parfois être placés dans un sac transparent et que les flacons contenant beaucoup de liquide peuvent être interdits. Gardez chaque médicament dans sa boîte, avec sa notice et l'ordonnance. {{lien:Amazon pochette transparente cabine|voir des modèles}}</p>""",
+         "pros": ["Votre traitement reste toujours avec vous", "Limite le risque d'en manquer si une valise se perd", "Petit format, facile à présenter au contrôle"],
+         "cons": ["Règles de sécurité à vérifier pour chaque vol", "Liquides parfois limités en cabine", "Ne remplace pas la trousse de petits soins du séjour"]},
+    ],
+    "how_to_choose": """<h3>1. Partez de votre voyage</h3>
+<p>Destination, durée, hébergement, âge des voyageurs, maladie chronique : la trousse s'adapte à tout cela (Santé.fr, Vidal). Santé.fr conseille de consulter votre médecin traitant <strong>au moins six semaines avant un départ à l'étranger</strong> : il vous conseillera et fera, si besoin, les vaccinations nécessaires. Les recommandations sanitaires de chaque pays sont publiées sur le site « Conseils aux voyageurs » du ministère de l'Europe et des Affaires étrangères.</p>
+<h3>2. Les petits soins à ne pas oublier</h3>
+<p>Pour faire face aux petites blessures, le Vidal cite notamment :</p>
+<ul>
+  <li>du sérum physiologique en unidoses, pour nettoyer le nez et les yeux ;</li>
+  <li>des pansements stériles, des sutures adhésives et des pansements hydrocolloïdes pour les ampoules ou les plaies ;</li>
+  <li>une bande de contention élastique et du sparadrap ;</li>
+  <li>un thermomètre incassable ;</li>
+  <li>des épingles de sûreté et une pince à écharde ou à épiler ;</li>
+  <li>une crème solaire à indice de protection élevé ;</li>
+  <li>du gel ou de la solution hydroalcoolique pour les mains ;</li>
+  <li>des préservatifs aux normes (NF), si nécessaire.</li>
+</ul>
+<p>Il mentionne aussi une solution antiseptique pour désinfecter les plaies et, selon la destination, des produits pour désinfecter l'eau de boisson : demandez conseil à votre pharmacien. Pour les pansements, voir notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a> ; pour les ampoules de marche, notre article <a href="/journal/ampoule-au-pied-que-faire.html">ampoule au pied : que faire</a>.</p>
+<h3>3. Les médicaments : dans leur boîte, avec la notice et l'ordonnance</h3>
+<p>Ne choisissez pas seul les médicaments à emporter : demandez conseil à votre médecin et à votre pharmacien. Santé.fr et l'ANSM recommandent de :</p>
+<ul>
+  <li>garder chaque médicament <strong>dans sa boîte, avec sa notice</strong>, et d'avoir l'ordonnance correspondante ;</li>
+  <li>pour un traitement au long cours, emporter une <strong>quantité suffisante</strong> pour couvrir au moins la durée du voyage ;</li>
+  <li>demander une ordonnance rédigée en <strong>DCI</strong> (dénomination commune internationale, le nom de la substance active), à présenter à un médecin ou à un pharmacien à l'étranger si nécessaire ;</li>
+  <li>vous renseigner sur la réglementation du pays visité (ordonnance, voire autorisation spécifique à présenter aux douanes) ;</li>
+  <li>respecter les conditions de conservation de la notice et ne pas exposer vos médicaments directement au soleil ;</li>
+  <li>ne pas acheter de médicaments à l'étranger sans l'avis d'un médecin ou d'un pharmacien.</li>
+</ul>
+<p>Un pilulier aide à préparer les prises (voir notre guide <a href="/guides/pilulier-journalier-semainier-electronique.html">pilulier</a>), mais il ne remplace pas les boîtes : le Vidal rappelle que les médicaments s'emportent avec leur emballage, pour éviter les erreurs. Pour les règles de conservation, lisez aussi <a href="/journal/comment-conserver-ses-medicaments.html">comment conserver ses médicaments</a>.</p>
+<h3>4. Zones à moustiques</h3>
+<p>Dans une région où existent le paludisme ou d'autres maladies transmises par les moustiques (dengue, chikungunya…), le Vidal ajoute un répulsif contre les moustiques, des produits pour imprégner les moustiquaires et, s'ils sont prescrits par votre médecin, des médicaments préventifs contre le paludisme. Pour les territoires d'outre-mer où ces maladies circulent, Santé.fr recommande une protection contre les moustiques tout au long du séjour : vêtements longs et amples, répulsif pour la peau et {{lien:Amazon moustiquaire lit|moustiquaire}}. Choisissez le répulsif avec votre pharmacien.</p>
+<h3>5. Quand consulter ?</h3>
+<p>Prenez rendez-vous avec votre médecin bien avant le départ (au moins six semaines avant un voyage à l'étranger, selon Santé.fr), surtout en cas de maladie chronique ou si vous partez avec des enfants. Au retour de Guyane ou de Mayotte, par exemple, Santé.fr recommande de consulter rapidement un médecin en cas de fièvre sur place ou dans les trois mois qui suivent le retour. En France, en cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>. Pour une question rapide sur votre trousse, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre médecin ni votre pharmacien.</p>""",
+    "faq": [
+        ("Que mettre dans une trousse à pharmacie de voyage ?", "<p>Il n'existe pas de trousse type : tout dépend de votre santé, de la destination et de la durée du séjour (Santé.fr, Vidal). Pour les petits soins, le Vidal cite notamment du sérum physiologique en unidoses, des pansements stériles et hydrocolloïdes, des sutures adhésives, une bande élastique, un thermomètre incassable, une pince à épiler, de la crème solaire et du gel hydroalcoolique. Pour les médicaments, demandez conseil à votre médecin et à votre pharmacien.</p>"),
+        ("Peut-on garder ses médicaments en cabine dans l'avion ?", "<p>Oui, c'est même conseillé : l'ANSM recommande de garder son traitement au long cours avec soi, en cabine. Renseignez-vous auprès de la compagnie sur les règles de sécurité : le Vidal signale qu'il faut parfois placer les médicaments dans un sac transparent et que les flacons contenant beaucoup de liquide peuvent être interdits.</p>"),
+        ("Comment protéger ses médicaments de la chaleur en voyage ?", "<p>Respectez les conditions de conservation de la notice et évitez le soleil direct. Pour le transport par forte chaleur, l'ANSM conseille un emballage isotherme non réfrigéré pour la plupart des médicaments, et réfrigéré, sans congélation, pour ceux qui se conservent au réfrigérateur. Ne les laissez pas dans une voiture en plein soleil.</p>"),
+        ("Faut-il garder les boîtes et les notices en voyage ?", "<p>Oui. Santé.fr, l'ANSM et le Vidal conseillent de garder chaque médicament dans sa boîte, avec sa notice, et d'emporter l'ordonnance, de préférence rédigée en DCI (le nom de la substance active), pour éviter les erreurs et pouvoir la présenter à l'étranger.</p>"),
+        ("Peut-on acheter ses médicaments sur place, à l'étranger ?", "<p>Mieux vaut éviter sans l'avis d'un médecin ou d'un pharmacien, pour éviter tout risque d'erreur (Santé.fr, ANSM). Le Vidal rappelle aussi le nombre important de contrefaçons de médicaments dans de nombreux pays : emportez votre traitement en quantité suffisante.</p>"),
+    ],
+    "sources": [
+        ("Vidal : la pharmacie de voyage (mis à jour le 05/07/2023)", "https://www.vidal.fr/sante/voyage/avant-voyage/pharmacie-voyage.html"),
+        ("Vidal : emporter ses médicaments en voyage (mis à jour le 16/03/2015)", "https://www.vidal.fr/sante/voyage/avant-voyage/medicaments-voyage.html"),
+        ("ANSM : transport et conservation des médicaments (publié le 26/05/2026)", "https://ansm.sante.fr/dossiers-thematiques/produits-de-sante-en-ete/transport-et-conservation-des-medicaments"),
+        ("Santé.fr (ministère chargé de la santé) : pour des vacances sereines à l'étranger (publié le 03/07/2025)", "https://www.sante.fr/pour-des-vacances-sereines-letranger"),
+        ("Santé.fr (ministère chargé de la santé) : recommandations sanitaires pour les voyageurs (publié le 06/11/2026)", "https://www.sante.fr/recommandations-sanitaires-pour-les-voyageurs"),
+    ],
+},
+{
     "slug": "anneau-de-dentition-lequel-choisir",
     "title": "Anneau de dentition : lequel choisir pour bébé ?",
     "h1": "Anneau de dentition : lequel choisir pour soulager bébé ?",

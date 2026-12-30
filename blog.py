@@ -15,6 +15,76 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "ampoule-au-pied-que-faire",
+    "title": "Ampoule au pied : que faire et quand consulter ?",
+    "h1": "Ampoule au pied : que faire, et faut-il la percer ?",
+    "description": "Ampoule au pied : faut-il la percer, comment la soigner qu'elle soit fermée, percée ou à vif, comment l'éviter, et quand consulter un médecin ou appeler le 15.",
+    "date": "2026-12-30",
+    "category": "Trousse & premiers soins",
+    "read": 5,
+    "guide": "quel-pansement-choisir",
+    "image": "/img/og/ampoule-au-pied-que-faire.jpg",
+    "answer": """<p>Une ampoule au pied se soigne sans la percer : nettoyez-la avec un antiseptique, protégez-la d'un pansement stérile ou d'un pansement hydrocolloïde et supprimez ce qui frotte. Si elle s'est ouverte, n'enlevez pas la peau qui la recouvre : elle sert de pansement pendant la cicatrisation. Consultez un médecin dans la journée si l'ampoule est étendue, montre des signes d'infection (douleur, rougeur, gonflement) ou ne semble pas due à un frottement, à un coup de soleil ou à une brûlure, et dans tous les cas si vous avez un diabète, une artérite des jambes ou des défenses immunitaires affaiblies ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Des chaussures neuves pour le réveillon, une longue marche en ville, une randonnée : l'<strong>ampoule au pied</strong> arrive vite, souvent au talon ou sur un orteil. La plupart du temps, elle est plus gênante que grave, mais elle doit être bien soignée pour ne pas s'infecter. Voici que faire, s'il faut la percer, comment l'éviter et quand consulter, d'après Santé.fr, le service public d'information en santé, et le Vidal.</p>
+
+<h2>Comment se forme une ampoule ?</h2>
+<p>Une ampoule, ou phlyctène, est une petite poche remplie de liquide (de la sérosité, parfois du sang) qui se forme sous l'épiderme après un <strong>échauffement excessif de la peau</strong>, expliquent Santé.fr et le Vidal. En cause, le plus souvent : un <strong>frottement répété</strong>, comme celui d'une chaussure sur le talon, qui décolle la couche superficielle de la peau. Une rougeur et une douleur localisées la précèdent en général. Le liquide forme un petit coussin qui protège les tissus plus profonds contre les frottements.</p>
+<p>Toutes les cloques ne viennent pas d'un frottement : le Vidal cite aussi le coup de soleil, la brûlure, l'allergie de contact et certaines maladies (varicelle, zona, herpès, dyshidrose). Elles ne se soignent pas de la même façon. Pour une cloque après une brûlure, suivez les conseils de notre article <a href="/journal/brulure-legere-que-faire.html">brûlure légère : que faire</a>, qui précise quand appeler le 15 ; après un coup de soleil, ceux de notre article <a href="/journal/coup-de-soleil-que-faire.html">coup de soleil</a>.</p>
+
+<h2>Faut-il percer une ampoule ?</h2>
+<p><strong>Mieux vaut l'éviter</strong>, répondent Santé.fr et le Vidal : percer une ampoule risque de ralentir la guérison ou de favoriser une infection. Une ampoule fermée se protège : Santé.fr conseille de la nettoyer avec un antiseptique, puis de la recouvrir d'un pansement stérile.</p>
+<p>Si elle est vraiment gênante, parlez-en à un <strong>médecin</strong> : il peut la percer, après avoir désinfecté la zone. Il nettoie ensuite la plaie, pose un pansement stérile, vérifie que vous êtes bien vacciné contre le tétanos et prescrit un traitement adapté s'il suspecte une infection (Santé.fr, Vidal).</p>
+
+<h2>Fermée, percée ou à vif : les bons gestes</h2>
+<ul>
+  <li><strong>Ampoule fermée</strong> : ne la percez pas. Nettoyez-la avec un antiseptique et protégez-la avec un pansement stérile.</li>
+  <li><strong>Ampoule percée</strong> : n'enlevez pas la peau qui la recouvre, elle fait office de pansement pendant la cicatrisation. Désinfectez, puis posez un pansement protecteur.</li>
+  <li><strong>Chair à vif</strong> : nettoyez la plaie à l'eau savonneuse, puis avec un antiseptique incolore. Vous pouvez la laisser sécher à l'air libre, la couvrir d'un pansement stérile, ou poser un {{lien:Amazon pansement ampoule hydrocolloide|pansement hydrocolloïde pour ampoules}}, qui remplace la peau tombée et facilite la cicatrisation (Santé.fr, Vidal).</li>
+</ul>
+<p>Santé.fr conseille aussi d'<strong>enlever le pansement pour dormir</strong>, afin d'accélérer le dessèchement de l'ampoule. Plusieurs jours plus tard, la peau séchée peut être retirée avec une paire de petits ciseaux désinfectés. Une ampoule ouverte se désinfecte comme une plaie, rappelle Santé.fr. Et tant qu'elle n'a pas cicatrisé, évitez les chaussures qui frottent au même endroit.</p>
+<p>Pour choisir entre les pansements, lisez notre guide <a href="/guides/quel-pansement-choisir.html">quel pansement choisir</a>. Votre pharmacien peut vous conseiller un antiseptique ou un soin pour la suite. Pour une question rapide, vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre pharmacien ni votre médecin.</p>
+
+<h2>Comment éviter les ampoules ?</h2>
+<p>Les conseils de prévention de Santé.fr et du Vidal :</p>
+<ul>
+  <li>portez des <strong>chaussures à votre pointure</strong>, bien ajustées ;</li>
+  <li>évitez de porter <strong>trop longtemps des chaussures neuves</strong> ;</li>
+  <li>mettez des <strong>chaussettes épaisses en coton</strong>, et limitez l'humidité et la chaleur, par exemple en changeant de chaussettes plusieurs fois par jour ;</li>
+  <li>sur les zones qui frottent, protégez la peau avec une pommade grasse lubrifiante ou anti-échauffement, du sparadrap ou un pansement hydrocolloïde spécial ampoules ;</li>
+  <li>pour les mains, lors du jardinage, du bricolage ou d'un sport, le port de <strong>gants</strong> peut aider.</li>
+</ul>
+<p>Pansements, compresses et sparadrap sont présentés dans notre rayon <a href="/rayon/petites-plaies-coupures/">petites plaies, coupures et écorchures</a>.</p>
+
+<h2>Diabète, artérite, défenses affaiblies : consultez</h2>
+<p>Santé.fr et le Vidal sont clairs : les personnes qui ont un <strong>diabète</strong>, une <strong>artérite des jambes</strong> ou des <strong>défenses immunitaires affaiblies</strong> doivent consulter leur médecin en cas d'ampoule. Le risque d'infection est plus important, et un traitement spécifique peut être nécessaire pour accélérer la cicatrisation et prévenir les complications.</p>
+<p>Avec un diabète, la sensibilité du pied peut diminuer, parfois totalement : on peut se blesser sans avoir mal et ne découvrir la plaie qu'en regardant son pied, explique la Fédération française des diabétiques sur Santé.fr. Elle conseille de surveiller ses pieds chaque jour, d'éviter de marcher pieds nus, de porter des chaussures confortables et de consulter rapidement dès qu'une plaie apparaît.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Le Vidal conseille de <strong>consulter un médecin dans la journée</strong> :</p>
+<ul>
+  <li>si l'ampoule est <strong>étendue</strong>, plus grande que la moitié de la paume de la main ;</li>
+  <li>si elle présente des <strong>signes d'infection</strong> : douleur, rougeur, gonflement ;</li>
+  <li>si elle ne semble pas due à un frottement, à un coup de soleil ou à une brûlure ;</li>
+  <li>en cas de diabète, d'artérite des jambes ou d'immunodépression.</li>
+</ul>
+<p>Une petite ampoule de frottement, en revanche, peut se soigner à la maison avec les gestes décrits plus haut, selon le Vidal. En cas de doute, demandez conseil à votre pharmacien. En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Peut-on percer une ampoule soi-même ?", "<p>Mieux vaut éviter : selon Santé.fr et le Vidal, percer une ampoule risque de ralentir la guérison ou de favoriser une infection. Nettoyez-la avec un antiseptique et protégez-la d'un pansement. Si elle est très gênante, le médecin peut la percer après avoir désinfecté la zone.</p>"),
+        ("Faut-il enlever la peau d'une ampoule percée ?", "<p>Non. La peau qui recouvre l'ampoule fait office de pansement pendant la cicatrisation, expliquent Santé.fr et le Vidal : désinfectez et protégez la zone. Selon Santé.fr, la peau séchée peut être retirée plusieurs jours plus tard avec de petits ciseaux désinfectés.</p>"),
+        ("Pansement ou air libre pour une ampoule à vif ?", "<p>Les deux sont possibles une fois la plaie nettoyée à l'eau savonneuse puis avec un antiseptique incolore : séchage à l'air libre, pansement stérile ou pansement hydrocolloïde, qui remplace la peau tombée (Santé.fr, Vidal). Santé.fr conseille d'enlever le pansement pour dormir.</p>"),
+        ("Pourquoi consulter pour une ampoule quand on est diabétique ?", "<p>Parce que le risque d'infection est plus important et qu'un traitement spécifique peut être nécessaire pour accélérer la cicatrisation et prévenir les complications (Santé.fr, Vidal). Le diabète peut aussi diminuer la sensibilité du pied : une plaie peut passer inaperçue.</p>"),
+        ("Comment éviter les ampoules avec des chaussures neuves ?", "<p>Évitez de les porter trop longtemps, choisissez-les à votre pointure et bien ajustées, mettez des chaussettes épaisses en coton et protégez les zones qui frottent avec un pansement hydrocolloïde spécial ampoules ou du sparadrap (Santé.fr, Vidal).</p>"),
+    ],
+    "sources": [
+        ("Santé.fr : ampoule (publié le 13/08/2026)", "https://www.sante.fr/ampoule"),
+        ("Vidal : comment réagir en cas d'ampoule ? (mis à jour le 27/04/2020)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/ampoule/que-faire.html"),
+        ("Vidal : causes et prévention des ampoules (mis à jour le 27/04/2020)", "https://www.vidal.fr/maladies/peau-cheveux-ongles/ampoule/causes.html"),
+        ("Santé.fr (Fédération française des diabétiques) : prendre soin de ses pieds un peu chaque jour (publié le 12/06/2024)", "https://www.sante.fr/prendre-soin-de-ses-pieds-un-peu-chaque-jour"),
+    ],
+},
+{
     "slug": "toux-que-faire",
     "title": "Toux : que faire et quand consulter ?",
     "h1": "Toux sèche ou grasse : comment la calmer, et quand consulter ?",

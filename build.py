@@ -163,6 +163,8 @@ _SEARCH = {
     "Amazon pilulier journalier": "pilulier journalier",
     "Amazon pilulier electronique alarme": "pilulier electronique alarme",
     "Amazon anneau de dentition": "anneau de dentition silicone bebe",
+    "Amazon trousse pharmacie vide voyage": "trousse pharmacie vide voyage compartiments",
+    "Amazon pochette transparente cabine": "trousse transparente voyage avion",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})
