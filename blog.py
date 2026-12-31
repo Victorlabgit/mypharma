@@ -15,6 +15,78 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "fatigue-que-faire",
+    "title": "Fatigue : que faire et quand consulter ?",
+    "h1": "Fatigue : que faire pour retrouver de l'énergie, et quand consulter ?",
+    "description": "Fatigue qui dure : ce qui peut l'expliquer, les habitudes qui aident (sommeil, sieste courte, activité, repas), vitamines ou pas, et quand consulter un médecin.",
+    "date": "2026-12-31",
+    "category": "Sommeil & bien-être",
+    "read": 6,
+    "guide": None,
+    "image": "/img/og/fatigue-que-faire.jpg",
+    "answer": """<p>Une fatigue passagère vient souvent d'un manque de sommeil, du surmenage ou d'une infection récente : dormez à heures régulières, bougez chaque jour, faites au besoin une sieste courte (5 à 20 minutes, idéalement entre 12 h et 15 h) et limitez alcool, caféine et repas lourds le soir. Vitamines et magnésium ne sont utiles qu'en cas de carence avérée, selon ameli. Consultez votre médecin traitant si la fatigue dure sans cause précise, résiste à ces changements, vous empêche de mener vos activités ou s'accompagne d'autres symptômes (fièvre, perte de poids, essoufflement, sueurs la nuit, idées noires) ; en cas d'urgence, appelez le 15 ou le 112.</p>""",
+    "body": """
+<p>Fin des fêtes, journées courtes, rythme qui reprend : la <strong>fatigue</strong> fait partie des plaintes les plus courantes de l'hiver. Le plus souvent, elle s'explique par le manque de sommeil ou le surmenage et cède avec quelques changements d'habitudes ; parfois, elle signale un problème de santé qu'il ne faut pas laisser traîner. Voici comment faire le point, ce qui aide et quand consulter, d'après l'Assurance Maladie (ameli.fr) et Santé.fr, le service public d'information en santé.</p>
+
+<h2>Fatigue passagère ou asthénie : de quoi parle-t-on ?</h2>
+<p>Les médecins parlent d'<strong>asthénie</strong> pour une fatigue générale. Ses signes sont parfois discrets, explique Santé.fr : on se sent fatigué au réveil même après avoir bien dormi, on a du mal à sortir du lit, et une activité habituellement facile devient une corvée. Une fatigue qui dure plus de six mois est dite chronique. Le <strong>syndrome de fatigue chronique</strong> en est une forme particulière : il associe une fatigue importante et durable à des douleurs des articulations et des muscles, et survient parfois après une maladie virale (mononucléose, grippe, Covid-19) ou un choc psychologique.</p>
+<p>Chez la femme enceinte, la fatigue est fréquente au tout début de la grossesse et au troisième trimestre, rappelle aussi Santé.fr.</p>
+
+<h2>D'où vient la fatigue ?</h2>
+<p>Les causes sont nombreuses. Santé.fr cite :</p>
+<ul>
+  <li>le <strong>manque de sommeil</strong>, dû à des insomnies ou à un syndrome d'apnées du sommeil ;</li>
+  <li>le <strong>stress</strong>, le surmenage au travail ou des loisirs trop intenses ;</li>
+  <li>une alimentation déséquilibrée ou insuffisante, ou une mauvaise hydratation ;</li>
+  <li>une maladie épuisante, comme une forte grippe, ou une maladie silencieuse, comme une anémie ou un problème de thyroïde ;</li>
+  <li>un état dépressif ;</li>
+  <li>certains médicaments, par exemple ceux des maladies psychiques, les somnifères, les traitements de l'hypertension artérielle, les diurétiques ou les antihistaminiques ;</li>
+  <li>une intoxication au plomb ou au <strong>monoxyde de carbone</strong>.</li>
+</ul>
+<p>Si vous pensez qu'un traitement vous fatigue, parlez-en à votre médecin ou à votre pharmacien. Et en hiver, pensez au monoxyde de carbone : mal de tête, nausées, fatigue intense ou malaise, surtout s'ils touchent plusieurs personnes du logement, peuvent signaler une intoxication. Santé.fr demande alors d'aérer aussitôt en ouvrant portes et fenêtres, d'arrêter si possible les appareils à combustion, d'évacuer les lieux et d'appeler les secours au <strong>15</strong>, au <strong>18</strong> ou au <strong>112</strong> (114 pour les personnes malentendantes).</p>
+
+<h2>Faire le point sur sa fatigue</h2>
+<p>Avant de chercher un remède, ameli conseille d'observer sa fatigue : à quel moment de la journée elle est la plus forte, si elle est continue ou revient par épisodes, depuis quand elle dure, si elle s'accompagne d'autres symptômes, si vous avez été malade récemment, si elle pèse sur le moral et si vous somnolez dans la journée. Cherchez aussi une cause évidente : surmenage, difficultés personnelles, médicament ou autre substance, infection ou opération récente.</p>
+<p>Deux outils peuvent aider, selon ameli : l'<strong>échelle de fatigue de Pichot</strong>, un court questionnaire dont un total supérieur à 22 indique une fatigue excessive, et un <strong>agenda</strong> de vos activités et de votre sommeil, à compléter par le questionnaire du réseau Morphée. Ces notes seront utiles si vous consultez.</p>
+
+<h2>Les habitudes qui aident à retrouver de l'énergie</h2>
+<ul>
+  <li><strong>Dormir suffisamment, à heures régulières.</strong> Couchez-vous dès les premiers signaux (bâillements, baisse d'attention) et gardez le lit pour dormir : ameli déconseille d'y travailler ou d'y regarder la télévision. Nos conseils pour <a href="/journal/comment-mieux-dormir.html">mieux dormir</a> vont plus loin.</li>
+  <li><strong>Bouger chaque jour.</strong> Une activité physique régulière fait partie des premiers conseils d'ameli et de Santé.fr.</li>
+  <li><strong>Faire une sieste courte</strong>, de 5 à 20 minutes, idéalement entre 12 h et 15 h.</li>
+  <li><strong>Ralentir le rythme</strong> : faites des pauses au travail et pratiquez vos loisirs sans excès.</li>
+  <li><strong>Manger régulièrement et équilibré</strong>, avec des fruits, des légumes et des céréales, et bien vous hydrater ; Santé.fr conseille de boire au moins un litre et demi d'eau par jour.</li>
+  <li><strong>Limiter l'alcool, la caféine et les repas lourds le soir</strong>, et essayer d'arrêter de fumer.</li>
+</ul>
+
+<h2>Vitamines, magnésium, compléments : utiles ou pas ?</h2>
+<p>Pas en première intention. ameli indique que les vitamines, les oligo-éléments et le magnésium ne sont utiles qu'en cas de <strong>carence avérée</strong>. Santé.fr ajoute que les compléments en fer doivent être réservés aux personnes dont la carence a été identifiée par un médecin, et que les médicaments vendus contre la fatigue ne remplacent en aucun cas une bonne hygiène de vie : leur intérêt par rapport à celle-ci n'est pas bien défini, et ils ne doivent pas être pris de façon prolongée. Les compléments alimentaires peuvent aussi présenter des risques selon votre état de santé et vos traitements : demandez conseil à votre pharmacien avant d'en prendre. Pour une première question, vous pouvez aussi <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre pharmacien ni votre médecin.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Prenez rendez-vous avec votre <strong>médecin traitant</strong>, conseillent ameli et Santé.fr :</p>
+<ul>
+  <li>si la fatigue dure plus de quelques jours sans cause précise, ou persiste plusieurs jours ou semaines malgré vos nouvelles habitudes ;</li>
+  <li>si l'épuisement vous empêche de mener vos activités quotidiennes ;</li>
+  <li>si elle s'accompagne d'autres symptômes : fièvre, perte ou prise de poids non voulue, douleurs (articulaires notamment), manque d'appétit, nausées, essoufflement à l'effort, sueurs la nuit, pâleur inhabituelle, malaises à répétition, règles très abondantes, soif marquée ;</li>
+  <li>si elle vient d'un mauvais sommeil, ou s'accompagne d'angoisse, de déprime ou d'idées noires.</li>
+</ul>
+<p>Si des idées suicidaires apparaissent, n'attendez pas : le <strong>3114</strong>, numéro national de prévention du suicide, répond gratuitement et de façon confidentielle, 24 heures sur 24 et 7 jours sur 7. En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+""",
+    "faq": [
+        ("Quand faut-il s'inquiéter d'une fatigue ?", "<p>Quand elle dure plus de quelques jours sans cause précise, résiste à plusieurs semaines de meilleures habitudes, empêche de mener ses activités ou s'accompagne d'autres symptômes (fièvre, perte de poids, essoufflement, sueurs la nuit, idées noires). Consultez alors votre médecin traitant ; en cas d'urgence, appelez le 15 ou le 112.</p>"),
+        ("La sieste aide-t-elle contre la fatigue ?", "<p>Une sieste courte peut aider : ameli et Santé.fr conseillent 5 à 20 minutes, idéalement entre 12 h et 15 h. Elle ne remplace pas des nuits suffisantes et des horaires de sommeil réguliers.</p>"),
+        ("Faut-il prendre du magnésium ou des vitamines quand on est fatigué ?", "<p>Pas sans raison : selon ameli, vitamines, oligo-éléments et magnésium ne sont utiles qu'en cas de carence avérée, et Santé.fr réserve les compléments en fer aux carences identifiées par un médecin. Demandez conseil à votre pharmacien ou à votre médecin.</p>"),
+        ("Pourquoi suis-je fatigué au réveil alors que j'ai dormi ?", "<p>Se sentir fatigué au réveil malgré une nuit complète fait partie des signes d'une fatigue générale, selon Santé.fr. Elle peut venir d'un sommeil perturbé (insomnies, apnées du sommeil), du stress, d'un médicament ou d'une maladie : si elle dure, parlez-en à votre médecin.</p>"),
+        ("Qu'est-ce que le syndrome de fatigue chronique ?", "<p>Selon Santé.fr, il associe une fatigue importante et durable à des douleurs des articulations et des muscles. Il touche surtout les femmes de moins de 40 ans et survient parfois après une maladie virale ou un choc psychologique. Il se discute avec un médecin.</p>"),
+    ],
+    "sources": [
+        ("Ameli : asthénie (fatigue), que faire et quand consulter ? (mis à jour le 07/08/2026)", "https://www.ameli.fr/assure/sante/themes/asthenie-fatigue/bons-reflexes-cas-faut-consulter"),
+        ("Santé.fr : fatigue (publié le 12/08/2026)", "https://www.sante.fr/fatigue"),
+        ("Santé.fr (RecoSanté) : comment éviter une intoxication au monoxyde de carbone ? (publié le 02/11/2026)", "https://www.sante.fr/comment-eviter-une-intoxication-au-monoxyde-de-carbone"),
+        ("ARS Île-de-France : besoin d'aide face au suicide ? Le 3114 et les lignes d'écoute", "https://www.iledefrance.ars.sante.fr/besoin-daide-face-au-suicide-decouvrez-les-dispositifs-de-prevention-les-lignes-decoute-et-les"),
+    ],
+},
+{
     "slug": "ampoule-au-pied-que-faire",
     "title": "Ampoule au pied : que faire et quand consulter ?",
     "h1": "Ampoule au pied : que faire, et faut-il la percer ?",

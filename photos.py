@@ -119,6 +119,7 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "fatigue-que-faire": "1588173129725-40a81ac0360d",
     "ampoule-au-pied-que-faire": "1627903634010-cacbe106fad2",
     "trousse-pharmacie-voyage-laquelle-choisir": "1782583042505-62ab4e05ccd3",
     "toux-que-faire": "1615484477112-677decb29c57",
