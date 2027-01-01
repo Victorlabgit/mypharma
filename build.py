@@ -165,6 +165,9 @@ _SEARCH = {
     "Amazon anneau de dentition": "anneau de dentition silicone bebe",
     "Amazon trousse pharmacie vide voyage": "trousse pharmacie vide voyage compartiments",
     "Amazon pochette transparente cabine": "trousse transparente voyage avion",
+    "Amazon serviettes hygieniques": "serviettes hygieniques",
+    "Amazon serviettes lavables": "serviettes hygieniques lavables",
+    "Amazon tampons": "tampons hygieniques",
 }
 for _k, _q in _SEARCH.items():
     LINKS.setdefault(_k, {"amazon": _q, "marchand": "Amazon"})

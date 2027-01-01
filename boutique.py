@@ -146,7 +146,8 @@ def produits():
 
 RAYON_FORCE = [("bouton de fievre", "levres"), ("bouchons d'oreilles", "sommeil"), ("bouchon de cerumen", "essentiels"), ("anneau de dentition", "bebe"), ("ampoule au pied", "plaie"),
                ("trousse a pharmacie de voyage", "essentiels"),
-               ("fatigue", "sommeil")]
+               ("fatigue", "sommeil"),
+               ("automedication", "essentiels"), ("protection periodique", "intime")]
 
 
 def rayon_pour_texte(texte, titre=""):

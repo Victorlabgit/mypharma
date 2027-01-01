@@ -15,6 +15,78 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "automedication-quelles-precautions",
+    "title": "Automédication : quelles précautions prendre ?",
+    "h1": "Automédication : bons réflexes, et quand s'en abstenir ?",
+    "description": "Automédication : les bons réflexes avant de prendre un médicament sans ordonnance, le piège du surdosage, quand s'en abstenir et quand consulter.",
+    "date": "2027-01-01",
+    "category": "Bon usage",
+    "read": 6,
+    "guide": None,
+    "image": "/img/og/automedication-quelles-precautions.jpg",
+    "answer": """<p>L'automédication, c'est prendre un médicament de sa propre initiative, sans en avoir parlé à un médecin ou à un pharmacien : l'ANSM la réserve aux symptômes bénins et bien connus, pour une courte durée. Lisez toujours la notice, respectez la dose et la durée indiquées, vérifiez la substance active pour ne pas prendre deux fois la même, ne mélangez pas les médicaments et faites valider votre choix par le pharmacien. Enceinte, allaitante, avec une maladie (des reins, du foie…), un traitement en cours ou pour un enfant, demandez toujours conseil avant ; consultez si les symptômes persistent, reviennent ou s'aggravent, et appelez le 15 ou le 112 en cas d'urgence.</p>""",
+    "body": """
+<p>Un nez qui coule, un mal de tête, une digestion difficile après les fêtes : le réflexe, souvent, est d'ouvrir l'armoire à pharmacie ou de passer à la pharmacie sans ordonnance. C'est l'<strong>automédication</strong>. Elle peut dépanner pour de petits maux, à condition de respecter quelques règles, car « aucun médicament n'est anodin », rappelle l'ANSM (Agence nationale de sécurité du médicament et des produits de santé). Voici les bons réflexes, les situations où mieux vaut s'en abstenir et quand consulter, d'après l'ANSM et Santé.fr, le service public d'information en santé.</p>
+
+<h2>Qu'est-ce que l'automédication ?</h2>
+<p>Pour l'ANSM, l'automédication consiste à utiliser un médicament <strong>sans en avoir parlé au préalable avec un professionnel de santé</strong> : un médicament de l'armoire à pharmacie familiale, par exemple, ou un médicament conseillé par un proche.</p>
+<p>Certains médicaments sont prévus pour cet usage. Dits « de médication officinale », ils traitent des <strong>symptômes courants et bénins, pour une durée limitée</strong>, sans l'intervention du médecin mais avec l'aide du pharmacien : douleurs légères ou modérées, fièvre, rhume, maux de gorge, bouton de fièvre, reflux occasionnel… Certaines pharmacies les présentent en accès direct, dans un espace réservé ; la décision revient au pharmacien. Ils répondent aux mêmes exigences que les autres médicaments : leur qualité, leurs bénéfices et leurs risques ont été évalués par les autorités de santé (ANSM).</p>
+<p>À noter : depuis le <strong>15 janvier 2020</strong>, les médicaments contenant du <strong>paracétamol</strong>, de l'<strong>ibuprofène</strong> ou de l'<strong>aspirine</strong> ne sont plus présentés en libre accès. Ils restent disponibles sans ordonnance, mais derrière le comptoir, pour renforcer le rôle de conseil du pharmacien (ANSM).</p>
+
+<h2>Aucun médicament n'est anodin</h2>
+<p>En règle générale, les risques des médicaments d'automédication sont faibles, mais <strong>jamais nuls</strong>, souligne l'ANSM : comme tout médicament, ils peuvent entraîner des effets indésirables ou interagir avec d'autres médicaments, avec certains aliments ou avec l'alcool (voir notre article <a href="/journal/alcool-et-medicaments-quels-risques.html">alcool et médicaments</a>). Santé.fr rappelle que chez la personne âgée, les intoxications médicamenteuses viennent notamment d'erreurs de dosage, de confusions entre deux médicaments, de l'automédication ou d'interactions, et que chez l'enfant, l'intoxication par un médicament est une cause importante d'accidents de la vie courante : rangez vos médicaments hors de portée (voir <a href="/journal/comment-conserver-ses-medicaments.html">comment conserver ses médicaments</a>).</p>
+<p>Le <strong>surdosage</strong> est l'un des principaux pièges. Le paracétamol, par exemple, est sûr et efficace lorsqu'il est bien utilisé, mais un dépassement de la dose maximale peut causer des dommages graves et irréversibles au foie (Santé.fr).</p>
+
+<h2>Les bons réflexes avant de prendre un médicament sans ordonnance</h2>
+<ul>
+  <li><strong>Réservez l'automédication aux symptômes bénins que vous connaissez bien</strong>, comme le recommande l'ANSM.</li>
+  <li><strong>Lisez la notice avant de commencer</strong> et respectez les conditions d'utilisation : dose, durée et modalités de prise. Regardez aussi les contre-indications et les précautions d'emploi (ANSM).</li>
+  <li><strong>Vérifiez la substance active</strong>, indiquée sur la face principale de la boîte : sous des noms de marque différents, deux médicaments peuvent contenir la même, et les prendre ensemble expose au surdosage (ANSM). Le paracétamol, par exemple, peut aussi entrer dans la composition de médicaments contre le rhume, l'état grippal ou les allergies (Santé.fr).</li>
+  <li><strong>N'augmentez pas les doses</strong> en pensant que cela agira plus vite, ne multipliez pas les prises et ne mélangez pas les médicaments : leurs effets peuvent se cumuler ou s'opposer (ANSM).</li>
+  <li><strong>Faites valider votre choix par le pharmacien</strong> et signalez-lui toujours vos autres traitements : il vous conseillera pour bien utiliser le médicament, ou vous proposera une autre solution s'il n'est pas adapté à votre situation (ANSM).</li>
+  <li><strong>Ne reprenez pas un médicament prescrit autrefois sans avis médical</strong> : un même symptôme peut avoir des causes différentes. Vérifiez aussi qu'il n'est pas périmé (Santé.fr). Et ne donnez pas vos médicaments à un proche : un médicament qui vous fait du bien peut se révéler inutile, voire dangereux, pour une autre personne (ANSM).</li>
+</ul>
+<p>Pour quelques médicaments courants sans ordonnance, notre page <a href="/bons-usages/">Bons usages</a> affiche leurs contre-indications et précautions telles qu'elles sont écrites dans la notice officielle, avec le lien vers la source. Et pour préparer vos questions avant de passer à la pharmacie, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre pharmacien ni votre médecin.</p>
+
+<h2>Quand ne pas faire d'automédication ?</h2>
+<p>L'ANSM demande de <strong>ne pas faire d'automédication</strong> dans les situations suivantes, où seul un professionnel de santé peut dire si vous pouvez prendre un médicament, et à quelle dose :</p>
+<ul>
+  <li>vous avez une <strong>maladie</strong>, par exemple une insuffisance rénale ou hépatique ;</li>
+  <li>vous êtes <strong>enceinte</strong> ou vous <strong>allaitez</strong> : certains médicaments peuvent être dangereux pendant la grossesse, et tous les anti-inflammatoires non stéroïdiens (AINS), comme l'ibuprofène, sont contre-indiqués à partir du début du 6<sup>e</sup> mois ;</li>
+  <li>vous <strong>prenez déjà un médicament</strong>.</li>
+</ul>
+<p>Pour un <strong>enfant</strong>, demandez toujours conseil à votre pharmacien : certains médicaments en accès direct ne conviennent qu'à partir d'un certain âge, et il pourra vous orienter vers une consultation si nécessaire (ANSM). L'ANSM recommande aussi d'éviter les AINS en cas de varicelle.</p>
+
+<h2>Acheter ses médicaments en ligne : seulement sur un site autorisé</h2>
+<p>Depuis le 2 janvier 2013, les médicaments délivrés sans ordonnance peuvent être vendus sur Internet, mais uniquement par des sites autorisés par les pouvoirs publics et adossés à une pharmacie physique (ANSM). Seuls les médicaments sans ordonnance y sont disponibles. La liste des pharmacies en ligne autorisées est publiée par l'Ordre des pharmaciens, et l'ANSM invite à se repérer grâce au logo commun qu'affichent ces sites. Sur un site non autorisé, le risque est d'acheter un <strong>médicament falsifié</strong>, à la composition incertaine : sous-dosé, surdosé ou contenant une autre substance, avec un risque d'inefficacité ou d'effet toxique (ANSM).</p>
+
+<h2>Quand consulter ?</h2>
+<ul>
+  <li>Si vos symptômes <strong>persistent plusieurs jours</strong> ou <strong>reviennent régulièrement</strong>, consultez un médecin : l'ANSM le juge indispensable, et Santé.fr conseille de consulter en l'absence d'amélioration après quelques jours de traitement.</li>
+  <li>Si vos symptômes <strong>s'aggravent</strong> : demandez l'avis de votre pharmacien ou de votre médecin, en leur indiquant les médicaments que vous avez pris de vous-même (ANSM).</li>
+  <li>Si un <strong>effet indésirable</strong> apparaît, même mineur : signalez-le à votre médecin ou à votre pharmacien (ANSM). Vous pouvez aussi le déclarer vous-même sur le portail officiel de signalement des événements sanitaires indésirables (signalement.social-sante.gouv.fr).</li>
+</ul>
+<p>En cas de <strong>surdosage</strong> supposé, de paracétamol par exemple, n'attendez pas les symptômes : appelez immédiatement un centre antipoison ou les urgences, au <strong>15</strong>, au <strong>18</strong> ou au <strong>112</strong> (Santé.fr). En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>. La nuit, un dimanche ou un jour férié, trouvez la <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">pharmacie de garde</a> la plus proche.</p>
+""",
+    "faq": [
+        ("Qu'est-ce que l'automédication ?", "<p>C'est utiliser un médicament sans en avoir parlé au préalable avec un professionnel de santé, par exemple un médicament de l'armoire à pharmacie familiale ou conseillé par un proche (ANSM). Elle ne se justifie que pour des symptômes bénins et bien connus, pendant une courte durée, en suivant la notice.</p>"),
+        ("Les médicaments sans ordonnance sont-ils sans danger ?", "<p>Non. Leurs risques sont en général faibles, mais jamais nuls : ils peuvent provoquer des effets indésirables et interagir avec d'autres médicaments, des aliments ou l'alcool (ANSM). Suivez les mêmes règles que pour un médicament prescrit : lisez la notice et demandez conseil à votre pharmacien.</p>"),
+        ("Peut-on prendre deux médicaments sans ordonnance en même temps ?", "<p>Pas de votre propre initiative : leurs effets peuvent se cumuler ou s'opposer, et deux médicaments de marques différentes peuvent contenir la même substance active, ce qui expose au surdosage (ANSM). Regardez la composition sur la face principale de la boîte et demandez l'avis de votre pharmacien.</p>"),
+        ("Enceinte ou allaitante, peut-on faire de l'automédication ?", "<p>Non, selon l'ANSM : pendant la grossesse ou l'allaitement, seul un professionnel de santé peut dire si un médicament peut être pris, et à quelle dose. Demandez systématiquement l'avis de votre pharmacien ou de votre médecin avant tout médicament, même vendu sans ordonnance.</p>"),
+        ("Peut-on acheter des médicaments sur Internet ?", "<p>Oui, mais uniquement des médicaments sans ordonnance, et seulement sur le site d'une pharmacie autorisée, dont la liste est publiée par l'Ordre des pharmaciens (ANSM). Sur un site non autorisé, le risque est de recevoir un médicament falsifié, à la composition incertaine.</p>"),
+    ],
+    "sources": [
+        ("ANSM : bon usage des médicaments en automédication (publié le 06/06/2023)", "https://ansm.sante.fr/dossiers-thematiques/bon-usage-du-medicament/bon-usage-des-medicaments-en-automedication"),
+        ("ANSM : médicaments en accès direct, informations pour les patients (mis à jour le 25/05/2021)", "https://ansm.sante.fr/documents/reference/medicaments-en-acces-direct-informations-pour-les-patients"),
+        ("ANSM : paracétamol et AINS, ces médicaments ne pourront plus être présentés en libre accès (publié le 17/12/2019, mis à jour le 16/03/2021)", "https://ansm.sante.fr/actualites/bon-usage-du-paracetamol-et-des-anti-inflammatoires-non-steroidiens-ains-ces-medicaments-ne-pourront-plus-etre-presentes-en-libre-acces"),
+        ("ANSM : médicaments, les bons réflexes (dépliant, juin 2023)", "https://ansm.sante.fr/uploads/2023/06/06/depliant-bon-usage.pdf"),
+        ("ANSM : où peut-on acheter des médicaments en ligne en toute sécurité ? (mis à jour le 29/05/2026)", "https://ansm.sante.fr/page/ou-peut-on-acheter-des-medicaments-en-ligne-en-toute-securite"),
+        ("ANSM : vente de médicaments sur Internet hors du circuit légal, attention aux falsifications (mis à jour le 19/09/2025)", "https://ansm.sante.fr/actualites/vente-de-medicament-sur-internet-hors-du-circuit-legal-attention-aux-falsifications"),
+        ("Santé.fr : bon usage du médicament (dossier publié le 15/02/2019)", "https://www.sante.fr/bon-usage-du-medicament"),
+        ("Santé.fr : oui, le paracétamol présente de vrais risques en cas de surdosage (publié le 04/06/2025)", "https://www.sante.fr/enbref-oui-le-paracetamol-presente-de-vrais-risques-en-cas-de-surdosage"),
+    ],
+},
+{
     "slug": "fatigue-que-faire",
     "title": "Fatigue : que faire et quand consulter ?",
     "h1": "Fatigue : que faire pour retrouver de l'énergie, et quand consulter ?",

@@ -18,6 +18,96 @@ Insérer les nouveaux guides EN HAUT de la liste.
 
 GUIDES = [
 {
+    "slug": "protection-periodique-serviette-tampon-cup-culotte",
+    "title": "Protection périodique : serviette, tampon, cup ou culotte ?",
+    "h1": "Protection périodique : serviette, tampon, coupe ou culotte menstruelle ?",
+    "description": "Serviette, tampon, cup ou culotte menstruelle : que choisir, les règles contre le choc toxique et le remboursement des protections réutilisables depuis 2026.",
+    "date": "2027-01-01",
+    "read": 7,
+    "image": "/img/og/protection-periodique-serviette-tampon-cup-culotte.jpg",
+    "intro": """<p>Serviettes jetables ou lavables, tampons, coupes menstruelles (les « cups »), culottes menstruelles : au rayon, les <strong>protections périodiques</strong> ne manquent pas. Le bon choix dépend de votre flux, du moment de la journée et de vos habitudes, mais aussi de quelques règles de sécurité : les protections portées à l'intérieur du vagin exposent à un risque rare mais grave, le <strong>syndrome de choc toxique menstruel</strong> (Anses, Santé.fr). Et depuis le 1<sup>er</sup> octobre 2026, les coupes et les culottes menstruelles achetées en pharmacie peuvent être remboursées aux moins de 26 ans et aux bénéficiaires de la complémentaire santé solidaire (Service-Public.fr).</p>
+<p>Ce comparatif présente ces protections par type, sans classement de marques, d'après l'Anses (Agence nationale de sécurité sanitaire de l'alimentation, de l'environnement et du travail), Santé.fr, le service public d'information en santé, Service-Public.fr et le ministère chargé de la santé.</p>""",
+    "verdict": """<ul>
+  <li><strong>La nuit</strong> : une <strong>protection externe</strong>, serviette ou culotte menstruelle, comme le recommandent l'Anses et Santé.fr.</li>
+  <li><strong>En journée, avec un tampon ou une coupe</strong> : <strong>6 heures maximum</strong>, une seule protection à la fois, uniquement pendant les règles, avec une absorption adaptée à votre flux (Anses).</li>
+  <li><strong>Sans risque de choc toxique</strong> : les protections externes (serviettes, protège-slips, culottes menstruelles) ne peuvent pas le provoquer (Santé.fr, d'après l'Anses). Si un choc toxique vous a déjà été diagnostiqué, évitez les protections internes.</li>
+  <li><strong>Pour une protection réutilisable</strong> : coupe, culotte ou serviette lavable. Seules la coupe et la culotte peuvent être remboursées, aux moins de 26 ans et aux bénéficiaires de la C2S, si elles sont achetées en pharmacie, dans la limite de <strong>deux produits par an</strong> (Service-Public.fr).</li>
+</ul>""",
+    "options": [
+        {"id": "serviette-jetable", "name": "Serviette hygiénique jetable",
+         "best_for": "De jour comme de nuit, sans risque de choc toxique",
+         "watch": "À changer régulièrement ; composition à lire sur l'emballage si la peau réagit",
+         "body": """<p>Portée contre la culotte, la serviette jetable est une <strong>protection externe</strong> : comme le protège-slip et la culotte menstruelle, elle ne peut pas provoquer de syndrome de choc toxique menstruel, selon l'Anses (Santé.fr). C'est aussi le type de protection que l'Anses conseille de <strong>privilégier la nuit</strong>.</p>
+<p>Choisissez une absorption adaptée à votre flux et changez-la régulièrement. Depuis le 1<sup>er</sup> avril 2024, l'emballage ou la notice des protections intimes doit indiquer la liste de leurs composants et les risques liés à leur composition, comme les irritations, les intolérances ou les allergies (Service-Public.fr) : lisez-les si votre peau réagit. {{lien:Amazon serviettes hygieniques|voir des modèles}}</p>""",
+         "pros": ["Aucun risque de choc toxique (protection externe)", "Conseillée pour la nuit", "Plusieurs niveaux d'absorption"],
+         "cons": ["Usage unique : à racheter à chaque cycle", "Davantage de déchets", "Non remboursée"]},
+        {"id": "serviette-lavable", "name": "Serviette hygiénique lavable",
+         "best_for": "Une protection externe réutilisable, de jour comme de nuit",
+         "watch": "Non remboursée ; lavage et séchage à prévoir",
+         "body": """<p>Même usage qu'une serviette jetable, mais en tissu, lavable et réutilisable. Comme toutes les protections externes, elle ne peut pas provoquer de syndrome de choc toxique menstruel (Santé.fr). Suivez les consignes de lavage du fabricant et prévoyez-en plusieurs, pour pouvoir en changer régulièrement pendant que les autres sèchent : c'est le conseil que l'Anses donne pour les culottes menstruelles, lavables elles aussi.</p>
+<p>Attention : seules les coupes et les culottes menstruelles peuvent être prises en charge par l'Assurance maladie ; la serviette lavable ne l'est pas (Service-Public.fr). {{lien:Amazon serviettes lavables|voir des modèles}}</p>""",
+         "pros": ["Aucun risque de choc toxique (protection externe)", "Réutilisable d'un cycle à l'autre", "Convient aussi la nuit"],
+         "cons": ["Lavage et séchage à organiser", "Plusieurs serviettes nécessaires", "Non remboursée"]},
+        {"id": "tampon", "name": "Tampon",
+         "best_for": "La journée, pour qui préfère une protection interne",
+         "watch": "Risque rare de choc toxique : 6 heures maximum, pas la nuit, absorption la plus adaptée au flux",
+         "body": """<p>Le tampon est une <strong>protection interne</strong>, placée dans le vagin. Avec la coupe menstruelle, c'est le type de protection lié au <strong>syndrome de choc toxique menstruel</strong> : une maladie rare (une vingtaine de cas recensés chaque année en France, un chiffre probablement sous-estimé) mais grave, causée par une toxine produite par une souche de staphylocoque (Santé.fr, d'après l'Anses). Le risque augmente quand on garde une même protection trop longtemps, ou quand elle est plus absorbante que nécessaire.</p>
+<p>Pour le limiter, l'Anses recommande de <strong>ne pas dépasser 6 heures</strong>, de n'utiliser qu'une protection à la fois et uniquement pendant les règles, de préférer une protection externe la nuit, de choisir le pouvoir absorbant adapté à votre flux et de vous laver les mains avant et après chaque changement. Depuis le 1<sup>er</sup> avril 2024, la durée maximale de port doit figurer sur l'emballage ou la notice (Service-Public.fr). {{lien:Amazon tampons|voir des modèles}}</p>""",
+         "pros": ["Porté à l'intérieur, ne se voit pas", "Plusieurs niveaux d'absorption", "Facile à trouver"],
+         "cons": ["Risque rare mais grave de choc toxique", "6 heures maximum, à éviter la nuit", "Usage unique, non remboursé"]},
+        {"id": "coupe", "name": "Coupe menstruelle (cup)",
+         "best_for": "Une protection interne réutilisable, en journée",
+         "watch": "Mêmes précautions que le tampon : à vider toutes les 4 à 6 heures, sans dépasser 6 heures de port",
+         "body": """<p>Faite de silicone ou d'élastomère de qualité médicale, la coupe menstruelle se place dans le vagin et <strong>recueille</strong> le flux au lieu de l'absorber. C'est une <strong>protection interne</strong> : comme le tampon, elle expose au syndrome de choc toxique menstruel (Santé.fr). Les recommandations de l'Anses, relayées par Service-Public.fr, demandent de la <strong>vider régulièrement, toutes les 4 à 6 heures</strong>, de se laver les mains avant et après, et de respecter la notice, y compris pour son entretien entre deux utilisations.</p>
+<p>Elle peut être <strong>remboursée</strong> si elle est achetée en pharmacie et inscrite sur la liste du ministère chargé de la santé. Pour y figurer, elle doit notamment porter l'Écolabel européen ou avoir été testée selon la norme ISO 10993-1, qui s'applique aux dispositifs médicaux en contact avec le corps (Service-Public.fr). {{lien:Amazon coupe menstruelle|voir des modèles}}</p>""",
+         "pros": ["Réutilisable d'un cycle à l'autre", "Remboursée en pharmacie pour les moins de 26 ans et la C2S", "Se vide et se remet en place, selon la notice"],
+         "cons": ["Risque rare de choc toxique, comme le tampon", "À vider toutes les 4 à 6 heures", "Mise en place et entretien à apprendre (voir la notice)"]},
+        {"id": "culotte", "name": "Culotte menstruelle",
+         "best_for": "De jour comme de nuit, en réutilisable, sans risque de choc toxique",
+         "watch": "En prévoir plusieurs pour le lavage et le séchage ; vérifier la certification du textile",
+         "body": """<p>Culotte dotée d'une zone absorbante, lavable et réutilisable, c'est une <strong>protection externe</strong> : elle ne peut pas provoquer de syndrome de choc toxique menstruel (Santé.fr). L'Anses souligne l'importance de changer régulièrement de protection, pour l'hygiène, et donc de disposer de <strong>plusieurs culottes</strong> au cours d'un cycle, en tenant compte du temps de lavage et de séchage. Suivez les consignes de lavage du fabricant.</p>
+<p>Pour être remboursée, elle doit être achetée en pharmacie et certifiée <strong>Oeko-Tex Standard 100</strong> de classe I ou II, une norme qui garantit que les textiles au contact de la peau sont exempts de substances nocives (Service-Public.fr) ; l'Anses recommande la classe I, plus protectrice pour un contact avec les muqueuses. {{lien:Amazon culotte menstruelle|voir des modèles}}</p>""",
+         "pros": ["Aucun risque de choc toxique (protection externe)", "Réutilisable et remboursée en pharmacie pour les moins de 26 ans et la C2S", "Convient la nuit"],
+         "cons": ["Plusieurs culottes nécessaires", "Lavage et séchage à organiser", "À changer dans la journée selon le flux"]},
+    ],
+    "how_to_choose": """<h3>1. Le moment : jour ou nuit</h3>
+<p>La nuit, l'Anses et Santé.fr conseillent de <strong>privilégier une protection externe</strong> : serviette ou culotte menstruelle. Réservez le tampon et la coupe à la journée, sans dépasser 6 heures de port (Anses).</p>
+<h3>2. Votre flux</h3>
+<p>Choisissez une protection dont le pouvoir absorbant correspond à votre flux, et changez-la régulièrement : une protection interne plus absorbante que nécessaire augmente le risque de choc toxique (Anses). Votre gynécologue peut vous donner des recommandations adaptées (Service-Public.fr).</p>
+<h3>3. Vos antécédents et l'hygiène</h3>
+<p>Si un professionnel de santé vous a déjà diagnostiqué un syndrome de choc toxique, évitez les protections internes (Anses). Pour toutes les protections, lavez-vous les mains avant et après chaque changement ; pour choisir entre l'eau et le savon ou une solution hydroalcoolique, voyez notre guide <a href="/guides/savon-ou-gel-hydroalcoolique.html">savon ou gel hydroalcoolique</a>.</p>
+<h3>4. La composition</h3>
+<p>Depuis le 1<sup>er</sup> avril 2024, l'emballage ou la notice des protections intimes doit indiquer la liste de leurs composants, la durée maximale de port pour les protections internes, le risque de choc toxique et les autres risques liés au produit, comme les irritations, intolérances ou allergies (Service-Public.fr). Dans son évaluation des protections intimes, l'Anses « n'a pas mis en évidence de risque chimique pour la santé des femmes exposées », tout en recommandant aux fabricants d'améliorer la qualité des matières premières.</p>
+<h3>5. Le remboursement</h3>
+<p>Depuis le 1<sup>er</sup> octobre 2026, l'Assurance maladie prend en charge les <strong>coupes et les culottes menstruelles</strong> réutilisables (Service-Public.fr, ministère chargé de la santé) :</p>
+<ul>
+  <li>pour les assurées de <strong>moins de 26 ans</strong>, à 60 %, le reste pouvant être couvert par la mutuelle si le contrat est dit « responsable » ;</li>
+  <li>pour les bénéficiaires de la <strong>complémentaire santé solidaire (C2S)</strong>, sans condition d'âge, à 100 %, sans rien avoir à payer ;</li>
+  <li>sans ordonnance, pour des produits <strong>achetés en pharmacie</strong> et inscrits sur la liste établie par le ministère ;</li>
+  <li>dans la limite de <strong>deux produits par an</strong>, la période démarrant à la date du premier achat.</li>
+</ul>
+<p>Les protections jetables (tampons, serviettes à usage unique, protège-slips) ne sont pas concernées, pas plus que les serviettes lavables.</p>
+<h3>6. Quand consulter ?</h3>
+<p>Les premiers signes du syndrome de choc toxique menstruel apparaissent en 3 à 5 jours : <strong>forte fièvre (plus de 39 °C)</strong>, symptômes de type grippal (douleurs musculaires, maux de gorge) ou de gastro-entérite (vomissements, diarrhée), <strong>éruption cutanée ressemblant à un coup de soleil</strong>. Si ces signes apparaissent pendant vos règles alors que vous portez une protection interne, <strong>retirez-la rapidement et consultez immédiatement un médecin</strong>, en lui précisant que vous avez vos règles et que vous avez utilisé un tampon ou une coupe (Santé.fr, Service-Public.fr). En cas d'urgence, appelez le <strong>15</strong> ou le <strong>112</strong>.</p>
+<p>Demandez aussi conseil à votre médecin, à votre gynécologue ou à votre sage-femme si une protection vous irrite ou si une gêne persiste. Un effet indésirable lié à une protection peut être déclaré sur le portail officiel de signalement des événements sanitaires indésirables (signalement.social-sante.gouv.fr), le plus adapté selon l'Anses. Pour une question rapide, vous pouvez <a href="/#lea">poser votre question à notre pharmacienne virtuelle</a>, une IA qui ne remplace ni votre médecin ni votre pharmacien.</p>""",
+    "faq": [
+        ("Peut-on dormir avec un tampon ou une coupe menstruelle ?", "<p>Mieux vaut l'éviter : pour la nuit, l'Anses et Santé.fr conseillent de privilégier une protection externe, serviette ou culotte menstruelle. Les protections internes ne doivent pas être portées plus de 6 heures, et un port prolongé augmente le risque de syndrome de choc toxique menstruel.</p>"),
+        ("Combien de temps peut-on garder une coupe menstruelle ?", "<p>Videz-la régulièrement, toutes les 4 à 6 heures, selon les recommandations de l'Anses relayées par Service-Public.fr, sans dépasser 6 heures de port. Lavez-vous les mains avant et après, et suivez la notice pour son entretien.</p>"),
+        ("Une culotte menstruelle peut-elle provoquer un choc toxique ?", "<p>Non. Le syndrome de choc toxique menstruel est lié aux protections internes, comme les tampons et les coupes. Les protections externes (serviettes, protège-slips, culottes menstruelles) ne peuvent pas le provoquer, selon l'Anses (Santé.fr). Changez-la tout de même régulièrement, pour l'hygiène.</p>"),
+        ("Les culottes et coupes menstruelles sont-elles remboursées ?", "<p>Oui, depuis le 1<sup>er</sup> octobre 2026, pour les assurées de moins de 26 ans (à 60 %, le reste pouvant être couvert par la mutuelle) et pour les bénéficiaires de la C2S, sans condition d'âge (à 100 %). Elles doivent être achetées en pharmacie, parmi les produits inscrits sur la liste du ministère, dans la limite de deux produits par an ; aucune ordonnance n'est nécessaire (Service-Public.fr).</p>"),
+        ("Quels sont les signes d'un choc toxique menstruel ?", "<p>Dans les 3 à 5 jours : forte fièvre (plus de 39 °C), symptômes de type grippal ou de gastro-entérite, éruption cutanée ressemblant à un coup de soleil (Santé.fr). Retirez aussitôt la protection interne et consultez immédiatement un médecin, en lui disant que vous avez vos règles ; en cas d'urgence, appelez le 15 ou le 112.</p>"),
+    ],
+    "sources": [
+        ("Santé.fr (Anses) : choc toxique menstruel, respecter les conditions de port des protections intimes (publié le 11/05/2023)", "https://www.sante.fr/node/7005479"),
+        ("Service-Public.fr : produits de protection intime, quelles sont les recommandations d'utilisation de l'Anses ? (publié le 19/03/2024)", "https://www.service-public.gouv.fr/particuliers/actualites/A17236"),
+        ("Anses : les protections intimes sont-elles sans danger pour les femmes ? (publié le 12/03/2024)", "https://www.anses.fr/fr/content/les-protections-intimes-sont-elles-sans-danger-pour-les-femmes"),
+        ("Service-Public.fr : les protections hygiéniques sont-elles remboursées par la Sécurité sociale ? (vérifié le 30/10/2026)", "https://www.service-public.gouv.fr/particuliers/vosdroits/F37700"),
+        ("Service-Public.fr : les protections hygiéniques réutilisables remboursées à partir du 1er octobre (mis à jour le 30/09/2026)", "https://www.service-public.gouv.fr/particuliers/actualites/A18883"),
+        ("Ministère chargé de la santé : précarité menstruelle, prise en charge des protections périodiques réutilisables (mis à jour le 10/12/2026)", "https://sante.gouv.fr/precarite-menstruelle-prise-en-charge-des-protections-periodiques-reutilisables-par-lassurance-maladie"),
+        ("Anses : avis sur le cahier des charges des protections périodiques réutilisables prises en charge (saisine 2026-SA-0069, 22/06/2026)", "https://www.anses.fr/system/files/CONSO-2026-SA-0069.pdf"),
+    ],
+},
+{
     "slug": "trousse-pharmacie-voyage-laquelle-choisir",
     "title": "Trousse à pharmacie de voyage : laquelle choisir ?",
     "h1": "Trousse à pharmacie de voyage : toute prête, à composer ou isotherme ?",

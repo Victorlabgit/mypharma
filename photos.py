@@ -119,6 +119,8 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "automedication-quelles-precautions": "1594790628624-9e563bea851d",
+    "protection-periodique-serviette-tampon-cup-culotte": "1622117710944-522c13da53d9",
     "fatigue-que-faire": "1588173129725-40a81ac0360d",
     "ampoule-au-pied-que-faire": "1627903634010-cacbe106fad2",
     "trousse-pharmacie-voyage-laquelle-choisir": "1782583042505-62ab4e05ccd3",
