@@ -15,6 +15,77 @@ Insérer les nouveaux articles EN HAUT de la liste.
 
 POSTS = [
 {
+    "slug": "bronchiolite-nourrisson-que-faire",
+    "title": "Bronchiolite du nourrisson : que faire et quand consulter ?",
+    "h1": "Bronchiolite du nourrisson : que faire, et quand consulter ?",
+    "description": "Bronchiolite du nourrisson : les signes, les bons gestes à la maison, les médicaments à éviter, la prévention et quand consulter ou appeler le 15 ou le 112.",
+    "date": "2027-01-02",
+    "category": "Bébé & enfant",
+    "read": 6,
+    "guide": "eau-de-mer-serum-physiologique-lavage-nasal",
+    "image": "/img/og/bronchiolite-nourrisson-que-faire.jpg",
+    "answer": """<p>La bronchiolite est une infection virale très fréquente avant 2 ans, qui guérit le plus souvent seule en quelques jours. À la maison, lavez le nez de votre bébé avant les repas, proposez-lui souvent à boire en petites quantités, couchez-le sur le dos et ne lui donnez ni sirop contre la toux ni fluidifiant bronchique. Appelez le 15 ou le 112 s'il a moins de 2 mois, s'il respire avec difficulté, s'il boit moins de la moitié de ses biberons ou s'il paraît mou.</p>""",
+    "body": """
+<p>Votre bébé est enrhumé, tousse et respire plus vite que d'habitude ? En hiver, il peut s'agir d'une <strong>bronchiolite du nourrisson</strong>, une infection des plus petites bronches due le plus souvent au virus respiratoire syncytial (VRS). Selon l'Agence régionale de santé (ARS) d'Île-de-France, elle touche chaque année près de 30 % des enfants de moins de 2 ans. Voici les bons gestes et quand consulter, d'après l'Assurance Maladie, Santé.fr, le service public d'information en santé, et le ministère de la Santé (pages lues le 2 janvier 2027).</p>
+
+<h2>Bronchiolite : comment la reconnaître ?</h2>
+<p>Selon Santé.fr, elle commence comme un <strong>simple rhume</strong> : légère fièvre, nez qui coule, toux sèche. Le nourrisson présente ensuite une <strong>gêne respiratoire</strong> : respiration rapide, parfois entrecoupée de pauses, surtout pendant les repas. Il est agité, repousse ses biberons, et l'on entend parfois des sifflements. Elle touche les enfants de moins de 2 ans, surtout avant 6 mois.</p>
+<p>Le virus est <strong>très contagieux</strong> : il passe par la toux, les éternuements, les mains et les objets (jouets, linge de toilette). Un adulte ou un enfant plus âgé peut le porter avec un simple rhume et le transmettre au bébé, rappelle le ministère de la Santé. Dans la grande majorité des cas, la bronchiolite guérit seule ; elle peut toutefois être plus sévère chez les plus jeunes nourrissons et nécessiter une hospitalisation.</p>
+
+<h2>Les bons gestes à la maison</h2>
+<p>L'Assurance Maladie conseille de :</p>
+<ul>
+  <li><strong>désencombrer son nez</strong> avant les repas et régulièrement, par des lavages de nez (voir <a href="/journal/laver-le-nez-de-bebe.html">laver le nez de bébé</a> et notre guide <a href="/guides/eau-de-mer-serum-physiologique-lavage-nasal.html">eau de mer, sérum physiologique ou lavage nasal</a>) ;</li>
+  <li><strong>lui proposer souvent à boire</strong> et fractionner ses repas en petites quantités, en gardant son lait habituel ; si vous allaitez et qu'il est trop fatigué pour téter, tirez votre lait ;</li>
+  <li>le garder <strong>en position droite</strong> quand il est éveillé, et continuer à le <strong>coucher sur le dos</strong> pour dormir ;</li>
+  <li><strong>aérer souvent</strong> sa chambre, sans dépasser 19 °C, et ne jamais l'exposer à la fumée de tabac ;</li>
+  <li>le <strong>surveiller</strong> de près les deux à trois premiers jours, et le garder à la maison pendant la phase aiguë.</li>
+</ul>
+<p>S'il a de la fièvre, retirez-lui une couche de vêtements et reportez-vous à notre article sur la <a href="/journal/fievre-enfant-que-faire.html">fièvre de l'enfant</a> ; avant tout médicament, lisez la notice et demandez conseil à votre pharmacien.</p>
+
+<h2>Sirops, kiné, antibiotiques : ce qu'il faut savoir</h2>
+<p>Santé.fr est clair : il ne peut pas y avoir d'automédication en cas de bronchiolite chez un nourrisson, sauf pour soulager la fièvre. Les <strong>médicaments contre la toux</strong> sont à éviter, car ils empêchent l'expulsion des sécrétions, et les <strong>fluidifiants bronchiques</strong> sont contre-indiqués avant 2 ans. Les médicaments bronchodilatateurs, comme ceux de la crise d'asthme, sont contre-indiqués, voire dangereux pour le jeune enfant. Les antibiotiques ne servent qu'en cas de surinfection par une bactérie, ce que seul le médecin peut juger.</p>
+<p>La <strong>kinésithérapie respiratoire</strong> n'est pas systématique : à ce jour, précise Santé.fr, aucune donnée scientifique ne permet de conclure sur son efficacité, et le médecin peut en prescrire quelques séances si les bronches sont très encombrées.</p>
+
+<h2>Prévenir la bronchiolite</h2>
+<p>En période d'épidémie, le ministère de la Santé recommande de :</p>
+<ul>
+  <li>se laver les mains avant et après chaque contact avec le bébé ;</li>
+  <li>limiter les visites et éviter les contacts avec les personnes malades ;</li>
+  <li>éviter autant que possible les lieux clos et très fréquentés avec un nourrisson, surtout avant 3 mois ;</li>
+  <li>porter un masque quand on a un rhume, une toux ou d'autres symptômes respiratoires ;</li>
+  <li>aérer régulièrement le logement et ne pas fumer près de l'enfant ni dans son lieu de vie.</li>
+</ul>
+<p>L'ARS d'Île-de-France ajoute de ne pas partager biberons, tétines ou couverts non lavés. Pour les mains, voyez notre guide <a href="/guides/savon-ou-gel-hydroalcoolique.html">savon ou gel hydroalcoolique</a>.</p>
+<p>Deux stratégies protègent en plus le nourrisson des formes graves, selon le ministère de la Santé : un <strong>vaccin proposé à la femme enceinte</strong>, qui transmet ainsi ses anticorps au bébé avant la naissance, ou des <strong>anticorps injectés directement au bébé</strong>. Elles sont en principe alternatives. Pour la saison 2026-2027, l'ARS d'Île-de-France indique que la campagne court jusqu'au 28 février 2027 : les bébés nés depuis le 14 septembre 2026 peuvent recevoir ces anticorps à la maternité ou en ville, et ceux nés entre le 21 février et le 13 septembre 2026 bénéficier d'un rattrapage en ville. Votre bébé n'a été protégé ni par la vaccination de sa mère ni par une injection ? Parlez-en vite à votre médecin ou à votre sage-femme.</p>
+
+<h2>Quand consulter ?</h2>
+<p>Selon l'Assurance Maladie, <strong>consultez un médecin dans la journée</strong> si votre bébé de plus de 2 mois a des symptômes tout en gardant un bon état général et en continuant de s'alimenter, si ses symptômes s'aggravent, ou si sa fièvre augmente après quelques jours avec des sécrétions épaisses, jaunes ou verdâtres.</p>
+<p><strong>Appelez le 15 ou le 112</strong> (Samu) :</p>
+<ul>
+  <li>si votre bébé a <strong>moins de 2 mois</strong>, est né avant 36 semaines, a une maladie du cœur ou des poumons, un déficit immunitaire, ou un handicap qui l'empêche de tousser ;</li>
+  <li>s'il boit <strong>moins de la moitié de ses biberons</strong> sur trois repas de suite, n'arrive pas à téter ou vomit à chaque fois ;</li>
+  <li>s'il dort tout le temps et paraît <strong>mou</strong>, ou pleure de façon inhabituelle sans parvenir à s'endormir ;</li>
+  <li>s'il est pâle, gémit, ou si ses lèvres et ses doigts bleuissent ;</li>
+  <li>s'il a <strong>de plus en plus de mal à respirer</strong> : respiration rapide, irrégulière ou lente, pauses, battements des narines, creux entre les côtes ou au-dessus des clavicules.</li>
+</ul>
+<p>En cas de doute sur la gravité, appelez le 15. La nuit ou un jour férié, la <a href="/journal/pharmacie-de-garde-comment-la-trouver.html">pharmacie de garde</a> peut aussi vous conseiller. Pour une question simple, <a href="/#lea">posez votre question à notre pharmacienne virtuelle</a> : c'est une IA, qui ne remplace ni votre médecin ni votre pharmacien.</p>
+""",
+    "faq": [
+        ("La bronchiolite est-elle contagieuse ?", "<p>Oui, très. Le virus passe par la toux, les éternuements, les mains et les objets. Un adulte ou un enfant plus âgé peut le porter avec un simple rhume et le transmettre au bébé : d'où l'intérêt de se laver les mains et de porter un masque quand on est enrhumé, rappelle le ministère de la Santé.</p>"),
+        ("Faut-il donner un sirop contre la toux à un bébé qui a une bronchiolite ?", "<p>Non. L'Assurance Maladie rappelle que les antitussifs et les fluidifiants bronchiques sont contre-indiqués chez le petit enfant, et Santé.fr explique que les médicaments contre la toux empêchent l'expulsion des sécrétions. Lavez-lui plutôt le nez avant les repas, et demandez conseil à votre pharmacien ou à votre médecin.</p>"),
+        ("La kinésithérapie respiratoire est-elle utile ?", "<p>Elle n'est pas systématique. Selon Santé.fr, aucune donnée scientifique ne permet à ce jour de conclure sur son efficacité ; le médecin peut en prescrire quelques séances si les bronches sont très encombrées.</p>"),
+        ("Combien de temps dure une bronchiolite ?", "<p>Le plus souvent, les difficultés respiratoires disparaissent d'elles-mêmes en quelques jours, selon Santé.fr. L'Assurance Maladie demande de surveiller particulièrement les deux à trois premiers jours. Si les symptômes s'aggravent ou si la fièvre remonte, consultez.</p>"),
+        ("Mon bébé peut-il aller à la crèche ?", "<p>L'Assurance Maladie conseille de le garder à la maison pendant la phase aiguë de la maladie. Pour le retour à la crèche, demandez l'avis de votre médecin.</p>"),
+    ],
+    "sources": [
+        ("Assurance Maladie : bronchiolite, que faire ? (03/07/2026)", "https://www.ameli.fr/assure/sante/themes/bronchiolite/bons-reflexes"),
+        ("Santé.fr : bronchiolite du nourrisson (Service public d'information en santé, 12/08/2026)", "https://www.sante.fr/bronchiolite-du-nourrisson"),
+        ("Ministère de la Santé, sur Santé.fr : la bronchiolite, questions-réponses pour les parents (15/09/2026)", "https://www.sante.fr/la-bronchiolite-questionsreponses-en-direction-des-parents-1"),
+        ("ARS Île-de-France : bronchiolite des nourrissons, la campagne de prévention 2026-2027 (26/08/2026)", "https://www.iledefrance.ars.sante.fr/bronchiolite-des-nourrissons-la-campagne-de-prevention-2026-2027"),
+    ],
+},
+{
     "slug": "automedication-quelles-precautions",
     "title": "Automédication : quelles précautions prendre ?",
     "h1": "Automédication : bons réflexes, et quand s'en abstenir ?",

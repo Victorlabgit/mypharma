@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://mypharmaia.com/</loc><lastmod>2027-01-01</lastmod><priority>1.0</priority></url>
+<url><loc>https://mypharmaia.com/</loc><lastmod>2027-01-02</lastmod><priority>1.0</priority></url>
 <url><loc>https://mypharmaia.com/notre-methode.html</loc><lastmod>2026-12-25</lastmod><priority>0.6</priority></url>
 <url><loc>https://mypharmaia.com/avertissement-sante.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
 <url><loc>https://mypharmaia.com/mentions-legales.html</loc><lastmod>2026-12-25</lastmod><priority>0.3</priority></url>
@@ -53,7 +53,8 @@
 <url><loc>https://mypharmaia.com/guides/bouillotte-coussin-chauffant-poche-chaud-froid.html</loc><lastmod>2026-12-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/guides/quel-pansement-choisir.html</loc><lastmod>2026-11-29</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/guides/quel-thermometre-choisir.html</loc><lastmod>2026-11-27</lastmod><priority>0.8</priority></url>
-<url><loc>https://mypharmaia.com/guides/</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
+<url><loc>https://mypharmaia.com/guides/</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
+<url><loc>https://mypharmaia.com/journal/bronchiolite-nourrisson-que-faire.html</loc><lastmod>2027-01-02</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/automedication-quelles-precautions.html</loc><lastmod>2027-01-01</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/fatigue-que-faire.html</loc><lastmod>2026-12-31</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/ampoule-au-pied-que-faire.html</loc><lastmod>2026-12-30</lastmod><priority>0.7</priority></url>
@@ -88,6 +89,6 @@
 <url><loc>https://mypharmaia.com/journal/mal-de-gorge-que-faire.html</loc><lastmod>2026-11-29</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/mains-seches-crevassees.html</loc><lastmod>2026-11-28</lastmod><priority>0.7</priority></url>
 <url><loc>https://mypharmaia.com/journal/laver-le-nez-de-bebe.html</loc><lastmod>2026-11-27</lastmod><priority>0.7</priority></url>
-<url><loc>https://mypharmaia.com/journal/</loc><lastmod>2027-01-01</lastmod><priority>0.8</priority></url>
+<url><loc>https://mypharmaia.com/journal/</loc><lastmod>2027-01-02</lastmod><priority>0.8</priority></url>
 <url><loc>https://mypharmaia.com/bons-usages/</loc><lastmod>2026-12-25</lastmod><priority>0.5</priority></url>
 </urlset>

@@ -119,6 +119,7 @@ PRODUITS = {
 }
 
 ARTICLES = {
+    "bronchiolite-nourrisson-que-faire": "1630305130592-210da48f151e",
     "automedication-quelles-precautions": "1594790628624-9e563bea851d",
     "protection-periodique-serviette-tampon-cup-culotte": "1622117710944-522c13da53d9",
     "fatigue-que-faire": "1588173129725-40a81ac0360d",
