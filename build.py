@@ -71,6 +71,9 @@ LINKS = {
     "Optical Center lunettes de vue": {"awin": 13327, "url": "https://www.optical-center.fr/lunettes-de-vue", "marchand": "Optical Center"},
     "Optical Center lentilles": {"awin": 13327, "url": "https://www.optical-center.fr/lentilles-de-contact", "marchand": "Optical Center"},
     "Optical Center lunettes de soleil": {"awin": 13327, "url": "https://www.optical-center.fr/lunettes-de-soleil", "marchand": "Optical Center"},
+    # Momcozy FR (Awin 82543, accepté le 29/12/2026) : puériculture et maternité, jamais de médicament
+    "Momcozy mouche-bébé électrique": {"awin": 82543, "url": "https://fr.momcozy.com/collections/nasal-aspirator", "marchand": "Momcozy"},
+    "Momcozy coussin de grossesse": {"awin": 82543, "url": "https://fr.momcozy.com/collections/momcozy-pregnancy-pillows", "marchand": "Momcozy"},
     # Flaconi FR (Awin 87361, accepté le 01/12/2026) : soins visage, corps, cheveux, solaires, homme — jamais de médicament
     "Flaconi soin anti-âge": {"awin": 87361, "url": "https://www.flaconi.fr/categorie/soin-anti-age/", "marchand": "Flaconi"},
     "Flaconi sérum visage": {"awin": 87361, "url": "https://www.flaconi.fr/categorie/serum-pour-le-visage/", "marchand": "Flaconi"},

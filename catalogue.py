@@ -164,7 +164,7 @@ RAYONS = [
          {'nom': 'Crème vergetures', 'pour': "Hydrater la peau qui s'étire", 'forme': 'tube', 'c1': '#e0a3b3', 'c2': '#fff2f5', 'lien': 'Amazon creme vergetures grossesse'},
          {"nom": "Gel de silicone cicatrices", "pour": "Sur cicatrice fermée", "forme": "tube", "c1": "#9aa7b5", "c2": "#f4f6f9", "lien": "Amazon gel silicone cicatrice"},
          {"nom": "Crème mamelons à la lanoline", "pour": "Allaitement", "forme": "tube", "c1": "#d9a23b", "c2": "#fbf3dc", "lien": "Amazon creme lanoline allaitement"},
-         {"nom": "Coussin de grossesse", "pour": "Dormir sur le côté", "forme": "boite", "c1": "#7aa36b", "c2": "#f1f7ec", "lien": "Amazon coussin de grossesse allaitement"},
+         {"nom": "Coussin de grossesse", "pour": "Dormir sur le côté", "forme": "boite", "c1": "#7aa36b", "c2": "#f1f7ec", "lien": "Momcozy coussin de grossesse"},
      ]},
     {"id": "pieds", "titre": 'Pieds et mains', "fallback": False,
      "mots": ['pieds', 'pied ', 'talon', 'crevasse', 'corne', 'durillon', 'ampoule', 'mains seches', 'main seche', 'mains abim', 'gerçure', 'gercure', 'ongle', 'cuticule'],

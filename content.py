@@ -1042,7 +1042,7 @@ GUIDES = [
          "best_for": "Parents qui ne veulent pas aspirer eux-mêmes",
          "watch": "Lire la notice : niveaux d'aspiration, âge minimal, embouts adaptés, nettoyage",
          "body": """<p>Fonctionnant à piles ou sur batterie selon les modèles, il aspire seul quand on appuie sur le bouton. Plusieurs références figurent dans la base parapharmacie du Vidal. Certains proposent plusieurs niveaux d'aspiration ou des embouts de tailles différentes : la notice indique comment les utiliser et à partir de quel âge.</p>
-<p>Commencez au niveau le plus doux, gardez l'embout à l'entrée de la narine et arrêtez si bébé se débat. Démontez et nettoyez les pièces en contact avec les sécrétions après chaque usage, comme l'indique le fabricant, et ne laissez pas l'appareil ni ses embouts à portée de l'enfant. Il ne dispense pas du lavage de nez. {{lien:Amazon mouche bebe electrique|voir des modèles}}</p>""",
+<p>Commencez au niveau le plus doux, gardez l'embout à l'entrée de la narine et arrêtez si bébé se débat. Démontez et nettoyez les pièces en contact avec les sécrétions après chaque usage, comme l'indique le fabricant, et ne laissez pas l'appareil ni ses embouts à portée de l'enfant. Il ne dispense pas du lavage de nez. {{lien:Amazon mouche bebe electrique|voir des modèles}} {{lien:Momcozy mouche-bébé électrique|voir ceux de Momcozy}}</p>""",
          "pros": ["Pas besoin d'aspirer soi-même", "Aspiration régulière, souvent réglable", "Embouts de rechange sur certains modèles"],
          "cons": ["Piles ou recharge nécessaires", "Bruit qui peut surprendre bébé", "Plus de pièces à démonter et nettoyer"]},
     ],
